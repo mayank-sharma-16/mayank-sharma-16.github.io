@@ -16,5 +16,3 @@ The 21st Century Cures Act is a bipartisan law passed by the United States gover
 - The Regenerative Medicine Innovation Project: $30 million towards adult stem cell research while accelerating approval pathways for Regenerative Medical Advanced Therapies (RMAT)
 
 - Allowing the FDA to evaluate data outside of clinical trials, such as [[electronic-health-records|Electronic Health Records (EHRs)]] and patient registries
-
-- 

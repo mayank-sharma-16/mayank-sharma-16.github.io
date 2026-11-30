@@ -32,10 +32,16 @@ const TEMPLATES: TemplateCategory[] = [
         instructions: "Use Markdown headings: ### Behavior, ### Intervention, ### Response, ### Plan.",
       },
       {
-        id: "PIRP",
-        label: "PIRP (Problem, Intervention, Response, Plan)",
-        placeholder: "e.g., Struggling with evening isolation and sleep in week 3. Built wind-down routine and listed two sober contacts...",
-        instructions: "Use Markdown headings: ### Problem, ### Intervention, ### Response, ### Plan.",
+        id: "DAP",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "FIRP",
+        label: "",
+        placeholder: "",
+        instructions: ""
       },
       {
         id: "GIRP",
@@ -44,17 +50,167 @@ const TEMPLATES: TemplateCategory[] = [
         instructions: "Use Markdown headings: ### Goal, ### Intervention, ### Response, ### Plan.",
       },
       {
+        id: "MINT",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "PIE",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "PIRP",
+        label: "PIRP (Problem, Intervention, Response, Plan)",
+        placeholder: "e.g., Struggling with evening isolation and sleep in week 3. Built wind-down routine and listed two sober contacts...",
+        instructions: "Use Markdown headings: ### Problem, ### Intervention, ### Response, ### Plan.",
+      },
+      {
+        id: "SIRP",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
         id: "SOAP",
         label: "SOAP (Subjective, Objective, Assessment, Plan)",
         placeholder: "e.g., Client reports 7/10 mood and zero cravings. Completed trigger log. Showing strong self-efficacy...",
         instructions: "Use Markdown headings: ### Subjective, ### Objective, ### Assessment, ### Plan.",
       },
+      {
+        id: "",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      }
     ],
   },
   {
     id: "cbt_worksheets",
     label: "CBT & Coping Worksheets",
     formats: [
+        {
+        id: "abc_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "abcde_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "activity_hierarchy_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "activity_mood_log",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "cognitive_distortion_checklist",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "core_belief_schema_checklist",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "cost_benefit_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "cost_benefit_probability_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "double_standard_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "downward_arrow_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "evidence_court_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "experiment_planning_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "hypothesis_testing_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "in_vivo_exposure_log",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "mastery_pleasure_planning_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "pie_chart_attribution_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "safety_behavior_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+        {
+        id: "seven_column_thought_record",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "survey_planning_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
+      {
+        id: "thought_action_fusion_worksheet",
+        label: "",
+        placeholder: "",
+        instructions: ""
+      },
       {
         id: "thought_record",
         label: "CBT Thought Record",
@@ -66,6 +222,12 @@ const TEMPLATES: TemplateCategory[] = [
         label: "Trigger & Urge Action Plan",
         placeholder: "e.g., High-risk times: Friday nights, payday. Helpful tools: calling sponsor, cold water, gym, guitar...",
         instructions: "Create a structured recovery worksheet with: ### High-Risk Triggers & Early Warning Signs, ### Physical & Mental Urge Cues, ### 5-Minute Urge Surfing Steps, ### Replacement Menu, ### Support Call List.",
+      },
+      {
+        id: "values_to_action_planner",
+        label: "",
+        placeholder: "",
+        instructions: ""
       },
       {
         id: "decisional_balance",

@@ -1,8 +1,8 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import PageChat from "./quartz/components/PageChat"
-import { h } from "preact"
 import CoachStudio from "./quartz/components/CoachStudio"
+import { h } from "preact"
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
@@ -15,12 +15,39 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [
     Component.ConditionalRender({
       component: PageChat(),
-      condition: (page) => page.fileData.slug !== "index" && !page.fileData.slug?.startsWith("tags/"),
+      condition: (page) =>
+        page.fileData.slug !== "index" &&
+        !page.fileData.slug?.startsWith("tags/") &&
+        !page.fileData.slug?.startsWith("tools/"),
     }),
     Component.ConditionalRender({
       component: CoachStudio(),
       condition: (page) => page.fileData.slug === "tools/studio",
-    })
+    }),
+    Component.ConditionalRender({
+      component: Component.Graph({
+        localGraph: {
+          showTags: true,
+          depth: -1, // Renders all notes across the entire site immediately
+          scale: 1.1,
+          repelForce: 0.5,
+          centerForce: 0.3,
+          linkDistance: 30,
+          fontSize: 0.6,
+          opacityScale: 1,
+        },
+        globalGraph: {
+          showTags: true,
+          repelForce: 0.5,
+          centerForce: 0.3,
+          linkDistance: 30,
+          fontSize: 0.6,
+          opacityScale: 1,
+          enableRadial: true,
+        },
+      }),
+      condition: (page) => page.fileData.slug === "tools/graph",
+    }),
   ],
   footer: Component.Footer({
     links: {
@@ -65,12 +92,9 @@ export const defaultContentPageLayout: PageLayout = {
       ],
     }),
     Component.Explorer(),
+    Component.Backlinks()
   ],
-  right: [
-    Component.Graph(),
-    Component.DesktopOnly(Component.TableOfContents()),
-    Component.Backlinks(),
-  ],
+  right: [],
 }
 
 // components for pages that display lists of pages (e.g. tags or folders)

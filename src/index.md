@@ -1,13 +1,15 @@
 ---
-title: Wellness And Recovery
+title: MankNotes
 ---
 
-## Folders
+## Overview
 
-- [Notes To Mank](/notes-to-mank)
-- [Rants](/rants)
+Welcome to MankNotes, a platform for behavioral health resources that generate 
+
+## Sections
+
 - [Tools](/tools)
-- [Shows](/wiki)
+- [Wiki](/wiki)
 
 ## Recently Modified
 

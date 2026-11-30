@@ -16,8 +16,57 @@ Akira Kurosawa was a Japanese filmmaker who created contemporary dramas in the a
 
 ## Films
 
-- [[drunken-angel|Drunken Angel]] (1948)
+- 1993: Madadayo
 
-- [[high-and-low|High and Low]] (1963)
+- 1991: Rhapsody in August
 
-- [[dodeska-den|Dodes'ka-den]] (1970)
+- 1990: Dreams
+
+- 1985: Ran
+
+- 1980: Kagemusha
+
+- 1975: Dersu Uzala
+
+- 1970: [[dodeska-den|Dodes'ka-den]]
+
+- 1965: Red Beard
+
+- 1963: [[high-and-low|High and Low]]
+
+- 1961: Yojimbo
+
+- 1960: The Bad Sleep Well
+
+- 1958: The Hidden Fortress
+
+- 1957: The Lower Depths
+
+- 1957: Throne of Blood
+
+- 1955: I Live In Fear
+
+- 1954: Seven Samurai
+
+- 1952: Ikiru
+
+- 1951: The Idiot
+
+- 1950: Rashomon
+
+- 1950: Tabloid
+
+- 1949: The Quiet Duel
+
+- 1949: Stray Dog
+
+- 1948: [[drunken-angel|Drunken Angel]]
+
+- 1947: One Wonderful Sunday
+
+- 1945: No Regrets for Our Youth
+
+- 1944: The Most Beautiful 
+
+- 1943: Sanshiro Sugata
+

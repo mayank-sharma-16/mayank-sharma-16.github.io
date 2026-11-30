@@ -1,3 +1,36 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+// Tighten the top gap between the browser bar and site title / content
+.page > #quartz-body {
+  .sidebar {
+    padding-top: 1.5rem; // Default in Quartz is 6rem (~96px)
+  }
+
+  .page-header {
+    margin-top: 1.5rem; // Default in Quartz is 2rem (~32px)
+  }
+
+  @media all and (max-width: 800px) {
+    .sidebar {
+      padding-top: 1rem;
+    }
+
+    .page-header {
+      margin-top: 0.75rem;
+    }
+  }
+}
+
+// Make the Knowledge Graph window tall and spacious on /tools/graph
+.page .center .graph {
+  margin-top: 1rem;
+  width: 100%;
+
+  > .graph-outer {
+    height: 82vh !important;
+    min-height: 700px !important;
+    width: 100%;
+    border-radius: 10px;
+  }
+}

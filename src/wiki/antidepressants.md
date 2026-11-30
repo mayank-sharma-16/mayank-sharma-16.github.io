@@ -9,3 +9,66 @@ The old biological theory of depression posits that an imbalance between these i
 
 Instead, modern research is interested in neuroplasticity and neurogenesis as explanations. The inflammation and floods of cortisol from chronic stress is thought to drop a protein called Brain-Derived Neurotrophic Factor (BDNF) which stimulates the repair and rebuilding of neural pathway. Antidepressants might work by increasing the activity of BDNF over the course of weeks or months; this means that they can increase neuroplasticty, but not that they automatically provide feelings of happiness without a psychosocial framework that takes advantage of the brain's capacity to change.
 
+# Types
+
+## Selective Serotonin Reuptake Inhibitors (SSRIs)
+
+- Citalopram (Celexa)
+
+- Escitalopram (Lexapro)
+
+- Fluoextine (Prozac)
+
+- Fluvoxamine (Luvox)
+
+- Paroxetine (Paxil)
+
+- Sertraline (Zoloft)
+
+- Vilazodone (Viibryd)
+
+- Vortioxetine (Trintellix)
+
+## Serotonin and Norepinephrine Reuptake Inhibitors (SNRIs)
+
+- Desvenlafaxine (Pristiq)
+
+- Duloxetine (Cymbalta)
+
+- Levomilnacipran (Fetzima)
+
+- Venlafaxine (Effexor XR)
+
+## Atypical and Other Antidepressants
+
+- Bupropion (Wellbutrin)
+
+- Mirtazapine (Remeron)
+
+- Trazodone
+
+- Esketamine (Spravato)
+
+## Tricyclic Antidepressants (TCAs)
+
+- Amitriptyline
+
+- Clomipramine
+
+- Desipramine
+
+- Doxepin
+
+- Imipramine
+
+- Nortriptyline
+
+## Monoamine Oxidase Inhibitors
+
+- Isocarboxazid
+
+- Phenelzine
+
+- Selegiline
+
+- Tranylcypromine

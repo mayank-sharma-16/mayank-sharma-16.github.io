@@ -2,23 +2,32 @@
 title: 28 Days
 ---
 
-# Introduction
+# Overview
+28 Days (2000) is a comedy-drama movie about a columnist whose substance use and partying finally escalates until she's given the choice of going to prison or spending four weeks at a rehabilitation center. 
 
-*Well, there's my excuse. I'm late because my tits caught on fire.*
+# Actors
 
-# Live Commentary
+- [[steve-buscemi|Steve Buscemi]]
 
-*You make it impossible to love you.*
+- [[loudon-wainwright-iii|Loudon Wainwright III]]
 
-The beginning of this movie sets up the basic premise of an archetypal addict's life prior to entering rehab. Gwen has a pattern of nonstop drinking or using whatever she can get her hands on alongside a codependent relationship with her similarly-loaded boyfriend (Dominick West also plays an alcoholic in [[the-wire|The Wire]]). The sober loved ones in her life have been repeatedly hurt by the consequences of Gwen's addiction. Granted, there are slapstick and charmingly witty elements to Gwen's character, but the core ideas hold up. Both Gwen and her boyfriend say, on the way to Gwen's sister's wedding, that the whole point of their lifestyle is "to care less." The inherently self-destructive nature of addiction is articulated early on between these two sentiments: the point of Gwen's drinking and using is to care less, and as a result, she can't care about showing up for the people in her life and becomes impossible to love. Only her equally detached and destructive boyfriend is capable of following her rollercoaster. 
+# Substance Use Themes
+As a depiction of rehabilitation centers and early sobriety, this movie draws heavily on real aspects of recovery and treatment. However, its reviews included a 33% on Rotten Tomatoes and a 6.1/10 on IMDb, signaling that it received mixed or negative feedback from audiences and critics. 
 
-When Gwen ends up stealing a limo and crashing it into someone's house, we get a cutaway to her going to rehab. We infer (and shortly get confirmation) that she's court-ordered to attend rehab because the alternative was prison. 
+# Quotes
 
-*Well, you know, you never hear of anyone being raped with a plunger in rehab.*
+- *Well, there's my excuse. I'm late because my tits caught on fire.*
 
-*Well, no, you don't hear about it because they cover it up.*
+- *You make it impossible to love you.*
 
-Anecdotally, I have heard of instances of sexual harassment or assault happen in rehabs and treatment centers that went completely unaddressed by staff because it boiled down to "he said, she said," or some variation of that as per the genders involved. I've heard it happen between clients and between staff members and clients. Many people who come to treatment have already been victims of that exact kind of assault and abuse, and many failed to see justice come of it when reporting it through official channels. The instances where they were dealt with appropriately were usually cases where cameras in and out of houses were available to substantiate allegations, though you'll also have many people complain about the cameras themselves being invasions of privacy. I would cautiously guess that no set of rules or regulations can meaningfully prevent harassment or assault if someone is truly motivated to get away with it, so ultimately we need to tackle the issue through mechanisms found in socialization and cultural attitudes. The movie doesn't address this except for the throwaway joke I quoted above.
+  - The beginning of this movie sets up the basic premise of an archetypal addict's life prior to entering rehab. Gwen has a pattern of nonstop drinking or using whatever she can get her hands on alongside a codependent relationship with her similarly-loaded boyfriend (Dominick West also plays an alcoholic in [[the-wire|The Wire]]). The sober loved ones in her life have been repeatedly hurt by the consequences of Gwen's addiction. Granted, there are slapstick and charmingly witty elements to Gwen's character, but the core ideas hold up. Both Gwen and her boyfriend say, on the way to Gwen's sister's wedding, that the whole point of their lifestyle is "to care less." The inherently self-destructive nature of addiction is articulated early on between these two sentiments: the point of Gwen's drinking and using is to care less, and as a result, she can't care about showing up for the people in her life and becomes impossible to love. Only her equally detached and destructive boyfriend is capable of following her rollercoaster. 
+  - When Gwen ends up stealing a limo and crashing it into someone's house, we get a cutaway to her going to rehab. We infer (and shortly get confirmation) that she's court-ordered to attend rehab because the alternative was prison. 
+
+- *Well, you know, you never hear of anyone being raped with a plunger in rehab.*
+
+- *Well, no, you don't hear about it because they cover it up.*
+
+  - Anecdotally, I have heard of instances of sexual harassment or assault happen in rehabs and treatment centers that went completely unaddressed by staff because it boiled down to "he said, she said," or some variation of that as per the genders involved. I've heard it happen between clients and between staff members and clients. Many people who come to treatment have already been victims of that exact kind of assault and abuse, and many failed to see justice come of it when reporting it through official channels. The instances where they were dealt with appropriately were usually cases where cameras in and out of houses were available to substantiate allegations, though you'll also have many people complain about the cameras themselves being invasions of privacy. I would cautiously guess that no set of rules or regulations can meaningfully prevent harassment or assault if someone is truly motivated to get away with it, so ultimately we need to tackle the issue through mechanisms found in socialization and cultural attitudes. The movie doesn't address this except for the throwaway joke I quoted above.
 
 *We carry our own bags here. This isn't the Sheraton.*
 

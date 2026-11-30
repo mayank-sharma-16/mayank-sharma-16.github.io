@@ -1,6 +1,6 @@
 ---
-title: Recovery Coach Co-Pilot Studio
+title: Behavioral Health Co-Pilot
 description: Generate structured progress notes, CBT worksheets, and career plans locally in your browser.
 ---
 
-Select a documentation category and template format below, paste rough session notes, and generate structured worksheets saved locally in your browser.
+Note: This tool is intended to assist professionals in guiding plans and creating resources for clients. It is not intended to be used by patients as a substitute for medical advice nor emergency assistance.

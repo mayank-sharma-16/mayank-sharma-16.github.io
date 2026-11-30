@@ -11,7 +11,7 @@ genres:
 
 "And second, the book is about how these problems could and should be dealt with as our secular movements gains momentum within AA. There is no longer a 'fake it until you make it' approach to being a non-believer in AA. That's over. That's history. Let us all acknowledge that 'To thine own self be true' is a healthy and essential approach to long term sobriety."
 
-I'll be honest, I never quite understood how it was possible to fully do AA as an atheist or someone who believed in an impersonal God or force behind reality. I really admire those who do though, especially if they've endured in groups that didn't adopt revised secular versions of the literature. Here's one used by We Agnostics Kansas City:
+Here's a secular version of the AA literature used by We Agnostics Kansas City:
 
 *We are Alcoholics Anonymous, members of a world-wide fellowship of men and women united by a common purpose to stay sober and help others to recover from alcoholism. For us alcohol was cunning, baffling and powerful. It took us to that great jumping off place where we met terror, bewilderment, frustration and despair. Without help it was too much for us!*
 
@@ -29,11 +29,7 @@ And so on. Many say that this is far easier to digest than the original *How It 
 
 So there are definitely ways to tweak the core idea of a fellowship from AA to suit those with agnostic, atheist, or non-theistic belief systems. 
 
-What took me aback then was seeing that the motivation for this book includes "the not uncommon and relatively recent 'rejection' of agnostic groups and metings by Intergroups in Canada and the United States." The author's home group was kicked off an official list of AA meetings over a dispute about God in the Steps that was escalated to a human rights council. More on that later.
-
-I've been adamant that AA is inherently religious. Multiple lawsuits that reached US Circuit Courts have reached the same conclusion. A quick look into the historical development of AA's spiritual principles reveal explicitly Christian roots through the Oxford Group; in fact the original formula for the group considered regularly reading from the Bible to be more critical than attending meetings. 
-
-However, I wasn't actually aware of the disputes involving dedicated agnostic, atheist, non-theist, or secular groups. My analysis was based primarily on examining the literature and its historical development, not the behavior of present-day AA members and organizations. I know lots of accepting and inclusive religious members of AA, and I in no way want to denigrate them or the support they've provided because of a few bad apples. This book dives right into the modern disputes instead, which I thought made for an interesting contrast to my approach. I come at this as a relative newcomer, but Roger C. here has decades of experience on me. As such, I'll let him relay his experiences and chime in if I've experienced it too.
+The motivation for this book includes "the not uncommon and relatively recent 'rejection' of agnostic groups and metings by Intergroups in Canada and the United States." The author's home group was kicked off an official list of AA meetings over a dispute about God in the Steps that was escalated to a human rights council. 
 
 # Chapter 1
 
@@ -43,19 +39,19 @@ This is definitely the impression I got right away, but I also am willing to giv
 
 *Most of us believe that what works in AA to keep us sober are two things: first, tapping an 'inner resource' (see Appendix II of the Big Book) that makes us strive to be sober, and better, human beings. And, second, the fellowship. Going to an AA meeting and talking with others who understand the problem of alcoholism is a wonderful form of group therapy."*
 
-My initial approach to a Higher Power was framing my idealized potential as something powerful and beyond me, yet attainable with effort and the support of the right community. From Appendix II of the Big Book: "With few exceptions our members find that they have tapped an unsuspected inner resource which they presently identify with their own conception of a Power greater than themselves." This seems to be a common intuition among not just among atheists and agnostics but anyone, including devout Christians, who has some hesitance about the way the program asks them to think about God or a Higher Power. 
+From Appendix II of the Big Book: "With few exceptions our members find that they have tapped an unsuspected inner resource which they presently identify with their own conception of a Power greater than themselves." This seems to be a common intuition among not just among atheists and agnostics but anyone, including devout Christians, who has some hesitance about the way the program asks them to think about God or a Higher Power. 
 
 *The God talk might even be tolerable except for one thing and that is our second problem: we agnostics in AA are often not allowed to be honest at "traditional" AA meetings and even suggest that we personally don't believe in God... Many agnostics and atheists are treated with disrespect in AA, if not outright contempt.*
 
-I will say that it is not uncommon at all to hear someone express that you cannot get sober without God or that seeking a secular recovery path is the result of fearing surrender more than fearing the consequences of addiction. It's not most people, but it almost certainly will happen at some point if you attend diffrent meetings regularly. I had an AA old-timer warn me about this really early on in my journey before I experienced it myself, and I admit I had casually dismissed the warning as a generational thing that we would be over in 2026. I have learned since then that many things we had hoped to leave behind in past generations are still thriving in 2026.
+It is not uncommon at all to hear someone express that you cannot get sober without God or that seeking a secular recovery path is the result of fearing surrender more than fearing the consequences of addiction. It's not most people, but it almost certainly will happen at some point if you attend different meetings regularly. 
 
 *"the third problem, that many of us experience in AA are meetings that end with the Lord's Prayer. To say that AA is 'spiritual not religious' and then recite the Lord's Prayer, well, that just doesn't wash. The Lord's Prayer is found in the New Testament in the Gospel of Matthew (6:5-13) with a shorter version in the Gospel of Luke (11:1-4). It was said to have been taught by Jesus to his disciples and is considered the essential summary of the gospels, of the religion of Christianity."*
 
-This is true, and courts have pointed to this exact feature as unambiguously religious. Even if we replace the Lord's Prayer with the Serenity Prayer as many meetings do, it's still a prayer written unambiguously in the context of Christian faith. These prayers are also often done while holding hands in circles, and you are definitely looked at weirdly if you decline. I don't even want to hold hands with people I like.
+This is true, and courts have pointed to this exact feature as unambiguously religious. Even if we replace the Lord's Prayer with the Serenity Prayer as many meetings do, it's still a prayer written unambiguously in the context of Christian faith. These prayers are also often done while holding hands in circles.
 
 *For me, as for many other agnostics in AA, it's the fellowship that makes the difference.*
 
-I agree. Addiction is an incredibly isolating disease, and isolation is perhaps the aspect of addiction that spirals quickest into itself. To have access to a group that can share stories and tries to uphold a culture of listening without judging is amazing. You don't have to relate to most of what people say to at least realize you're not alone. It's just a shame that that isn't enough to be completely welcome at AA when explicitly the only requirement for membership is a desire to quit drinking. As the book points out, William Wilson (Bill W) himself realized that he was pushing the religious angles too hard and scaring away people looking for fellowship.
+Addiction is an incredibly isolating disease, and isolation is perhaps the aspect of addiction that spirals quickest into itself. To have access to a group that can share stories and tries to uphold a culture of listening without judging is amazing. You don't have to relate to most of what people say to at least realize you're not alone. It's just a shame that that isn't enough to be completely welcome at AA when explicitly the only requirement for membership is a desire to quit drinking. As the book points out, William Wilson (Bill W) himself realized that he was pushing the religious angles too hard and scaring away people looking for fellowship.
 
 # Chapter 2
 

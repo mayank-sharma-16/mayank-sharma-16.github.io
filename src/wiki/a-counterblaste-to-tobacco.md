@@ -5,7 +5,27 @@ author: King James VI of Scotland and I of England
 ---
 
 # Overview
-A Counterblaste to Tobacco is an Early Modern English treatise denouncing [[tobacco|tobacco]], written in 1604 by King James VI of Scotland and I of England. It's considered one of the earliest anti-smoking publications and examples of public health policy rhetoric.
+A Counterblaste to Tobacco is an Early Modern English treatise denouncing [[tobacco|tobacco]], written in 1604 by King James VI of Scotland and I of England. It's considered one of the earliest anti-smoking publications and examples of public health policy rhetoric. 
+
+# Historical Context
+
+- 1586: Sir Walter Raleigh returns to Britain from American colonies and popularizes smoking tobacco pipes
+
+- 1595: Anthony Chute publishes [[tabaco|*Tabaco*]] as one of the first books written in English that praised the plant for its medicinal properties
+
+- 1601: A London author anonymously publishes [[work-for-chimny-sweepers|Work for Chimny-Sweepers, or A Warning for Tabacconists]], which criticized tobacco for its medical harms and risks.
+
+- 1602: Roger Marbecke responds to *Work for Chimney-Sweepers* with his own pamphlet called *A Defence of Tabacco*
+
+- 1603: Queen Elizabeth I of England dies, so King James VI of Scotland also becomes James I of England. He arrested Sir Walter Raleigh, who was at that point one of the most famous champions of tobacco known throughout England, for treason.
+
+- 1604: Robert Barker publishes *A Counterblaste to Tobacco* in London. Although it was published anonymously until King James took credit for it later, the style was recognizable as his and it was an open secret that he was behind it.
+
+- 1604: King James issues the *Commissio pro Tabacco*, which raised tariffs on tobacco from countries like Spain about 4000%. 
+
+- 1607: English settlers establish Jamestown in Virginia, United States. Those growing tobacco crops in colonial America were not subject to the tariffs, so they were protected from competition.
+
+- 1610: Sir Francis Bacon writes that tobacco use is increasing across England and is unusually difficult for smokers to quit
 
 # Quotes
 
