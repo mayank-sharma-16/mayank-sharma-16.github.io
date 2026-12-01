@@ -1,4 +1,0 @@
----
-title: Anti-Authoritarian Therapy
----
-
