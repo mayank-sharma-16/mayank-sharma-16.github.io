@@ -13891,6 +13891,16 @@ PageChat.css = `
 `;
 var PageChat_default = /* @__PURE__ */ __name((() => PageChat), "default");
 
+// quartz/components/scripts/game2048.inline.ts
+var game2048_inline_default = "";
+
+// quartz/components/Game2048.tsx
+var Game2048 = /* @__PURE__ */ __name(() => {
+  return null;
+}, "Game2048");
+Game2048.afterDOMLoaded = game2048_inline_default;
+var Game2048_default = /* @__PURE__ */ __name((() => Game2048), "default");
+
 // quartz/components/scripts/coachstudio.inline.ts
 var coachstudio_inline_default = "";
 
@@ -13956,6 +13966,10 @@ var sharedPageComponents = {
     ConditionalRender_default({
       component: CoachStudio_default(),
       condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/studio", "condition")
+    }),
+    ConditionalRender_default({
+      component: Game2048_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/2048", "condition")
     }),
     ConditionalRender_default({
       component: Graph_default({

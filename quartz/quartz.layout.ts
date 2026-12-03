@@ -1,6 +1,7 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import PageChat from "./quartz/components/PageChat"
+import Game2048 from "./quartz/components/Game2048"
 import CoachStudio from "./quartz/components/CoachStudio"
 import { h } from "preact"
 
@@ -23,6 +24,10 @@ export const sharedPageComponents: SharedLayout = {
     Component.ConditionalRender({
       component: CoachStudio(),
       condition: (page) => page.fileData.slug === "tools/studio",
+    }),
+    Component.ConditionalRender({
+      component: Game2048(),
+      condition: (page) => page.fileData.slug === "tools/2048",
     }),
     Component.ConditionalRender({
       component: Component.Graph({
