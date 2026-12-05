@@ -22,7 +22,6 @@ title: Crossword
     <div class="panel">
       <div id="grid" class="grid"></div>
     </div>
-
     <aside class="panel">
       <h2>Clues</h2>
       <div id="clues"></div>

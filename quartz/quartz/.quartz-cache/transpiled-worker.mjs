@@ -13949,6 +13949,16 @@ CoachStudio.css = `
 `;
 var CoachStudio_default = /* @__PURE__ */ __name((() => CoachStudio), "default");
 
+// quartz/components/scripts/akari.inline.ts
+var akari_inline_default = "";
+
+// quartz/components/AkariGame.tsx
+var AkariGame = /* @__PURE__ */ __name(() => {
+  return null;
+}, "AkariGame");
+AkariGame.afterDOMLoaded = akari_inline_default;
+var AkariGame_default = /* @__PURE__ */ __name((() => AkariGame), "default");
+
 // quartz.layout.ts
 import { h } from "preact";
 var sharedPageComponents = {
@@ -13970,6 +13980,10 @@ var sharedPageComponents = {
     ConditionalRender_default({
       component: Game2048_default(),
       condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/2048", "condition")
+    }),
+    ConditionalRender_default({
+      component: AkariGame_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/akari", "condition")
     }),
     ConditionalRender_default({
       component: Graph_default({

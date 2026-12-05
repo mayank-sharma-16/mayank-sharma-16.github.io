@@ -23,6 +23,8 @@ title: Literature
 
 - 500 BCE: *Katha Upanishad* provides the first explicit textual definition of yoga as the steady holding back of the senses (*indriya-dharana*) and calm mastery of the mind using the chariot metaphor
 
+- 423 BCE: The comedy *Pytine* (*"The Wine-Flask"*) by Athenian poet Cratinus won a prize at the City Dionysia, a festival in honor of [[dionysus|Dionysus]], the Greek god associated with intoxication and wine
+
 - 422 BCE: *Wasps* by Aristophanes
 
 - 400 BCE: Hippocrates argues for humoral disruptions as the cause of epilepsy and [[melancholy|melancholia]] rather than supernatural possession.
@@ -85,6 +87,8 @@ title: Literature
 
 ## 4th Century CE
 
+- 300 CE: *"Ode to the Virtue of Wine"* by Liu Ling is written 
+
 - 350 CE: *Abhidharmakosabhasya* by Vasubandhu synthesizes North Indian Abhidharma psychology and maps the four applications of mindfulness (*smrtyupasthana*) as direct cognitive antidotes to perceptual distortions
 
 - 400 CE: *Yoga Bhashya* attributed to Vyasa provides the authoritative classical commentary on Patanjali's *Yoga Sutras*, establishing the philosophical foundation for all subsequent Indian commentarial traditions
@@ -115,6 +119,8 @@ title: Literature
 - 650 CE: *Paramatthamanjusa ("The Visuddhimagga Mahatika")* by Dhammapala clarifies subtle epistemological and phenomenological distinctions in Buddhaghosa's stages of insight purification
 
 - 700 CE: *Bhavanakrama ("Stages of Meditation")* by Kamalasila codifies the Indo-Tibetan gradualist synthesis pairing calm abiding (*shamatha*) with analytical insight (*vipashyana*) for mental stabilization and cognitive clarity
+
+- 740 CE: *"Drinking Alone by Moonlight"* by Li Bai is written
 
 ## 8th Century CE
 - 800 CE: *Bodhicaryavatara ("A Guide to the Bodhisattva's Way of Life")* by Santideva dedicates core chapters to mindfulness (*smrti*), introspective alertness (*samprajanya*), and analytical wisdom (*prajna*) as direct psychological remedies for anger, anxiety, and emotional reactivity
@@ -573,11 +579,15 @@ title: Literature
 
 - 1957 CE: *Alcoholics Anonymous Comes of Age* by Bill Wilson
 
+- 1957 CE: Harrison Trice publishes *"Identifying the Problem Drinker on the Job"* in the *American Association of Industrial Nurses Journal*
+
 - 1958 CE: *Psychotherapy by Reciprocal Inhibition* Joseph Wolpe 
 
 - 1958 CE: *"Morita Therapy—A Psychotherapeutic Way of Thinking"* by Takehisa Kora and Koji Sato frames the method for international cross-cultural psychiatry
 
 - 1959 CE: The journal *Biological Psychiatry* is founded
+
+- 1959 CE: "What We Know About Alcoholism in Industry" was published in Public Health Reports and synthesized early research on absenteeism, accident rates, and the hidden costs of problem drinking in companies.
 
 - 1960 CE: *The Complete Illustrated Book of Yoga* by Swami Vishnudevananda popularizes the Sivananda five-point physical and lifestyle yoga system across North America and Europe
 
@@ -638,6 +648,8 @@ title: Literature
 
 - 1965 CE: *A Dying Colonialism (L'An V de la revolution algerienne)* by Frantz Fanon analyzes how colonial medical and psychological institutions operate as instruments of state surveillance and cultural subjugation
 
+- 1966 CE: Trice & Belasco publish *"Emotional Health and Employer Responsibility"*, formalizing workplace leverage research.
+
 - 1966 CE: *Light on Yoga* by B.K.S. Iyengar establishes the definitive modern photographic and anatomical encyclopedia of over 200 *asanas* and *pranayamas*, standardizing global physical alignment pedagogy
 
 - 1966 CE: *Insight vs. Desensitization in Psychotherapy* by Gordon Paul
@@ -690,8 +702,11 @@ title: Literature
 
 - 1971 CE: *The Experience of Insight: A Natural Unfolding* by Joseph Goldstein codifies Burmese Mahasi-style Vipassana retreat pedagogy for Western lay practitioners and clinicians
 
+- 1971 CE: Harrison Trice and Paul Roman publish *"Occupational Risk Factors in Mental Health and the Impact of Role Change Experience"*, formally defining "constructive coercion."
 
 - 1971 CE: *Stepping Stones to Recovery* by Bill Wilson
+
+- 1972 CE: *Spirits and Demons at Work: Alcohol and Other Drugs on the Job (1972)* by Trice and Paul M. Roman formalizes the sociological framework for workplace substance abuse and EAP core technology.
 
 - 1972 CE: *Teacher and Child* by Haim Ginott
 
@@ -702,6 +717,8 @@ title: Literature
 - 1972 CE: *Marihuana: A Signal of Misunderstanding* (First Report of the National Commission on Marihuana and Drug Abuse / Shafer Commission) recommends decriminalizing personal cannabis possession in the United States, becoming the foundational policy reference for state-level decriminalization
 
 - 1972 CE: *Zen-teki Ryoho: Naikanho ("Zen-like Therapy: The Naikan Method")* is published in Bunkodo, Tokyo, Japan. It connected Naikan traditions to broader contemplative traditions in Zen and other Japanese schools of thought.
+
+- 1973 CE: Hunt & Azrin publish *"A Community-Reinforcement Approach to Alcoholism"* in *Behaviour Research and Therapy*, establishing the operant conditioning foundation for non-confrontational family interventions.
 
 - 1973 CE: *Zoku Shinryo Naika ("Psychosomatic Internal Medicine II")* was published in Chuko Shinsho, Tokyo, Japan
 
@@ -756,6 +773,8 @@ title: Literature
 - 1975 CE: ICD-9 is adopted by the WHO
 
 - 1975 CE: *The Structure of Magic* by Richard Bandler and John Grinder
+
+- 1976 CE: Azrin publishes *"Improvements in the Community-Reinforcement Approach to Alcoholism"* in *Behaviour Research and Therapy*, refining behavioral reinforcement protocols.
 
 - 1976 CE: *The American Disease: Origins of Narcotic Control* by David F. Musto uncovers how racialized fears and domestic politics—rather than pharmacology—drove early U.S. narcotics prohibition, reshaping modern drug-policy historiography
 
@@ -834,6 +853,8 @@ title: Literature
 
 - 1980 CE: *Twelve Steps for Everyone* by Grateful Members
 
+- 1980 CE: Harper & Row releases a revised edition of *I'll Quit Tomorrow*, reflecting the expansion of the Johnson Institute's intervention framework from alcohol to poly-substance "chemical dependency".
+
 - 1981 CE: *Addiction & Recovery* begins publication (later called *Behavioral Health Management* and *Behavioral Healthcare*)
 
 - 1981 CE: *What Color Is Your Parachute?* by Richard N. Bolles
@@ -845,6 +866,10 @@ title: Literature
 - 1981 CE: *The Bulletin of the Society of Psychologists in Addictive Behaviors* (later *Psychology of Addictive Behaviors)* is founded
 
 - 1981 CE: *Naikan no Michi ("The Way of Naikan)* is published by Ishin Yoshimoto as a primary source text from the founder of Naikan therapies that outlined the spiritual and practical pathways to applying his methods
+
+- 1982 CE: O'Farrell & Cutter publish *"Behavioral Marital Therapy Couples Groups for Male Alcoholics and Their Wives"* in *Journal of Behavior Therapy and Experimental Psychiatry*.
+
+- 1982 CE: O'Farrell & Cutter publish *"Behavioral Marital Therapy Couples Groups for Male Alcoholics and Their Wives"* in *Journal of Behavior Therapy and Experimental Psychiatry*.
 
 - 1982 CE: *The Heroin Solution* by Arnold S. Trebach challenges Anglo-American prohibitionism by examining British heroin prescribing and advocating medicalized harm-reduction policy
 
@@ -862,6 +887,8 @@ title: Literature
 
 - 1982 CE: *The One Minute Manager* by Ken Blanchard and Spencer Johnson
 
+- 1983 CE: D. G. Logan publishes *"Getting Alcoholics to Treatment by Social Network Intervention"* in *Hospital and Community Psychiatry*, reporting a 90% entry rate among families who completed the Johnson meeting.
+
 - 1983 CE: *Motivational Interviewing with Problem Drinkers* by William R. Miller
 
 - 1983 CE: *Narcotics Anonymous*, the basic text
@@ -876,7 +903,7 @@ title: Literature
 
 - 1984 CE: *Arukoru Kanja ni taisuru Naikan Ryoho no Yukosei ("The Efficacy of Naikan for Treating Alcoholism")* (*Gendai no Esupuri*, Vol. 202) is published by Takahiro Takemoto, explicitly applying inpatient Naikan treatment for alcohol use disorder
 
-- 1984 CE: *Journal of Dual Diagnosis*
+- 1984 CE: *Journal of Dual Diagnosis* is founded
 
 - 1984 CE: *Shamanism, Colonialism, and the Wild Man* by Michael Taussig
 
@@ -919,7 +946,6 @@ title: Literature
 
 - 1986 CE: *Decolonising the Mind: The Politics of Language in African Literature* by Ngugi wa Thiong'o analyzes linguistic imperialism as a "cultural bomb" that colonizes memory, self-perception, and psychological identity
 
-
 - 1986 CE: Franz Ritter establishes the first Naikan center outside Japan in Austria
 
 - 1986 CE: *Out of the Shadows: Understanding Sexual Addiction* by Patrick Carnes
@@ -928,11 +954,18 @@ title: Literature
 
 - 1986 CE: *"The College Sophomore Problem Revisited"* by David O. Sears in *Journal of Personality and Social Psychology* demonstrates how overreliance on narrow Western university student samples systematically skews social psychology theories of self, attitude, and interpersonal perception
 
+- 1986 CE: Johnson publishes *Intervention: How to Help Someone Who Doesn't Want Help* through Johnson Institute Books. Serving as a granular, step-by-step manual for families, it emphasizes emotional preparation, rehearsed letters grounded in observable facts, and removing enabling behaviors.
+
+- 1986 CE: Sisson & Azrin publish *"Family-Member Involvement to Initiate and Promote Treatment of Problem Drinkers"* in *Journal of Behavior Therapy and Experimental Psychiatry*, demonstrating the first controlled trial of behavioral reinforcement to engage treatment-refusing drinkers.
+
+- 1986 CE: *Strategies for Employee Assistance Programs: The Crucial Balance* by Trice and William J. Sonnenstuhl details the structural, legal, and union-management dynamics required for successful workplace programs.
+
 - 1986 CE: *Emotional Processing of Fear: Exposure to Corrective Information* by Edna B. Foa and Michael J. Kozak
 
 - 1986 CE: *Morita Therapy: A Psychotherapeutic System for Neurosis* by Chihiro Fujita offers a comprehensive English-language psychiatric textbook
 
-- 1987 CE: *The Art of Living: Vipassana Meditation as Taught by S.N. Goenka* by William Hart establishes the standardized English manual for the 10-day silent residential course structure used in centers and correctional facilities
+- 1987 CE: Betty Ford publishes *Betty: A Glad Awakening*, offering a candid, widely read retrospective on how her 1978 family intervention saved her life and sparking national conversation on prescription drug dependence.
+
 
 - 1987 CE: *The Art of Living: Vipassana Meditation as Taught by S.N. Goenka* by William Hart establishes the standardized English manual for the 10-day silent residential course structure used in centers and correctional facilities
 
@@ -962,6 +995,8 @@ title: Literature
 
 - 1988 CE: The Japan Naikan Association releases *Naikan Hitosuji: Yoshimoto Ishin no Shogai ("Single-Minded Devotion to Naikan: The Life of Ishin Yoshimoto")*
 
+- 1989 CE: Liepman, Nirenberg, & Begin publish *"Evaluation of a Program Designed to Help Family and Significant Others to Motivate Resistant Alcoholics into Recovery"* in *American Journal of Drug and Alcohol Abuse*, revealing a 71% family dropout rate prior to staging a Johnson confrontation and an overall 25% intent-to-treat entry rate.
+
 - 1989 CE: *Flowing Bridges, Quiet Waters: Japanese Psychotherapies, Morita and Naikan* by David K. Reynolds documents cross-cultural clinical adaptations
 
 - 1989 CE: David K. Reynolds publishes *Flowing Bridges, Quiet Waters: Japanese Psychotherapies, Morita and Naikan* with SUNY Press, placing Naikan with Morita therapy into the Western framework of "Constructive Living"
@@ -980,7 +1015,9 @@ title: Literature
 
 - 1989 CE: *Sistema e Ideologia en Psicologia (System and Ideology in Psychology)* by Ignacio Martin-Baro critiques dominant North American psychological models for disguising imperialist and class interests behind claims of scientific neutrality
 
-- 1990 CE: *Psychology and the Third World* by Wade E. Pickren and early cross-c
+- 1990 CE: Thomas, Yoshioka, & Ager publish *"Spouse Enabling of Alcohol Abuse: Conception, Assessment, and Modification"* in *Journal of Substance Abuse*, empirically testing unilateral family behavioral change.
+
+- 1990 CE: *Psychology and the Third World* by Wade E. Pickren 
 
 - 1990 CE: *Effects of Acute and Chronic Cocaine Administration on Brain Dopamine D2 Receptors* by Nora D. Volkow et al.
 
@@ -999,6 +1036,8 @@ title: Literature
 - 1990 CE: *Black Men: Obsolete, Single, and Dangerous?* by Haki R. Madhubuti
 
 - 1990 CE: *Self-Discovery in Recovery* by Abraham J. Twerski
+
+- 1991 CE: Johnson publishes *Behavior vs. Values: Character Conflict During Recovery and God, Help Me to Be Me* via the Johnson Institute Recovery Series, focusing on post-intervention ego restoration and spiritual alignment.
 
 - 1991 CE: *How to Get Sober and Stay Sober* by James Christopher (Secular Organizations for Sobriety)
 
@@ -1034,7 +1073,7 @@ title: Literature
 
 - 1993 CE: The journal *Experimental and Clinical Psychopharmacology* is founded
 
-- 1993 CE: The *Journal of Child & Adolescent Substance Abuse*
+- 1993 CE: The *Journal of Child & Adolescent Substance Abuse* is founded
 
 - 1993 CE: *The Neural Basis of Drug Craving: An Incentive-Sensitization Theory of Addiction* by Terry E. Robinson and Kent C. Berridge
 
@@ -1048,7 +1087,7 @@ title: Literature
 
 - 1994 CE: *Naikan Ryoho to wa Nanika? Ta no Shinri Ryoho to no Taihi kara ("What is Naikan Therapy? A Comparison with Other Psychotherapies")* (*Teikyo Joshi Tanki Daigaku Kiyo*, Vol. 14) by Takahiro Takemoto compares Naikan against Western therapeutic modalities.
 
-- 1994 CE: *Writings for a Liberation Psychology* by Ignacio Martin-Baro (edited posthumously by Adrianne Aron and Shawn Corne) introduces English-speaking audiences to decolonial critiques of mainstream clinical and social psychology
+- 1994 CE: *Writings for a Liberation Psychology* by Ignacio Martin-Baro, edited posthumously by Adrianne Aron and Shawn Corne, introduces English-speaking audiences to decolonial critiques of mainstream clinical and social psychology
 
 - 1994 CE: The journal *European Addiction Research* is founded.
 
@@ -1073,6 +1112,8 @@ title: Literature
 - 1994 CE: *Seven Weeks to Sobriety: The Proven Program to Fight Alcoholism Through Nutrition* by Joan Mathews Larson
 
 - 1994 CE: *Psychological Effects of Vipassana Meditation on Tihar Jail Inmates* by Kishore Chandiramani, S.K. Verma, and P.L. Dhar documents the first empirical psychiatric and personality assessments following the historic 1,000-inmate course at Tihar Jail
+
+- 1995 CE: Barber & Crisp publish *"The 'Pressures to Change' Approach to Working with the Partners of Heavy Drinkers"* in *Addiction*, validating non-confrontational behavioral partner training.
 
 - 1995 CE: *Vipassana in Jails: An Historical Review* published by the Vipassana Research Institute (Igatpuri) chronicles the institutional expansion from Rajasthan prisons in 1975 to the permanent Dhamma Tihar center
 
@@ -1104,10 +1145,11 @@ title: Literature
 
 - 1996 CE: *Unclaimed Experience: Trauma, Narrative, and History* by Cathy Caruth
 
+- 1996 CE: Loneck, Garrett, & Banks publish "A Comparison of the Johnson Intervention with Four Other Methods of Referral to Outpatient Treatment" in American Journal of Drug and Alcohol Abuse, finding higher initial entry for Johnson interventions but significantly higher early dropout/relapse rates.
+
 - 1997 CE: *Naikanho ("The Naikan Method")* is a posthumous collection of Yoshimoto's writings on Naikan
 
 - 1997 CE: *Doing Time, Doing Vipassana* by Ayelet Menahemi and Eilona Ariel documents Kiran Bedi and S.N. Goenka's prison reform initiative at Tihar Jail through filmed inmate testimonies and longitudinal follow-ups
-
 
 - 1997 CE: *Ai no Shinri Ryōhō Naikan: Yorokobi to Yasuragi no Sekai ("Psychotherapy of Love: The World of Joy and Calmness")* by K. Yanagita examines the emotional and relational mechanisms of Naikan
 
@@ -1137,6 +1179,8 @@ title: Literature
 
 - 1998 CE: *Drug War Politics: The Price of Denial* by Eva Bertram, Morris Blachman, Kenneth Sharpe, and Peter Andreas exposes the institutional incentives perpetuating U.S. supply-side prohibition and outlines a public-health alternative
 
+- 1997 CE: Landau & Garrett publish *"Intervention in Substance Abuse: The ARISE Model"* in *Journal of Substance Abuse Treatment*, introducing the transparent, non-secretive ARISE (A Relational Intervention Sequence for Engagement) protocol. Explicitly designed as a non-secretive, invitational alternative to the Johnson Institute's surprise confrontation, ARISE marks a major paradigm shift in the intervention profession.
+
 - 1998 CE: *Slaying the Dragon: The History of Addiction Treatment and Recovery in America* by William L. White
 
 - 1998 CE: *Relationship of Childhood Abuse and Household Dysfunction to Many of the Leading Causes of Death in Adults (The ACE Study)* by Vincent J. Felitti et al.
@@ -1144,7 +1188,6 @@ title: Literature
 - 1998 CE: *Who Moved My Cheese?* by Spencer Johnson
 
 - 1998 CE: *Morita Therapy and the True Nature of Anxiety-Based Disorders (Shinkeishitsu)* translated by Akihisa Kondo and edited by Peg LeVine provides the first complete English translation of Morita's 1928 magnum opus
-
 
 - 1998 CE: ICD-10-AM is published in Australia
 
@@ -1169,6 +1212,8 @@ title: Literature
 - 1999 CE: *Acceptance and Commitment Therapy: An Experiential Approach to Behavior Change* (ACT) by Steven C. Hayes, Kirk D. Strosahl, and Kelly G. Wilson
 
 - 1999 CE: *The Power of Now* by Eckhart Tolle
+
+- 1999 CE: Miller, Meyers, & Tonigan publish *"Engaging the Unmotivated in Treatment for Alcohol Problems: A Comparison of Three Strategies for Intervention Through Family Members"* in Journal of Consulting and Clinical Psychology (N = 130), the landmark RCT showing CRAFT (64% entry) outperformed the Johnson Institute Intervention (30% entry) and Al-Anon (13% entry), with 70% of Johnson-assigned families refusing to hold the meeting.
 
 ## 21st Century
 
@@ -1198,6 +1243,7 @@ title: Literature
 
 - 2000 CE: *Third Cuban Glossary of Psychiatry* (GC-3) is published
 
+- 2001 CE: Waldron, Slesnick, Brody, Turner, & Peterson publish "Treatment Outcomes for Adolescent Substance Abuse at 4- and 7-Month Assessments" in Journal of Consulting and Clinical Psychology, validating behavioral family interventions in youth.
 
 - 2001 CE: *Zouchu Qiangpozheng de Nitan ("Out of the Quagmire of Obsessive-Compulsive Disorder")* by Deng Yuntian popularizes Morita therapy for OCD and anxiety across mainland China
 
@@ -1220,6 +1266,8 @@ title: Literature
 - 2001 CE: *Writing History, Writing Trauma* by Dominick LaCapra
 
 - 2001 CE: CCMD-3 is published in China and removes homosexuality as a disorder.
+
+- 2002 CE: Meyers, Miller, Smith, & Tonigan publish *"A Randomized Trial of Two Methods for Engaging Treatment-Refusing Drug Users Through Concerned Others"* in *Journal of Consulting and Clinical Psychology* (N = 90), replicating CRAFT's superior engagement rate (64% vs. 17% Al-Anon/Nar-Anon) for illicit drugs.
 
 - 2002 CE: *A Handbook for Constructive Living* by David K. Reynolds consolidates practical Morita-based exercises for everyday self-regulation
 
@@ -1279,6 +1327,8 @@ title: Literature
 
 - 2004 CE: *The Heart of Yoga: Developing a Personal Practice* by T.K.V. Desikachar popularizes individualized, breath-centered Viniyoga adaptations worldwide
 
+- 2004 CE: M. Duncan Stanton publishes *"Getting Reluctant Substance Abusers to Engage in Treatment/Self-Help: A Review of Outcomes and Clinical Options"* in *Journal of Marital and Family Therapy*, synthesizing comparative trial data across Johnson, ARISE, and CRAFT.
+
 - 2005 CE: *Shinri Ryōhō to shite no Naikanhō ("The Naikan Method as Psychotherapy")* by Teruaki Maeshiro traces the evolution of Naikan in clinical practice alongside the life of Yoshimoto himself.
 
 - 2005 CE: *Against the Stream: A Buddhist Manual for Spiritual Revolutionaries* by Noah Levine
@@ -1292,6 +1342,8 @@ title: Literature
 - 2005 CE: *Beyond the Influence* by Katherine Ketcham and William F. Asbury
 
 - 2005 CE: *Get Out of Your Mind and Into Your Life* by Steven C. Hayes and Spencer Smith
+
+- 2005 CE: Kirby, Marlowe, Festinger, Garvey, & LaMonaca publish *"Community Reinforcement Training for Family and Significant Others of Drug Abusers: A Unilateral Individual Treatment"* in *Drug and Alcohol Dependence*, confirming high engagement rates via unilateral behavioral training.
 
 - 2006 CE: *Celebration of Discipline (Special Recovery Edition)* by Richard J. Foster
 
@@ -1315,6 +1367,7 @@ title: Literature
 
 - 2007 CE: *Empire of Conspiracy / Crazy Like Us: The Globalization of the American Psyche* (published 2010) by Ethan Watters documents how the global export of American psychiatric diagnostic categories (such as PTSD, anorexia, and depression) homogenizes and displaces local idioms of distress
 
+- 2007 CE: Roozen, de Waart, & van der Kroft publish *"Community Reinforcement and Family Training: An Effective Option to Engage Treatment-Resistant Substance-Abusing Individuals in Treatment"* in *Addiction*, a formal meta-analysis confirming CRAFT's superiority over confrontational and Al-Anon models.
 
 - 2007 CE: *"The Role of Thought Suppression in the Relationship Between Mindfulness Meditation and Alcohol Use"* by Sarah Bowen et al. in *Addictive Behaviors* identifies reduced thought suppression as a primary psychological mechanism behind Vipassana's de-addiction outcomes in jail settings
 
@@ -1402,6 +1455,8 @@ title: Literature
 
 - 2011 CE: *The Life-Changing Magic of Tidying Up* by Marie Kondo
 
+- 2011 CE: Dutcher, Anderson, Moore, Luna-Anderson, Meyers, Delaney, & Smith publish *"Community Reinforcement and Family Training (CRAFT): An Effectiveness Study"* in *Journal of Behavioral Health Services & Research*, validating real-world community clinic effectiveness (~65% entry).
+
 - 08-2012 CE: *The Mindfulness Workbook for Addiction: A Guide to Coping with the Grief, Stress, and Anger that Trigger Addictive Behaviors* by Rebecca E. Williams and Julie S. Kraft
 
 - 2012 CE: *The Globalization of Addiction: A Study in Poverty of the Spirit* by Bruce K. Alexander provokes debate across psychiatry and sociology by arguing through the Rat Park legacy that free-market dislocation and loss of psychosocial integration—not chemical hooks—drive mass addiction
@@ -1455,6 +1510,8 @@ title: Literature
 
 - 2014 CE: *High Price: A Neuroscientist's Journey of Self-Discovery That Challenges Everything You Know About Drugs and Society* by Carl Hart disrupts mainstream drug-war and neurobiological narratives by arguing that poverty, racism, and lack of opportunity—rather than the pharmacological properties of crack cocaine or methamphetamine—drive destructive addiction patterns
 
+- 2015 CE: Manuel, Austin, Miller, McCrady, Tonigan, Meyers, Smith, & Bogenschutz publish *"Community Reinforcement and Family Training: A Pilot Comparison of Group and Self-Directed Delivery"* in *Journal of Substance Abuse Treatment.*
+
 - 2015 CE: *Mindfulness of the Kindness of Others: The Contemplative Practice of Naikan in Cultural Context* (*Transcultural Psychiatry,* Vol.52, No.4) by Chikako Ozawa-de Silva describes Naikan in the broader context of the science of contemplation and mindfulness literature
 
 - 2015 CE: *Chasing the Scream* by Johann Hari
@@ -1498,6 +1555,8 @@ title: Literature
 - 2016 CE: *"Constraints on Generality (COG): A Proposed Addition to All Empirical Papers"* by Daniel J. Simons, Yuichi Shoda, and D. Stephen Lindsay in *Perspectives on Psychological Science* proposes mandatory reporting statements to prevent researchers from overgeneralizing WEIRD sample results to all humans
 
 - 2016 CE: *"Neurobiologic Advances from the Brain Disease Model of Addiction"* by Nora D. Volkow, George F. Koob, and A. Thomas McLellan in *New England Journal of Medicine* faces sharp multi-authored rebuttals from addiction scholars arguing that the paper overstates neurobiological determinism and ignores high rates of natural recovery
+
+- 2017 CE: Kirby, Benishek, Kerwin, Dugosh, Carpenedo, Bresani, Haugh, Washio, & Meyers publish *"Analyzing Components of Community Reinforcement and Family Training (CRAFT)"* in *Journal of Consulting and Clinical Psychology*, isolating the specific behavioral modules driving engagement.
 
 - 2017 CE: *Coloniality of Power and Hegemonic Psychology* by Sunil Bhatia (*Decolonizing Psychology: Globalization, Social Justice, and Indian Youth Identities*) examines how Western developmental and clinical psychology operates as a neo-colonial tool in the Global South
 
@@ -1551,6 +1610,8 @@ title: Literature
 
 - 2018 CE: *Heart of Recovery: A Buddhist Guide to Finding Freedom from Addiction* by Kevin Griffin
 
+- 2018 CE: Archer, Harwood, Stevelink, Rafferty, & Greenberg publish *"Community Reinforcement and Family Training and Rates of Treatment Entry: A Systematic Review"* in *Addiction*, reaffirming CRAFT's empirical dominance across 14 controlled studies.
+
 - 2019 CE: *The Catholic in Recovery Workbook* by Scott Weeman
 
 - 2019 CE: WHO publishes ICD-11
@@ -1566,6 +1627,7 @@ title: Literature
 - 2019 CE: Our Recovery in Color: The Twelve Steps for All People of Color by Kimberly M.
 
 - 2020 CE: *Concrete Beds and Wooden Pillows: Waking Up the Hard Way* by Vince Cullen
+
 
 - 2020 CE: *Decolonizing Therapy: Oppression, Historical Trauma, and Politicizing Your Practice* by Jennifer Mullan challenges apolitical, individualistic Western psychotherapy models and centers ancestral, anti-colonial healing frameworks
 
@@ -1586,6 +1648,9 @@ title: Literature
 - 2020 CE: *The WEIRDest People in the World: How the West Became Psychologically Peculiar and Particularly Prosperous* by Joseph Henrich traces the historical, institutional, and kinship-structure origins of WEIRD psychological traits over centuries
 
 - 2020 CE: *"Moving Beyond WEIRD: Addressing Sampling Bias in Clinical and Health Psychology"* by Cheon, Melani, and Hong in *Social and Personality Psychology Compass* examines how WEIRD sample homogeneity distorts clinical diagnostics, psychiatric nosology, and therapeutic interventions
+
+- 2021 CE: Osilla, Trail, Pedersen, Gore, Tolpadi, & Rodriguez publish *"Randomized Controlled Trial of a Web-Based Intervention for Concerned Partners of Heavy Drinkers"* in *Journal of Consulting and Clinical Psychology*, validating digital/self-directed CRAFT delivery.
+
 
 - 2021 CE: *Drug Use for Grown-Ups: Chasing Liberty in the Land of Fear* by Carl Hart triggers major media, political, and clinical controversy by disclosing his own recreational heroin use and arguing that responsible, non-addicted adult use of stigmatized drugs is both common and compatible with a flourishing life
 

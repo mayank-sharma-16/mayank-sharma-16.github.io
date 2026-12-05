@@ -4,11 +4,15 @@ title: Television & Film
 
 # Timeline
 
+- 1914: Kid Auto Races at Venice
+
 - 1931: The Champ
 
 - 1937: A Star Is Born
 
 - 1938: Reefer Madness
+
+- 1940: The Bank Dick
 
 - 1945: The Lost Weekend
 
