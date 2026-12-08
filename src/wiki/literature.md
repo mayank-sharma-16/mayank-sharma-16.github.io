@@ -5,29 +5,75 @@ title: Literature
 # Timeline
 
 ## 3000 BCE - 1000 BCE
+- 2100 BCE: *The Epic of Gilgamesh* was likely written
 
-- 2600 BCE: *Huangdi Neijing (Yellow Emperor's Classic of Internal Medicine)* in Ancient China describes how emotions are linked directly to organ systems and qi imbalances that are addressed through somatic and emotional therapies
+- 1825 BCE: The *Kahun Gynecological Papyrus*, the oldest known medical document from ancient Egypt, is produced and describes a process of examining the reported symptoms, presenting the findings to the patient, and suggesting treatments. The papyrus describes 34 cases in forms like "A treatment for a woman who suffers from X, Y, Z...", including an identification sentence labeling the affliction, like "tremor of the womb" or "weakness of the womb." There are also several methods for determining pregnancy and irregularities with it. 
 
-- 2100 BCE: *The Epic of Gilgamesh*
+- 1800 BCE: *Inanna and Enki* is a Sumerian myth that was copied into clay tablets repeatedly by scribes across centuries. It describes the goddess Inanna getting the god Enki drunk on beer to get the *me*, a concept that scholars debate as either power over abstract cosmic rules or collective civilizational enlightenment, for her city Uruk. Enki's binge-drinking is shown to be an embarrassing regret.
 
-- 1550 BCE: *Ebers Papyrus* in Ancient Egypt includes sections on "heart and mind" disorders, depression, dementia, and substance-induced states 
+- 1700 BCE: The Nippur Clay Tablets contain a collection of Sumerian proverbs that were used in scribal schools to train writers. This includes the world's oldest bar joke: "A dog walked into a taven and said, 'I cannot see anything. I shall open one (eye)." Scholars debate about the exact interpretation of the joke, noting that there are potential sexual undertones if the writers intended on double entendre or that it could be a specific cultural reference that was lost with time
 
-- 1500 BCE: *The Gambler's Lament* (*Rigveda* Hymn 10.34) describes a compulsive dice gambler who feels unable to stop despite destroying his wealth and marriage
+- 1700 BCE: *The Myth of the Heavenly Cow* is an Egyptian story explaining the origin of an annual *Festival of Drunkenness*, when the goddess Sekhmet goes on a violent rampage that threatens humanity out of bloodthirst. The sun god Ra produces a flood of 7000 jars of red beer, which Sekhmet mistakes for blood and drinks until she passes out.
+
+- 1550 BCE: The *Papyrus of Ani* is compiled by Egyptian priests, which includes the "Negative Confession" before the god of death Osiris as a ritual of moral accounting as a requirement for spiritual peace
+
+- 1550 BCE: Egyptian scribes copy the *Edwin Smith Papyrus* (drawing on traditions back to ~2600 BCE), organizing 48 trauma and surgical cases anatomically from head to spine with empirical diagnoses and prognoses.
+
+- 1500 BCE: *The Myth of Illuyanka* is a story from ancient Anatolia. In one scene, Inara lures the serpent Illuyanka into a drinking trap, where they consume wine and beer until they become too bloated to re-enter their home
 
 - 1500 BCE: *Rigveda* (Book 10, Keshi Sukta) records the earliest Vedic references to ascetic breath-control (*prana*), meditative stillness, and disciplined spiritual practice (*tapas*)
 
-- 1000 BCE: *Atharvaveda*, *Charaka Samhita*, & *Sushruta Samhita* serve as elements of Bhutavidya, or Ayurvedic psychiatry. Mental disorders (Unmada) are considered the result of imbalanced [[humorism|humors]] (doshas) that were addressed through diet, lifestyle, and counseling (Sattvavajaya)
+- 1500 BCE: *The Gambler's Lament* (*Rigveda* Hymn 10.34) describes a compulsive dice gambler who feels unable to stop despite destroying his wealth and marriage
+
+- 1350 BCE: Scribes in Babylon compile the *Šurpu ("Burning")* incantation tablets that involve an priest, or āšipu, interrogating someone afflicted with a mental condition with a list of moral transgressions (mamītu) that the patient can confess to in order to be released from divine punishment.
+
+- 1350 BCE: *El’s Drinking-Banquet* (KTU 1.114 / RS 24.258) is a story from Syria that describes a chief god El who hosts a feast in his house where the he drinks with the other deities. El drinks until he needs help walking with his sons Thukamuna and Shunama and soils himself while perceiving the attack of a horned demon
+
+- 1200 BCE: *The Ballad of Early Rulers* is a song from Mesopotamia that reflects on legendary kings who sought immortality, but that a life without pleasure and celebration is not worth living. It ends with a call of prayer to [[ninkasi|Ninkasi]], a goddess of beer, to enjoy the present.
+
+- 1200 BCE: *The Contendings of Horus and Set* is an Egyptian myth describing gods bickering, drinking, and tricking each other at banquets. 
+
+- 1200 BCE: *Papyrus Anastasi IV* is produced, which includes a school text in which a master scribe criticizes an apprentice who abandoned his studies to drink in taverns. The apprentice's behaviors, like stumbling in mud and trying to sing while struggling to stand, are portrayed as pathetic with an element of slapstick comedy.
+
+- 1200 BCE: *The Labasūkta (Rigveda 10.119)* is recorded as a monologue from someone intoxicated by [[soma|Soma]] who claims in dramatic hyperbole that they can throw the Earth like a toy 
+
+- 1200 BCE: *The Vṛṣākapi Hymn (Rigveda 10.86)* is recorded as a story about the fight between Indra, Indrāṇī, and Vṛṣākapi, a drunken monkey stealing Soma and Indra's pet
+
+- 1200 BCE: *The Frog Hymn (Rigveda 7.103)* is a satirical story that compared Brahmin priests in a Soma-pressing ritual to frogs croaking in a monsoon.
+
+- 1069 BCE: Babylonian scholar Esagil-kin-apli compiles the *Sakikkū ("Diagnostic Handbook")* under King Adad-apla-iddina, systematically arranging symptoms from head to foot alongside prognostic rules and subtypes of epilepsy and neurological disorders.
+
+- 1000 BCE: Vedic compilations in ancient India, particularly the *Atharvaveda*, classify fevers, consumption, skin conditions, and mental afflictions using early herbal and ritual frameworks.
+
+- 1000 BCE: The *Śatapatha Brāhmaṇa* codifies the Varuṇapraghāsa, which requires a sacrificer's wife to confess an extra-marital affair before an altar of fire so that the repressed guilt avoids attracting disease or misfortune
 
 ## 999 BCE - 0 AD
+- 758 BCE: *Bin zhi Chu Yan ("When the Guests First Take Their Mats")* of the *Shijing ("Classic of Poetry")*, attributed to Duke Wu of Wei, is an ode that criticizes the feasting culture of elite aristocrats that degrades orderly ritual purity with chaotic drunkenness
+
 - 700 BCE: *Brihadaranyaka Upanishad* and *Chandogya Upanishad* introduce foundational concepts of *prana* (vital breath), *atman* (inner self), and introspective meditation (*dhyana*)
+
+- 700 BCE: Book 9 of Homer's *Odyssey* depicts Odysseus using Maroneian wine as parta of a trick to blind the giant Polyphemus
+
+- 700 BCE: *Fragment 2* and *Fragment 13* by Archilochus describes soldiers binge-drinking Thasian wine while they're supposed to be on duty
+
+- 600 BCE: *Proverbs* 23:29-35 describes a satirical caricature of a drunkard
 
 - 500 BCE: *Katha Upanishad* provides the first explicit textual definition of yoga as the steady holding back of the senses (*indriya-dharana*) and calm mastery of the mind using the chariot metaphor
 
+- 500 BCE: The *Prātimokṣa* is compiled by Early Buddhists. It establishes a fortnightly ritual for monks and nuns that require confessing one's impure actions in front of an assembly (Uposatha)
+
+- 500 BCE: *Fragments* by Anacreon of Teos includes self-deprecating poems about old men who behave inappropriately or foolishly after drinking wine
+
+- 424 BCE: *Hippeis ("The Knights")* by Aristophanes is written as a satire in which enslaved servants heavily drink wine to summon the courage to overthrow a corrupt ruler, associating wine with Athenian political delusions
+
+
 - 423 BCE: The comedy *Pytine* (*"The Wine-Flask"*) by Athenian poet Cratinus won a prize at the City Dionysia, a festival in honor of [[dionysus|Dionysus]], the Greek god associated with intoxication and wine
+
+- 423 BCE: Aristophanes premieres *The Clouds* in Athens, which satirizes Socrates questioning his students and their inner thoughts on a skimpous, a type of couch.
 
 - 422 BCE: *Wasps* by Aristophanes
 
-- 400 BCE: Hippocrates argues for humoral disruptions as the cause of epilepsy and [[melancholy|melancholia]] rather than supernatural possession.
+- 400 BCE: Hippocrates and Greek writers of the *Hippocratic Corpus* frame illness around natural bodily causes and four-humor balance, including epilepsy ("sacred disease"), mania, [[melancholy|melancholia]], and acute fevers
 
 - 400 BCE: *The Mahabharata* in Ancient India includes a character Yudhishthira whose gambling leads to the loss of his kingdom and family.
 
@@ -36,6 +82,14 @@ title: Literature
 - 350 BCE: In *De Memoria et Reminiscentia*, Aristotle formulates the laws of association (similarity, contrast, and contiguity), arguing that learning and memory occur through physical impressions and repeated pairing of experiences rather than innate Platonic forms.
 
 - 300 BCE: *Svetasvatara Upanishad* outlines specific somatic preparations for yoga practice, including upright spinal posture (*asana*), breath regulation, and quiet environmental settings
+
+- 300 BCE: Kautilya compiles the *Arthashastra* in the Mauryan Empire, prescribing a state Superintendent of Liquor (Suradhyaksha) to monopolize alcohol, tax taverns, and use state-licensed drinking houses for domestic espionage.
+
+- 200 BCE: The *Charaka Samhita* is compiled in India, systematizing internal medicine (Kayachikitsa) around the three doshas (Vata, Pitta, Kapha), tissue elements, and endogenous versus exogenous disease causes.
+
+- 200 BCE: Chinese medical scholars compile the *Huangdi Neijing ("Inner Canon of the Yellow Emperor")*, defining disorders through yin-yang balance, the Five Elements (Wu Xing), meridian pathways, and pulse diagnostics.
+
+- 100 BCE: The *Sushruta Samhita* is compiled in India, classifying over 1,100 diseases alongside surgical conditions, wounds, tumors, and ocular disorders.
 
 - 100 BCE: *Mahabharata* (including the *Bhagavad Gita* and *Mokshadharma Parva*) synthesizes Karma Yoga (selfless action), Bhakti Yoga (devotion), and Jnana Yoga (discriminative knowledge) as accessible paths for householders and warriors
 
@@ -65,11 +119,15 @@ title: Literature
 
 - 100 BCE: *Petakopadesa ("Instruction on the Pitaka")* outlines diagnostic frameworks linking the four distortions of perception (*vipallasa*) to mental suffering and their reversal through Vipassana
 
+- 81 BCE: Huan Kuan compiles *Discourses on Salt and Iron* (*Yantielun*) during the Han Dynasty, recording the imperial court debate pitting Legalist ministers (who justified state monopolies on grain liquor, salt, and iron to fund Xiongnu frontier wars) against Confucian scholars (who argued monopolies impoverished farmers).
+
 ## 1st Century CE
 
-- 60 CE: *Satyricon* by Petronius 
+- 49 CE: Roman Stoic philosopher Lucius Annaeus Seneca writes *De Ira ("On Anger")*, where he details his habit of holding a judicial court over his soul and confessing his faults to feel at peace (tranquillitas)
 
-- 100 CE: *De Medicina (Celsus)*, Aretaeus, Cappadocia
+- 30 CE: Roman encyclopedist Aulus Cornelius Celsus writes *De Medicina*, categorizing diseases by treatment modality (dietetic, pharmaceutical, surgical) and coining classic descriptions of inflammation and mental states (insania).
+
+- 60 CE: *Satyricon* by Petronius 
 
 - 100 CE: *Vimuttimagga ("The Path of Freedom")* by Upatissa codifies an early Sri Lankan/Indian meditation manual balancing tranquility (*samatha*) and insight (*vipassana*) according to individual psychological temperaments
 
@@ -81,9 +139,13 @@ title: Literature
 
 - 170 CE: *On the Affected Parts* by Galen
 
+- 180 CE: Roman Emperor Marcus Aurelius composes *Ta eis heauton ("Meditations")* and describes using self-interrogation to regulate his emotions like anxiety and grief
+
 - 200 CE: *Dharmatrata Dhyana Sutra (Damoduoluo Chan Jing)* preserved in Chinese translation documents Sarvastivada mindfulness-of-breathing and somatic insight exercises practiced in Kashmir and Gandhara
 
 - 200 CE: *Yoga Sutras of Patanjali* codifies classical Raja / Ashtanga Yoga ("eight-limbed path"), systematically organizing ethical restraints, postures, breath control, and meditative absorption (*samadhi*)
+
+- 200 CE: Indian physicians compile and adopt the *Caraka Saṃhitā*, which involves diagnosing mental disorders (unmāda) and compulsive intoxication (madātyaya) as the result of prajñāparādha, or "crimes against wisdom." Self-restraint and clarity were cultivated through psychological approaches called sattvāvajaya, comparable as a precursor to psychotherapy
 
 ## 4th Century CE
 
@@ -107,6 +169,10 @@ title: Literature
 
 - 500 CE: *Abhidhammavatara ("Introduction to Abhidhamma")* by Buddhadatta condenses early Theravada mind-matter (*nama-rupa*) analysis into verse for rapid contemplative application
 
+- 500 CE: Daoist priests compile the Lingbao scriptures, which institutionalizes communal confession assemblies (zhai) in order to avoid disease, madness, and misfortune
+
+- 500 BCE: Priests in Judah compile *Leviticus*, codifying mandatory verbal confession (viddui) alongside a guilt offering (asham) in order to receive psychological relief and ritual purification
+
 ## 6th Century CE
 
 - 550 CE: *Saddhammappakasini* by Mahanama comments on the *Patisambhidamagga*, formalizing the classical Theravada progression of insight knowledges (*vipassana-nana*)
@@ -122,18 +188,22 @@ title: Literature
 
 - 740 CE: *"Drinking Alone by Moonlight"* by Li Bai is written
 
+- 780 CE: Lu Yu publishes *Chajing* (*"The Classic of Tea"*) during the Tang Dynasty, codifying tea culture just as tea consumption spreads from southern monastic and elite circles into northern China and neighboring borderlands, including tea processing and brick packing standards. 
+
 ## 8th Century CE
 - 800 CE: *Bodhicaryavatara ("A Guide to the Bodhisattva's Way of Life")* by Santideva dedicates core chapters to mindfulness (*smrti*), introspective alertness (*samprajanya*), and analytical wisdom (*prajna*) as direct psychological remedies for anger, anxiety, and emotional reactivity
 
 ## 9th Century CE
-- 850 CE: *Firdaws al-Hikmah* by Ali ibn Sahl Rabban al-Tabari 
+- 850 CE: Persian polymatch Ali ibn Sahl Rabban al-Tabari writes *Firdaws al-Hikmah ("Paradise of Wisdom")*, which integrates counseling (al-'il al-nafs) into clinical medicinal approaches that instructed physicians to have the patient describe their anxieties through questioning
 
 - 900 CE: *Al-Hawi* & *Al-Tibb al-Ruhani* by Al-Razi (Rhazes)
 
 - 900 CE: *Vijnana Bhairava Tantra* compiles 112 non-dual Shaiva contemplative and somatic awareness techniques centered on breath, sensory thresholds, and embodied consciousness
 
+- 900 CE: Persian polymath Muhammad ibn Zakariya al-Razi (Rhazes) writes *Kitab al-Mansuri* and *Al-Hawi*, introducing clinical observations on melancholy and establishing psychiatric aftercare and financial stipends for discharged patients in Baghdad.
+
 ## 10th Century CE
-- 930 CE: *Masalih al-Abdan wa al-Anfus* by Abu Zaud al-Balkhi
+- 930 CE: Baghdad physician Abu Zayd al-Balkhi writes *Masalih al-Abdan wa al-Anfus ("Sustenance for Body and Soul")*, classifying neuroses, obsessive thoughts (waswasa), and substance intoxication as treatable psychological disorders relieved by externalizing hidden thoughts to a trusted confidant
 
 - 1000 CE: *Abhidhammattha-sangaha ("Compendium of Abhidhamma")* by Acariya Anuruddha condenses Theravada cognitive psychology and the 40 meditation subjects (*kammatthana*) into a portable manual used across Sri Lanka and Southeast Asia to train analytical insight (*vipassana*)
 
@@ -142,6 +212,8 @@ title: Literature
 - 1000 CE: *Paramatthavinicchaya* by Acariya Anuruddha provides a verse treatise clarifying mind-matter (*nama-rupa*) discrimination and phenomenological observation for Theravada meditators in South India and Sri Lanka
 
 ## 11th Century CE
+- 1009 CE: Vice Commissioner for Salt and Iron Li Te compiles the *Chafa Tiaoguan* (*"Regulations of the Tea Administration"*), the earliest surviving comprehensive legal code governing Song state tea production, transport, and frontier exchange.
+
 - 1013 CE: *Dacheng Zhiguan Famen ("Gateway to the Mahayana Calming and Contemplation")* printed in China preserves early Tiantai/Huayan *shamatha-vipashyana* techniques for dismantling mental afflictions and perceptual illusions
 
 - 1020 CE: *The Tale of Genji* by Murasaki Shikibu
@@ -159,9 +231,13 @@ title: Literature
 - 1100 CE: *Gorakshashataka* attributed to Gorakshanatha codifies early Nath Shaiva Hatha Yoga practices, emphasizing breath retention (*kumbhaka*), *chakras*, and *kundalini* awakening
 
 ## 12th Century CE
+- 1105 CE: Persian theologian Abu Hamid al-Ghazali writes *Ihya’ ‘Ulum al-Din ("The Revival of the Religious Sciences")*, detailing rigorous daily moral inventory (muhasaba) and advising seekers to disclose hidden character defects to a spiritual guide (shaykh) who acts as a diagnostic mirror.
+
 - 1120 CE: *Damchod Yidbzhin Norbu ("The Jewel Ornament of Liberation")* by Gampopa synthesizes Indian Kadampa mind-training with Mahamudra contemplative methods, detailing calm abiding and insight to cure emotional defilements
 
 - 1120 CE: *Rubaiyat* by Omar Khayyam
+
+- 1138 CE: Under Emperor Gaozong, officials begin compiling the *Shaoxing Chafa* (*"Shaoxing Tea Laws"*), reorganizing southern tea voucher revenues to pay for frontier garrisons along the Huai River and maintain Tibetan horse deliveries.
 
 - 1150 CE: *Abhidhammattha-vibhavini Tika* by Sumangalasami provides the authoritative Sri Lankan sub-commentary on the *Abhidhammattha-sangaha*, standardizing the diagnostic stages of insight knowledge (*vipassana-nana*)
 
@@ -169,8 +245,12 @@ title: Literature
 
 - 1200 CE: *Paramatthadipani* sub-commentaries composed during King Parakramabahu I's monastic reforms in Polonnaruwa systematize Sri Lankan *vipassana* pedagogy and textual curricula
 
+- 1200 CE: Nahua priests codify the *Neyolmelahualiztli ("straightening of the heart")* ritual dedicated to the goddess *Tlazolteotl ("Eater of Filth")*. As a confidential confession, it was meant to purge an individual of illness, compulsive intoxication (octli use), or bad fortune. 
+
 ## 13th Century CE
 - 1227 CE: *Fukan Zazengi ("Universally Recommended Instructions for Zazen")* by Eihei Dogen introduces non-dual sitting meditation (*shikantaza*) to Japan as a direct somatic-mental practice beyond conceptual grasping
+
+- 1230 CE: Spanish Dominican friar Raymond of Peñafort compiles the *Summa de casibus Poenitentiae* as standardized diagnostic manuals for probing psychological motives and vices
 
 - 1233 CE: *Genjokoan ("Actualizing the Fundamental Point")* by Eihei Dogen (later compiled in the *Shobogenzo*) articulates embodied phenomenological awareness of impermanence and self-forgetting as existential healing
 
@@ -184,6 +264,8 @@ title: Literature
 - 1305 CE: *Kissa Yojoki ("Drinking Tea and Prolonging Life")* by Myoan Eisai integrates Zen contemplative mindfulness with somatic hygiene and herbal medicine to treat physical and mental fatigue in Japan
 
 - 1314 CE: *Inferno* by Dante Alighieri
+
+- 1326 CE: Tiantai monk Mengtang Tan'e compiles the *Cibei Daochang Chanfa ("Jeweled Repentance of the Emperor of Liang")*, which codifies collective weeping and confession rituals for psychological illnesses
 
 - 1345 CE: *Traibhumi Phra Ruang ("Three Worlds According to King Ruang")* compiled by Phraya Lithai in Sukhothai codifies Theravada cosmology, Abhidhamma psychology, and *kammatthana* contemplation for Thai monastic and lay instruction
 
@@ -213,21 +295,25 @@ title: Literature
 
 - 1534 CE: *Paramatthavinicchaya Nissaya* expanded by Shin Maha Silavamsa in Ava (Burma) renders intricate Abhidhamma psycho-physical analysis into accessible Burmese prose for contemplative practice
 
+- 1550 CE: Bernardino de Sahagún compiles the *Florentine Codex*, documented from pre-Hispanic codices and oral histories. It includes the Aztec ritual *Neyolmelahualiztli*
 
 - 1552 CE: *Libellus de Medicinalibus Indorum Herbis* (Badianus Manuscript) by Martin de la Cruz & Juan Badiano
 
 - 1580 CE: *Nges Don Rgya Mtsho ("Ocean of Definitive Meaning")* by Wangchuk Dorje, the 9th Karmapa, codifies progressive Mahamudra *shamatha* and *vipashyana* techniques for stabilizing attention and dissolving mental afflictions in Tibet
 
-
 - 1586 CE: *A Treatise of Melancholie* by Timothy Bright
 
-- 1598 CE: *Henry IV, Part 1* by William Shakespeare 
+- 1592 CE: *A Quip for an Upstart Courier* by Robert Greene satirically criticizes Elizabethan social climbers while reflecting his own chaotic life in London's taverns
 
-- 1600 CE: *Hamlet* by William Shakespeare
+- 1598 CE: *Henry IV, Part 1* by William Shakespeare is written
+
+- 1600 CE: *Hamlet* by William Shakespeare is written
 
 - 1600 CE: *Boran Kammatthana* palm-leaf meditation manuscripts compiled in Ayutthaya (Siam) standardize somatic breath-channel visualizations (*nadi*), elemental contemplations, and *piti* (rapture) regulation for Thai practitioners
 
 ## 17th Century CE
+- 1606 CE: *Volpone* by Ben Jonson satirically criticizes greed and ego during a period of heavy daily Canary wine consumption within London's Mermaid Tavern circle
+
 - 1610 CE: *The Plum in the Golden Vase (Jin Ping Mei)* by Lanling Xiaoxiao Sheng
 
 - 1613 CE: *Dongui Bogam ("Heo Jun")* under the Joseon Dynasty in Korea
@@ -258,15 +344,20 @@ title: Literature
 
 - 1784 CE: *An Inquiry into the Effects of Ardent Spirits* by Benjamin Rush
 
+- 1790 CE: *Fredmans epistlar ("Fredman's Epistles")* by Carl Michael Bellman includes 82 tragic-comedy burlesque songs following a fictional watchmaker named Jean Fredman who drinks in Stockholm's taverns
+
 - 1791 CE: *Dream of the Red Chamber* by Cao Xueqin
 
 ## 19th Century CE
 - 1801 CE: *Traite medico philosophique sur l'alienation mentale* by Philippe Pinel
 
+- 1802 CE: Jippensha Ikku begins publishing *Tōkaidōchū Hizakurige ("Shank's Mare")* from Edo, Japan as a comic novel about two travels. Ikku is known in Edo for his chronic drinking and lifestyle in squalor
+
 - 1810 CE: *The Maha-Satipatthana Sutta* transcribed and studied by early British Orientalists in Ceylon (Sri Lanka) introduces Western philologists to classical Buddhist mindfulness protocols
 
-
 - 1812 CE: *Medical Inquiries and Observations, Upon the Disease of the Mind* by Benjamin Rush, the first American psychiatric textbook
+
+- 1813 CE: *Confessions of a Drunkard* by Charles Lamb was originally published anonymously in *The Philanthropist* as a self-deprecating autobiographical account of Lamb's alcohol dependence
 
 - 1818 CE: *Wenbing Tiaobian* by Wu Tang in China
 
@@ -308,6 +399,9 @@ title: Literature
 
 - 1860 CE: The Qalawun Hospital in Cairo, Egypt is modernized, which leads to the publication of early Arabic clinical registries that managed asylums and addressed [[melancholy|melancholia]]
 
+- 1860 CE: Former colonial official Eduard Douwes Dekker (writing under the pen name Multatuli) publishes the explosive novel *Max Havelaar*, exposing how Dutch officials and local regents collude to extort forced coffee quotas and starve Javanese peasants.
+
+
 - 1861 CE: Paul Broca
 
 - 1871 CE: *Fifth Buddhist Council Marble Steles* inscribed at Kuthodaw Pagoda in Mandalay (Burma) permanently standardize and preserve the Pali *Satipatthana* and Abhidhamma meditation canon in stone
@@ -337,7 +431,7 @@ title: Literature
 
 - 1890 CE: *The Yogavacara's Manual of Indian Mysticism as Practised by Buddhists* edited by T.W. Rhys Davids publishes a Kandyan palm-leaf meditation handbook detailing somatic and breath-based contemplative exercises
 
-- 1895 CE: *Studies on Hysteria* by Sigmund Freud and Josef Breuer
+- 1895 CE: Austrian psychologists Josef Breuer and Sigmund Freud publish *Studies on Hysteria*, formalizing the "talking cure" and clinical catharsis
 
 - 1896 CE: *The Aetiology of Hysteria* by Sigmund Freud
 
@@ -353,6 +447,10 @@ title: Literature
 - 1899 CE: *The Interpretation of Dreams* by Sigmund Freud
 
 - 1900 CE: ICD-1 is adopted by the International Statistical Institute
+
+- 1900 CE: Henry Lawson writes *While the Billy Boils*
+
+- 1900 CE: Henry Lawson writes *Joe Wilson and His Mates* 
 
 ## 20th Century CE
 
@@ -372,6 +470,8 @@ title: Literature
 
 - 1906 CE: *The Journal of Abnormal Psychology* (later *Journal of Psychopathology and Clinical Science*)
 
+- 1908 CE: Harvard psychologist Hugo Münsterberg publishes *On the Witness Stand*, the first experimental psychology analysis of confessions, demonstrating how intense emotional stress, suggestion, and dissociation can induce false self-incrimination.
+
 - 1908 CE: *A Mind That Found Itself* by Clifford Beers
 
 - 1908 CE: *How to Live on 24 Hours a Day* by Arnold Bennett
@@ -381,6 +481,8 @@ title: Literature
 - 1909 CE: ICD-2 is adopted
 
 - 1910 CE: *The Science of Getting Rich* by Wallace D. Wattles
+
+- 1910 CE: Sigmund Freud delivers *"The Future Prospects of Psycho-Analytic Therapy"* in Nuremberg, Germany, proposing the "fundamental rule" of free association through verbal confession without censorship
 
 - 1911 CE: *Dementia Praecox or the Group of Schizophrenias* by Eugen Bleuler, coining the term *schizophrenia*
 
@@ -421,6 +523,8 @@ title: Literature
 
 - 1923 CE: *The Ego and the Id* by Sigmund Freud
 
+- 1923 CE: *The Good Soldier Švejk* by Jaroslav Hašek is started as Hašek is bedridden from heart failure related to his drinking habits, though it remained unfinished after his death the same year. The piece follows Josef Švejk, a Prague dog dealer whose obedience exposes the absurdity of bureaucracy and war.
+
 - 1924 CE: Mary Cover Jones publishes a study on counterconditioning with Little Peter
 
 - 1924 CE: *Yoga Mimamsa* founded by Swami Kuvalayananda at Kaivalyadhama initiates the scientific and biomedical investigation of yogic postures and breathing
@@ -428,6 +532,8 @@ title: Literature
 - 1925 CE: *Beyond the Pleasure Principle* by Sigmund Freud
 
 - 1925 CE: *Psychological Healing* by Pierre Janet
+
+- 1926 CE: Japanese psychiatrist Shoma Morita publishes *Shinkeishitsu no Hontai to Ryōhō ("Morita Therapy and the True Nature of Anxiety-Based Disorders (Shinkeishitsu)")*, developing [[morita-therapy|Morita Therapy]], which uses private daily diary-keeping (nikki) with written physician feedback to process neurotic self-absorption.
 
 - 1926 CE: *The Richest Man in Babylon* by George S. Clason
 
@@ -438,8 +544,6 @@ title: Literature
 - 1927 CE: *Introduction to the Technique of Child Analysis* by Anna Freud
 
 - 1928 CE: *The Origin of Germanic Tragic Drama* by Walter Benjamin
-
-- 1928 CE: *Shinkeishitsu no Hontai to Ryoho ("The True Nature and Treatment of Anxiety-Based Disorders")* by Shoma Morita establishes his definitive theoretical framework
 
 - 1928 CE: *Soul Surgery* by H.A. Walter
 
@@ -491,7 +595,7 @@ title: Literature
 
 - 1941 CE: *The Traumatic Neuroses of War* by Abram Kardiner
 
-- 1942 CE: *Counseling and Psychotherapy* by Carl Rogers 
+- 1942 CE: Carl Rogers publishes *Counseling and Psychotherapy*, which proposes replacing analytcs interogations with client-centered emotional disclosures
 
 - 1943 CE: *A Theory of Human Motivation* by Abraham Maslow
 
@@ -583,6 +687,10 @@ title: Literature
 
 - 1958 CE: *Psychotherapy by Reciprocal Inhibition* Joseph Wolpe 
 
+- 1958 CE: *The Quare Fellow* by Brendan Behan is written
+
+- 1958 CE: *The Hostage* by Brendan Behan is written
+
 - 1958 CE: *"Morita Therapy—A Psychotherapeutic Way of Thinking"* by Takehisa Kora and Koji Sato frames the method for international cross-cultural psychiatry
 
 - 1959 CE: The journal *Biological Psychiatry* is founded
@@ -598,6 +706,8 @@ title: Literature
 - 1960 CE: *Journal of Health and Human Behavior* (later *Journal of Health and Social Behavior*) is founded
 
 - 1960 CE: *Psycho-Cybernetics* by Maxwell Maltz
+
+- 1960 CE: O. Hobart Mowrer publishes *The Crisis in Psychiatry and Religion*, which argues that neurosis stems from hidden guilt rather than repressed emories and ideas. It proposes "Integrity Groups" built on radical confessions between peers.
 
 - 1961 CE: *Narcotics and the Law* by William Butler Eldridge provides the first rigorous empirical critique of U.S. federal mandatory-minimum drug sentences, showing they fail to deter addiction or trafficking
 
@@ -656,6 +766,8 @@ title: Literature
 
 - 1966 CE: *Overeaters Anonymous*
 
+- 1966 CE: Daryl J. Bem publishes "Inducing Belief in False Confessions" in the *Journal of Personality and Social Psychology*, demonstrating in a controlled laboratory experiment that induced verbal confession causes subjects to internalize belief in their own guilt, establishing the self-perception mechanism of confession.
+
 - 1967 CE: *Depression: Clinical, Experimental, and Theoretical Aspects* by Aaron T. Beck, laying the foundation for Cognitive-Behavioral Therapy (CBT)
 
 - 1967 CE: *I'm OK - You're OK* by Thomas Anthony Harris
@@ -705,6 +817,8 @@ title: Literature
 - 1971 CE: Harrison Trice and Paul Roman publish *"Occupational Risk Factors in Mental Health and the Impact of Role Change Experience"*, formally defining "constructive coercion."
 
 - 1971 CE: *Stepping Stones to Recovery* by Bill Wilson
+
+- 1971 CE: Sidney M. Jourard publishes *The Transparent Self*, synthesizing early clinical and experimental studies on self-disclosure and finding that concealing one's authentic self correlates with physiological stress and psychiatric symptoms, while reciprocal disclosure fosters psychological health.
 
 - 1972 CE: *Spirits and Demons at Work: Alcohol and Other Drugs on the Job (1972)* by Trice and Paul M. Roman formalizes the sociological framework for workplace substance abuse and EAP core technology.
 
@@ -773,6 +887,8 @@ title: Literature
 - 1975 CE: ICD-9 is adopted by the WHO
 
 - 1975 CE: *The Structure of Magic* by Richard Bandler and John Grinder
+
+- 1976 CE: Michel Foucault publishes *The History of Sexuality, Volume 1* in France, which criticizes modern psychotherapy and psychiatry as secularized versions of Christian confession rituals
 
 - 1976 CE: Azrin publishes *"Improvements in the Community-Reinforcement Approach to Alcoholism"* in *Behaviour Research and Therapy*, refining behavioral reinforcement protocols.
 
@@ -855,6 +971,8 @@ title: Literature
 
 - 1980 CE: Harper & Row releases a revised edition of *I'll Quit Tomorrow*, reflecting the expansion of the Johnson Institute's intervention framework from alcohol to poly-substance "chemical dependency".
 
+- 1980 CE: Judith Lewis Herman and feminist consciousness-raising groups codify trauma recovery models centered on public "testimony" to break the silence of domestic and sexual abuse.
+
 - 1981 CE: *Addiction & Recovery* begins publication (later called *Behavioral Health Management* and *Behavioral Healthcare*)
 
 - 1981 CE: *What Color Is Your Parachute?* by Richard N. Bolles
@@ -901,6 +1019,8 @@ title: Literature
 
 - 1983 CE: Yoshimoto publishes *Naikanho e no Shotai ("The Invitation to the Naikan Method")* in Japan as an introductory manual to the three reflection questions and retreat structures
 
+- 1984 CE: Psychologists Elizabeth Lira and Eugenia Weinstein publish *Psicoterapia y Represión Política ("Psychotherapy and Political Repression")*, pioneering "Testimony Therapy" (terapia de testimonio) to treat torture survivors under the Pinochet dictatorship through structured, documented confession of trauma.
+
 - 1984 CE: *Arukoru Kanja ni taisuru Naikan Ryoho no Yukosei ("The Efficacy of Naikan for Treating Alcoholism")* (*Gendai no Esupuri*, Vol. 202) is published by Takahiro Takemoto, explicitly applying inpatient Naikan treatment for alcohol use disorder
 
 - 1984 CE: *Journal of Dual Diagnosis* is founded
@@ -911,7 +1031,6 @@ title: Literature
 
 - 1984 CE: *Constructive Living* by David K. Reynolds adapts Morita principles into an outpatient, action-oriented lifestyle framework
 
-
 - 1984 CE: *You Can Heal Your Life* by Louise Hay
 
 - 1984 CE: *Interpersonal Psychotherapy of Depression* by Gerald Klerman, Myrna Weissan, Bruce Rounsaville, Eve Chevron
@@ -921,6 +1040,8 @@ title: Literature
 - 1984 CE: *Principles of Psychoanalytic Psychotherapy: A Manual for Supportive-Expressive Treatment* by Lester Luborsky
 
 - 1984 CE: *Journal of Dual Diagnosis*
+
+- 1984 CE: Gisli H. Gudjonsson publishes "The Gudjonsson Suggestibility Scale" in the *British Journal of Clinical Psychology*, introducing the first validated psychometric instrument to measure individual susceptibility to interrogative pressure and coerced confession
 
 - 1985 CE: *Journal of Gambling Behavior* (later *Journal of Gambling Studies*)
 
@@ -964,8 +1085,9 @@ title: Literature
 
 - 1986 CE: *Morita Therapy: A Psychotherapeutic System for Neurosis* by Chihiro Fujita offers a comprehensive English-language psychiatric textbook
 
-- 1987 CE: Betty Ford publishes *Betty: A Glad Awakening*, offering a candid, widely read retrospective on how her 1978 family intervention saved her life and sparking national conversation on prescription drug dependence.
+- 1986 CE: James W. Pennebaker and Sandra K. Beall publish their expressive writing study *"Confronting a Traumatic Event: Toward an Understanding of Inhibition and Disease"* in the *Journal of Abnormal Psychology*, finding evidence that writing privately about undisclosed traumatic events for 15 minutes across four days significantly reduces student health center visits over the next six months
 
+- 1987 CE: Betty Ford publishes *Betty: A Glad Awakening*, offering a candid, widely read retrospective on how her 1978 family intervention saved her life and sparking national conversation on prescription drug dependence.
 
 - 1987 CE: *The Art of Living: Vipassana Meditation as Taught by S.N. Goenka* by William Hart establishes the standardized English manual for the 10-day silent residential course structure used in centers and correctional facilities
 
@@ -980,6 +1102,8 @@ title: Literature
 - 1987 CE: *Beloved* by Toni Morrison
 
 - 1987 CE: *Black Sun: Depression and Melancholia* by Julia Kristeva
+
+- 1988 CE: James W. Pennebaker, Janice K. Kiecolt-Glaser, and Ronald Glaser publish *"Disclosure of Traumas and Immune Function: Health Implications for Psychotherapy"* in the *Journal of Consulting and Clinical Psychology*, demonstrating that written disclosure of concealed personal traumas produces measurable physiological improvements in T-lymphocyte (immune cell) proliferation and autonomic arousal.
 
 - 1988 CE: *Drugs Abused by Humans Preferentially Increase Synaptic Dopamine Concentrations in the Mesolimbic System of Freely Moving Rats* by Gaetano Di Chiara and Assunta Imperato
 
@@ -1015,6 +1139,8 @@ title: Literature
 
 - 1989 CE: *Sistema e Ideologia en Psicologia (System and Ideology in Psychology)* by Ignacio Martin-Baro critiques dominant North American psychological models for disguising imperialist and class interests behind claims of scientific neutrality
 
+- 1989 CE: James W. Pennebaker, Steven D. Barger, and John Tiebout publish "Disclosure of Traumas and Health Among Holocaust Survivors" in *Psychosomatic Medicine*, showing that greater verbal disclosure during video-recorded trauma testimonies correlates with lower skin conductance levels during recall and improved long-term physical health.
+
 - 1990 CE: Thomas, Yoshioka, & Ager publish *"Spouse Enabling of Alcohol Abuse: Conception, Assessment, and Modification"* in *Journal of Substance Abuse*, empirically testing unilateral family behavioral change.
 
 - 1990 CE: *Psychology and the Third World* by Wade E. Pickren 
@@ -1037,13 +1163,13 @@ title: Literature
 
 - 1990 CE: *Self-Discovery in Recovery* by Abraham J. Twerski
 
+- 1991 CE: William R. Miller and Stephen Rollnick publish *Motivational Interviewing: Preparing People to Change Addictive Behavior*, shifting addiction counseling away from confrontational confession toward non-judgmental elicitation of "change talk"
+
 - 1991 CE: Johnson publishes *Behavior vs. Values: Character Conflict During Recovery and God, Help Me to Be Me* via the Johnson Institute Recovery Series, focusing on post-intervention ego restoration and spiritual alignment.
 
 - 1991 CE: *How to Get Sober and Stay Sober* by James Christopher (Secular Organizations for Sobriety)
 
 - 1991 CE: *Eye Movement Desensitization and Reprocessing: From EMD to EMDR/R* by Francine Shapiro
-
-- 1991 CE: *Motivational Interviewing: Preparing People to Change Addictive Behavior* by William R. Miller and Stephen Rollnick
 
 - 1991 CE: *Awaken the Giant Within* by Tony Robbins
 
@@ -1133,6 +1259,8 @@ title: Literature
 
 - 1995 CE: *Mind Over Mood: Change How You Feel by Changing the Way You Think* by Dennis Greenberger and Christine A. Padesky
 
+- 1996 CE: Anita E. Kelly and Kevin J. McKillop publish *"Consequences of Revealing Personal Secrets"* in *Psychological Bulletin*, synthesizing empirical disclosure research and finding that confessing secrets improves mental health only when the confidant is non-judgmental and discreet, whereas unsupportive confidants increase distress.
+
 - 1996 CE: Ryuzo Kawahara publishes *Naikan Ryoho ("Naikan Therapy")* as a psychiatric manual for the findings on Naikan's clinical outcomes 
 
 - 1996 CE: *Prescription of Narcotics for Heroin Addicts: Main Results of the Swiss National Cohort Study (PROVE)* by Ambros Uchtenhagen et al. validates Switzerland's four-pillar drug policy and inspires Heroin-Assisted Treatment (HAT) programs across Europe and Canada
@@ -1146,6 +1274,8 @@ title: Literature
 - 1996 CE: *Unclaimed Experience: Trauma, Narrative, and History* by Cathy Caruth
 
 - 1996 CE: Loneck, Garrett, & Banks publish "A Comparison of the Johnson Intervention with Four Other Methods of Referral to Outpatient Treatment" in American Journal of Drug and Alcohol Abuse, finding higher initial entry for Johnson interventions but significantly higher early dropout/relapse rates.
+
+- 09-1996 CE: Edna Foa publishes *"Obstacles in Implementing Exposure Therapy for PTSD: Case Discussions and Practical Solutions"* in *Clinical Psychology & Psychotherapy*, which includes Prolonged Exposure (PE) therapy and detailed "imaginal exposure" as a gold-standard PTSD treatment
 
 - 1997 CE: *Naikanho ("The Naikan Method")* is a posthumous collection of Yoshimoto's writings on Naikan
 
@@ -1177,9 +1307,11 @@ title: Literature
 
 - 1997 CE: *Alcoholicos Anonimos* in its Portuguese-language edition for Brazil is released by JUNAAB
 
-- 1998 CE: *Drug War Politics: The Price of Denial* by Eva Bertram, Morris Blachman, Kenneth Sharpe, and Peter Andreas exposes the institutional incentives perpetuating U.S. supply-side prohibition and outlines a public-health alternative
-
 - 1997 CE: Landau & Garrett publish *"Intervention in Substance Abuse: The ARISE Model"* in *Journal of Substance Abuse Treatment*, introducing the transparent, non-secretive ARISE (A Relational Intervention Sequence for Engagement) protocol. Explicitly designed as a non-secretive, invitational alternative to the Johnson Institute's surprise confrontation, ARISE marks a major paradigm shift in the intervention profession.
+
+- 1997 CE: James W. Pennebaker publishes *"Writing About Emotional Experiences as a Therapeutic Process"* in *Psychological Science*, reviewing over 20 controlled trials and identifying increased use of causal words (*because*, *reason*) and insight words (*understand*, *realize*) as the primary cognitive mechanism driving therapeutic relief rather than mere emotional venting
+
+- 1998 CE: *Drug War Politics: The Price of Denial* by Eva Bertram, Morris Blachman, Kenneth Sharpe, and Peter Andreas exposes the institutional incentives perpetuating U.S. supply-side prohibition and outlines a public-health alternative
 
 - 1998 CE: *Slaying the Dragon: The History of Addiction Treatment and Recovery in America* by William L. White
 
@@ -1199,6 +1331,8 @@ title: Literature
 
 - 1998 CE: *It's Always Possible: One Woman's Transformation of Tihar Prison* by Kiran Bedi details her administrative deployment of 10-day Vipassana courses as a core rehabilitation and de-addiction pillar in New Delhi
 
+- 1998 CE: Joshua M. Smyth publishes *"Written Emotional Expression: Effect Sizes, Outcome Types, and Moderating Variables"* in the *Journal of Consulting and Clinical Psychology*, conducting the first major quantitative meta-analysis (13 randomized controlled trials) of expressive disclosure and confirming a statistically significant overall health benefit (*d* = 0.47) across physiological, psychological, and general functioning outcomes.
+
 - 1999 CE: *Decolonizing Methodologies: Research and Indigenous Peoples* by Linda Tuhiwai Smith critiques Western behavioral and social research paradigms for extracting data from Indigenous communities while reinforcing imperial power structures
 
 - 1999 CE: *Vipassana Meditation: A Unique Tool for Transformation in Prisons* published by the Vipassana Research Institute (Igatpuri) compiles multi-prison empirical studies on inmate aggression, substance craving, and recidivism across India
@@ -1216,6 +1350,8 @@ title: Literature
 - 1999 CE: Miller, Meyers, & Tonigan publish *"Engaging the Unmotivated in Treatment for Alcohol Problems: A Comparison of Three Strategies for Intervention Through Family Members"* in Journal of Consulting and Clinical Psychology (N = 130), the landmark RCT showing CRAFT (64% entry) outperformed the Johnson Institute Intervention (30% entry) and Al-Anon (13% entry), with 70% of Johnson-assigned families refusing to hold the meeting.
 
 ## 21st Century
+
+- 2000 CE: Parker Palmer publishes *Let Your Life Speak: Listening for the Voice of Vocation*, recounting his own experience sitting in the focus chair of a Clearness Committee during his college presidency decision.
 
 - 2000 CE: *Das Wesen von Naikan ("The Essence of Naikan")* by Akira Ishii and Josef Hartl is published as a German-language consolidation of Naikan's theoretical understandings in Europe. It include's Ishii's *Naikan no Susume*
 
@@ -1301,9 +1437,11 @@ title: Literature
 
 - 2003 CE: *Get Your Loved One Sober: Alternatives to Nagging, Pleading, and Threatening* by Robert J. Meyers and Brenda L. Wolfe, which introduces [[community-reinforcement-and-family-training|Community Reinforcement and Family Training (CRAFT)]]
 
-- 2003 CE: *A Million Little Pieces* by James Frey
-
 - 2003 CE: *A Million Little Pieces* by James Frey sparks massive literary and clinical backlash after being marketed as a gritty addiction recovery memoir before investigative reporters expose major fabrications regarding his arrests, jail time, and treatment experiences
+
+- 2003 CE: Barry A. Farber publishes *"Patient Self-Disclosure: A Review of the Research"* in the *Journal of Clinical Psychology*, finding that over 40% of therapy clients withhold major secrets (especially shame-laden behaviors, sexual issues, and negative reactions to the therapist) and that the perceived salience of what is confessed predicts therapeutic outcomes better than raw frequency of disclosure.
+
+- 2004 CE: Parker Palmer publishes *A Hidden Wholeness: The Journey Toward an Undivided Life*, dedicating Chapter 8 to the definitive manual on running a secular Clearness Committee. It codifies the two-hour timeframe, the role of the focus person, and the ban on advice-giving
 
 - 2004 CE: *Indigenous and Cultural Psychology: Understanding People in Context* edited by Uichol Kim, Kuo-Shu Yang, and Kwang-Kuo Hwang challenges the uncritical global export of Euro-American psychological theories and establishes non-Western indigenous frameworks
 
@@ -1328,6 +1466,8 @@ title: Literature
 - 2004 CE: *The Heart of Yoga: Developing a Personal Practice* by T.K.V. Desikachar popularizes individualized, breath-centered Viniyoga adaptations worldwide
 
 - 2004 CE: M. Duncan Stanton publishes *"Getting Reluctant Substance Abusers to Engage in Treatment/Self-Help: A Review of Outcomes and Clinical Options"* in *Journal of Marital and Family Therapy*, synthesizing comparative trial data across Johnson, ARISE, and CRAFT.
+
+- 2004 CE: Saul M. Kassin and Gisli H. Gudjonsson publish *"The Psychology of Confessions: A Review of the Literature and Issues"* in *Psychological Science in the Public Interest*, establishing the standard scientific taxonomy of confessions (voluntary, coerced-compliant, and coerced-internalized) and documenting how isolation and minimization tactics distort memory and self-attribution.
 
 - 2005 CE: *Shinri Ryōhō to shite no Naikanhō ("The Naikan Method as Psychotherapy")* by Teruaki Maeshiro traces the evolution of Naikan in clinical practice alongside the life of Yoshimoto himself.
 
@@ -1359,6 +1499,8 @@ title: Literature
 
 - 2006 CE: *Psychodynamic Diagnostic Manual*, 1st ed. (PDM-1) is published
 
+- 2006 CE: Joanne Frattaroli publishes *"Experimental Disclosure and Its Moderators: A Meta-Analysis"* in *Psychological Bulletin*, analyzing 146 randomized studies and confirming modest, reliable positive effects of experimental disclosure across psychological health, physiological markers, and subjective well-being, moderated by privacy and number of sessions.
+
 - 2006 CE: *Psychotherapy and Religion in Japan: The Japanese Introspection Practice of Naikan* by Chikako Ozawa-de Silva analyzes Naikan's tensions between secular and religious ideas between Japanese and European clinical practices
 
 - 2006 CE: *"Mindfulness Meditation and Substance Use in an Incarcerated Population"* by Sarah Bowen et al. in *Psychology of Addictive Behaviors* demonstrates statistically significant post-release reductions in alcohol, marijuana, and crack cocaine use among incarcerated Vipassana participants
@@ -1366,6 +1508,8 @@ title: Literature
 - 2006 CE: *The Soul of the Indian / Postcolonial Psychology* essays by Eduardo Duran (*Healing the Soul Wound: Counseling with American Indians and Other Native Peoples*) critique Western psychiatric diagnostic systems (such as the DSM) for medicalizing historical and colonial trauma
 
 - 2007 CE: *Empire of Conspiracy / Crazy Like Us: The Globalization of the American Psyche* (published 2010) by Ethan Watters documents how the global export of American psychiatric diagnostic categories (such as PTSD, anorexia, and depression) homogenizes and displaces local idioms of distress
+
+- 2007 CE: J. Scott Tonigan publishes *"Spirituality, Religiousness, and Alcohol/Drug Treatment Outcomes: A Systematic Review"* in *Substance Abuse*, analyzing Project MATCH and longitudinal data to show that completing Twelve-Step inventory and confession rituals (Steps 4 and 5) correlates with reduced shame, stronger social bonding, and sustained abstinence.
 
 - 2007 CE: Roozen, de Waart, & van der Kroft publish *"Community Reinforcement and Family Training: An Effective Option to Engage Treatment-Resistant Substance-Abusing Individuals in Treatment"* in *Addiction*, a formal meta-analysis confirming CRAFT's superiority over confrontational and Al-Anon models.
 
@@ -1388,6 +1532,8 @@ title: Literature
 - 2007 CE: *ICF for Children and Youth* (ICF-CY) is published by the WHO
 
 - 2007 CE: *"Development of a rational scale to assess the harm of drugs of potential misuse"* by David Nutt, Leslie A. King, William Saulsbury, and Colin Blakemore in *The Lancet* ignites political and scientific controversy by ranking alcohol and tobacco as more harmful than cannabis, LSD, and ecstasy, eventually leading to Nutt's dismissal as UK government drug advisor
+
+- 2007 CE: Matthew D. Lieberman and colleagues publish *"Putting Feelings into Words: Affect Labeling Disrupts Amygdala Activity in Response to Affective Stimuli"* in *Psychological Science*, using fMRI neuroimaging to show that translating emotional distress into words ("affect labeling") activates the right ventrolateral prefrontal cortex (RVLPFC) and down-regulates amygdala reactivity.
 
 - 2008 CE: *Naikan Therapy in Japan: Introspection as a Way of Healing* (*World Cultural Psychiatry Research Review*, Vol. 4, No. 1) by Teruaki Maeshiro gives an English-language overview of Yoshimoto and clinical Naikan methods practiced in Japan
 
@@ -1477,10 +1623,11 @@ title: Literature
 
 - 2012 CE: Therapist Aid is launched
 
+- 2013 CE: Lisa A. Smith, Simon Gates, and David Foxcroft publish *"Therapeutic Community Treatment for Substance Use Disorders: A Systematic Review"* in *Drug and Alcohol Dependence*, finding that while structured peer accountability aids retention, aggressive, humiliating public confession rituals ("encounter groups") show inferior outcomes and higher dropout rates than supportive, non-confrontational approaches.
+
 - 2013 CE: *Psychopolitics: Neoliberalism and New Technologies of Power* (published in English 2017) by Byung-Chul Han critiques how modern Western psychology and self-optimization culture internalize external domination into self-exploitation
 
 - 2013 CE: *"Mindfulness and Other Buddhist-Derived Interventions in Correctional Settings: A Systematic Review"* by Edo Shonin, William Van Gordon, and Mark D. Griffiths in *Aggression and Violent Behavior* synthesizes controlled trials of correctional Vipassana programs on negative affect and substance use
-
 
 - 2013 CE: *Desire for Life: The Practitioner's Introduction to Morita Therapy* by Brian Ogawa serves as an outpatient clinical manual for Western counselors
 
@@ -1493,6 +1640,8 @@ title: Literature
 - 2013 CE: *Lean In* by Sheryl Sandberg
 
 - 2013 CE: *The ACT Matrix* by Kevin L. Polk and Be
+
+- 2013 CE: Karolina Skibicka and colleagues publish *The central GLP-1: implications for food and drug reward*, mapping GLP-1 receptors in the [[ventral-tegmental-area|ventral tegmental area (VTA)]] and nucleus accumbens that govern [[mesolimbic-system|mesolimbic reward]].
 
 - 2014 CE: *Recovery, the 12 Steps and Jewish Spirituality: Reclaiming Hope, Courage & Wholeness* by Paul Steinberg
 
@@ -1509,6 +1658,8 @@ title: Literature
 - 2014 CE: *The Body Keeps the Score* by Bessel van der Kolk
 
 - 2014 CE: *High Price: A Neuroscientist's Journey of Self-Discovery That Challenges Everything You Know About Drugs and Society* by Carl Hart disrupts mainstream drug-war and neurobiological narratives by arguing that poverty, racism, and lack of opportunity—rather than the pharmacological properties of crack cocaine or methamphetamine—drive destructive addiction patterns
+
+- 12-2014 CE: The FDA approves high-dose liraglutide (Saxenda) for chronic weight management—the first GLP-1 medication approved specifically for obesity.
 
 - 2015 CE: Manuel, Austin, Miller, McCrady, Tonigan, Meyers, Smith, & Bogenschutz publish *"Community Reinforcement and Family Training: A Pilot Comparison of Group and Self-Directed Delivery"* in *Journal of Substance Abuse Treatment.*
 
@@ -1565,6 +1716,8 @@ title: Literature
 - 2017 CE: *Question Your Life: Naikan Self-Reflection and the Transformation of Our Stories* by Gregg Krech discusses restructuring one's autobiographical narrative in Naikan practice
 
 - 2017 CE: *Classic Morita Therapy: Consciousness, Zen, Justice and Trauma* by Peg LeVine applies Morita's four-stage ecological model to trauma and non-Japanese clinical settings
+
+- 2017 CE: Michael L. Slepian, Jinseok S. Chun, and Malia F. Mason publish *"The Experience of Secrecy"* in the *Journal of Personality and Social Psychology*, demonstrating across 10 studies that the psychological harm of secrecy stems primarily from frequent, intrusive mind-wandering and rumination when alone rather than active concealment during conversation.
 
 - 07-03-2017 CE: *The Craving Mind: From Cigarettes to Smartphones to Love - Why We Get Hooked and How We Can Break Bad Habits* by Judson Brewer
 
@@ -1628,6 +1781,7 @@ title: Literature
 
 - 2020 CE: *Concrete Beds and Wooden Pillows: Waking Up the Hard Way* by Vince Cullen
 
+- 2020 CE: John F. Kelly, Keith Humphreys, and Marica Ferri publish *"Alcoholics Anonymous and Other 12-Step Programs for Alcohol Use Disorder"* in the *Cochrane Database of Systematic Reviews*, analyzing 27 studies (10,565 participants) and finding that manualized Twelve-Step Facilitation (which guides patients through Step 4 moral inventory and Step 5 interpersonal confession) produces higher continuous abstinence rates than Cognitive Behavioral Therapy (CBT) at 12, 24, and 36 months.
 
 - 2020 CE: *Decolonizing Therapy: Oppression, Historical Trauma, and Politicizing Your Practice* by Jennifer Mullan challenges apolitical, individualistic Western psychotherapy models and centers ancestral, anti-colonial healing frameworks
 
@@ -1674,6 +1828,8 @@ title: Literature
 
 - 2021 CE: *"The Weirdness of the WEIRD: A Review of Diversity in Behavioral Science"* by Apicella, Norenzayan, and Henrich in *Evolution and Human Behavior* evaluates a decade of post-2010 methodological reforms and persistent structural barriers in cross-cultural fieldwork
 
+- 2021 CE: Michael L. Slepian and E. J. Masicampo publish *"Confiding Secrets and Well-Being"* in *Social Psychological and Personality Science*, distinguishing between confessing to a harmed party (which carries relational risk) and confiding to a neutral third party, proving that third-party disclosure reduces repetitive mind-wandering about the secret and improves emotional well-being.
+
 - 2022 CE: *"The 'WEIRD' Bias in Neuroimaging: Why Brain Science Needs Diverse Samples"* b
 
 - 2022 CE: *Brain Lesions Disrupting Addiction Map to a Common Human Brain Circuit* by Juho Joutsa et al.
@@ -1705,6 +1861,8 @@ title: Literature
 - 2024 CE: *Polyvagal Perspectivces: Interventions, Practices, and Strategies* by Stephen W. Porges
 
 - 2024 CE: *Overcoming Addiction: An Islamic Approach to Recovery Journal* by Abdulaziz Salaam Shakur
+
+- 2024 CE: Wilson N. Merrell and colleagues publish "Concealing Illness in Social Situations" in *Psychological Science*, demonstrating that secrecy's psychological cost depends on valence-concealing negative stigma or illness draining cognitive energy and social connection, whereas keeping positive secrets energizes individuals
 
 - 15-10-2025 CE: *This Naked Mind: Control Alcohol, Find Freedom, Discover Happiness & Change Your Life* by Annie Grace
 

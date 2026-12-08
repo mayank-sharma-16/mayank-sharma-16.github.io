@@ -1,20 +1,25 @@
 ---
-title: Notes To Mank
+title: Games
 ---
 
 ## Recently Modified
 
-- [Daily Reviews](/notes-to-mank/daily-reviews)
+- [Akari](/games/akari)
 
-This one is going to ruffle a lot of feathers. From page 31 of the Alcoholics Anonymous Big Book: We are like men who have lost their legs; they never grow new ones. Neither does there appear to be any kind of treatment which will make alcoholics of our kind like other men. We have tried every imaginable remedy. In some instances there has been brief recovery, followed always by still worse…
+Click or tap white cells to place or remove light bulbs (💡). Illuminate every white cell without two bulbs shining directly into one another, and satisfy all numbered wall constraints (0–4). Toggle Show Telemetry to inspect constraint/lighting heuristics, past sessions, aggregate meta-scores, and longitudinal charts stored in localStorage. Lit Cells 0/0 Bulbs 0 Moves 0 Conflicts 0 Reset / New…
+
+- [2048](/games/2048)
+
+Play 2048 using Arrow keys or WASD (or swipe on touch devices). Toggle Experimenter Telemetry at any time to inspect real-time board heuristics, past sessions, aggregate meta-scores, and longitudinal score charts stored locally in your browser. Score 0 Best 0 Moves 0 New Session Show Telemetry Game Over Start New Session Controls: Arrow Keys / WASD / Swipe. Sessions auto-save to localStorage when…
 
 ## Pages
 
 <div class="alphabet-bar">
-<span class="alphabet-letter alphabet-letter-disabled">A</span>
+<a class="alphabet-letter" href="#letter-#">#</a>
+<a class="alphabet-letter" href="#letter-a">A</a>
 <span class="alphabet-letter alphabet-letter-disabled">B</span>
 <span class="alphabet-letter alphabet-letter-disabled">C</span>
-<a class="alphabet-letter" href="#letter-d">D</a>
+<span class="alphabet-letter alphabet-letter-disabled">D</span>
 <span class="alphabet-letter alphabet-letter-disabled">E</span>
 <span class="alphabet-letter alphabet-letter-disabled">F</span>
 <span class="alphabet-letter alphabet-letter-disabled">G</span>
@@ -80,9 +85,16 @@ html {
 }
 </style>
 
-<a id="letter-d"></a>
-### D
+<a id="letter-#"></a>
+### #
 
-- [Daily Reviews](/notes-to-mank/daily-reviews)
+- [2048](/games/2048)
 
-This one is going to ruffle a lot of feathers. From page 31 of the Alcoholics Anonymous Big Book: We are like men who have lost their legs; they never grow new ones. Neither does there appear to be any kind of treatment which will make alcoholics of our kind like other men. We have tried every imaginable remedy. In some instances there has been brief recovery, followed always by still worse…
+Play 2048 using Arrow keys or WASD (or swipe on touch devices). Toggle Experimenter Telemetry at any time to inspect real-time board heuristics, past sessions, aggregate meta-scores, and longitudinal score charts stored locally in your browser. Score 0 Best 0 Moves 0 New Session Show Telemetry Game Over Start New Session Controls: Arrow Keys / WASD / Swipe. Sessions auto-save to localStorage when…
+
+<a id="letter-a"></a>
+### A
+
+- [Akari](/games/akari)
+
+Click or tap white cells to place or remove light bulbs (💡). Illuminate every white cell without two bulbs shining directly into one another, and satisfy all numbered wall constraints (0–4). Toggle Show Telemetry to inspect constraint/lighting heuristics, past sessions, aggregate meta-scores, and longitudinal charts stored in localStorage. Lit Cells 0/0 Bulbs 0 Moves 0 Conflicts 0 Reset / New…

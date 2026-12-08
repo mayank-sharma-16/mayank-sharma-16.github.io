@@ -4,71 +4,83 @@ title: Wiki
 
 ## Recently Modified
 
-- [10 Cloverfield Lane](/wiki/10-cloverfield-lane)
+- [Medication Assisted Recovery](/wiki/medication-assisted-recovery)
 
-10 Cloverfield Lane is a standalone companion story to the original Cloverfield movie that shares the premise of an incomprehensible otherworldly threat forcing humanity into a struggle for survival, although with a claustrophobic bunker centering human conflict this time rather than a ground zero incident that reveals human frailty. This movie isn't about addiction or an elaborate allegory that…
+3000 BCE: Sumerians cultivate Papaver somniferum (opium poppy) in Lower Mesopotamia, recording its preparation as hul gil ("joy plant") on cuneiform tablets for pain and distress 1550 BCE: The Ebers Papyrus is compiled in Thebes, documenting over 700 pharmacological formulas, including opium-based preparations to soothe infants and treat severe psychological agitation, alongside descriptions of…
 
-- [Molotov Cocktail](/wiki/molotov-cocktail)
+- [Medications](/wiki/medications)
 
-- [7 Cups](/wiki/7-cups)
+Alfentanil Amphetamine Auvelity Beinaglutide Benadryl Buproprion Buspirone Carfentanil (Wildnil) Dextromoramide (Palfium) Droperidol (Thalamonal) Ecnoglutide Exenatide Fentanyl Citrate (Sublimaze, Innovar) Haloperidol Mazdutide Methadone Methylcarbamol (Robaxin) Morphine Naloxone (Narcan) Naltrexone (Contrave, ReVia, Trexan, Vivitrol) Oxycodone (Eukodal, Percodan, OxyContin) Pethidine/Meperidine…
 
-7 Cups is a non-clinical emotional support platform driven by volunteer listeners and peer support those struggling with Substance Use Disorder (SUD) and other mental health disorders. The platform provides: Addiction Chat Room: real-time peer encouragement, discussion about relapse prevention, and strategies for developing coping skills Community Sub-Forums: topic-specific threads within…
+- [People](/wiki/people)
 
-- [Country Leadership Award](/wiki/country-leadership-award)
+Charles O'Brien George Matossian Harold Blumberg Hyman Dayton Jack Fishman John David Sinclair Joseph Volpicelli Mozes Lewenstein Peter Wolf
 
-- [Schizophrenia](/wiki/schizophrenia)
+- [Naltrexone](/wiki/naltrexone)
 
-- [National Alliance On Mental Illness](/wiki/national-alliance-on-mental-illness)
+Naltrexone is an opioid antagonist that reduces cravings and blocks feelings of euphoria for both Alcohol Use Disorder (AUD) and Opioid Use Disorder (OUD). It can be taken as a monthly injection called Vivitrol. 1961 CE: Chemists Jack Fishman and Mozes Lewenstein patent naloxone based on a theory by Endo Laboratories pharmacologist Harold Blumberg, establishing the structural foundation for pure…
 
-- [Glamorizing](/wiki/glamorizing)
+- [Organizations](/wiki/organizations)
 
-"Glamorizing" is the most common term used in recovery circles when describing substance use as positive or transformational, usually from the perspective that
+The London Alcohol-Free Comedy Club AB InBev Aplos Asahi Group Athletic Brewing Co. Bacardi BERO Brewing Best Day Brewing Boston Beer Company Bravus Brewing Company Carlsberg Group CleanCo Curious Elixirs De Soi Dhos Spirits Diageo Figlia Fre by Sutter Home Free Spirits French Bloom Ghia Giesen GO Brewing Heineken Hiyo ISH Spirits Kin Euphorics Kit NA Brewing Leitz Luminara Lyre's Spirit Co.…
 
-- [A Philosophical And Statistical History](/wiki/a-philosophical-and-statistical-history)
+- [Glp 1](/wiki/glp-1)
 
-A Philosophical and Statistical History of the Inventions and Customs of Ancient and Modern Nations in the Manufacture and Use of Inebriating Liquors (1838) is the second edition of an 1824 essay by Samuel Morewood that studies alcohol production and consumption across ancient and modern societies. In addition to beer, wine, and hard liquor, it also touches on opium and stimulants in cultures…
+1902 CE: Physiologists William Bayliss and Ernest Starling discover secretin in London, UK, proving that the intestinal mucosa releases chemical messengers ("hormones") into the bloodstream to regulate digestive organs. 1932 CE: Physiologist Jean La Barre coins the term "incretin" in Leuven, Belgium, to describe gut extracts that stimulate pancreatic insulin secretion without raising blood sugar.…
 
-- [Contingency Management](/wiki/contingency-management)
+- [Literature](/wiki/literature)
 
-Over three decades of research into contingency management interventions has shown that it routinely outperforms Cognitive-Behavioral Therapy and 12-step facilitation models. It is the gold standard for stimulant use disorders, which have no FDA-approved medications. Adding CM to Medication for Opioid Use Disorder (MOUD) protocols substantially improves cigarette use, medication adherence,…
+2600 BCE: Huangdi Neijing (Yellow Emperor's Classic of Internal Medicine) in Ancient China describes how emotions are linked directly to organ systems and qi imbalances that are addressed through somatic and emotional therapies 2100 BCE: The Epic of Gilgamesh was likely written 1800 BCE: Inanna and Enki is a Sumerian myth that was copied into clay tablets repeatedly by scribes across centuries.…
 
-- [Meth Storm](/wiki/meth-storm)
+- [Periodicals](/wiki/periodicals)
 
-Meth Storm (2017) is a documentary about methamphetamine use and trafficking operations in the communities of rural Arkansas.
+Addiction Addiction Biology Addiction Research & Theory (formerly: Addiction Research) Addiction Science & Clinical Practice Addictology Alcohol Alcoholism Treatment Quarterly American Association of Industrial Nurses Journal American Journal of Drug and Alcohol Abuse Behaviour Research and Therapy Behavior Therapy Biological Psychiatry Bulletin of the Society of Psychologists in Addictive…
 
-- [American Gangster](/wiki/american-gangster)
+- [Fentanyl](/wiki/fentanyl)
 
-American Gangster (2007) is loosely based on the life of Frank Lucas, a gangster from North Carolina who trafficked drugs like heroin using planes returning to the United States from the Vietnam War.
+Fentanyl is a synthetic opioid that can be prescribed for severe pain after surgery or as a result of advanced cancer, and pharmaceutical versions come in patches, lozenges, injections, and nasal sprays. It's considered to be 50 to 100 times stronger than morphine and heroin. The precursor chemicals for fentanyl are manufactured primarily by industrial chemical and pharmaceutical companies in…
 
-- [Qualifier](/wiki/qualifier)
+- [Confession](/wiki/confession)
 
-In Al-Anon circles, "Qualifier" or "Q" refers to a person in someone's life whose drinking or substance use patterns have led them to ("qualified" them for) attendance at an Al-Anon meeting.
+The concept of a confession is much deeper than just sharing a secret with someone, which is how we commonly speak of it. The New Testament was originally written in Ancient Greek, where the term "homologeo" was used in the place of "confession". "Homo" means "same" and "logos" means "word", so from "same words" we actually arrive at the idea of agreeing by saying the same things. When the Romans…
 
-- [Al Anon](/wiki/al-anon)
+- [Stoicism](/wiki/stoicism)
 
-Al-Anon is an anonymous support group for those who have been impacted by someone else's drinking and substance use patterns. Although the term isn't originally from the program's literature, "Q" for "Qualifier" has been used to describe a person whose drinking patterns are an ongoing factor in someone's life. https://al-anon.org/
+49 CE: Roman Stoic philosopher Lucius Annaeus Seneca writes De Ira ("On Anger"), where he details his habit of holding a judicial court over his soul and confessing his faults to feel at peace (tranquillitas) 180 CE: Roman Emperor Marcus Aurelius composes Ta eis heauton ("Meditations") and describes using self-interrogation to regulate his emotions like anxiety and grief
 
-- [Stanford Medicine X Prize For Health Care Systems Design](/wiki/stanford-medicine-x-prize-for-health-care-systems-design)
+- [Rehab](/wiki/rehab)
 
-2016: 7 Cups
+Rehab (rehabilitation) refers to a program or facility that restores something or someone to an improved condition. In the context of treatment for substance use disorders, rehab can refer to a level of care between medical detoxification, residential treatment centers, inpatient facilities, partial hospitalization programs, and intensive outpatient programs. 3000 BCE: Taoist practitioners in…
 
-- [Journal Of Mental Health](/wiki/journal-of-mental-health)
+- [Comedy](/wiki/comedy)
 
-20-10-2015: Online emotional support delivered by trained volunteers: users' satisfaction and their perception of the service compared to psychotherapy
+Artie Lange Bert Williams Bill Hicks Buster Keaton Chris Farley Craig Ferguson Cratinus George Carlin Greg Giraldo Hattie McDaniel Jim Norton John Belushi John Mulaney Lenny Bruce Marc Maron Mitch Hedberg Pete Davidson Peter Sellers Philoxenus of Cythera Quintus Ennius Redd Foxx Richard Lewis Richard Pryor Robin Williams Russell Brand Sam Kinison Theo Von W.C. Fields 1800 BCE: Inanna and Enki is…
 
-- [Domestic Violence](/wiki/domestic-violence)
+- [Publishers](/wiki/publishers)
 
-- [Acceptance And Commitment Therapy](/wiki/acceptance-and-commitment-therapy)
+Amber-Allen Publishing Hazelden Foundation Johnson Institute Books Pengiun Random House SUNY Press
 
-- [Coping Skills](/wiki/coping-skills)
+- [Oxycontin](/wiki/oxycontin)
 
-- [Housing First](/wiki/housing-first)
+1916 CE: German chemists Martin Freund and Edmund Speyer at the University of Frankfurt first synthesize oxycodone from thebaine (an opium alkaloid) to create a less addictive alternative analgesic to morphine and heroin. 1939 CE: Oxycodone is first introduced into the U.S. clinical market 1952 CE: Brothers Arthur, Mortimer, and Raymond Sackler acquire the small New York-based Purdue Frederick…
 
-"Housing First" refers to a policy framework that addresses homelessness by directly providing housing options without requiring sobriety or treatment for any potential health conditions, including substance use disorder. As the National Alliance to End Homelessness states, Housing First is an approach that prioritizes providing permanent housing to people experiencing homelessness, thus ending…
+- [Oxycodone](/wiki/oxycodone)
 
-- [American Journal Of Public Health](/wiki/american-journal-of-public-health)
+- [Television And Film](/wiki/television-and-film)
 
-The American Journal of Public Health (AJPH) https://pmc.ncbi.nlm.nih.gov/articles/PMC2791251/ https://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.64.12_Suppl.38
+1914: Kid Auto Races at Venice 1931: The Champ 1937: A Star Is Born 1938: Reefer Madness 1940: The Bank Dick 1945: The Lost Weekend 1946: Notorious 1948: Drunken Angel 1949: Whisky Galore! 1956: Bigger Than Life 1958: Cat on a Hot Tin Roof 1958: I Want to Live! 1958: Some Came Running 1959: Rio Bravo 1961: The Hustler 1962: Days of Wine and Roses 1963: The Fire Within 1966: Who's Afraid of…
+
+- [Intervention](/wiki/intervention)
+
+"Intervention" in a general medical context has been used to refer to any treatment used to address the natural course of a disease. In preventative medicine, interventions are generally categorized as: primary interventions that prevent a disease before it occurs, like a vaccine secondary interventions that use early detection to address a disease at it's earliest stages tertiary interventions…
+
+- [Addictology](/wiki/addictology)
+
+In the 1990s, Czech researchers like Tomas Zabransky, Michal Mivosky, and Viktor Mravick argued that addiction research was too divided between psychiatry, criminology, social work, and other disciplines. The concept of "addictology" was conceived as a specialized interdisciplinary effort to approach addiction. Charles University in Prague developed a unique "addictology" program across…
+
+- [Jainism](/wiki/jainism)
+
+540 BCE: Born into a Kṣatriya clan in Videha, Mahāvīra (building on the older lineage of Pārśvanātha) renounces worldly life and systematizes Jainism, teaching extreme non-violence (ahiṃsā), asceticism, and the liberation of the eternal soul (jīva) from karmic matter—directly challenging Vedic animal sacrifice.
 
 ## Pages
 
@@ -148,29 +160,33 @@ html {
 
 - [10 Cloverfield Lane](/wiki/10-cloverfield-lane)
 
-10 Cloverfield Lane is a standalone companion story to the original Cloverfield movie that shares the premise of an incomprehensible otherworldly threat forcing humanity into a struggle for survival, although with a claustrophobic bunker centering human conflict this time rather than a ground zero incident that reveals human frailty. This movie isn't about addiction or an elaborate allegory that…
+10 Cloverfield Lane is a standalone companion story to the original Cloverfield movie that shares the premise of an incomprehensible otherworldly threat forcing humanity into a struggle for survival, although with a claustrophobic bunker centering human conflict this time rather than a ground zero incident that reveals human frailty. This movie isn't about addiction, but substances still…
 
 - [1887 California Scientific Temperance Instruction Law](/wiki/1887-california-scientific-temperance-instruction-law)
 
 The 1887 California Scientific Temperance Instruction Law mandated every public school in California to introduce a mandatory daily lesson on "scientific temperance" that explained the harms of narcotics and alcohol. The American Civil War officially ended in 1866. The moral issues surrounding slavery and racial discrimination had taken the steam out of temperance advocacy as a moral and cultural…
 
-- [1970 Comprehensive Alcohol Abuse And Alc](/wiki/1970-comprehensive-alcohol-abuse-and-alc)
-
-- [21 Jump Street](/wiki/21-jump-street)
+- [21 Jump Street Movie](/wiki/21-jump-street-movie)
 
 21 Jump Street (2012) is a comedy based on the show featuring undercover cops using their youthful appearance to infiltrate drug dealers and find the suppliers at a local high school. The movie uses a fictional synthetic drug called HFS, short for "Holy Fucking Shit", though it functions mostly as a plot device to bring the protagonists back to the liminal space of high school. Schmidt and Jenko…
 
 - [21 Jump Street Show](/wiki/21-jump-street-show)
 
+21 Jump Street is a show about cops who use their youthful appearance to go undercover at a high school to trace the spread of drugs, based on real "buy programs" used often by police departments in the 80s and 90s. It was later adapted into a movie of the same name, though that was decidedly comedic in tone. The show was based on a real undercover "buy program" that one of the show's producers,…
+
 - [21st Century Cures Act](/wiki/21st-century-cures-act)
+
+The 21st Century Cures Act is a bipartisan law passed by the United States government that allocated $6.3 billion towards medical products and research. This included: The Cancer Moonshot: $1.8 billion towards research into the prevention, detection, and treatment of cancer The BRAIN Initiative: $1.51 billion towards technologies that map the human brain and guide the treatment of neurological…
 
 - [25th Hour](/wiki/25th-hour)
 
-In 25th Hour, drug dealer Monty Brogan faces seven years in prison after being betrayed by and plans his goodbyes on the eve of his sentence to his best friends, his girlfriend, his father, and his dog. Filmed in the aftermath of the September 11 attacks in New York City, the movie carries traces of the psychological trauma felt by the city's people in the approach Monty takes to processing the…
+In 25th Hour, drug dealer Monty Brogan faces seven years in prison after being betrayed by someone he knows and plans his goodbyes on the eve of his sentence to his best friends, his girlfriend, his father, and his dog. Filmed in June 2002 as one of the first major films to address the September 11 attacks in New York City, the movie carries a framework of the psychological trauma felt by the…
+
+- [25th Hour Book](/wiki/25th-hour-book)
 
 - [28 Days](/wiki/28-days)
 
-Well, there's my excuse. I'm late because my tits caught on fire. You make it impossible to love you. The beginning of this movie sets up the basic premise of an archetypal addict's life prior to entering rehab. Gwen has a pattern of nonstop drinking or using whatever she can get her hands on alongside a codependent relationship with her similarly-loaded boyfriend (Dominick West also plays an…
+28 Days (2000) is a comedy-drama movie about a columnist whose substance use and partying finally escalates until she's given the choice of going to prison or spending four weeks at a rehabilitation center. Steve Buscemi Loudon Wainwright III As a depiction of rehabilitation centers and early sobriety, this movie draws heavily on real aspects of recovery and treatment. However, its reviews…
 
 - [48 Hours On Crack Street 1986](/wiki/48-hours-on-crack-street-1986)
 
@@ -191,7 +207,9 @@ A Common Struggle: A Personal Journey Through the Past and Future of Mental Illn
 
 - [A Counterblaste To Tobacco](/wiki/a-counterblaste-to-tobacco)
 
-A Counterblaste to Tobacco is an Early Modern English treatise denouncing tobacco, written in 1604 by King James VI of Scotland and I of England. It's considered one of the earliest anti-smoking publications and examples of public health policy rhetoric. As every human body (dear countrymen) how wholesome soever, is notwithstanding subject, or at least naturally inclined to some sorts of…
+A Counterblaste to Tobacco is an Early Modern English treatise denouncing tobacco, written in 1604 by King James VI of Scotland and I of England. It's considered one of the earliest anti-smoking publications and examples of public health policy rhetoric. 1586: Sir Walter Raleigh returns to Britain from American colonies and popularizes smoking tobacco pipes 1595: Anthony Chute publishes Tabaco as…
+
+- [A Defence Of Tabacco](/wiki/a-defence-of-tabacco)
 
 - [A Delicate Diet For Daintiemouthde Droon](/wiki/a-delicate-diet-for-daintiemouthde-droon)
 
@@ -231,7 +249,9 @@ A Star Is Born has been remade three times in 1954, 1976, and 2018, the latest o
 
 - [A Star Is Born 1954](/wiki/a-star-is-born-1954)
 
-- [A Theory Of System Justification ](/wiki/a-theory-of-system-justification)
+- [A Theory Of System Justification](/wiki/a-theory-of-system-justification)
+
+A Theory of System Justification summarizes 25 years of research into System Justification Theory (SJT), which the authors John T. Jost and Mahzarin Banaji conducted foundational work into.
 
 - [A View Of The Nervous Temperament By Thomas Trotter 1808](/wiki/a-view-of-the-nervous-temperament-by-thomas-trotter-1808)
 
@@ -247,7 +267,7 @@ https://www.aa.org/sites/default/files/literature/assets/p-22_AAfortheOlderAA.pd
 
 - [Aa Japan General Service Office](/wiki/aa-japan-general-service-office)
 
-The A.A. Japan General Service Office (JSO) is the central coordinating entity for Alcoholics Anonymous (AA) across Japan.
+The A.A. Japan General Service Office (JSO) is the central coordinating entity for Alcoholics Anonymous (AA) across Japan. 1948: United States servicemen and Japanese civilians started the first English-speaking AA groups in Japan after post-WWII occupation 1975: The first Japanese-language AA meeting is held in Kamata, Tokyo 1976: The members of the first meeting formally registers with the New…
 
 - [Aa Medallion Store](/wiki/aa-medallion-store)
 
@@ -255,7 +275,7 @@ https://aamedallionstore.com/
 
 - [Aaron Bornstein](/wiki/aaron-bornstein)
 
-Aaron Bornstein is a professor who leads the Computational Cognitive Neuroscience Laboratory (CCNL) at the University of California, Irvine (UCI), which studies the role of episodic memory retrieval in Substance Use Disorder (SUD). In 2020, Bornstein published a paper in the journal Neuropsychopharmacology alongside Hanna Pickard that proposed a framework for decision-making in relapse or active…
+Aaron Bornstein is a professor who leads the Computational Cognitive Neuroscience Laboratory (CCNL) at the University of California, Irvine (UCI), which studies the role of episodic memory retrieval in Substance Use Disorder (SUD). 07-2024: Correction to: Multi-Plasticities: Distinguishing Context-Specific Habits from Complex Perseverations 04-2024: Multi-Plasticities: Distinguishing…
 
 - [Aaron Strand](/wiki/aaron-strand)
 
@@ -263,7 +283,7 @@ Aaron Strand is a filmmaker who uses his personal experiences with Opioid Use Di
 
 - [Ableism](/wiki/ableism)
 
-Ableism is bias or discrimination against people who are labeled or self-identify as having a disability. Ableism is a complex concept because "disability" is a complex concept. Our norms surrounding the expectations we place on ourselves and others are constantly evolving. Decades ago, the expectation in American workplaces was that people would work 12 hours a day, every day of the week-…
+Ableism is bias or discrimination against people who are labeled or self-identify as having a disability. 1552 BCE: The Ebers Papyrus of Egypt records one of the first clinical classification systems for mental disabilities, though it often claimed they were caused by malicious spiritual entities or blocked vessels in the body that had to be cleansed through herbs and rituals. 1500 BCE: Egyptian…
 
 - [Aboulia](/wiki/aboulia)
 
@@ -319,6 +339,8 @@ Accountability in its everyday sense refers to the ability to render judgment ba
 
 - [Acquired Immunodeficiency Syndrome](/wiki/acquired-immunodeficiency-syndrome)
 
+1920 CE: SIVcpz crosses into humans in southeastern Cameroon via bushmeat hunting and travels down the Sangha River system to Léopoldville (modern-day Kinshasa, Democratic Republic of the Congo). 1959 CE: A blood sample collected from a Bantu man in Léopoldville (Kinshasa) yields the oldest verified HIV-1 genetic sequence, proving the virus was already diversifying in Central Africa. 1960 CE: A…
+
 - [Act For The Repressing Of The Odious And](/wiki/act-for-the-repressing-of-the-odious-and)
 
 - [Activation](/wiki/activation)
@@ -366,10 +388,6 @@ From classical Latin, addicere meant roughly "to be given over" and was used in 
 - [Addiction](/wiki/addiction)
 
 "One of the defining features of addiction is an impairment of self-control: addicts are people who (to all appearance) find it especially difficult to bring their behavior into line with their best judgments. Addicts often report a loss of control, and theorists have often used the language of loss of control to describe addiction." - Neil Levy, Addiction and Self-Control: Perspectives from…
-
-- [Addiction And Choice Theory And New Data](/wiki/addiction-and-choice-theory-and-new-data)
-
-https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2013.00031/full
 
 - [Addiction And The Family International Network Afinet](/wiki/addiction-and-the-family-international-network-afinet)
 
@@ -437,7 +455,7 @@ An "addictive personality" is an informal collection of traits that are consider
 
 In the 1990s, Czech researchers like Tomas Zabransky, Michal Mivosky, and Viktor Mravick argued that addiction research was too divided between psychiatry, criminology, social work, and other disciplines. The concept of "addictology" was conceived as a specialized interdisciplinary effort to approach addiction. Charles University in Prague developed a unique "addictology" program across…
 
-- [Addicts Who Survived An Oral History Of ](/wiki/addicts-who-survived-an-oral-history-of)
+- [Addicts Who Survived An Oral History Of Narcotic Use](/wiki/addicts-who-survived-an-oral-history-of-narcotic-use)
 
 - [Adela Gjuricova](/wiki/adela-gjuricova)
 
@@ -480,6 +498,8 @@ The Adolescent Brain Cognitive Development (ABCD) Study is a longitudinal projec
 https://adultchildren.org/
 
 - [Advaita Vedanta](/wiki/advaita-vedanta)
+
+Advaita Vedanta is a branch of Hinduism.
 
 - [Advances In Addiction And Recovery](/wiki/advances-in-addiction-and-recovery)
 
@@ -549,11 +569,9 @@ An agonist is a molecule that mimics the behavior of a bodily compound as it bin
 
 Ahimsa comes from Sanskrit and means "non-harming" and is commonly translated as "nonviolence," though it refers to forms of harm beyond just physical violence. The Early Vedic religious practices were developed around 1500-800 BCE, and many included animal sacrifices, or "yajna." This didn't mean violence in general was permissible, but rather that the permissiveness was extremely…
 
-- [Aian American Indians And Alaska Natives](/wiki/aian-american-indians-and-alaska-natives)
-
-"American Indians and Alaska Natives" (AIAN) is a demographic category defined by U.S. federal government standards as " having origins in any of the original peoples of North and South America (including Central America), and who maintains tribal affiliation or community attachment." In 1977, the United States Office of Management and Budget (OMB) adopted the Standards for Maintaining,…
-
 - [Aids](/wiki/aids)
+
+05-06-1981: The Centers for Disease Control and Prevention (CDC) published a Morbidity and Mortality Weekly Report (MMWR) that detailed pneumonia in five gay men in Los Angeles and Kaposi's sarcoma in New York. 1981: The Gay Men's Health Crisis (GMHC) is founded in New York City, USA. 1982: The CDC formally uses the term "AIDS" with a case definition 1983: San Francisco General Hospital open's…
 
 - [Aids Education And Training Centers Aetc](/wiki/aids-education-and-training-centers-aetc)
 
@@ -579,9 +597,11 @@ Akrasia is sometimes translated as a lack of self-control, but it specifically i
 
 - [Aksha Sukta](/wiki/aksha-sukta)
 
+The Aksha Sukta (also translated as the "Gambler's Lament") is a hymn from the Tenth Book of the Rigveda. 10.34.1 SPRUNG from tall trees on windy heights, these rollers transport me as they turn upon the table. Dearer to me the die that never slumbers than the deep draught of Mujavan's own Soma. 10.34.2 She never vexed me nor was angry with me, but to my friends and me was ever gracious. For the…
+
 - [Al Anon](/wiki/al-anon)
 
-Al-Anon is an anonymous support group for those who have been impacted by someone else's drinking and substance use patterns. Although the term isn't originally from the program's literature, "Q" for "Qualifier" has been used to describe a person whose drinking patterns are an ongoing factor in someone's life. https://al-anon.org/
+Al-Anon is an anonymous support group for those who have been impacted by someone else's drinking and substance use patterns. Although the term isn't originally from the program's literature, "Q" for "Qualifier" has been used to describe a person whose drinking patterns are an ongoing factor in someone's life. 06-1935: A.A. is co-founded. 1939: A.A. publishes the Twelve Steps 1949: Ruth G. starts…
 
 - [Alabama Alliance For Recovery Residences](/wiki/alabama-alliance-for-recovery-residences)
 
@@ -701,6 +721,8 @@ Alcoholism refers to the compulsive and habitual consumption of alcohol in spite
 
 - [Alcoholism And Degeneracy 1911](/wiki/alcoholism-and-degeneracy-1911)
 
+- [Aldous Huxley](/wiki/aldous-huxley)
+
 - [Alexander Hamilton](/wiki/alexander-hamilton)
 
 Alexander Hamilton was the first Secretary of the Treasury of the United States. Hamilton wrote extensively about the threat "ardent spirits" (or hard liquor as concentrated forms of alcohol) posed to public health and the national moral character of the US, especially for soldiers and militias. In Federalist No. 12, he discusses the virtues of taxing liquor with the added benefit of bringing in…
@@ -718,6 +740,10 @@ Alexithymia literally translates from Greek as "a lack of words for emotions," c
 Irrationality (1987) Springs of Action (1992) Autonomous Agents (1995) Self-Deception Unmasked (2001) Motivation and Agency (2003) Free Will and Luck (2006) Effective Intentions (2009) Backsliding (2012) A Dialogue on Free Will and Science (2014) Free: Why Science Hasn't Disproved Free Will (2014) Aspects of Agency (2017) Manipulated Agents (2019) Free Will: An Opinionated Guide (2022) Addiction…
 
 - [Alfred Vierkandt](/wiki/alfred-vierkandt)
+
+- [Alies Muskin Career Development Leadership Program](/wiki/alies-muskin-career-development-leadership-program)
+
+The Alies Muskin Career Development Leadership Program (CDLP) is a conference for students, clinicians, and researchers early in their career. It was named in honor of Alies Muskin, an executive director of the Anxiety and Depression Association of America (ADAA) after joining as chief operating officer in 2001.
 
 - [Alignment](/wiki/alignment)
 
@@ -799,6 +825,10 @@ The American Heart Association (AHA) is a nonprofit dedicated to reducing the ef
 
 - [American Hospital Association Ahs](/wiki/american-hospital-association-ahs)
 
+- [American Indians And Alaska Natives](/wiki/american-indians-and-alaska-natives)
+
+"American Indians and Alaska Natives" (AIAN) is a demographic category defined by U.S. federal government standards as " having origins in any of the original peoples of North and South America (including Central America), and who maintains tribal affiliation or community attachment." In 1977, the United States Office of Management and Budget (OMB) adopted the Standards for Maintaining,…
+
 - [American Institute Of The History Of Pharmacy Aihp](/wiki/american-institute-of-the-history-of-pharmacy-aihp)
 
 - [American Journal Of Psychiatry](/wiki/american-journal-of-psychiatry)
@@ -810,6 +840,8 @@ The American Journal of Public Health (AJPH) https://pmc.ncbi.nlm.nih.gov/articl
 - [American Made](/wiki/american-made)
 
 American Made (2017) is a film adaptation of the life of Barry Seal, an airline pilot who smuggled drugs for the Medellin Cartel before becoming an informant for the United States Drug Enforcement Administration (DEA). His life and operations were used as inspiration in many action and thriller stories that center conspiracies involving US intelligence agencies, cartel trafficking, and Cold War…
+
+- [American Mcgees Alice](/wiki/american-mcgees-alice)
 
 - [American Medical Association](/wiki/american-medical-association)
 
@@ -957,15 +989,23 @@ The anterior cingulate cortext (ACC) is a part of the brain involved in decision
 
 - [Anthony Hopkins](/wiki/anthony-hopkins)
 
+31-12-1937: Anthony Hopkins was born in Port Talbot, Wales 1949: Hopkins was sent to Jones' West Monmouth Boys' School in Pontypool after struggling academically in local schools 1950: Hopkins transfers to Cowbridge Grammer School in the Vale of Glamorgan after five terms at Monmouth 1953: Hopkins meets Welsh actor Richard Burton, who encourages him to pursue acting. Burton was known himself for…
+
 - [Anti Drug Abuse Act Of 1986](/wiki/anti-drug-abuse-act-of-1986)
 
 - [Anti Hero](/wiki/anti-hero)
+
+- [Anti Saloon League](/wiki/anti-saloon-league)
+
+The Anti-Saloon League is one of the oldest organizations in the United States dedicated to abstinence from alcohol. 1893: Congregationalist minister Howard Hyde Russell establishes the Anti-Saloon League of Ohio, which united Protestant churches under "The Saloon Must Go" as a motton 1895: The state chapters of the Anti-Saloon League merge to form a national organization 1903: Purley Baker…
 
 - [Antidepressants](/wiki/antidepressants)
 
 Antidepressants are a class of medications that target the production of monoamine neurotransmitters like serotonin, norepinephrine, and dopamine which are thought to be associated with depression and anxiety. The old biological theory of depression posits that an imbalance between these is responsible for depression, and this is still the narrative commonly found in the public consciousness…
 
 - [Antiretroviral Therapy](/wiki/antiretroviral-therapy)
+
+Antiretroviral therapies (ARTs) use medications to block HIV throughout the stages of its life cycle. These block the HIV integrase enzyme so that viral DNA cannot be inserted into the a CD4 immune cell's DNA Cabotegravir (Vocabria) Dolutegravir (Tivicay) Raltegravir (Isentress) Elvitegravir These act as faulty building blocks that prevent that HIV reverse transcriptase from coverting viral RNA…
 
 - [Antisocial](/wiki/antisocial)
 
@@ -982,6 +1022,10 @@ The American Psychological Association defines anxiety as "an emotion characteri
 - [Anxiety And Depression Association Of America](/wiki/anxiety-and-depression-association-of-america)
 
 Founded in 1980, the Anxiety and Depression Association of America is a nonprofit organization in Silver Spring, Maryland. They function as an educational and research organization that advocates for addressing anxiety, depression, and other related disorders. They also maintain online peer communities for anxiety and depression through a partnership with HealthUnlocked, a social media network…
+
+- [Anxiolytic](/wiki/anxiolytic)
+
+3400 BCE: Sumerian clay tablets in Nippur record the cultivation and medicinal use of Hul Gil (the opium poppy, Papaver somniferum), used across ancient West Asia for physical pain, severe distress, and sleep induction. 2700 BCE: Traditional attribution of the Shennong Ben Cao Jing (Divine Farmer’s Materia Medica), which later compiles centuries of oral tradition cataloging calming botanicals…
 
 - [Anxious Attachment](/wiki/anxious-attachment)
 
@@ -1007,9 +1051,9 @@ An armchair expert is someone who has no training or experience in a particular 
 
 - [Arnold Trebach](/wiki/arnold-trebach)
 
-- [Arrested Development](/wiki/arrested-development)
+1928: Trebach is born on May 15 in Boston, Massachusetts 1946: Trebach graduates from Lowell High School in Lowell, Massachusetts 1951: Trebach earned his Juris Doctor from Portia Law School (now New England Law). 1958: Trebach earned his Ph.D. in politics from Princeton University in New Jersey. His research focused on constitutional rights and the criminal justice process 1960: Trebach begins…
 
-- [Artificial Intelligence](/wiki/artificial-intelligence)
+- [Arrested Development](/wiki/arrested-development)
 
 - [Asads Conference](/wiki/asads-conference)
 
@@ -1029,7 +1073,7 @@ According to the homepage: "The ASAM Presidential Award honors an individual for
 
 - [Ask A Sober Person](/wiki/ask-a-sober-person)
 
-https://samanthaperkins.substack.com/
+29-10-2026: Should Teens Be Allowed to Drink? 09-10-2026: Welcome! 17-09-2026: What It's Like Being 9 Years Alcohol Free 02-09-2026: What Media Gets Wrong About Sobriety 17-08-2026: Dream Big Kid 05-08-2026: Unsubscribers 15-06-2026: You Have Stolen My Heart 17-06-2026: But What If You Could? 01-06-2026: Sober in Summer 23-04-2026: 5 Things I'm Loving About Being Alcohol Free (Over 7 years in)…
 
 - [Assay](/wiki/assay)
 
@@ -1047,7 +1091,9 @@ Assertive communication refers to expressing yourself clearly without passively 
 
 https://amersa.org/
 
-- [Association Of American Indian Physicians Aaip](/wiki/association-of-american-indian-physicians-aaip)
+- [Association Of American Indian Physicians](/wiki/association-of-american-indian-physicians)
+
+1921: The United States Congress passes the Snyder Act, which codified authority to fund health care and relief for Native Americans 1955: Federal responsibility for Native American health is transferred to the U.S. Public Health Service from the Bureau of Indian Affairs, creating the Indian Health Service (IHS) 1969: Everett R. Rhoades (Kiowa) and IHS Director Dr. Emory Johnson begin a search…
 
 - [Ataraxia](/wiki/ataraxia)
 
@@ -1186,6 +1232,8 @@ https://www.beesoberofficial.com/more/podcasts/
 
 Behavioral Activation (BA) is an approach to addressing depression that considers it a response to an environment that lacks positive reinforcement through meaningful rewards and remedies it by building a plan to engage in behaviors that would naturally lift one's mood. Under a radical behaviorist perspective, depression is the result of an initial drop in mood and motivation that spirals into a…
 
+- [Behavioral And Brain Sciences](/wiki/behavioral-and-brain-sciences)
+
 - [Behavioral And Substance Addiction Clinic](/wiki/behavioral-and-substance-addiction-clinic)
 
 The University of Chicago Medicine Behavioral & Substance Addiction Clinic operates under the Department of Psychiatry and Behavioral Neuroscience as a clinical recovery program. Their offerings include confidential screenings, medication-assisted therapy (MAT), managing co-occurring conditions like depression and anxiety, and individual and group therapy sessions often rooted in…
@@ -1211,6 +1259,8 @@ Behavioral neurology is a field concerned with the impacts of physical brain cha
 - [Belief Without Borders Inside The Minds ](/wiki/belief-without-borders-inside-the-minds)
 
 - [Belladonna](/wiki/belladonna)
+
+10,000 BCE: Early human communities across Atropa belladonna’s native range—spanning Western Europe, North Africa, Anatolia, and the western Himalayas—identify its hallucinogenic, analgesic, and lethal properties, incorporating its roots and berries into hunting poisons and folk remedies. 1500 BCE: Ancient Egyptian medical scribes compile the Ebers Papyrus, documenting topical and internal…
 
 - [Bellevue Hospital](/wiki/bellevue-hospital)
 
@@ -1298,6 +1348,8 @@ The "bigotry of low expectations" is an oft-repeated phrase that argues that hav
 
 - [Bill Moyers](/wiki/bill-moyers)
 
+- [Bill W](/wiki/bill-w)
+
 - [Billie Holiday](/wiki/billie-holiday)
 
 - [Binge Drinking](/wiki/binge-drinking)
@@ -1307,6 +1359,8 @@ Binge drinking is used casually to refer to a period of heavy drinking, but the 
 - [Biohacking](/wiki/biohacking)
 
 "Biohacking" is a marketing term that refers to commercialized health trends which repackage health and wellness paradigms with the aesthetics of sophisticated technical optimization. One of the problems with health and wellness fields is that the ultimate arbiter for the success of any particular practice is the human whose mind-body is being evaluated. If someone is absolutely convinced that a…
+
+- [Biomedical](/wiki/biomedical)
 
 - [Biopolitics](/wiki/biopolitics)
 
@@ -1440,6 +1494,8 @@ https://bradfordhealth.com/
 
 "Brahman" is a Sanskrit term which has many meanings in Vedic, Hindu, and other belief systems with South Asian roots, but generally can be seen as referring to an ultimate reality that's at the source of the existence of all things. In the Vedas, the oldest religious texts from the South Asian subcontinent, Brahman was an evolving and fluid concept that invoked the idea of a truth underneath…
 
+- [Brain Disease Model Of Addiction](/wiki/brain-disease-model-of-addiction)
+
 - [Brain Fog](/wiki/brain-fog)
 
 "Brain fog" is a term commonly used to describe some combination of confusion, difficulty thinking, and lack of ability to focus. The term gained fresh momentum in the wake of COVID-19, when it was both a highly publicized symptom of long COVID and discussed alongside a spike in substance use disorder cases defined by a dysregulated state of altered consciousness. Since then, there has been a…
@@ -1492,6 +1548,8 @@ https://podcasts.apple.com/us/podcast/brobriety-sobriety-mental-health-and-welln
 
 - [Bromism](/wiki/bromism)
 
+- [Bronkie The Bronchiasaurus](/wiki/bronkie-the-bronchiasaurus)
+
 - [Brownout](/wiki/brownout)
 
 A brownout is similar to a blackout where, as a result of drinking to excess, someone loses part of their memory or has hazy recall of it. A blackout is when someone experiences complete memory loss because the brain didn't transfer anything from short-term to long-term memory. Both are distinct from passing out, which is losing consciousness altogether rather than just losing memory. In terms of…
@@ -1527,6 +1585,10 @@ Buprenorphine is a partial opioid agonist that relieves cravings and withdrawal 
 Burnout in its most casual sense means running out of the energy or capacity to keep up some level of activity. The International Classification of Diseases (ICD-11) states "“Burn-out is a syndrome conceptualized as resulting from chronic workplace stress that has not been successfully managed. It is characterized by three dimensions: feelings of energy depletion or exhaustion; increased mental…
 
 - [Buster Keaton](/wiki/buster-keaton)
+
+- [Buy Program](/wiki/buy-program)
+
+"Buy programs" refer to law enforcement operations that involve going undercover or using informants to purchase illicit goods and services for the purpose of gathering evidence towards a case.
 
 <a id="letter-c"></a>
 ### C
@@ -1565,7 +1627,7 @@ https://www.csam-asam.org/
 
 - [Calix Society](/wiki/calix-society)
 
-https://www.calixsociety.org/
+07-06-1925 CE: Irish laborer Matt Talbot dies in Dublin on June 7 after maintaining 40 years of sobriety through daily Mass, prayer, and penance. He later becomes the informal patron and spiritual model for the Calix Society. 10-06-1935 CE: Alcoholics Anonymous (AA) is founded in Akron, Ohio, by Bill Wilson and Dr. Bob Smith on June 10. As AA grows rapidly over the next decade, many Catholic…
 
 - [Call Of Cthulhu](/wiki/call-of-cthulhu)
 
@@ -1594,6 +1656,8 @@ Cannabis refers to a psychoactive substance derived from Cannabis plants, which 
 - [Capsaicin](/wiki/capsaicin)
 
 Capsaicin is a natural compound found in chili peppers that creates the sensation of spice and heat by interacting with receptors in our tongue's nerves designed to detect temperature. The brain interprets this as a physical burn and releases endorphins and dopamine to counteract the perceived discomfort, which can create a "natural high." Much like substances, regularly eating foods high in…
+
+- [Captain Novolin](/wiki/captain-novolin)
 
 - [Carcinogen](/wiki/carcinogen)
 
@@ -1965,11 +2029,13 @@ Coca is a plant native to South America known for containing the alkaloid used i
 
 - [Cocaine](/wiki/cocaine)
 
-Cocaine is an alkaloid derived from coca plants (primarily Erythroxylum coca) in South America that serves as a stimulant by causing a buildup of dopamine, serotonin, and norepinephrine.
+Cocaine is an alkaloid derived from coca plants (primarily Erythroxylum coca) in South America that serves as a stimulant by causing a buildup of dopamine, serotonin, and norepinephrine. 6000 BCE: Archaeological evidence from northern Peru indicates humans chewed coca leaves with lime to release alkaloids 1532: Spanish conquistadors arrived in the Incan Empire. At first, they condemn coca as…
 
 - [Cocaine Anonymous](/wiki/cocaine-anonymous)
 
 https://ca.org/
+
+- [Cocaine Bear](/wiki/cocaine-bear)
 
 - [Cocaine Cowboys](/wiki/cocaine-cowboys)
 
@@ -2057,6 +2123,10 @@ https://undergrad.admissions.columbia.edu/studentgroup/columbia-recovery-coaliti
 
 - [Comedown](/wiki/comedown)
 
+- [Comedy](/wiki/comedy)
+
+Artie Lange Bert Williams Bill Hicks Buster Keaton Chris Farley Craig Ferguson Cratinus George Carlin Greg Giraldo Hattie McDaniel Jim Norton John Belushi John Mulaney Lenny Bruce Marc Maron Mitch Hedberg Pete Davidson Peter Sellers Philoxenus of Cythera Quintus Ennius Redd Foxx Richard Lewis Richard Pryor Robin Williams Russell Brand Sam Kinison Theo Von W.C. Fields 1800 BCE: Inanna and Enki is…
+
 - [Communities Mobilizing For Change On Alcohol Cmca](/wiki/communities-mobilizing-for-change-on-alcohol-cmca)
 
 Communities Mobilizing for Change on Alcohol (CMCA) describes a community-level public health intervention aimed at reducing underage drinking by shaping institutional practices and local social norms. Some of these include: Mandatory Retail Compliance Checks: law enforcement agents might regularly send undercover decoys who look underage to see if clerks ask for valid ID at establishments that…
@@ -2067,6 +2137,8 @@ Community-Based Participatory Action Research (CBPAR) is a research approach tha
 
 - [Community Mental Health Centers Act Of 1963](/wiki/community-mental-health-centers-act-of-1963)
 
+- [Community Reinforcement And Family Training](/wiki/community-reinforcement-and-family-training)
+
 - [Community Trials](/wiki/community-trials)
 
 "Community trial" sounds self-explanatory as studies that collect data from communities, but this type of collection usually requires paying special attention to the structure of communities beyond just a population-level bucket of relationships. Communities are grounded in physical geographical spaces that sustain institutions and cultures with unique histories understood differently by diverse…
@@ -2076,6 +2148,8 @@ Community-Based Participatory Action Research (CBPAR) is a research approach tha
 A comorbidity is a medical condition that occurs alongside another condition. For instance, diabetes and hypertension are common comorbidities, as are depression and anxiety. Sometimes the conditions directly related through the mechanisms they operate through, where one is caused by the other or they share underlying dysfunctions. It's also possible for them to just have shared risk factors like…
 
 - [Compcare Corporation](/wiki/compcare-corporation)
+
+- [Complex Post Traumatic Stress Disorder](/wiki/complex-post-traumatic-stress-disorder)
 
 - [Comprehensive Addiction Recovery Act Cara 2016](/wiki/comprehensive-addiction-recovery-act-cara-2016)
 
@@ -2644,6 +2718,10 @@ https://kellyfitzgeraldjunco.substack.com/about
 
 - [Dopesick Dealers Doctors And The Drug Co](/wiki/dopesick-dealers-doctors-and-the-drug-co)
 
+- [Dopesick Show](/wiki/dopesick-show)
+
+"Just make sure to hammer the abusers." This quote is an example of why language matters, and why "substance use disorder" is preferred as a term over "substance abuse." Actual studies have documented that the attitude shared by Richard Sackler towards addiction corresponds to a real bias that even doctors are more likely to fall into when someone is described as being an "abuser" rather than…
+
 - [Dorothy Parker](/wiki/dorothy-parker)
 
 - [Douglas N Husak](/wiki/douglas-n-husak)
@@ -2737,6 +2815,8 @@ The Drug Enforcement Agency (DEA) is a law enforcement agency of the United Stat
 - [Drug Policy Alliance](/wiki/drug-policy-alliance)
 
 The Drug Policy Alliance (DPA) is a national non-profit heardquartered in New York City, New York with the goal of ending the war on drugs and advocating for evidence-based policies instead, like harm reduction. Their advocacy has included: unifying a network of syringe service programs (SSPs) leading a campaign for marijuana decriminalization, especially calling attention to racial disparities…
+
+- [Drug Policy Foundation](/wiki/drug-policy-foundation)
 
 - [Drug Set And Setting The Basis For Contr](/wiki/drug-set-and-setting-the-basis-for-contr)
 
@@ -2859,6 +2939,10 @@ Echo Valley is about enabling. Kate enables her daughter's addiction, Richard en
 
 Most commonly, "edibles" reference cannabis products that can be consumed the same as any food or drink item. The most popular edibles tend to be candies like gummies, baked goods like cookies and brownies, and other products that are based in fats like butter and oils in order to bind to the THC that produces psychoactive effects. Some forms of edibles have been around for thousands of years.…
 
+- [Edie Falco](/wiki/edie-falco)
+
+Edie Falco is an actress most famous for playing Carmela Soprano in The Sopranos and the titular character in Nurse Jackie. She describes herself as a recovering alcoholic and plays a nurse struggling with addiction in the latter show. 05-06-1963: Edith Falco is born in Brooklyn, New York, USA. 1981: Falco graduates from Northport High School and enrolls in the acting conservatory of the State…
+
 - [Edith Springer](/wiki/edith-springer)
 
 https://www.healoh.org/deal-us-in/the-heart-of-it%3A-edith-springer%2C-dignity%2C-respect-%26-love
@@ -2956,6 +3040,8 @@ https://emotionsanonymous.org/find-an-ea-meeting/usa-database/search-tool.html
 - [Empathy](/wiki/empathy)
 
 In its most basic sense, empathy describes the ability to understand how others feel, think, or believe things. The Stanford Encyclopedia of Philosophy (SEP) describes the complexity of defining and measuring the concept: "...since researchers in different disciplines have focused their investigations on very specific aspects of the broad range of empathy-related phenomena, one should probably…
+
+- [Empire Of Pain](/wiki/empire-of-pain)
 
 - [Empiricism](/wiki/empiricism)
 
@@ -3124,6 +3210,8 @@ Existentialism refers to branches of philosophy that question the nature, value,
 - [Experience Strength And Hope Award](/wiki/experience-strength-and-hope-award)
 
 In 2008, the nonprofit Writers in Treatment was founded by Leonard Lee Buschel and Robert Downey Sr. to help workers in the entertainment industry gain access for alcohol and drug addiction. In 2010, the organization established and presented the Experience, Strength, and Hope Award to Christopher Kennedy Lawford of the Kennedy family. The annual award ceremony is traditionally hosted in Los…
+
+- [Experiment 22](/wiki/experiment-22)
 
 - [Explanandum](/wiki/explanandum)
 
@@ -3403,6 +3491,8 @@ Alan Marlatt was a clinical psychologist and professor of psychology with the Un
 
 https://drgabormate.com/
 
+- [Gad 7](/wiki/gad-7)
+
 - [Gal Aa](/wiki/gal-aa)
 
 https://www.gal-aa.org/
@@ -3428,6 +3518,10 @@ The gambler's fallacy is the belief that random outcomes of the past affect the 
 "Gambling disorder" is the term used by the DSM-5 in reference to persistent gambling compulsions. Specifically, it's defined as: "Persistent and recurrent problematic gambling behavior leading to clinically significant impairment or distress, as indicated by the individual exhibiting four (or more) of the following in a 12-month period:" "needs to gamble with increasing amounts of money in order…
 
 - [Gambling Disorders Clinic](/wiki/gambling-disorders-clinic)
+
+- [Gaming Addiction](/wiki/gaming-addiction)
+
+1962: Programmers at the Massachusetets Institute of Technology (MIT) at Cambridge, Massachusetts, USA create Spacewar! on a PDP-1 mainframe. Early computing labs report that students skipped classes and stayed up on terminals overnight, leading to campuswide restrictions on computer play through time-sharing lockouts. 1971: Galaxy Game is installed at Stanford University and sparks campus…
 
 - [Gaming Addicts Anonymous](/wiki/gaming-addicts-anonymous)
 
@@ -3459,7 +3553,9 @@ https://podcasts.apple.com/us/podcast/gay-a-the-queer-sober-hero-show/id15732458
 
 - [Gene M Heyman](/wiki/gene-m-heyman)
 
-https://geneheyman.com/wordpress/additction-a-disorder-of-choice/
+2009: Addiction: A disorder of choice. 2008: Probing reward function in posttraumatic stress disorder: expectancy and satisfaction with monetary gains and losses 2006: Delay discounting in college cigarette chippers 2004: The sense of conscious will 2003: Consumption dependent changes in reward value: A framework of understanding addiction 2003: The remarkable agreement between people and pigeons…
+
+- [Generalized Anxiety Disorder](/wiki/generalized-anxiety-disorder)
 
 - [Generation Found](/wiki/generation-found)
 
@@ -3554,6 +3650,10 @@ The dichotomy of the Global North and Global South describes a split in the worl
 - [Global Tobacco And Nicotine Forum](/wiki/global-tobacco-and-nicotine-forum)
 
 Founded in 2008 in Rio de Janeiro, Brazil by the Tobacco Reporter magazine (which was then named the Global Tobacco Networking Forum), the organization is an industry-backed summit organized for multinational corporations, government representatives, and major investors. David O'Reilly of British American Tobacco (BAT) was the co-founder and first chair of the advisor board. In 2019, the Tobacco…
+
+- [Glp 1](/wiki/glp-1)
+
+1902 CE: Physiologists William Bayliss and Ernest Starling discover secretin in London, UK, proving that the intestinal mucosa releases chemical messengers ("hormones") into the bloodstream to regulate digestive organs. 1932 CE: Physiologist Jean La Barre coins the term "incretin" in Leuven, Belgium, to describe gut extracts that stimulate pancreatic insulin secretion without raising blood sugar.…
 
 - [Go](/wiki/go)
 
@@ -3784,6 +3884,10 @@ HEAL Ohio is an organization that builds networks between mental health and subs
 
 - [Health Resources And Services Administration](/wiki/health-resources-and-services-administration)
 
+- [Healthunlocked](/wiki/healthunlocked)
+
+HealthUnlocked is a social networking company for health content and communities. 2008: Matt Jameson Evans and Jorge Armanet self-funded the project to the tune of 25,000 euros, following Evans' work for a doctors' advocacy group called Remedy UK. It was then called NHS Unlocked and lacked official founding. 2009: NHS Unlocked secured its first deal for angel funding 2010: HealthUnlocked was…
+
 - [Heat Not Burn](/wiki/heat-not-burn)
 
 Heat-not-burn (HnB) devices heat tobacco leaves just enough to create an aerosolized version of a nicotine vapor instead of burning tobacco completely like in traditional cigarettes. This still exposes users and those around them to toxins and carcinogens, but less than traditional cigarette smoke. The United States Food and Drug Administration does not consider it an aid in quitting tobacco or…
@@ -3862,6 +3966,8 @@ https://heroinanonymous.org/
 
 - [Hinduism](/wiki/hinduism)
 
+Hinduism is a major world religion and considered the successor to Vedism.
+
 - [Hippocampus](/wiki/hippocampus)
 
 The hippocampus is a part of the brain's limbic system that handles the formation of long-term memories, processing of spatial information, and association of emotions to experiences. With chronic substance use, the hippocampus stores the people, places, and things as cues associated with the high of using substances. The processes of long-term potentiation (LTP), in which the connections between…
@@ -3908,6 +4014,8 @@ Though he only briefly experimented with opium, Balzac reportedly went through 5
 
 https://hopestreamcommunity.org/hopestream-podcast/
 
+- [Horace And Pete](/wiki/horace-and-pete)
+
 - [Hospital Anxiety And Depression Scale](/wiki/hospital-anxiety-and-depression-scale)
 
 The Hospital Anxiety and Depression Scale (HADS) is a self-report questionnaire that serves as a screening for anxiety and depression. The fourteen items, each ranked somewhere between 0 and 3 depending on frequency or intensity, are split between Anxiety and Depression. For Anxiety: I feel tense or 'wound up' I get a sort of frightened feeling as if something awful is about to happen Worrying…
@@ -3937,6 +4045,8 @@ https://www.jstor.org/stable/4331376
 - [How Permanent Was Vietnam Drug Addiction](/wiki/how-permanent-was-vietnam-drug-addiction)
 
 - [Howard Hughes](/wiki/howard-hughes)
+
+- [Howard Hyde Russell](/wiki/howard-hyde-russell)
 
 - [Hudolin Clubs](/wiki/hudolin-clubs)
 
@@ -4023,6 +4133,8 @@ The International Consortium of Universities for Drug Demand Reduction (ICUDDR) 
 
 "Particularly concerning was the finding that mental professionals held significantly higher stigmatizing beliefs, highlighting that outreach to health clinics, mental health centers, pharmacies, and related agencies is needed in community-based anti-stigma campaigns" In other words, the mental health workers responsible for helping those struggling with addiction had more stigma than the general…
 
+- [If You Drink](/wiki/if-you-drink)
+
 - [Igntd](/wiki/igntd)
 
 https://www.igntd.com/
@@ -4040,6 +4152,10 @@ https://www.igntd.com/
 - [Impairment](/wiki/impairment)
 
 The National Cancer Institute defines "impairment" as: A loss of part or all of a physical or mental ability, such as the ability to see, walk, or learn. Taber's Medical Dictionary provides a somewhat more specific definition that explicitly invokes a biopsychosocial perspective: Any loss or abnormality of psychological, physiological, or anatomical structure or function. Impairments represent a…
+
+- [Imperialism](/wiki/imperialism)
+
+1950 CE: Psychologie de la colonisation (Prospero and Caliban: The Psychology of Colonization) by Octave Mannoni analyzes the psychological dependency complexes and projections operating between European colonizers and colonized populations in Madagascar 1952 CE: Peau noire, masques blancs (Black Skin, White Masks) by Frantz Fanon examines how colonial racism, linguistic imperialism, and cultural…
 
 - [Imperialism The Highest Stage Of Capitalism](/wiki/imperialism-the-highest-stage-of-capitalism)
 
@@ -4081,6 +4197,8 @@ Inebriety refers to the state of being drunk, normally from alcohol. While the t
 
 Inflammation is typically a response from an immune system that increases blood flow, heat, and fluid build up towards some area of the body that might be injured, infected, or irritated. In the short-term, in cases such as a cut or a cold, inflammation is a healing process that helped deliver immune cells and healing factors to an affected region of the body. In the long-term, chronic…
 
+- [Informant](/wiki/informant)
+
 - [Informed Consent](/wiki/informed-consent)
 
 - [Inner Child](/wiki/inner-child)
@@ -4112,6 +4230,14 @@ Insomnia is a disorder that disrupts sleep, either by making it hard to fall asl
 - [Institute For Addiction Science](/wiki/institute-for-addiction-science)
 
 The University of Southern California's Institute for Addiction Science (IAS) claims to be the first university-wide transdisciplinary institute for addiction research and education in the United States. They also run an annual Early Career Addiction Science Showcase (ECASS) for undergraduate students, graduate students, and junior faculty to present research before publication.…
+
+- [Intake](/wiki/intake)
+
+In medical contexts, intake refers to the processes that bring onboard someone as a client or patient into a health service. Biopsychosocial assessment Diagnostic evaluation Discovery & onboarding summary (non-clinical) Clinical Formulation (4Ps: predisposing, precipitating, perpetuating, protective factors) Substance USE & ASAM Criteria Assessment Trauma & Adverse Childhood Experiences (ACEs)…
+
+- [Integrated Approach Of Yoga Therapy](/wiki/integrated-approach-of-yoga-therapy)
+
+600 BCE: Taittiriya Upanishad (Brahmananda Valli) codifies the Pancha Kosha ("five sheaths") model of human existence—annamaya, pranamaya, manomaya, vijnanamaya, and anandamaya—which serves as the core diagnostic and therapeutic blueprint for the Integrated Approach of Yoga Therapy 100 BCE: Charaka Samhita (Sharira Sthana) integrates yoga as a therapeutic discipline within classical Ayurveda for…
 
 - [Intellectualization](/wiki/intellectualization)
 
@@ -4186,6 +4312,8 @@ https://www.issup.net/
 - [Internet And Technology Addicts Anonymous](/wiki/internet-and-technology-addicts-anonymous)
 
 https://internetaddictsanonymous.org/
+
+- [Internet Delivered Cbt](/wiki/internet-delivered-cbt)
 
 - [Intertemporal Bargaining](/wiki/intertemporal-bargaining)
 
@@ -4269,6 +4397,10 @@ Jack Henningfield
 - [Jackson Pollock](/wiki/jackson-pollock)
 
 - [Jacqueline Leckie](/wiki/jacqueline-leckie)
+
+- [Jainism](/wiki/jainism)
+
+540 BCE: Born into a Kṣatriya clan in Videha, Mahāvīra (building on the older lineage of Pārśvanātha) renounces worldly life and systematizes Jainism, teaching extreme non-violence (ahiṃsā), asceticism, and the liberation of the eternal soul (jīva) from karmic matter—directly challenging Vedic animal sacrifice.
 
 - [Jal Edulji Dhunjibhoy](/wiki/jal-edulji-dhunjibhoy)
 
@@ -4429,6 +4561,8 @@ Established in 1997, the John P. McGovern Award on Addiction and Society is pres
 John Yablon was a co-founder of We Humanists alongside Ada Halbeirch and David L., which led the way in modeling recovery organizing for secular 12-step groups. He also founded the Secular Humanist Society of New York.
 
 - [Johnny Cash](/wiki/johnny-cash)
+
+- [Johnny Depp](/wiki/johnny-depp)
 
 - [Johnny Rzeznik](/wiki/johnny-rzeznik)
 
@@ -4611,6 +4745,8 @@ https://www.kettilbruun.org/
 
 - [Kid Cudi Scott Mescudi](/wiki/kid-cudi-scott-mescudi)
 
+- [Kids On Ice](/wiki/kids-on-ice)
+
 - [Kidulthood](/wiki/kidulthood)
 
 - [Kimbrough V United States 2007](/wiki/kimbrough-v-united-states-2007)
@@ -4788,6 +4924,8 @@ The California Department of Health Care Services (DHCS) oversees all licensed D
 
 The Licensed Narcotic Treatment Program Facility App is hosted by the California Department of Health Care Services (DHCS), which allows one to filter facilities on a map or directly examine a public dataset containing a master list of all program facilities. https://cadhcs.maps.arcgis.com/apps/webappviewer/index.html?id=9e5a0f7f82de4eaf981be7987bafa24d
 
+- [Life Moves 1994 Game](/wiki/life-moves-1994-game)
+
 - [Life Of Crime](/wiki/life-of-crime)
 
 - [Life Recovery](/wiki/life-recovery)
@@ -4825,6 +4963,10 @@ Liquid chromatography-mass spectrometry (LC-MS) is a technique for detecting mol
 - [Liquor](/wiki/liquor)
 
 - [Lisa](/wiki/lisa)
+
+- [Literature](/wiki/literature)
+
+2600 BCE: Huangdi Neijing (Yellow Emperor's Classic of Internal Medicine) in Ancient China describes how emotions are linked directly to organ systems and qi imbalances that are addressed through somatic and emotional therapies 2100 BCE: The Epic of Gilgamesh was likely written 1800 BCE: Inanna and Enki is a Sumerian myth that was copied into clay tablets repeatedly by scribes across centuries.…
 
 - [Lithium](/wiki/lithium)
 
@@ -4894,6 +5036,8 @@ In 1629, Diego Velazquez completed a Baroque painting for King Philip V that was
 
 - [Loudermilk](/wiki/loudermilk)
 
+- [Loudon Wainwright Iii](/wiki/loudon-wainwright-iii)
+
 - [Louis Theroux Drinking To Oblivion](/wiki/louis-theroux-drinking-to-oblivion)
 
 - [Love Addicts Anonymous](/wiki/love-addicts-anonymous)
@@ -4962,6 +5106,8 @@ Magic mushrooms refer to fungi that contain psilocybin, which causes psychoactiv
 - [Maintenance](/wiki/maintenance)
 
 Maintenance is the fifth stage of recovery from addiction in the Transtheoretical Model (TTM) in which someone has sustained a change in behavior through work that prevents relapse. In recovery circles, the term is used without normally referencing the TTM, instead referring to the general idea of doing the work required to sustain sobriety.
+
+- [Major Depressive Disorder](/wiki/major-depressive-disorder)
 
 - [Maladaptive](/wiki/maladaptive)
 
@@ -5093,6 +5239,10 @@ The McGovern Institute of the Massachusetts Institute of Technology has dedicate
 
 Medicalization is the process in which problems and concepts become defined as medical conditions to be treated, usually involving clinical and research institutions. The history of policy around drugs and treatment for substance use disorder is loaded with moralization that doesn't account for the way chronic substance use produces physiological changes in the brain. Although those like Benjamin…
 
+- [Medication Assisted Recovery](/wiki/medication-assisted-recovery)
+
+3000 BCE: Sumerians cultivate Papaver somniferum (opium poppy) in Lower Mesopotamia, recording its preparation as hul gil ("joy plant") on cuneiform tablets for pain and distress 1550 BCE: The Ebers Papyrus is compiled in Thebes, documenting over 700 pharmacological formulas, including opium-based preparations to soothe infants and treat severe psychological agitation, alongside descriptions of…
+
 - [Medication Assisted Recovery Anonymous](/wiki/medication-assisted-recovery-anonymous)
 
 https://www.mara-international.org/
@@ -5100,6 +5250,10 @@ https://www.mara-international.org/
 - [Medication For Opioid Use Disorder](/wiki/medication-for-opioid-use-disorder)
 
 Medication for Opioid Use Disorder (MOUD) involves the use of medications that alleviate the cravings of Opioid Use Disorder (OUD) without providing the same euphoria as actual opioids. The biggest examples include buprenorphine, methadone, and naltrexone.
+
+- [Medications](/wiki/medications)
+
+Alfentanil Amphetamine Auvelity Beinaglutide Benadryl Buproprion Buspirone Carfentanil (Wildnil) Dextromoramide (Palfium) Droperidol (Thalamonal) Ecnoglutide Exenatide Fentanyl Citrate (Sublimaze, Innovar) Haloperidol Mazdutide Methadone Methylcarbamol (Robaxin) Morphine Naloxone (Narcan) Naltrexone (Contrave, ReVia, Trexan, Vivitrol) Oxycodone (Eukodal, Percodan, OxyContin) Pethidine/Meperidine…
 
 - [Medicine Wheel Recovery](/wiki/medicine-wheel-recovery)
 
@@ -5132,6 +5286,8 @@ Mel Schulstad was one of the founders of NAADAC, then known as the National Asso
 In casual usage, melancholy refers to a deep or prolonged sadness that can involve a sense of introspection or self-reflection. Historically, melancholia was a term from Ancient Greek that translates literally to "black bile" and traced emotional disturbances from seemingly irrational beliefs to an imbalance of fluids inside someone. Humorism declined through advancements in science during the…
 
 - [Memoirs Of An Addicted Brain A Neuroscie](/wiki/memoirs-of-an-addicted-brain-a-neuroscie)
+
+- [Memory Consolidation](/wiki/memory-consolidation)
 
 - [Menace Ii Society](/wiki/menace-ii-society)
 
@@ -5247,7 +5403,15 @@ https://millatiislami.org/
 
 Mindfulness refers to maintaining present awareness of thoughts, feelings, and sensations without judgment. Although it's something of a marketing term that gets easily conflated with authenticity or focus, it has roots in South Asian traditions and was brought into mainstream Western popular culture through a revival of interest in Buddhism during New Age spiritual movements. Common mindfulness…
 
+- [Mindfulness Based Relapse Prevention](/wiki/mindfulness-based-relapse-prevention)
+
+- [Mindfulness Based Stress Reduction](/wiki/mindfulness-based-stress-reduction)
+
 - [Mindfulness Elevated](/wiki/mindfulness-elevated)
+
+- [Minnesota Multiphasic Personality Inventory](/wiki/minnesota-multiphasic-personality-inventory)
+
+The Minnesota Multiphasic Personality Inventory (MMPI) was published in 1943 at the University of Minnesota by Starke R. Hathaway and J. Charnley McKinley. 1943: The scales were first published. 1953: Janet A. Taylor created a specialized Taylor Manifest Anxiety Scale to measure anxiety more precisely since clinicians were inferring it indirectly from the Psychasthenia scale of the MMPI test…
 
 - [Minnesota Young People In Alcoholics Anonymous Mnypaa](/wiki/minnesota-young-people-in-alcoholics-anonymous-mnypaa)
 
@@ -5274,6 +5438,10 @@ Mitch Rosenthal founded the Phoenix House in
 - [Mobilize Recovery](/wiki/mobilize-recovery)
 
 Mobilize Recovery is a national non-profit that drives grassroots solutions to addressing mental health and substance use disorders (SUDs). It focuses on community organizing, political advocacy, and [harm-reduction harm reduction]. Its programs have included Operation Understanding to honor historical recovery movements against systemic stigma, the Overdose Response Initiative to distribute…
+
+- [Models Of Addiction](/wiki/models-of-addiction)
+
+Apolinar Model Minnesota Model Therapeutic Communities
 
 - [Moderation](/wiki/moderation)
 
@@ -5319,11 +5487,19 @@ Moral psychology describes the psychological frameworks used in moral judgment a
 
 - [Morality Play](/wiki/morality-play)
 
+- [Morita Therapy](/wiki/morita-therapy)
+
+Morita therapy describes a Japanese ecological psychotherapy that views distress and compulsion as natural reactions to fear and discomfort, relying on acceptance of one's internal self and purposeful action in the world. 1921 CE: Shinkeishitsu oyobi Shinkeisuijaku no Ryoho ("The Treatment of Shinkeishitsu and Neurasthenia") by Shoma Morita explains his systematic four-stage treatment 1928 CE:…
+
 - [Morphine](/wiki/morphine)
 
 - [Morphinism](/wiki/morphinism)
 
 Morphinism is a historical term for what we now would call a Substance Use Disorder (SUD) or Opioid Use Disorder (OUD) where the drug-of-choice is morphine. It's mostly unused now, but the term is still occasionally found in literature or databases. "The term 'morphinism,' or morphine disease, is used in this work to include all forms of opium disease. In fact, it is intended in most instances to…
+
+- [Mother 1989 Game](/wiki/mother-1989-game)
+
+Mother, also called Earthbound Beginnings, is an absurdist game showing an alien invasion of modernist America while touching on themes of childhood trauma, isolation, and emotional repression.
 
 - [Mother Recovering](/wiki/mother-recovering)
 
@@ -5377,6 +5553,8 @@ Mutual aid describes a system where members of a community voluntarily share res
 
 - [My 12 Step Store](/wiki/my-12-step-store)
 
+- [My Stop Smoking Coach With Allen Carr](/wiki/my-stop-smoking-coach-with-allen-carr)
+
 <a id="letter-n"></a>
 ### N
 
@@ -5418,7 +5596,7 @@ Naloxone is the generic name of a medication that reverses opioid overdoses. Nar
 
 - [Naltrexone](/wiki/naltrexone)
 
-Naltrexone is an opioid antagonist that reduces cravings and blocks feelings of euphoria for both Alcohol Use Disorder (AUD) and Opioid Use Disorder (OUD). It can be taken as a monthly injection called Vivitrol.
+Naltrexone is an opioid antagonist that reduces cravings and blocks feelings of euphoria for both Alcohol Use Disorder (AUD) and Opioid Use Disorder (OUD). It can be taken as a monthly injection called Vivitrol. 1961 CE: Chemists Jack Fishman and Mozes Lewenstein patent naloxone based on a theory by Endo Laboratories pharmacologist Harold Blumberg, establishing the structural foundation for pure…
 
 - [Nancy C Andreasen](/wiki/nancy-c-andreasen)
 
@@ -5434,6 +5612,10 @@ https://nar-anon.org/
 
 - [Narc](/wiki/narc)
 
+- [Narc 1998 Game](/wiki/narc-1998-game)
+
+NARC is a game centered on the War on Drugs that features an addiction mechanic involving drugs as power-ups.
+
 - [Narcissism](/wiki/narcissism)
 
 Narcissism describes a personality trait characterized by excessive fixation on oneself, a sense of grandiosity, and a reduced capacity for empathy for others, which can manifest in clinically-significant levels through Narcissistic Personality Disorder (NPD). The DSM-5-TR identifies 9 criteria for NPD, 5 of which must be met to receive the diagnosis: A grandiose sense of self-importance A…
@@ -5445,6 +5627,10 @@ The term "narcogenocide" sees use mostly in historical and academic debates abou
 - [Narconon](/wiki/narconon)
 
 This is a Scientology program. https://recoveryhq.com/recovery-programs/non-12-step-programs/narconon/
+
+- [Narcopolice 1989 Game](/wiki/narcopolice-1989-game)
+
+Narcopolice was a European tactical shooter focused on dismantling a drug-trafficking network.
 
 - [Narcos](/wiki/narcos)
 
@@ -5503,6 +5689,8 @@ The National Center for Advancing Translational Sciences (NCATS) is a part of th
 - [National Center For State Courts](/wiki/national-center-for-state-courts)
 
 The National Center for State Courts (NCSC) is a non-partisan non-profit organization that supports state courts around the United States and around the world. It drives the growth of Problem-Solving Courts, like Drug Courts, DUI Courts, and Veterans Treatment Courts, which can use diversion through treatment programs instead of traditional sentencing. The NCSC helps courts move through…
+
+- [National Clearinghouse For Alcohol And Drug Information](/wiki/national-clearinghouse-for-alcohol-and-drug-information)
 
 - [National Comorbidity Survey Ncs 1 1990 1992](/wiki/national-comorbidity-survey-ncs-1-1990-1992)
 
@@ -5670,6 +5858,10 @@ Neuroethics is the field that studies the ethical implications of neuroscientifi
 
 Neuroimaging refers to the technology and techniques used to picture or map the brain's structures and activity. The most commonly used ones include: Computed Tomography (CT) Magnetic Resonance Imaging (MRI) Functional MRI (fMRI) PET/SPECT (Positron Emission Tomography / Single-Photon Emission Computed Tomography) Electroencephalography (EEG) Magnetic Resonance Spectroscopy (MRS) Advancements in…
 
+- [Neuroinflammation](/wiki/neuroinflammation)
+
+Neuroinflammation refers to a type of inflammation that occurs in the central nervous system, including the brain and spine, in response to injury or infections. For those struggling with Substance Use Disorder (SUD), neuroinflammation is a symptom whose presence further increases the risk of cravings and relapsing. Addictive substances bind directly to immune system receptors in the brain and…
+
 - [Neuron](/wiki/neuron)
 
 Neurons are cells that make up the nervous system and signal information throughout the body.
@@ -5689,6 +5881,8 @@ Neuropsychopharmacology is a journal about neuropsychopharmacology.
 - [Neuroscience Ethics And Society](/wiki/neuroscience-ethics-and-society)
 
 NEUROSEC (Neuroscience, Ethics and Society) is a research group under the Department of Psychiatry at the University of Oxford. Its key initiatives include: NeurOx Young People's Advisory Group (YPAG): a cohort aged 14-25 who produce research projects on the intersection of ethical frameworks and youth mental health Design Bioethics Lab (DBL): an initiative building tools to explore moral…
+
+- [Neurosis](/wiki/neurosis)
 
 - [Neurospicy Sober](/wiki/neurospicy-sober)
 
@@ -5991,6 +6185,10 @@ The orbitofrontal cortex (OFC) is a region of the prefrontal cortex (PFC) that's
 
 The Oregon Health Authority (OHA) was established in 2009 by the Oregon Assembly in House Bill 2116 to centralize the state's public health programs under a single agency. It addresses Substance Use Disorder (SUD) through funding detox programs, outpatient counseling, medication-assisted treatment (MAT) like methadone and buprenorphine, peer support, housing assistance, Naloxone (Narcan), syringe…
 
+- [Organizations](/wiki/organizations)
+
+The London Alcohol-Free Comedy Club AB InBev Aplos Asahi Group Athletic Brewing Co. Bacardi BERO Brewing Best Day Brewing Boston Beer Company Bravus Brewing Company Carlsberg Group CleanCo Curious Elixirs De Soi Dhos Spirits Diageo Figlia Fre by Sutter Home Free Spirits French Bloom Ghia Giesen GO Brewing Heineken Hiyo ISH Spirits Kin Euphorics Kit NA Brewing Leitz Luminara Lyre's Spirit Co.…
+
 - [Oscar Wilde](/wiki/oscar-wilde)
 
 Known simply as Oscar Wilde. "Men and women at such moments lose the freedom of their will. They move to their terrible end as automatons move."
@@ -6025,7 +6223,11 @@ The Oxford Centre for Neuroethics was established in 2009 at the University of O
 
 - [Oxyana](/wiki/oxyana)
 
+- [Oxycodone](/wiki/oxycodone)
+
 - [Oxycontin](/wiki/oxycontin)
+
+1916 CE: German chemists Martin Freund and Edmund Speyer at the University of Frankfurt first synthesize oxycodone from thebaine (an opium alkaloid) to create a less addictive alternative analgesic to morphine and heroin. 1939 CE: Oxycodone is first introduced into the U.S. clinical market 1952 CE: Brothers Arthur, Mortimer, and Raymond Sackler acquire the small New York-based Purdue Frederick…
 
 - [Oz](/wiki/oz)
 
@@ -6035,6 +6237,8 @@ The Oxford Centre for Neuroethics was established in 2009 at the University of O
 - [Pablo Picasso](/wiki/pablo-picasso)
 
 - [Pabst Brewing Co V Crenshaw 1905](/wiki/pabst-brewing-co-v-crenshaw-1905)
+
+- [Packy And Marlon 1995 Game](/wiki/packy-and-marlon-1995-game)
 
 - [Paid In Full](/wiki/paid-in-full)
 
@@ -6110,7 +6314,11 @@ To pathologize means to identify some human behavior or emotion as abnormal, suc
 
 - [Patrick Kennedy](/wiki/patrick-kennedy)
 
+- [Patrick Melrose](/wiki/patrick-melrose)
+
 - [Paul Tonko](/wiki/paul-tonko)
+
+- [Pcl 5](/wiki/pcl-5)
 
 - [Pearson](/wiki/pearson)
 
@@ -6120,6 +6328,8 @@ Based in London, England, Pearson is an international company that publishes edu
 
 Peer recovery describes frameworks for mutual support among those who share lived experiences or shared identity, particularly in mental health and substance use recovery contexts. Public stigma, scientific limitations, and abuses of formal institutions have all been major factors in the growth of peer-led recovery groups and services all over the world. Evidence shows that including peer support…
 
+- [Peercopilot](/wiki/peercopilot)
+
 - [Peergalaxy](/wiki/peergalaxy)
 
 Peer Galaxy is a platform that aggregates peer-led recovery services and events across the world with a focus on Oregon. From their main page, they maintain peer support, recovery and wellness activities, webinars, consumer input, and special events. They also focus on addressing barriers to participation through accessibility and translation options that are commonly a secondary consideration…
@@ -6127,6 +6337,10 @@ Peer Galaxy is a platform that aggregates peer-led recovery services and events 
 - [Peerpocalypse](/wiki/peerpocalypse)
 
 Hosted by The Peer Company (formerly the Mental Health & Addiction Association of Oregon), the national conference focuses on fostering collaboration that advances the peer recovery movement. In 2026, the event took place in Seaside, Oregon from May 4-7 with the theme "Rooted & Rising." From their main page: "This theme honors where we’ve come from, our grassroots beginnings and the deep roots…
+
+- [People](/wiki/people)
+
+Charles O'Brien George Matossian Harold Blumberg Hyman Dayton Jack Fishman John David Sinclair Joseph Volpicelli Mozes Lewenstein Peter Wolf
 
 - [People Engaged In Recovery](/wiki/people-engaged-in-recovery)
 
@@ -6146,13 +6360,21 @@ Peptides are chains of amino acids that serve as the building blocks of proteins
 
 Perfectionism is a personality trait of holding high expectations of oneself and/or others and applying critical evaluations when they are not met. The Frost Multidimensional Perfectionism Scale (FMPS) was developed in 1990 by Randy O. Frost and models perfectionism through six dimensions: Concern over mistakes: interpreting mistakes as failure that will cost respect from others Personal…
 
-- [Permanent Supportive Housing Psh](/wiki/permanent-supportive-housing-psh)
+- [Periodicals](/wiki/periodicals)
+
+Addiction Addiction Biology Addiction Research & Theory (formerly: Addiction Research) Addiction Science & Clinical Practice Addictology Alcohol Alcoholism Treatment Quarterly American Association of Industrial Nurses Journal American Journal of Drug and Alcohol Abuse Behaviour Research and Therapy Behavior Therapy Biological Psychiatry Bulletin of the Society of Psychologists in Addictive…
+
+- [Permanent Supportive Housing](/wiki/permanent-supportive-housing)
 
 Permanent Supportive Housing (PSH) is a housing intervention that follows a Housing-First to provide someone with a permanent lease without preconditions like treatment compliance. The target demographic includes chronically homeless individuals or households with a disability, serious mental illness, or chronic health condition. PSH programs are one of the most effective ways to address…
 
 - [Person First Language](/wiki/person-first-language)
 
 Person-first language, or people-first language, is a way of phrasing language in a way that emphasizes the individual rather than a condition or a trait. One of the most common examples of that you'll find on this site is the use of "person struggling with substance use disorder" rather than "addict." Medical and research communities tend to use person-first language to maximize inclusivity,…
+
+- [Persona](/wiki/persona)
+
+- [Persona 3 2006 Game](/wiki/persona-3-2006-game)
 
 - [Personal Inventory](/wiki/personal-inventory)
 
@@ -6235,6 +6457,8 @@ The National Institute of Mental Health defines a phobia as: an intense fear of�
 - [Phoenix House Foundation](/wiki/phoenix-house-foundation)
 
 From 1967 to 2019, the Phoenix House Foundation was a nonprofit that offered alcohol rehabilitation throughout the United States. It adopted several methods from Synanon, a very controversial group that became something of a cult. The documentary Born in Synanon goes into detailed interviews with its members, including children born and raised according to the program's leaders. The Phoenix House…
+
+- [Phq 9](/wiki/phq-9)
 
 - [Phyllis York](/wiki/phyllis-york)
 
@@ -6400,6 +6624,14 @@ https://dn790008.ca.archive.org/0/items/b22410624/b22410624.pdf
 
 A prognosis is a prediction about the likely course a health condition will take and the outcomes a patient might have. With substance use disorders, the general prognosis is that it's a chronic brain disease that involves relapses and remissions with many treatment options, and success is generally predicted based on recovery capital, co-occurring health conditions, severity of use patterns, and…
 
+- [Progress Notes](/wiki/progress-notes)
+
+In a medical context, progress notes refer to records in a patient's charts that document a patient's status, responses to any treatment, and care plan for an appointment or extended stay at a facility. Mental Status Exam (MSE) Medical Necessity Justification Statement Intervention Taxonomy Symptom & Outcome Measure Embeds Golden Thread Links Risk & Safety Stratification Block Subjective…
+
+- [Progressive Muscle Relaxation](/wiki/progressive-muscle-relaxation)
+
+Progressive Muscle Relaxation (PMR) is a type of physical activity that reduces stress by systematically tensing and releasing muscle groups.
+
 - [Prohibition](/wiki/prohibition)
 
 Prohibition was a disaster. You can find lots of analysis from people far smarter and more experienced than me attesting to that. What's most interesting to me though is how Prohibition was effectively a culture war. The science of addiction, recovery, and treatment has always been very underdeveloped compared to other aspects of health. We can see that it's in the nature of something as complex…
@@ -6442,6 +6674,8 @@ August 2026 https://www.npr.org/2026/08/06/nx-s1-5845162/addiction-treatment-ove
 
 Psilocybin is a natural psychedelic found in over 200 fungi, or magic mushrooms." Like alcohol and marijuana, it has a history going back thousands of years in cultures across the world. Short-term effects of psilocybin include: Sensory Distortion: enhanced visual perception with vivid colors and moving patterns, synesthesia, shifts in perception of space and time Emotional Amplification:…
 
+- [Psychasthenia](/wiki/psychasthenia)
+
 - [Psychedelic](/wiki/psychedelic)
 
 Psychedelics are a class of psychoactive substances that act as agonists or partial agonists at the brain's serotonin receptors. The most common examples include: Lysergic acid diethylamide (LSD): a synthetic derivative of ergot fungi Psilocybin: a natural compound found in magic mushrooms Mescaline: a natural compound derived from cacti like peyote and San Pedro Dimethyltryptamine (DMT): a…
@@ -6473,6 +6707,8 @@ Psychology is the study of the human mind and the mental processes that shape ou
 - [Psychology Department](/wiki/psychology-department)
 
 - [Psychometry](/wiki/psychometry)
+
+- [Psychonauts](/wiki/psychonauts)
 
 - [Psychoneuroendicronology](/wiki/psychoneuroendicronology)
 
@@ -6517,6 +6753,10 @@ Psychotropics are substances that alter the central nervous system's perception,
 - [Public Health Emergency](/wiki/public-health-emergency)
 
 A Public Health Emergency (PHE) is an event that threatens or challenges a community's health or health systems. The exact definition depends on the organization or source being referenced. Memorial Sloan Kettering Cancer Center writes that a PHE is: "a complex or difficult situation that affects health systems in one or more geographic areas or from a single locality that has spread globally. It…
+
+- [Publishers](/wiki/publishers)
+
+Amber-Allen Publishing Hazelden Foundation Johnson Institute Books Pengiun Random House SUNY Press
 
 - [Pulp Fiction](/wiki/pulp-fiction)
 
@@ -6605,6 +6845,8 @@ Radical self-acceptance is the acknowledgement and embrace of your entire self w
 Radically Open Dialectical Behavior Therapy (RO-DBT) is an approach to disorders of emotional overcontrol (OC) that departs from traditional DBT, which targets dysregulation in the form of undercontrol. This means focusing on excessive self-control, perfectionism, rigidity, risk aversion, low receptivity, inhibited emotional expression, social-signaling deficits, vulnerability, and openness…
 
 - [Rahul Gupta](/wiki/rahul-gupta)
+
+- [Raid 2020 Game 1989](/wiki/raid-2020-game-1989)
 
 - [Rainey Committee 1918](/wiki/rainey-committee-1918)
 
@@ -6778,13 +7020,17 @@ https://rurecovery.com/
 
 https://www.refugerecovery.org/
 
+- [Regenerative Medicine Advanced Therapies](/wiki/regenerative-medicine-advanced-therapies)
+
+Regenerative Medicine Advanced Therapies (RMAT) are medical treatments that replace or repair damage in the human body that is the underlying cause of disease or injury. For treating Substance Use Disorder (SUD), no RMAT therapy has been approved by the United States Food and Drug Administration (FDA), but there are experimental treatments that have progressed to human clinical trials. These…
+
 - [Regina Labelle](/wiki/regina-labelle)
 
 - [Regression](/wiki/regression)
 
 - [Rehab](/wiki/rehab)
 
-Rehab (rehabilitation) refers to a program or facility that restores something or someone to an improved condition. In the context of treatment for substance use disorders, rehab can refer to a level of care between medical detoxification, residential treatment centers, inpatient facilities, partial hospitalization programs, and intensive outpatient programs.
+Rehab (rehabilitation) refers to a program or facility that restores something or someone to an improved condition. In the context of treatment for substance use disorders, rehab can refer to a level of care between medical detoxification, residential treatment centers, inpatient facilities, partial hospitalization programs, and intensive outpatient programs. 3000 BCE: Taoist practitioners in…
 
 - [Rehab Riviera](/wiki/rehab-riviera)
 
@@ -6801,6 +7047,10 @@ Relapse prevention refers to coping skills developed to manage the triggers, ris
 - [Release Of Information Roi](/wiki/release-of-information-roi)
 
 A Release of Information (ROI) is a document that allows a healthcare provider to share Protected Health Information (PHI) with another entity. When entering a treatment program, it's common to sign ROIs that allow the provider or facility to share information across your care network, including therapists, psychiatrists, case managers, insurance providers, reporting agencies, family members, and…
+
+- [Religion](/wiki/religion)
+
+Wendigo Centzon Totochtin Colhuatzincatl Ixlilton Macuiltochtli Mayahuel Ometochtli Patecatl Tepoztecatl Tezcatzontecatl Yauhtecatl Raugupatis Raugutiene Guanyin Preta Min Kyawzwa Braciaca Cernunnos Dian Cecht Goibhniu Latis Manannán mac Lir Sucellus Du Kang Fuji Li Bai Liu Ling Yi Di Yasigi Bastet Bes Hathor Nephthys Osiris Shezmu/Sesmu Tenenet Fulfuns Gambrinus Medb Meduna Aceso Acratopotes…
 
 - [Remission](/wiki/remission)
 
@@ -6857,6 +7107,8 @@ Responsible Beverage Service (RBS) refers to a training and certification progra
 - [Rewired Sober](/wiki/rewired-sober)
 
 https://podcasts.apple.com/ca/podcast/rewired-sober/id1781739552
+
+- [Rex Ronan Experimental Surgeon](/wiki/rex-ronan-experimental-surgeon)
 
 - [Ria Health](/wiki/ria-health)
 
@@ -7049,6 +7301,8 @@ Sangha is a Sanskrit word that means "company" or "community." In Buddhist conte
 
 A sanitarium (or sanatorium) is a term for a medical facility designed for long-term treatment and rest. In America, sanitariums are most commonly associated with tuberculosis and mental asylums. Historically, working-class individuals who struggled with substance use were institutionalized either in prisons or state asylums without real programs or treatment. Wealthier individuals often chose…
 
+- [Sanitarium 1998 Game](/wiki/sanitarium-1998-game)
+
 - [Sanneke De Haan](/wiki/sanneke-de-haan)
 
 - [Sans Bar](/wiki/sans-bar)
@@ -7076,6 +7330,8 @@ Wakeman created the Matthew Perry Addiction Medicine Fellowship at Mass General 
 The Saw franchise actually has a whole page for "Drug Addicts": https://sawfilms.fandom.com/wiki/Category:Drug_Addicts. There are 24 total including the video games. Yes, there are Saw video games. No, I do not recommend you play them. I'll probably put off Saw for a while because I'm not too entertained by gore for its own sake.
 
 - [Sawamura Eiichi](/wiki/sawamura-eiichi)
+
+- [Say No With Donny](/wiki/say-no-with-donny)
 
 - [Scampi Lab](/wiki/scampi-lab)
 
@@ -7443,6 +7699,12 @@ Honestly, I didn't have much to say about this movie until its sequel, at which 
 
 In 1830, at 296 North Second Street in Philadelphia, Pennsylvania, John K. Smith and his brother-in-law John Gilbert opened a drugstore. In 1836, Gilbert exited the company as it was renamed to "John K. Smith & Company, Druggists."
 
+- [Smoke Attack 2002 Game](/wiki/smoke-attack-2002-game)
+
+- [Smokescreen 2018 Game](/wiki/smokescreen-2018-game)
+
+smokeSCREEN was as interactive narrative game created by researchers at the play2PREVENT Lab and the Yale Center for Health & Learning Games to help discourage marijuana use in middle schoolers.
+
 - [Smoking Opium Exclusion Act Of 1909](/wiki/smoking-opium-exclusion-act-of-1909)
 
 - [Snatch](/wiki/snatch)
@@ -7685,6 +7947,8 @@ Sterilization has two main definitions: the process of cleansing something of un
 
 In chemistry, steroids are a class of organic compounds necessary for the body's functions. The two main categories include corticosteroids and anabolic-androgenic steroids. Corticosteroids, also called glucocorticoids, are hormones similar to cortisol that manage stress response, immune response, and inflammation. They're prescribed as pills, syrups, inhalers, nasal sprays, skin creams, and…
 
+- [Steve Buscemi](/wiki/steve-buscemi)
+
 - [Steve Jones](/wiki/steve-jones)
 
 - [Steven Edward Hyman](/wiki/steven-edward-hyman)
@@ -7698,6 +7962,8 @@ Stigma refers to negative beliefs, like stereotypes, that a society or collectiv
 Stimulants are a class of psychoactive substances that speed up activity in the central nervous system (CNS). Commercially available stimulants include: Caffeine Nicotine Prescription stimulants include: Adderall Ritalin (Methylphenidate) Concerta Dexamphetamines Illicit stimulants used recreationally include: Cocaine Methamphetamine Synthetic cathinones (bath salts)
 
 - [Stoicism](/wiki/stoicism)
+
+49 CE: Roman Stoic philosopher Lucius Annaeus Seneca writes De Ira ("On Anger"), where he details his habit of holding a judicial court over his soul and confessing his faults to feel at peace (tranquillitas) 180 CE: Roman Emperor Marcus Aurelius composes Ta eis heauton ("Meditations") and describes using self-interrogation to regulate his emotions like anxiety and grief
 
 - [Stonehearst Asylum](/wiki/stonehearst-asylum)
 
@@ -7736,6 +8002,8 @@ Students Against Destructive Decisions, which used to be known as Students Again
 - [Sublingual](/wiki/sublingual)
 
 Sublingual refers to the place in the mouth under the tongue. Many medications are taking sublingually to bypass the digestive tract and liver metabolism to be absorbed directly into the bloodstream. This means they can begin working just a few minutes after they've been taken. Examples of medications taken sublingually include: Nitroglycerin: chest pain Buprenorphine: Opioid Use Disorder (OUD)…
+
+- [Suboxone](/wiki/suboxone)
 
 - [Substance Abuse](/wiki/substance-abuse)
 
@@ -7821,6 +8089,10 @@ The United States Surgeon General is the chief public health officer of the U.S.
 
 - [Suwaki Hiroshi](/wiki/suwaki-hiroshi)
 
+- [Sweet Home 1989 Game](/wiki/sweet-home-1989-game)
+
+Sweet Home is a survival-horror RPG built around the psychosis experienced by a mother grieving the loss of her child.
+
 - [Swimming Pools Drank](/wiki/swimming-pools-drank)
 
 - [Symposia](/wiki/symposia)
@@ -7853,8 +8125,14 @@ Syringe services programs (SSPs) provide sterilized needles and safe disposal op
 
 title: Syringe Services Programs (SSPs) slug: recovery/policy/harm-reduction/syringe-services-programs
 
+- [System Justification Theory](/wiki/system-justification-theory)
+
+System Justification Theory (SJT) describes why people have a bias to defend systems they are a part of, even when doing so is personally detrimental. This is considered distinct from ego justification, where people try to hold positive views of themselves, and group justification, where people try to hold positive views of the social groups they identify as a member of. As argued by John T.…
+
 <a id="letter-t"></a>
 ### T
+
+- [Tabaco](/wiki/tabaco)
 
 - [Tabula Rasa](/wiki/tabula-rasa)
 
@@ -7872,6 +8150,8 @@ https://podcasts.apple.com/us/podcast/take-a-break-from-drinking/id1209320782
 
 A take-back program allows people to return unwanted goods for proper disposal, including prescription medications, sharps, electronics, batteries, and hazardous waste. Providing a safe way to dispose of syringes or controlled substances means they're less likely to be end up as litter in public areas and expose others. Flushing medication can actually contaminate ecosystems. Syringe Services…
 
+- [Talk Therapy](/wiki/talk-therapy)
+
 - [Talk To Me](/wiki/talk-to-me)
 
 Spiritual possession is a way for us to try and model behaviors that seem too far out of the ordinary for us to understand. If someone presents with symptoms of schizophrenia and hears voices, without a neurobiological explanation, we might conclude that they’re attuned to a different space of consciousness than the rest of us where other beings exist. Dreams can be interpreted as visions,…
@@ -7882,6 +8162,10 @@ Tanaka Michio is a Japanese priest of a Christian church in Kamata, Tokyo who wa
 
 - [Tantra](/wiki/tantra)
 
+- [Tapper](/wiki/tapper)
+
+This game was originally sponsored by Budweiser gor bars. The controversy of using games for alcohol marketing in youth arcades led to the game being rebranded as Root Beer Tapper.
+
 - [Tassili Mushroom Figures](/wiki/tassili-mushroom-figures)
 
 The Tassili mushroom figures are prehistoric cave paintings discovered at the Tassili n'Ajjer mountain range in Algeria in the early 20th century, with some scholars claiming that it may be the oldest depictions of mushrooms in ritual shamanism in the world with a creation between 7000 - 5000 BCE. Brian P. Akers has argued that certain ancient rock paintings depict shamanistic rituals, but he…
@@ -7889,6 +8173,8 @@ The Tassili mushroom figures are prehistoric cave paintings discovered at the Ta
 - [Tat Tvam Asi](/wiki/tat-tvam-asi)
 
 - [Tawny Lara](/wiki/tawny-lara)
+
+- [Taylor Manifest Anxiety Scale](/wiki/taylor-manifest-anxiety-scale)
 
 - [Te Hiringa Mahara Mental Health And Wellbeing Commission](/wiki/te-hiringa-mahara-mental-health-and-wellbeing-commission)
 
@@ -7911,6 +8197,10 @@ A teetotaler is a person who refrains from drinking any type of alcohol. The wor
 - [Teleheath](/wiki/teleheath)
 
 Telehealth refers to medical care delivered through technology that enables remote access. This includes telemedicine, remote patient monitoring (RPM), store-and-forward, and e-visits and messaging portals. After the COVID pandemic, telehealth services saw a huge expansion in both the industry sector and public adoption. There are lots of potential benefits from telehealth for rural or remote…
+
+- [Television And Film](/wiki/television-and-film)
+
+1914: Kid Auto Races at Venice 1931: The Champ 1937: A Star Is Born 1938: Reefer Madness 1940: The Bank Dick 1945: The Lost Weekend 1946: Notorious 1948: Drunken Angel 1949: Whisky Galore! 1956: Bigger Than Life 1958: Cat on a Hot Tin Roof 1958: I Want to Live! 1958: Some Came Running 1959: Rio Bravo 1961: The Hustler 1962: Days of Wine and Roses 1963: The Fire Within 1966: Who's Afraid of…
 
 - [Telos](/wiki/telos)
 
@@ -7941,6 +8231,10 @@ Terpin, also called Elixir of Terpin Hydrate (ETH), is a solution with high alco
 - [Terry Robinson](/wiki/terry-robinson)
 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC2607325/
+
+- [Tetris](/wiki/tetris)
+
+Tetris is one of the most commonly used games when studying flow states, behavioral loops, and interrupting intrusive thoughts.
 
 - [That Sober Guy Podcast](/wiki/that-sober-guy-podcast)
 
@@ -8112,6 +8406,10 @@ https://heidelblog.net/2012/09/a-reformed-critique-of-alcoholics-anonymous/
 
 - [The Hornets Nest](/wiki/the-hornets-nest)
 
+- [The Hughes Act 1970](/wiki/the-hughes-act-1970)
+
+The Comprehensive Alcohol Abuse and Alcoholism Prevention, Treatment, and Rehabilitation Act of 1970 (also known as the Hughes Act), established the National Institute on Alcohol Abuse and Alcoholism (NIAAA). It was sponsored by Senator Harold Hughes of Iowa, who was himself in recovery from Alcohol Use Disorder (AUD). 1967: The American Medical Association (AMA) passed a resolution classifying…
+
 - [The Infiltrator](/wiki/the-infiltrator)
 
 - [The Iniquities Of The Opium Trade With C](/wiki/the-iniquities-of-the-opium-trade-with-c)
@@ -8235,6 +8533,8 @@ https://thephoenixspirit.com/
 - [The Psychological Corporation](/wiki/the-psychological-corporation)
 
 Founded in 1921 by American Psychological Association President and Columbia University psychologist James McKeen Cattell, the Psychological Corporation sold psychological testing material to corporations and governments.
+
+- [The Queens Gambit](/wiki/the-queens-gambit)
 
 - [The Raid](/wiki/the-raid)
 
@@ -8669,6 +8969,10 @@ https://uhs.princeton.edu/counseling-psychological-services/specialized-treatmen
 
 The United States Conference of Mayors addresses Substance Use Disorder (SUD) through a Substance Abuse, Prevention and Recovery Task Force. Findings from this task force includes: 97% of cities reported a signifiance increase in the demand for mental health services over a 2-year period 85% of cities identified substance use as the main factor in the growing need for local services 88% of cities…
 
+- [Use Your Eyes](/wiki/use-your-eyes)
+
+Use Your Eyes (1970) is a training film made by the Alhambra Police Department in California in 1970 that explains how to establish the legal grounds to search someone's property for evidence of marijuana use.
+
 - [Utility](/wiki/utility)
 
 <a id="letter-v"></a>
@@ -8697,6 +9001,10 @@ Valence allocation refers to the way positive or negative value, or valence is a
 - [Vance V Wa Vandercook 1898](/wiki/vance-v-wa-vandercook-1898)
 
 - [Vedanta](/wiki/vedanta)
+
+- [Vedism](/wiki/vedism)
+
+4500 BCE: Pastoralist communities consolidate between the North Caucasus and the lower Volga River. Reconstructed vocabulary indicates the earliest layer of PIE cosmology: a sacred sky father (Dyēus Ph₂tēr, cognate with Vedic Dyauṣ Pitṛ), the dawn goddess (H₂éwsōs, Vedic Uṣas), and sacred oath-bound hospitality (ghosti). 4200 BCE: Early PIE groups migrate southward toward Anatolia (ancestors of…
 
 - [Ventral Tegmental Area](/wiki/ventral-tegmental-area)
 
@@ -8744,7 +9052,13 @@ Reportedly, Hugo was a prolific sex addict who attended brothels so often that h
 
 - [Violent Land Single Men And Social Disor](/wiki/violent-land-single-men-and-social-disor)
 
+- [Vipassana](/wiki/vipassana)
+
+100 BCE: Satipatthana Sutta ("The Discourse on the Establishing of Mindfulness") recorded in the Pali Canon (Sri Lanka) sets forth the foundational systematic method of somatic and mental observation for overcoming grief, lamentation, pain, and distress 100 BCE: Anapanasati Sutta ("The Discourse on Mindfulness of Breathing") recorded in the Pali Canon details the sixteen-step breath-to-insight…
+
 - [Virginia Berridge](/wiki/virginia-berridge)
+
+- [Virtual Reality Exposure Therapy](/wiki/virtual-reality-exposure-therapy)
 
 - [Virtue Ethics](/wiki/virtue-ethics)
 
@@ -8768,6 +9082,10 @@ Voices for Non-Opioid Choices is a bipartisan national organizations dedicated t
 
 Volatile organic compounds (VOCs) are carbon-based chemicals with a high vapor pressure that easily evaporate into the air. Many VOCs are part of inhalants that are targeted for recreational substance use. These include: Toluene: spray paint, model glue, rubber cement, and industrial solvents Nitrous oxide ("whippets"): whipped cream, chargers, medical anesthetics, automotive booster gas Aklyl…
 
+- [Volstead Act](/wiki/volstead-act)
+
+The Volstead Act was the enforcement legislation for the 18th Amendment, which enacted Prohibition as a ban on manufacturing and distributing alcohol.
+
 - [Vulnerability To Ecstacy Act Of 2002](/wiki/vulnerability-to-ecstacy-act-of-2002)
 
 - [Vurt By Jeff Noon 1993](/wiki/vurt-by-jeff-noon-1993)
@@ -8781,7 +9099,11 @@ Volatile organic compounds (VOCs) are carbon-based chemicals with a high vapor p
 
 - [Walden Two](/wiki/walden-two)
 
-There's a very justifiable stereotype about academics that they live in elitist ivory towers, turning the rest of the world into variables to be studied and eventually controlled. However, some of the most influential academics are often motivated by manifesting a worldview rather than just building a successful career. Francis Bacon was motivated to study the laws of the natural world as the…
+BF Skinner wrote Walden Two in the context to describe a world in which operant conditioning was accepted as a basic building block for the design of social systems. He argues through a fictional utopia that, with the right combination of incentives, a community could be fundamentally cooperative, peaceful, and leisurely.
+
+- [Wally Bear And The No Gang](/wiki/wally-bear-and-the-no-gang)
+
+This game was actually developed as educational media by the American Medical Association and the National Clearinghouse for Alcohol and Drug Information.
 
 - [Walter Lyle Voegtlin](/wiki/walter-lyle-voegtlin)
 
@@ -8795,7 +9117,7 @@ There's a very justifiable stereotype about academics that they live in elitist 
 
 - [War On Drugs](/wiki/war-on-drugs)
 
-"The Nixon campaign in 1968, and the Nixon White House after that, had two enemies: the antiwar left and black people. You understand what I’m saying? We knew we couldn’t make it illegal to be either against the war or black, but by getting the public to associate the hippies with marijuana and blacks with heroin, and then criminalizing both heavily, we could disrupt those communities. We could…
+1900: Peru enacts an export tax on crude cocaine being exported to the pharmaceutical industries in Europe and the United States 1904: Peru establishes the Compania Nacional de Recaudacion to standardize tax collection on coca leaf and cocaine production 1906: The United States Congress passes the Pure Food and Drug Act, which requires patent medicines to label addictive ingredients like opium,…
 
 - [Warrior Recovery](/wiki/warrior-recovery)
 
@@ -8814,6 +9136,10 @@ https://www.warriorrecovery.net/online-aa-and-na-meetings-for-veterans-and-first
 The Washingtonian Temperance Society was founded in 1840 by six recovering alcoholics who practiced abstinence pledges, delivered "experience speeches" about their past, and actively recruited drunk men in their community. Their structure was focused on mutual aid and public confessions while generally minimizing the role of sectarian religious and politics in their meetings. At one point, more…
 
 - [We All Fall Down Living With Addiction](/wiki/we-all-fall-down-living-with-addiction)
+
+- [We Did Ok Kid](/wiki/we-did-ok-kid)
+
+We Did OK, Kid is a memoir written by Anthony Hopkins, an actor who struggled with alcohol use disorder early in his life and went on to achieve 50 years of sobriety alongside 5 Oscar nominations.
 
 - [We Do Recover Scientific Studies On Narcotics Anonymous](/wiki/we-do-recover-scientific-studies-on-narcotics-anonymous)
 
@@ -8843,7 +9169,7 @@ In science and math, a "well-defined" concept is something that has a clear mean
 
 - [Wellbriety Movement](/wiki/wellbriety-movement)
 
-https://wellbrietymovement.com/
+1978: Don Coyhis achieves sobriety and joins Alcoholics Anonymous while working at Digital Equipment Corporation in Colorado Springs, Colorado, United States. He notices that mainstream Twelve-Step groups feel culturally disconnected for many Native Americans 1988: Coyhis claims to have experienced a vision of a white bison during a fast in the Rampart Range mountains, leading him to found White…
 
 - [Were The Millers](/wiki/were-the-millers)
 
@@ -8853,7 +9179,7 @@ https://wellbrietymovement.com/
 
 - [What Is It Like To Be An Addict By Owen Flanagan 2025](/wiki/what-is-it-like-to-be-an-addict-by-owen-flanagan-2025)
 
-- [What Would You Do Alone In A Cage With N](/wiki/what-would-you-do-alone-in-a-cage-with-n)
+- [What Would You Do Alone In A Cage With Nothing But Cocaine](/wiki/what-would-you-do-alone-in-a-cage-with-nothing-but-cocaine)
 
 "Do the cocaine" is the obvious answer, but the book has a lot more to say than that. It took me a while to appreciate the critical perspective philosophers of science provide about our research institutions. We take our instruments and traditions of knowledge for granted out of a very common human impulse to respect the legacy of the humans who came before us, so that those who inherit the…
 
@@ -8921,10 +9247,6 @@ Taft said in a speech to Congress that cocaine was leading to the most serious d
 
 - [William W Belknap](/wiki/william-w-belknap)
 
-- [William Wilson](/wiki/william-wilson)
-
-- [William Wilson Bill W](/wiki/william-wilson-bill-w)
-
 - [Willmar State Mental Hospital](/wiki/willmar-state-mental-hospital)
 
 - [Wings Across Alabama](/wiki/wings-across-alabama)
@@ -8943,9 +9265,13 @@ Wings Across Alabama is the largest peer-run mental health organization in Alaba
 
 Withdrawal is the process of suddenly stopping or reducing a substance that the body has adapted to over time, which is usually accompanied by many unpleasant symptoms. Withdrawal from alcohol and benzodiazepines are especially at-risk of being fatal. Withdrawal from common recreational substances includes: Alcohol: High blood pressure, nausea, vomiting, dehydration, tremors, confusion, sweating,…
 
-- [Withdrawal 2025](/wiki/withdrawal-2025)
+- [Withdrawal 2025 Movie](/wiki/withdrawal-2025-movie)
 
 A story of a young couple going through withdrawals together, shaped by Aaron Strand's own experience with substance use.
+
+- [Womans Christian Temperance Union](/wiki/womans-christian-temperance-union)
+
+The Woman's Christian Temperance Union (WCTU) was founded in 1874 to promote total abstinence from alcohol and promote the welfare of working-class families. 1874: The organization is founded through delegates meeting in Cleveland, Ohio. Annie Wittenmyer is elected the first president and Frances Willard becomes secretary. 1879: Frances Willard becomes president and broadens the mission to…
 
 - [Women For Sobriety](/wiki/women-for-sobriety)
 
@@ -8954,6 +9280,8 @@ A story of a young couple going through withdrawals together, shaped by Aaron St
 - [Woodstock](/wiki/woodstock)
 
 "Woodstock" refers to the Woodstock Music and Art Fair held from August 15 to 18, 1969 in Bethel, New York. The event attracted up to an estimated 500,000 people and became cemented in the history of 1960s counterculture. It was known for having a culture of open air substance use among both the attendees and the performers. The fair's medical director William Abruzzi adopted some early…
+
+- [Work For Chimny Sweepers](/wiki/work-for-chimny-sweepers)
 
 - [Workaholism](/wiki/workaholism)
 
@@ -8995,6 +9323,8 @@ Yavin Shaham is a neuroscientist at the National Institute on Drug Abuse Intramu
 - [Yin Yang](/wiki/yin-yang)
 
 - [Yoga](/wiki/yoga)
+
+1500 BCE: Rigveda (Book 10, Keshi Sukta) records the earliest Vedic references to ascetic breath-control (prana), meditative stillness, and disciplined spiritual practice (tapas) 1000 BCE: Atharva Veda describes bhanga (cannabis) as one of five sacred plants in the Shaivite and Tantric ascetic tradition that values focus and detachment 500 BCE: Katha Upanishad provides the first explicit textual…
 
 - [Yokosuka Naval Hospital](/wiki/yokosuka-naval-hospital)
 

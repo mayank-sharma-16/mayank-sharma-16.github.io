@@ -36,6 +36,8 @@ title: Periodicals
 
 - Cannabis
 
+- Clinical Psychology & Psychotherapy
+
 - Contemporary Drug Problems
 
 - Drug and Alcohol Dependence
@@ -57,6 +59,10 @@ title: Periodicals
 - International Journal of the Addictions
 
 - JAMA Psychiatry (formerly: Archives of General Psychiatry)
+
+- JCI Insight
+
+- Journal of Abnormal Psychology
 
 - Journal of Addictive Diseases (formerly: Advances in Alcohol & Substance Abuse)
 
@@ -108,15 +114,29 @@ title: Periodicals
 
 - Münchener Medizinische Wochenschrift - Fortschritte der Medizin ("Munich Medical Weekly - Advances in Medicine")
 
+- New England Journal of Medicine
+
 - Nicotine & Tobacco Research
 
+- Psychological Bulletin
+
 - Psychological Review
+
+- Psychological Science
+
+- Psychological Science in the Public Interest
 
 - Public Health Reports
 
 - Science
 
+- Scientific Reports
+
+- Social Psychological and Personality Science
+
 - Social Work Research and Abstracts
+
+- Substance Abuse
 
 - Substance Abuse Treatment, Prevention, and Policy
 
@@ -127,6 +147,8 @@ title: Periodicals
 - The British Journal of Psychiatry (formerly: The Asylum Journal)
 
 - Psychology of Addictive Behaviors (formerly: The Bulletin of the Society of Psychologists in Addictive Behaviors)
+
+- Psychosomatic Medicine
 
 - The Canadian Journal of Psychiatry (formerly: Canadian Psychiatric Association Journal)
 

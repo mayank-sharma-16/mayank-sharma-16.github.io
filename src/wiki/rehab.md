@@ -45,6 +45,8 @@ In the context of treatment for substance use disorders, rehab can refer to a le
 
 - 100 BCE: Roman military Valetudinaria (such as the excavated legionary hospital at Vetera in modern Germany and Vindonissa in Switzerland) operated as dedicated inpatient convalescent centers where wounded soldiers underwent structured physical exercise and recovery regimens before returning to duty.
 
+- 142 CE: Zhang Daoling founds the *Tianshi Dao ("Way of the Celestial Masters")* in Sichuan, China. Through healing sanctuaries (jingshi), patients isolate themselves, write down all of their moral transgression since birth three times (sanshou), and ritually confess them to Heaven, Earth, and Water to cure illness
+
 - 707 CE: Umayyad Caliph Al-Walid ibn Abd al-Malik founded an early Bimaristan in Damascus, Syria, creating an institutionalized inpatient infirmary and care facility.
 
 - 805 CE: Abbasid Caliph Harun al-Rashid established a hospital (bimaristan) in Baghdad, Iraq.
@@ -112,6 +114,8 @@ In the context of treatment for substance use disorders, rehab can refer to a le
 - 1903 CE: Asylums for Inebriates on Mud Island and Rabbit Island opened in Hawkesbury River, New South Wales, Australia, operating as isolated residential detoxification and agricultural recovery facilities for alcohol dependence.
 
 - 1904 CE: St. Giles Home (later House of St. Giles the Cripple) opened orthopedic and physical rehabilitation hospital facilities in Garden City and Brooklyn, New York, providing long-term residential recovery for children with orthopedic and paralytic conditions.
+
+- 1905 CE: Joseph Hersey Pratt launches "thought control classes" at Massachusetts General Hospital, using weekly group confession of symptom diaries to treat psychosomatic distress.
 
 - 1906 CE: The Emmanuel Clinic opened in Boston, Massachusetts, combining outpatient clinical care with lay peer-counseling rooms for alcohol recovery.
 
