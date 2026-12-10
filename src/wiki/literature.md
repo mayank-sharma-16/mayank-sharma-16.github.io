@@ -2,9 +2,33 @@
 title: Literature
 ---
 
-# Timeline
 
-## 3000 BCE - 1000 BCE
+
+# List
+
+## Religion & Mythology
+- El’s Drinking-Banquet
+- Inanna and Enki
+- Papyrus Anastasi IV
+- The Ballad of Early Rulers
+- The Contendings of Horus and Set
+- The Epic of Gilgamesh
+- The Myth of Illuyanka
+- The Myth of the Heavenly Cow
+
+## Papyrus
+- Edwin Smith Papyrus
+- Kahun Gynecological Papyrus
+- Papyrus of Ani
+
+## Tablets
+- Šurpu ("Burning")
+
+# Historical Context
+
+## Timeline
+
+### 3000 BCE - 1000 BCE
 - 2100 BCE: *The Epic of Gilgamesh* was likely written
 
 - 1825 BCE: The *Kahun Gynecological Papyrus*, the oldest known medical document from ancient Egypt, is produced and describes a process of examining the reported symptoms, presenting the findings to the patient, and suggesting treatments. The papyrus describes 34 cases in forms like "A treatment for a woman who suffers from X, Y, Z...", including an identification sentence labeling the affliction, like "tremor of the womb" or "weakness of the womb." There are also several methods for determining pregnancy and irregularities with it. 
@@ -47,7 +71,7 @@ title: Literature
 
 - 1000 BCE: The *Śatapatha Brāhmaṇa* codifies the Varuṇapraghāsa, which requires a sacrificer's wife to confess an extra-marital affair before an altar of fire so that the repressed guilt avoids attracting disease or misfortune
 
-## 999 BCE - 0 AD
+### 999 BCE - 0 AD
 - 758 BCE: *Bin zhi Chu Yan ("When the Guests First Take Their Mats")* of the *Shijing ("Classic of Poetry")*, attributed to Duke Wu of Wei, is an ode that criticizes the feasting culture of elite aristocrats that degrades orderly ritual purity with chaotic drunkenness
 
 - 700 BCE: *Brihadaranyaka Upanishad* and *Chandogya Upanishad* introduce foundational concepts of *prana* (vital breath), *atman* (inner self), and introspective meditation (*dhyana*)
@@ -121,7 +145,7 @@ title: Literature
 
 - 81 BCE: Huan Kuan compiles *Discourses on Salt and Iron* (*Yantielun*) during the Han Dynasty, recording the imperial court debate pitting Legalist ministers (who justified state monopolies on grain liquor, salt, and iron to fund Xiongnu frontier wars) against Confucian scholars (who argued monopolies impoverished farmers).
 
-## 1st Century CE
+### 1st Century CE
 
 - 49 CE: Roman Stoic philosopher Lucius Annaeus Seneca writes *De Ira ("On Anger")*, where he details his habit of holding a judicial court over his soul and confessing his faults to feel at peace (tranquillitas)
 
@@ -133,7 +157,7 @@ title: Literature
 
 - 100 CE: *Milindapanha ("The Questions of King Milinda")* elucidates the distinct therapeutic functions of mindfulness (*sati*) as a mental safeguard and wisdom (*panna*) as the surgical cutter of psychological defilements
 
-## 2nd Century CE
+### 2nd Century CE
 
 - 150 CE: *Sravakabhumi ("The Levels of Disciples")* section of the *Yogacarabhumi-sastra* (traditionally attributed to Asanga) systematizes North Indian Sanskrit meditation pedagogy, detailing mindfulness of breathing, bodily impurity, and analytical insight into impermanence
 
@@ -147,7 +171,7 @@ title: Literature
 
 - 200 CE: Indian physicians compile and adopt the *Caraka Saṃhitā*, which involves diagnosing mental disorders (unmāda) and compulsive intoxication (madātyaya) as the result of prajñāparādha, or "crimes against wisdom." Self-restraint and clarity were cultivated through psychological approaches called sattvāvajaya, comparable as a precursor to psychotherapy
 
-## 4th Century CE
+### 4th Century CE
 
 - 300 CE: *"Ode to the Virtue of Wine"* by Liu Ling is written 
 
@@ -157,7 +181,7 @@ title: Literature
 
 - 400 CE: *Zuochan Sanmei Jing ("Sutra on the Samadhi of Sitting Meditation")* translated by Kumarajiva introduces Indian breath-counting, bodily contemplation, and insight protocols to China, tailored to specific psychological afflictions
 
-## 5th Century CE
+### 5th Century CE
 
 - 430 CE: *Visuddhimagga ("The Path of Purification")* by Buddhaghosa systematizes the classical Theravada map of concentration (*samatha*), purification of mind, and insight (*vipassana*) stages in Sri Lanka
 
@@ -173,7 +197,7 @@ title: Literature
 
 - 500 BCE: Priests in Judah compile *Leviticus*, codifying mandatory verbal confession (viddui) alongside a guilt offering (asham) in order to receive psychological relief and ritual purification
 
-## 6th Century CE
+### 6th Century CE
 
 - 550 CE: *Saddhammappakasini* by Mahanama comments on the *Patisambhidamagga*, formalizing the classical Theravada progression of insight knowledges (*vipassana-nana*)
 
@@ -181,7 +205,7 @@ title: Literature
 
 - 596 CE: *Xiao Zhiguan ("Lesser Calming and Contemplation" / Tongmeng Zhiguan)* by Zhiyi provides an accessible beginner's manual covering posture, breath regulation, psychological troubleshooting, and illness-healing meditations
 
-## 7th Century CE
+### 7th Century CE
 - 650 CE: *Paramatthamanjusa ("The Visuddhimagga Mahatika")* by Dhammapala clarifies subtle epistemological and phenomenological distinctions in Buddhaghosa's stages of insight purification
 
 - 700 CE: *Bhavanakrama ("Stages of Meditation")* by Kamalasila codifies the Indo-Tibetan gradualist synthesis pairing calm abiding (*shamatha*) with analytical insight (*vipashyana*) for mental stabilization and cognitive clarity
@@ -190,10 +214,10 @@ title: Literature
 
 - 780 CE: Lu Yu publishes *Chajing* (*"The Classic of Tea"*) during the Tang Dynasty, codifying tea culture just as tea consumption spreads from southern monastic and elite circles into northern China and neighboring borderlands, including tea processing and brick packing standards. 
 
-## 8th Century CE
+### 8th Century CE
 - 800 CE: *Bodhicaryavatara ("A Guide to the Bodhisattva's Way of Life")* by Santideva dedicates core chapters to mindfulness (*smrti*), introspective alertness (*samprajanya*), and analytical wisdom (*prajna*) as direct psychological remedies for anger, anxiety, and emotional reactivity
 
-## 9th Century CE
+### 9th Century CE
 - 850 CE: Persian polymatch Ali ibn Sahl Rabban al-Tabari writes *Firdaws al-Hikmah ("Paradise of Wisdom")*, which integrates counseling (al-'il al-nafs) into clinical medicinal approaches that instructed physicians to have the patient describe their anxieties through questioning
 
 - 900 CE: *Al-Hawi* & *Al-Tibb al-Ruhani* by Al-Razi (Rhazes)
@@ -202,7 +226,7 @@ title: Literature
 
 - 900 CE: Persian polymath Muhammad ibn Zakariya al-Razi (Rhazes) writes *Kitab al-Mansuri* and *Al-Hawi*, introducing clinical observations on melancholy and establishing psychiatric aftercare and financial stipends for discharged patients in Baghdad.
 
-## 10th Century CE
+### 10th Century CE
 - 930 CE: Baghdad physician Abu Zayd al-Balkhi writes *Masalih al-Abdan wa al-Anfus ("Sustenance for Body and Soul")*, classifying neuroses, obsessive thoughts (waswasa), and substance intoxication as treatable psychological disorders relieved by externalizing hidden thoughts to a trusted confidant
 
 - 1000 CE: *Abhidhammattha-sangaha ("Compendium of Abhidhamma")* by Acariya Anuruddha condenses Theravada cognitive psychology and the 40 meditation subjects (*kammatthana*) into a portable manual used across Sri Lanka and Southeast Asia to train analytical insight (*vipassana*)
@@ -211,7 +235,7 @@ title: Literature
 
 - 1000 CE: *Paramatthavinicchaya* by Acariya Anuruddha provides a verse treatise clarifying mind-matter (*nama-rupa*) discrimination and phenomenological observation for Theravada meditators in South India and Sri Lanka
 
-## 11th Century CE
+### 11th Century CE
 - 1009 CE: Vice Commissioner for Salt and Iron Li Te compiles the *Chafa Tiaoguan* (*"Regulations of the Tea Administration"*), the earliest surviving comprehensive legal code governing Song state tea production, transport, and frontier exchange.
 
 - 1013 CE: *Dacheng Zhiguan Famen ("Gateway to the Mahayana Calming and Contemplation")* printed in China preserves early Tiantai/Huayan *shamatha-vipashyana* techniques for dismantling mental afflictions and perceptual illusions
@@ -230,7 +254,7 @@ title: Literature
 
 - 1100 CE: *Gorakshashataka* attributed to Gorakshanatha codifies early Nath Shaiva Hatha Yoga practices, emphasizing breath retention (*kumbhaka*), *chakras*, and *kundalini* awakening
 
-## 12th Century CE
+### 12th Century CE
 - 1105 CE: Persian theologian Abu Hamid al-Ghazali writes *Ihya’ ‘Ulum al-Din ("The Revival of the Religious Sciences")*, detailing rigorous daily moral inventory (muhasaba) and advising seekers to disclose hidden character defects to a spiritual guide (shaykh) who acts as a diagnostic mirror.
 
 - 1120 CE: *Damchod Yidbzhin Norbu ("The Jewel Ornament of Liberation")* by Gampopa synthesizes Indian Kadampa mind-training with Mahamudra contemplative methods, detailing calm abiding and insight to cure emotional defilements
@@ -247,7 +271,7 @@ title: Literature
 
 - 1200 CE: Nahua priests codify the *Neyolmelahualiztli ("straightening of the heart")* ritual dedicated to the goddess *Tlazolteotl ("Eater of Filth")*. As a confidential confession, it was meant to purge an individual of illness, compulsive intoxication (octli use), or bad fortune. 
 
-## 13th Century CE
+### 13th Century CE
 - 1227 CE: *Fukan Zazengi ("Universally Recommended Instructions for Zazen")* by Eihei Dogen introduces non-dual sitting meditation (*shikantaza*) to Japan as a direct somatic-mental practice beyond conceptual grasping
 
 - 1230 CE: Spanish Dominican friar Raymond of Peñafort compiles the *Summa de casibus Poenitentiae* as standardized diagnostic manuals for probing psychological motives and vices
@@ -260,7 +284,7 @@ title: Literature
 
 - 1300 CE: *Timbuktu Manuscripts* from the Mali Empire in West Africa
 
-## 14th Century CE
+### 14th Century CE
 - 1305 CE: *Kissa Yojoki ("Drinking Tea and Prolonging Life")* by Myoan Eisai integrates Zen contemplative mindfulness with somatic hygiene and herbal medicine to treat physical and mental fatigue in Japan
 
 - 1314 CE: *Inferno* by Dante Alighieri
@@ -275,7 +299,7 @@ title: Literature
 
 - 1387 CE: *The Canterbury Tales* by Geoffrey Chaucer depicts melancholia through love-sickness, like Arcite in *The Knight's Tale*, and depicts addiction through compulsive drinking and gambling, like in *The Pardoner's Tale*.
 
-## 15th Century CE
+### 15th Century CE
 - 1402 CE: *Lamrim Chenmo ("The Great Treatise on the Stages of the Path to Enlightenment")* by Je Tsongkhapa presents an exhaustive, analytical Indo-Tibetan manual on *shamatha* and *vipashyana*, diagnosing subtle attentional dullness, agitation, and cognitive reification
 
 - 1415 CE: *Lamrim Chungwa ("The Medium Treatise on the Stages of the Path")* by Je Tsongkhapa condenses his analytical *shamatha-vipashyana* training into a practical manual for daily contemplative practice
@@ -290,7 +314,7 @@ title: Literature
 
 - 1489 CE: *De vita libri tres ("Three Books on Life")* by Marsilio Ficino connects melancholy with genius
 
-## 16th Century CE
+### 16th Century CE
 - 1524 CE: *Spiritual Exercises* by Ignatius of Loyola
 
 - 1534 CE: *Paramatthavinicchaya Nissaya* expanded by Shin Maha Silavamsa in Ava (Burma) renders intricate Abhidhamma psycho-physical analysis into accessible Burmese prose for contemplative practice
@@ -305,13 +329,21 @@ title: Literature
 
 - 1592 CE: *A Quip for an Upstart Courier* by Robert Greene satirically criticizes Elizabethan social climbers while reflecting his own chaotic life in London's taverns
 
+- 1595: Anthony Chute publishes *Tabaco* as one of the first books written in English that praised the plant for its medicinal properties
+
 - 1598 CE: *Henry IV, Part 1* by William Shakespeare is written
 
 - 1600 CE: *Hamlet* by William Shakespeare is written
 
 - 1600 CE: *Boran Kammatthana* palm-leaf meditation manuscripts compiled in Ayutthaya (Siam) standardize somatic breath-channel visualizations (*nadi*), elemental contemplations, and *piti* (rapture) regulation for Thai practitioners
 
-## 17th Century CE
+### 17th Century CE
+- 1601 CE: A London author anonymously publishes [[work-for-chimny-sweepers|Work for Chimny-Sweepers, or A Warning for Tabacconists]], which criticized tobacco for its medical harms and risks.
+
+- 1602 CE: Roger Marbecke responds to *Work for Chimney-Sweepers* with his own pamphlet called *A Defence of Tabacco*
+
+- 1604: Robert Barker publishes [[a-counterblaste-to-tobacco|*A Counterblaste to Tobacco*]] in London. Although it was published anonymously until King James took credit for it later, the style was recognizable as his and it was an open secret that he was behind it.
+
 - 1606 CE: *Volpone* by Ben Jonson satirically criticizes greed and ego during a period of heavy daily Canary wine consumption within London's Mermaid Tavern circle
 
 - 1610 CE: *The Plum in the Golden Vase (Jin Ping Mei)* by Lanling Xiaoxiao Sheng
@@ -328,7 +360,7 @@ title: Literature
 
 - 1700 CE: *Shiva Samhita* integrates non-dual Vedanta philosophy with Tantric Hatha Yoga physiology, energetic channels (*nadis*), and subtle-body meditation
 
-## 18th Century CE
+### 18th Century CE
 - 1720 CE: *Jogapradipika* by Jayatarama illustrates 84 *asanas* and 24 *mudras* in Braj Bhasha verse, marking a major pre-modern encyclopedia of physical postures
 
 - 1730 CE: *Satipatthana Nissaya* vernacular glosses produced during the Konbaung scholarly revival in Burma make the *Satipatthana Sutta* directly readable for lay meditators outside classical Pali academies
@@ -348,7 +380,7 @@ title: Literature
 
 - 1791 CE: *Dream of the Red Chamber* by Cao Xueqin
 
-## 19th Century CE
+### 19th Century CE
 - 1801 CE: *Traite medico philosophique sur l'alienation mentale* by Philippe Pinel
 
 - 1802 CE: Jippensha Ikku begins publishing *Tōkaidōchū Hizakurige ("Shank's Mare")* from Edo, Japan as a comic novel about two travels. Ikku is known in Edo for his chronic drinking and lifestyle in squalor
@@ -452,9 +484,9 @@ title: Literature
 
 - 1900 CE: Henry Lawson writes *Joe Wilson and His Mates* 
 
-## 20th Century CE
+### 20th Century CE
 
-### 20th Century CE, First Half
+#### 20th Century CE, First Half
 - 1901 CE: *Seishinshugi ("Spiritualism")* Kiyozawa Manshi introduces the concept of naikan into modern Jodo Shinshu Buddhism
 
 - 1901 CE: *Twice-Born Men* by Harold Begbie
@@ -629,7 +661,7 @@ title: Literature
 
 - 1949 CE: John Cade publishes his paper on lithium salts to address psychotic excitement
 
-### 20th Century CE, Second Half
+#### 20th Century CE, Second Half
 - 1950 CE: *Psychologie de la colonisation (Prospero and Caliban: The Psychology of Colonization)* by Octave Mannoni analyzes the psychological dependency complexes and projections operating between European colonizers and colonized populations in Madagascar
 
 - 1950 CE: *Alcoholism Treatment Digest* begins publication by the Yale/Rutgers Center of Alcohol Studies

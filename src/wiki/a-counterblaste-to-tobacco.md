@@ -9,11 +9,11 @@ A Counterblaste to Tobacco is an Early Modern English treatise denouncing [[toba
 
 # Historical Context
 
-- 1586: Sir Walter Raleigh returns to Britain from American colonies and popularizes smoking tobacco pipes
+- 1586 CE: Sir Walter Raleigh returns to Britain from American colonies and popularizes smoking tobacco pipes
 
-- 1595: Anthony Chute publishes [[tabaco|*Tabaco*]] as one of the first books written in English that praised the plant for its medicinal properties
+- 1595 CE: Anthony Chute publishes *Tabaco* as one of the first books written in English that praised the plant for its medicinal properties
 
-- 1601: A London author anonymously publishes [[work-for-chimny-sweepers|Work for Chimny-Sweepers, or A Warning for Tabacconists]], which criticized tobacco for its medical harms and risks.
+- 1601 CE: A London author anonymously publishes [[work-for-chimny-sweepers|Work for Chimny-Sweepers, or A Warning for Tabacconists]], which criticized tobacco for its medical harms and risks.
 
 - 1602: Roger Marbecke responds to *Work for Chimney-Sweepers* with his own pamphlet called *A Defence of Tabacco*
 

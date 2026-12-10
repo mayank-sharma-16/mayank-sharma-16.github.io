@@ -76,6 +76,8 @@ title: Television & Film
 
 - 1995: The Basketball Diaries
 
+- 1995 CE: The Addiction
+
 - 1995: Leaving Las Vegas
 
 - 1996: Trainspotting
@@ -105,6 +107,8 @@ title: Television & Film
 - 2004: Whisky
 
 - 2004: Ray
+
+- 2004 CE: Ginger Snaps II: Unleashed
 
 - 2004: Layer Cake
 
@@ -138,6 +142,8 @@ title: Television & Film
 
 - 17-06-2012: *Nurse Jackie* Season 4 completes release
 
+- 2013 CE: Toad Road
+
 - 2013: The Counselor
 
 - 2013: The Wolf of Wall Street
@@ -145,6 +151,8 @@ title: Television & Film
 - 06-16-2013: *Nurse Jackie* Season 5 completes release
 
 - 29-06-2014: *Nurse Jackie* Season 6 completes release
+
+- 2014 CE: Inner Demons
 
 - 28-06-2015: *Nurse Jackie* Season 7 completes release
 
@@ -154,26 +162,36 @@ title: Television & Film
 
 - 2016: 10 Cloverfield Lane
 
+- 2016 CE: Raw
+
+- 2016 CE: Antibirth
+
 - 2017: Sollers Point
 
 - 2017: Phantom Thread
 
-- 2018: Don't Worry, He Won't Get Far on Foot
+- 2018 CE: Don't Worry, He Won't Get Far on Foot
 
-- 2018: A Star Is Born
+- 2018 CE: A Star Is Born
 
-- 2018: Beautiful Boy
+- 2018 CE: Beautiful Boy
 
-- 2018: Ben Is Back
+- 2018 CE: Ben Is Back
 
-- 2019: Rocketman
+- 2019 CE: Rocketman
 
-- 2019: Uncut Gems
+- 2019 CE: Uncut Gems
 
-- 2019: Doctor Sleep
+- 2019 CE: Doctor Sleep
 
-- 2022: Talk to Me
+- 2019 CE: Climax
 
-- 2022: Hellraiser
+- 2020 CE: Synchronic
 
-- 2025: Echo Valley
+- 2022 CE: Hellraiser
+
+- 2023 CE: Talk to Me
+
+- 2025 CE: Echo Valley
+
+- 2025 CE: Final Recovery
