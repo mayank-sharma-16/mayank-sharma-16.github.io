@@ -13173,6 +13173,9 @@ var Head_default = /* @__PURE__ */ __name((() => {
       (e) => e.name === CustomOgImagesEmitterName
     );
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`;
+    const slug = fileData.slug ?? "";
+    const isGeneratedIndex = slug === "index" || slug.endsWith("/index") || slug.startsWith("tags/");
+    const isShortPage = !isGeneratedIndex && (fileData.text?.trim().length ?? 0) < 250;
     return /* @__PURE__ */ jsxs11("head", { children: [
       /* @__PURE__ */ jsx18("title", { children: title }),
       /* @__PURE__ */ jsx18("meta", { charSet: "utf-8" }),
@@ -13184,6 +13187,7 @@ var Head_default = /* @__PURE__ */ __name((() => {
       ] }),
       /* @__PURE__ */ jsx18("link", { rel: "preconnect", href: "https://cdnjs.cloudflare.com", crossOrigin: "anonymous" }),
       /* @__PURE__ */ jsx18("meta", { name: "viewport", content: "width=device-width, initial-scale=1.0" }),
+      isShortPage && /* @__PURE__ */ jsx18("meta", { name: "robots", content: "noindex" }),
       /* @__PURE__ */ jsx18("link", { rel: "manifest", href: "/static/manifest.json" }),
       /* @__PURE__ */ jsx18("meta", { name: "theme-color", content: "#284b63" }),
       /* @__PURE__ */ jsx18("meta", { name: "apple-mobile-web-app-capable", content: "yes" }),

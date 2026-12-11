@@ -134,6 +134,8 @@ title: Periodicals
 
 - Social Psychological and Personality Science
 
+- Social Service Review
+
 - Social Work Research and Abstracts
 
 - Substance Abuse
@@ -167,5 +169,7 @@ title: Periodicals
 - The Forum (formerly: The Family Forum, The San Francisco Family Club Chronicle)
 
 - Box 4-5-9 (formerly: The A.A. Service Bulletin)
+
+- Crisis by W.E.B. Du Bois
 
 - The NA Way Magazine (formerly: The Voice of NA)

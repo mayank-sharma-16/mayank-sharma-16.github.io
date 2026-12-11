@@ -6,9 +6,9 @@ title: Television & Film
 
 - 1914: Kid Auto Races at Venice
 
-- 1931: The Champ
+- 1931 CE: The Champ
 
-- 1937: A Star Is Born
+- 1937 CE: A Star Is Born
 
 - 1938: Reefer Madness
 
@@ -46,11 +46,15 @@ title: Television & Film
 
 - 1973: The Iceman Cometh
 
+- 1973 CE: Ganja & Hess
+
 - 1980: The Shining
 
 - 1981: Christiane F.
 
 - 1983: Scarface
+
+- 1983 CE: The Hunger
 
 - 1984: Love Streams
 
@@ -58,19 +62,23 @@ title: Television & Film
 
 - 1987: Withnail & I
 
+- 1987 CE: A Nightmare on Elm Street 3: Dream Warriors
+
 - 1988: Clean and Sober
 
 - 1989: My Name is Bill W.
 
-- 1989: Drugstore Cowboy
+- 1989 CE: Drugstore Cowboy
 
-- 1991: New Jack City
+- 1991 CE: New Jack City
 
 - 1991: The Fisher King
 
-- 1991: Rush
+- 1991 CE: Rush
 
-- 1992: Bad Lieutenant
+- 1991 CE: Naked Lunch
+
+- 1992 CE: Bad Lieutenant
 
 - 1994: When a Man Loves a Woman
 
@@ -78,31 +86,43 @@ title: Television & Film
 
 - 1995 CE: The Addiction
 
-- 1995: Leaving Las Vegas
+- 1995 CE: Habit
 
-- 1996: Trainspotting
+- 1995 CE: Leaving Las Vegas
 
-- 1996: Trees Lounge
+- 1996 CE: Trainspotting
 
-- 1998: Gia
+- 1996 CE: Trees Lounge
 
-- 1998: Fear and Loathing in Las Vegas
+- 1998 CE: Gia
 
-- 1998: Permanent Midnight
+- 1988 CE: Brain Damage
 
-- 2000: 28 Days
+- 1988 CE: Dead Ringers
 
-- 2000: Requiem for a Dream
+- 1998 CE: Fear and Loathing in Las Vegas
 
-- 2000: Traffic
+- 1998 CE: Permanent Midnight
 
-- 2001: Blow
+- 2000 CE: 28 Days
 
-- 2001: Training Day
+- 2000 CE: Requiem for a Dream
 
-- 2002: The Salton Sea
+- 2000 CE: Traffic
 
-- 2003: 21 Granms
+- 2001 CE: Blow
+
+- 2001 CE: Cookers
+
+- 2001 CE: Visitor Q
+
+- 2001 CE: From Hell
+
+- 2001 CE: Training Day
+
+- 2002 CE: The Salton Sea
+
+- 2003 CE: 21 Granms
 
 - 2004: Whisky
 
@@ -112,13 +132,23 @@ title: Television & Film
 
 - 2004: Layer Cake
 
+- 2005 CE: Reefer Madness: The Movie Musical
+
 - 2006: Half Nelson
 
-- 2006: A Scanner Darkly
+- 2006 CE: Bug
 
-- 2007: American Gangster
+- 2006 CE: A Scanner Darkly
+
+- 2007 CE: American Gangster
+
+- 2007 CE: Night Junkies
+
+- 2007 CE: Pop Skull
 
 - 2008: Rachel Getting Married
+
+- 2008 CE: Bitten
 
 - 2009: Crazy Heart
 
@@ -128,7 +158,11 @@ title: Television & Film
 
 - 2010: The Fighter
 
+- 2010 CE: A Horrible Way to Die
+
 - 07-06-2010: *Nurse Jackie* Season 2 completes release
+
+- 2011 CE: Alyce Kills
 
 - 2011: Oslo, August 31st
 
@@ -136,13 +170,25 @@ title: Television & Film
 
 - 20-06-2011: *Nurse Jackie* Season 3 completes release
 
+- 2011 CE: Lovely Molly
+
+- 2011 CE: Midnight Son
+
 - 2012: Smashed
+
+- 2012 CE: The Lords of Salem
 
 - 2012: Flight
 
+- 2012 CE: Resolution
+
 - 17-06-2012: *Nurse Jackie* Season 4 completes release
 
-- 2013 CE: Toad Road
+- 26-07-2012 CE: Toad Road premiers at the Fantasia International Film Festival
+
+- 2013 CE: Blood Punch
+
+- 2013 CE: Evil Dead
 
 - 2013: The Counselor
 
@@ -154,21 +200,35 @@ title: Television & Film
 
 - 2014 CE: Inner Demons
 
+- 2014 CE: The Stranger
+
 - 28-06-2015: *Nurse Jackie* Season 7 completes release
 
 - 2015: James White
 
 - 2015: Krisha
 
+- 2015 CE: Ava's Possessions
+
+- 2015 CE: The Unraveling
+
 - 2016: 10 Cloverfield Lane
 
+- 2016 CE: The Monster
+
 - 2016 CE: Raw
+
+- 2016 CE: Accidental Exorcist
 
 - 2016 CE: Antibirth
 
 - 2017: Sollers Point
 
 - 2017: Phantom Thread
+
+- 2018 CE: Family Blood
+
+- 2018 CE: The Possession of Hannah Grace
 
 - 2018 CE: Don't Worry, He Won't Get Far on Foot
 
@@ -182,15 +242,43 @@ title: Television & Film
 
 - 2019 CE: Uncut Gems
 
+- 2019 CE: Recovery
+
+- 2019 CE: VFW
+
 - 2019 CE: Doctor Sleep
 
 - 2019 CE: Climax
 
+- 2019 CE: Bliss
+
+- 2020 CE: Threshold
+
 - 2020 CE: Synchronic
+
+- 2020 CE: Blood from Stone
+
+- 2020 CE: The Old Ways
+
+- 2020 CE: Fried Barry
+
+- 2021 CE: Kicking Blood
+
+- 2021 CE: Antlers
+
+- 2021 CE: When I Consume You
+
+- 2022 CE: Capsules
 
 - 2022 CE: Hellraiser
 
+- 2022 CE: Shut In
+
+- 2022 CE: No Exist
+
 - 2023 CE: Talk to Me
+
+- 2024 CE: Bleeding
 
 - 2025 CE: Echo Valley
 

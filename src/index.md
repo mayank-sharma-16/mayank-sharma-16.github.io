@@ -2,7 +2,7 @@
 title: MankNotes
 ---
 
-## Folders
+## Sections
 
 - [Games](/games)
 - [Tools](/tools)

@@ -18,9 +18,45 @@ title: People
 ## Entertainers
 
 ### Actors
+- Amber Valletta
+- Angelina Jolie
 - Anna Faris
+- Anna Nicole Smith
+- Anthony Hopkins
 - Ben Affleck
 - Brad Pitt
+- Bradley Cooper
+- Brittany Murphy
+- Carrie Fisher
+- Charlie Sheen
+- Chris Farley
+- Colin Farrell
+- Courtney Love
+- Daniel Radcliffe
+- Dennis Quaid
+- Drew Barrymore
+- Edie Falco
+- Eminem
+- Heath Ledger
+- Jada Pinkett Smith
+- Jamie Lee Curtis
+- Jane Lynch
+- Jason Bateman
+- Jodie Sweetin
+- Jon Hamm
+- Judy Garland
+- Kirstie Alley
+- Marilyn Monroe
+- Mel Gibson
+- Philip Seymour Hoffman
+- Rob Lowe
+- Robert Downey Jr
+- Russell Brand
+- Samuel L. Jackson
+- Steve-O
+- Tim Allen
+- Whitney Houston
+- Zac Efron
 
 ### Directors
 - Aaron Strand

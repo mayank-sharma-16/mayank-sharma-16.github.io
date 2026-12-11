@@ -5,6 +5,7 @@ import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
+
 export default (() => {
   const Head: QuartzComponent = ({
     cfg,
@@ -36,6 +37,12 @@ export default (() => {
     )
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
 
+    // Exclude generated index/tag pages and apply noindex to short markdown notes (< 250 chars)
+    const slug = fileData.slug ?? ""
+    const isGeneratedIndex =
+      slug === "index" || slug.endsWith("/index") || slug.startsWith("tags/")
+    const isShortPage = !isGeneratedIndex && (fileData.text?.trim().length ?? 0) < 250
+
     return (
       <head>
         <title>{title}</title>
@@ -52,11 +59,11 @@ export default (() => {
         )}
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        {isShortPage && <meta name="robots" content="noindex" />}
 
         <link rel="manifest" href="/static/manifest.json" />
         <meta name="theme-color" content="#284b63" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
-
 
         <meta name="og:site_name" content={cfg.pageTitle}></meta>
         <meta property="og:title" content={title} />
