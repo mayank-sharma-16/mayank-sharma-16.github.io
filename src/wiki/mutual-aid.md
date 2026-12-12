@@ -463,6 +463,8 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 1947 CE: The Communist-affiliated International Workers Order (IWO), a racially integrated mutual-aid insurer, reaches its peak enrollment of over 180,000 dues-paying members across 1,900 local lodges before state liquidation during the Red Scare.
 
+- 1947 CE: Patients at the U.S. Public Health Service Hospital in Lexington, Kentucky, form Addicts Anonymous (led by Houston R.), adapting the 12-step anonymous peer model to narcotics before later influencing the creation of Narcotics Anonymous.
+
 - 1948 CE: Former psychiatric patients at Rockland State Hospital in New York form We Are Not Alone (WANA), leading to the founding of Fountain House and the international "Clubhouse" model of peer-run psychosocial rehabilitation.
 
 - 1948 CE: British economist and statesman William Beveridge publishes *Voluntary Action: A Report on Methods of Social Advance*, examining the historic role of friendly societies and mutual aid lodges prior to the postwar British welfare state.
@@ -491,6 +493,10 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 1957 CE: Gamblers Anonymous (GA) holds its first meeting in Los Angeles, applying peer mutual-aid principles to behavioral addiction.
 
+- 1957 CE: Young people affected by a family member’s drinking organize Alateen in Pasadena, California, creating an anonymous peer-led fellowship exclusively for teenagers.
+
+- 1958 CE: Young adults in sobriety convene in Niagara Falls, New York, to launch the International Conference of Young People in Alcoholics Anonymous (ICYPAA), establishing anonymous peer-led support spaces for youth in recovery.
+
 - 1960 CE: Overeaters Anonymous (OA) is founded in Los Angeles, extending peer recovery fellowships to compulsive eating and food-related behaviors.
 
 - 1962 CE: Ed Roberts enrolls at UC Berkeley and joins fellow disabled students in the Cowell Residence Program, forming the "Rolling Quads", a peer-run collective that pooled wheelchair repair skills and attendant care.
@@ -498,6 +504,8 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 - 1962 CE: Mexican and Filipino farmworkers in Delano, California, found the National Farm Workers Association (later United Farm Workers), operating a member-owned credit union, burial insurance fund, and cooperative gas station before launching major strikes.
 
 - 1964 CE: During Freedom Summer in Mississippi, Student Nonviolent Coordinating Committee (SNCC) organizers establish Freedom Schools, community centers, and cooperative agricultural enterprises like the Poor People's Corporation in Jackson.
+
+- 1964 CE: Neurotics Anonymous is formed
 
 - 1965 CE: The Dutch counterculture group Provo launches the "White Plans" in Amsterdam, deploying free communal bicycles (Witte Fietsenplan) and public care networks to challenge car-centric capitalism.
 
@@ -508,6 +516,8 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 - 1966 CE: Huey P. Newton and Bobby Seale found the Black Panther Party in Oakland, California, launching over 60 Survival Programs including Free Breakfast for Children, free medical clinics, and sickle-cell testing.
 
 - 1968 CE: The Young Lords reorganize in Chicago and New York, seizing underutilized churches and hospital spaces to run free breakfast programs, lead-poisoning testing, and community garbage cleanups
+
+- 1968 CE: People seeking to stop smoking cannabis hold the first meetings of Potsmokers Anonymous in New York City, pioneering early anonymous peer mutual aid specifically for marijuana dependence.
 
 - 1968 CE: Nar-Anon Family Groups incorporates in California to provide peer mutual aid for families and friends of people struggling with drug addiction
 
@@ -528,6 +538,8 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 - 1970 CE: Judy Heumann founds Disabled in Action (DIA) in New York, uniting disabled people to fight institutionalization and build peer-led advocacy networks.
 
 - 1970 CE: The Mental Patients' Liberation Project in New York and Boston is founded
+
+- 1971 CE: Members of Neurotics Anonymous reorganize in St. Paul, Minnesota, to form Emotions Anonymous (EA), adapting the 12-step anonymous format to depression, anxiety, and emotional distress.
 
 - 1971 CE: Federal and municipal authorities shut down the Young Lords' Lincoln Detox clinic and free community health programs in New York’s South Bronx, displacing peer-run acupuncture and addiction recovery services.
 
@@ -709,7 +721,7 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 2017 CE: Private pipeline developer Energy Transfer Partners files a $900 million RICO lawsuit against grassroots environmental networks and mutual-aid legal/supply funds supporting Standing Rock water protectors, seeking to bankrupt decentralized solidarity networks through SLAPP litigation.
 
-- 2018 C: Tech Workers Coalition members in San Francisco, Seattle, and New York launch peer-led "Tech Won't Build It" organizing workshops and strike-support funds, pooling money and technical skills to support unionizing gig and service workers.
+- 2018 CE: Tech Workers Coalition members in San Francisco, Seattle, and New York launch peer-led "Tech Won't Build It" organizing workshops and strike-support funds, pooling money and technical skills to support unionizing gig and service workers.
 
 - 2018 CE: Leah Lakshmi Piepzna-Samarasinha publishes *Care Work: Dreaming Disability Justice*, codifying the history and practical mechanics of queer and disabled "care webs" and collective access practices.
 

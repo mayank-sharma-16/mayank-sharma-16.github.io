@@ -717,7 +717,7 @@ title: Literature
 
 - 1957 CE: Harrison Trice publishes *"Identifying the Problem Drinker on the Job"* in the *American Association of Industrial Nurses Journal*
 
-- 1958 CE: *Psychotherapy by Reciprocal Inhibition* Joseph Wolpe 
+- 1958 CE: British-South African psychiatrist Joseph Wolpe publishes *Psychotherapy by Reciprocal Inhibition*, establishing systematic desensitization and laying the behavioral foundation for later CBT integration
 
 - 1958 CE: *The Quare Fellow* by Brendan Behan is written
 
@@ -761,20 +761,21 @@ title: Literature
 
 - 1962 CE: *The Heart of Buddhist Meditation* by Nyanaponika Thera introduces Satipatthana-Vipassana ("bare attention") to Western readers and early clinical psychology thinkers
 
-
 - 1963 CE: *Shinryo Naika ("Psychosomatic Internal Medicine")* Yujiro Ikemi is published in Shinsho, Tokyo, Japan.
 
 - 1963 CE: *Danshu no Shiori ("The Guidebook of Sobriety")* by Zen-Nihon Danshu Renmei
 
 - 1963 CE: The journal *Behaviour Research and Therapy* is founded.
 
-- 1963 CE: *Shinryo Naika ("Psychosomatic Internal Medicine")* Yujiro Ikemi is published in Shinsho, Tokyo, Japan.
+- 1963 CE: Psychiatrist Aaron Beck publishes *"Thinking and Depression: I. Idiosyncratic Content and Cognitive Distortions"* in the *Archives of General Psychiatry*, in which he describes errors like arbitrary inference, selective abstraction, overgeneralization, magnification, and minimization
 
 - 1964 CE: *Games People Play* by Eric Berne
 
 - 1964 CE: *Saturn and Melancholy* by Raymond Klibansky, Erwin Panofsky, and Fritz Saxl
 
 - 1964 CE: *Conjoint Family Therapy* by Virginia Satir
+
+- 1964 CE: Beck publishes *"Thinking and Depression: II. Theory and Therapy,"* linking these specific cognitive distortions to underlying negative cognitive schemas and introducing early cognitive restructuring techniques.
 
 - 1965 CE: *Between Parent and Child* by Haim Ginott
 
@@ -997,7 +998,7 @@ title: Literature
 
 - 1980: *International Classification of Impairments, Disabilities, and Handicaps* by the WHO
 
-- 1980 CE: *Feeling Good: The New Mood Therapy* by David D. Burns 
+- 1980 CE: *Feeling Good: The New Mood Therapy* by David D. Burns, a psychiatrist who worked with Aaron Beck on CBT, presents a list of common cogitive distortions with plain names. 
 
 - 1980 CE: *Twelve Steps for Everyone* by Grateful Members
 
@@ -1671,9 +1672,11 @@ title: Literature
 
 - 2013 CE: *Lean In* by Sheryl Sandberg
 
-- 2013 CE: *The ACT Matrix* by Kevin L. Polk and Be
+- 2013 CE: *The ACT Matrix* by Kevin L. Polk 
 
 - 2013 CE: Karolina Skibicka and colleagues publish *The central GLP-1: implications for food and drug reward*, mapping GLP-1 receptors in the [[ventral-tegmental-area|ventral tegmental area (VTA)]] and nucleus accumbens that govern [[mesolimbic-system|mesolimbic reward]].
+
+- 2013 CE: *Beyond Belief: Agnostic Musings for 12 Step Life* by Joe C. is published
 
 - 2014 CE: *Recovery, the 12 Steps and Jewish Spirituality: Reclaiming Hope, Courage & Wholeness* by Paul Steinberg
 

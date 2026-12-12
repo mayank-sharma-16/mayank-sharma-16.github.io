@@ -170,6 +170,8 @@ title: Television & Film
 
 - 20-06-2011: *Nurse Jackie* Season 3 completes release
 
+- 2011: Shameless Season 1
+
 - 2011 CE: Lovely Molly
 
 - 2011 CE: Midnight Son
@@ -196,11 +198,15 @@ title: Television & Film
 
 - 06-16-2013: *Nurse Jackie* Season 5 completes release
 
+- 2013 CE: Mom, Season 1
+
 - 29-06-2014: *Nurse Jackie* Season 6 completes release
 
 - 2014 CE: Inner Demons
 
 - 2014 CE: The Stranger
+
+- 2014 CE: Bojack Horseman, Season 1
 
 - 28-06-2015: *Nurse Jackie* Season 7 completes release
 
@@ -216,6 +222,8 @@ title: Television & Film
 
 - 2016 CE: The Monster
 
+- 2016 CE: Flaked
+
 - 2016 CE: Raw
 
 - 2016 CE: Accidental Exorcist
@@ -225,6 +233,12 @@ title: Television & Film
 - 2017: Sollers Point
 
 - 2017: Phantom Thread
+
+- 2017 CE: Loudermilk
+
+- 2017 CE: One Day at a Time, Season 1
+
+- 2018 CE: The Conners, Season 1
 
 - 2018 CE: Family Blood
 
@@ -238,6 +252,8 @@ title: Television & Film
 
 - 2018 CE: Ben Is Back
 
+- 2018 CE: Sharp Objects, Season 1
+
 - 2019 CE: Rocketman
 
 - 2019 CE: Uncut Gems
@@ -250,7 +266,11 @@ title: Television & Film
 
 - 2019 CE: Climax
 
+- 2019 CE: Euphoria Season 1
+
 - 2019 CE: Bliss
+
+- 2020 CE: Feel Good
 
 - 2020 CE: Threshold
 
@@ -264,9 +284,13 @@ title: Television & Film
 
 - 2021 CE: Kicking Blood
 
+- 2021 CE: Time, Season 1
+
 - 2021 CE: Antlers
 
 - 2021 CE: When I Consume You
+
+- 2021 CE: Midnight Mess, Season 1
 
 - 2022 CE: Capsules
 
@@ -276,9 +300,15 @@ title: Television & Film
 
 - 2022 CE: No Exist
 
+- 2022 CE: Single Drunk Female, Season 1
+
 - 2023 CE: Talk to Me
 
+- 2023 CE: Shrinking
+
 - 2024 CE: Bleeding
+
+- 2024 CE: The Atypical Family
 
 - 2025 CE: Echo Valley
 
