@@ -555,6 +555,8 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 1975 CE: Sociologist Jean Kirkpatrick founds Women for Sobriety (WFS) in Quakertown, Pennsylvania, creating the first peer-led recovery program tailored specifically to women's emotional and empowerment needs.
 
+- 1975 CE: Ariel Winters founds Drinkwatchers in the United States, establishing one of the earliest modern peer-led mutual-aid organizations dedicated to moderate drinking as an alternative to Alcoholics Anonymous.
+
 - 1976 CE: Secular Organizations for Sobriety (SOS) is conceptualized, and the National Association of Anorexia Nervosa and Associated Disorders (ANAD) launches free peer-led support groups for eating disorders.
 
 - 1976 CE: Sociologist Alfred H. Katz and Eugene I. Bender publish *The Strength in Us: Self-Help Groups in the Modern World*, establishing the modern academic framework for studying non-professional, peer-led mutual aid groups.
@@ -575,6 +577,11 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 1981 CE: Central American refugees fleeing civil wars establish the Sanctuary Movement in Tucson, Arizona, building clandestine cross-border networks of safe houses, legal defense funds, and medical care.
 
+- 1982 CE: Dual Disorders Anonymous is created 
+
+- 1983 CE: Workaholics Anonymous (WA) is created in New York City (NYC)
+
+
 - 1983 CE: Formerly unhoused organizers found the National Union of the Homeless in Philadelphia, taking over abandoned housing and running peer-led shelter collectives.
 
 - 1983 CE: People living with HIV/AIDS convene in Denver to issue the Denver Principles, rejecting the label of "victims" and establishing self-empowerment, peer-led support groups, and participatory decision-making in healthcare.
@@ -586,6 +593,8 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 - 1984 CE: During the UK miners' strike, women form Women Against Pit Closures, establishing communal kitchens and food distribution hubs that sustained striking mining towns for a year.
 
 - 1984 CE: Large corporate supermarket chains in New England and the Pacific Northwest engage in predatory regional price-cutting to bankrupt independent, member-owned consumer food cooperatives.
+
+- 1985 CE: Individuals quitting tobacco and nicotine products establish Nicotine Anonymous (NicA) (originally Smokers Anonymous) in San Francisco.
 
 - 1985 CE: Jack Trimpey founds Rational Recovery in Lotus, California, offering a cognitive, non-spiritual alternative to 12-step fellowships.
 
@@ -599,11 +608,17 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 1987 CE: ACT UP forms in New York alongside underground AIDS Buyers' Clubs (such as the People With AIDS Health Group), illegally importing and distributing unapproved medications at cost to save members' lives.
 
+- 1988 CE: Couples working to heal relationship damage alongside individual recovery establish Recovering Couples Anonymous (RCA) in Oakland, California.
+
 - 1988 CE: Double Trouble in Recovery (DTR) is founded in New York, pioneering peer mutual aid specifically for individuals navigating co-occurring substance use and psychiatric conditions.
 
 - 1988 CE: San Francisco police begin arresting Food Not Bombs volunteers for distributing free vegetarian meals in Golden Gate Park without a permit, initiating a decades-long wave of municipal ordinances banning public food sharing across U.S. cities.
 
 - 1988 CE: Queer disabled activists in Madison, Wisconsin, launch the newsletter *Dykes, Disability & Stuff (DD&S)*, building an international mail-based mutual aid and resource network for queer and trans people with disabilities.
+
+- 1989 CE: People recovering from cannabis addiction consolidate regional groups in Santa Rosa, California, to formally charter Marijuana Anonymous (MA).
+
+- 1989 CE: Muslim individuals in recovery establish Millati Islami in Baltimore, Maryland, adapting the 12-step anonymous peer model to align with Islamic principles.
 
 - 1989 CE: Don Coyhis establishes White Bison and the Wellbriety Movement in Colorado, integrating Native American cultural traditions, talking circles, and the Medicine Wheel into Indigenous peer recovery.
 
@@ -611,15 +626,22 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 1990 CE: Millions of British residents form local Anti-Poll Tax Unions, pooling legal defense and physically blocking bailiffs to defeat Margaret Thatcher's community charge.
 
+- 1991 CE: Individuals utilizing methadone maintenance therapy organize Methadone Anonymous in Baltimore, challenging anti-medication stigma within traditional anonymous fellowships.
+
 - 1991 CE: Somali refugees arriving in Minneapolis and Columbus adapt traditional hagbad (or ayuuto) women-led rotating savings circles to pool startup capital, emergency family funds, and resettlement housing deposits.
 
 - 1991 CE: John Baker and Rick Warren launch Celebrate Recovery at Saddleback Church in Lake Forest, California, creating a Christ-centered 12-step mutual-aid model that expands globally.
 
 - 1992 CE: Deaf queer activists organize the first Deaf Queer Resource Center precursors and national Deaf LGBTQ conferences, addressing dual isolation within both hearing queer spaces and mainstream Deaf institutions.
 
+- 1992 CE: Peers recovering from anorexia and bulimia establish Anorexics and Bulimics Anonymous (ABA) in Edmonton, Canada
+
 - 1992 CE: Following Hurricane Andrew in South Florida, radical ecologists and anarchists organize Earth First! disaster-relief camps, delivering water, tarps, and chainsaw crews to neglected rural communities.
 
 - 1994 CE: The Zapatista Army of National Liberation (EZLN) launches an uprising in Chiapas, Mexico, establishing autonomous municipalities (Caracoles) with community-run schools, clinics, and agroecological cooperatives.
+
+- 1994 CE: Individuals seeking to moderate rather than abstain from alcohol establish Moderation Management (MM) in Ann Arbor, Michigan, operating confidential, peer-led behavioral change groups.
+
 
 - 1994 CE: SMART Recovery (Self-Management and Recovery Training) incorporates as an independent nonprofit, translating Cognitive Behavioral Therapy (CBT) and motivational tools into secular, peer-facilitated meetings.
 
@@ -631,15 +653,21 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 1995 CE: Historian David T. Beito publishes early comparative studies culminating in *From Mutual Aid to the Welfare State: Fraternal Societies and Social Services, 1890–1967* (2000), documenting how fraternal lodges provided "lodge practice" healthcare and orphanages to millions of working-class Americans.
 
+- 1995 CE: People recovering from methamphetamine addiction hold the first meetings of Crystal Meth Anonymous (CMA) in Los Angeles, California.
+
 - 1996 CE: Indigenous Mixtec and Zapotec migrant farmworkers in California establish the Frente Indígena de Organizaciones Binacionales (FIOB), organizing trilingual (Indigenous language, Spanish, English) mutual aid, labor clinics, and hometown remittance funds.
 
 - 1997 CE: Mary Ellen Copeland develops the Wellness Recovery Action Plan (WRAP), empowering people with mental health and addiction challenges to create peer-supported crisis and wellness plans.
+
+- 1998 CE: Dual Diagnosis Anonymous is created
 
 - 1999 CE: Marty Nicolaus founds LifeRing Secular Recovery in California, emphasizing sobriety, secularity, and self-empowerment ("Sobriety, Secularity, Self-Help")
 
 - 1999 CE: Radical technologists in Seattle launch Riseup.net, providing encrypted email, mailing lists, and collaborative pads operated by a collective of tech workers for grassroots social movements.
 
 - 1999 CE: During the WTO protests in Seattle, the Independent Media Center (Indymedia) and street-medic collectives (such as the Black Cross Health Collective) formalize horizontal street-medic mutual aid and open-source reporting infrastructure.
+
+- 2000 CE: Eating Disorders Anonymous in Phoenix, Arizona
 
 - 2000 CE: Volunteers in London establish Consume.net and Freifunk precursors in Berlin, deploying rooftop Wi-Fi routers to build community-owned, peer-to-peer wireless mesh networks bypassing corporate ISPs.
 
@@ -651,11 +679,17 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 2002 CE: Kenneth Anderson founds HAMS (Harm Reduction, Abstinence, and Moderation Support), establishing a free peer-led mutual-aid network supporting incremental behavior change alongside abstinence.
 
+- 2002 CE: On-Line Gamers Anonymous forms
+
 - 2003 CE: Deron Beal founds The Freecycle Network in Tucson, Arizona, using Yahoo! Groups to connect neighbors giving away free furniture, appliances, and clothing to keep usable goods out of landfills.
 
 - 2003 CE: Denver police raid a local Food Not Bombs communal house without provocation, arresting eight volunteers and seizing food-distribution equipment.
 
 - 2004 CE: Following the Indian Ocean tsunami, open-source software developers launch Sahana FOSS Disaster Management System in Sri Lanka, creating free tools to track missing persons, coordinate shelter supplies, and match volunteers.
+
+- 2004 CE: Heroin Anonymous (HA) forms in Phoenix, Arizona and holds an inaugural meeting
+
+- 2005 CE: Underearners Anonymous (UA) forms in New York City
 
 - 2005 CE: Anarchist and anti-authoritarian collectives in Austin, Texas, open the Rhizome Collective and launch the Street Medic Wiki, standardizing free community first-aid training and disaster-preparedness toolkits.
 
@@ -670,6 +704,8 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 - 2008 CE: Kenyan software developers and bloggers like Ory Okolloh, Erik Hersman, Juliana Rotich, and David Kobia build Ushahidi during post-election violence, creating an open-source crowdsourced mapping platform for real-time crisis reporting and community aid.
 
 - 2009 CE: Writer Rebecca Solnit publishes *A Paradise Built in Hell: The Extraordinary Communities That Arise in Disaster*, analyzing grassroots mutual aid after the 1906 San Francisco earthquake, the 1985 Mexico City earthquake, and Hurricane Katrina.
+
+- 2009 CE: Internet and Tech Addiction Anonymous forms
 
 - 2010 CE: Queer and trans people of color in New York form the Audre Lorde Project's Safe OUTside the System (SOS) Collective, organizing neighborhood safe spaces and community-led violence intervention networks without police involvement.
 
@@ -691,6 +727,10 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 2013 CE: Liaizon Wakest and fellow developers launch Buy Nothing Project groups alongside open-source neighborhood gifting tools, scaling hyper-local hyper-reciprocal item sharing across cities worldwide.
 
+- 2013 CE: Opiates Anonymous organizes 
+
+- 2013 CE: Quitting Kratom Support (TIAWO) forms as a virtual fellowship
+
 - 2014 CE: Tech workers and labor organizers in the San Francisco Bay Area form the Tech Workers Coalition (TWC), organizing rank-and-file solidarity between software engineers and subcontracted cafeteria, shuttle, and security workers.
 
 - 2014 CE: Alice Wong launches the Disability Visibility Project in San Francisco, creating a digital oral-history and mutual-support hub amplifying disabled and queer narratives.
@@ -703,9 +743,13 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 2014 CE: Autonomous communities in Rojava (Northern Syria) ratify the Social Contract of the Democratic Federation of Northern Syria, structuring local governance around neighborhood communes, women's cooperatives, and ecological mutualism.
 
+- 2015 CE: Psychedelics in Recovery (PIR) was formed as a 12-step fellowship
+
 - 2015 CE: Xavier Damman, Pia Mancini, and Aseem Sood launch Open Collective, building an open-source crowdfunding and fiscal-sponsorship platform with transparent public ledgers that enabled unincorporated mutual aid groups to hold and disburse funds legally.
 
 - 2016 CE: Indigenous water protectors and anti-capitalist allies establish the Oceti Sakowin Camp at Standing Rock, North Dakota, operating solar-powered kitchens, legal collectives, and winterized shelter networks for thousands of protesters.
+
+- 2016 CE: Restaurant, bar, and hospitality workers establish Ben’s Friends in Charleston, South Carolina, offering anonymous, peer-led sobriety support tailored to the food-and-beverage industry.
 
 - 2016 CE: Medication-Assisted Recovery Anonymous (MARA) forms to provide stigma-free 12-step mutual aid for people utilizing medications for opioid and alcohol use disorders.
 

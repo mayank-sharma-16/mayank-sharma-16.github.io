@@ -55,6 +55,7 @@ title: People
 - Samuel L. Jackson
 - Steve-O
 - Tim Allen
+- Tom Holland
 - Whitney Houston
 - Zac Efron
 

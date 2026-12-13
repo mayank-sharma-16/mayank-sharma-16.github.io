@@ -11,7 +11,7 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [
     (() => {
-      return () => h("span", { class: "header-text" }, "Monthly Unique Visitors: 16.49k    Total Monthly Requests: 197.99k")
+      return () => h("span", { class: "header-text" }, "Monthly Unique Visitors: 34.42k")
     })()
   ],
   afterBody: [
