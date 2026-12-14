@@ -2,6 +2,14 @@
 title: Technology
 ---
 
+# List
+
+## Platforms
+- 7 Cups
+
+## Websites
+- AA Agnostica
+
 # Historical Context
 
 ## Timeline

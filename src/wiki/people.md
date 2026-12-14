@@ -31,7 +31,6 @@ title: People
 - Dennis Quaid
 - Drew Barrymore
 - Edie Falco
-- Eminem
 - Heath Ledger
 - Jada Pinkett Smith
 - Jamie Lee Curtis
@@ -59,6 +58,8 @@ title: People
 
 ### Singers
 - Doechii
+- Elton John
+- Eminem
 
 ## Writers & Researchers
 
