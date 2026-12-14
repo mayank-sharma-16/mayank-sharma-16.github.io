@@ -13,6 +13,8 @@ Caffeine is the most commonly used drug in the world with as much as 90% of the 
 
 - 1900 BCE: Evidence suggests Mesoamerican societies around this time processed cacao seeds into ceremonial drinks.
 
+- 1511 CE: Mecca governor Khair Beg convenes a tribunal of jurists and physicians to put coffee on trial as an imported Ethiopian stimulant, banning coffeehouses and destroying bean stocks after declaring the beverage an intoxicating agent that fosters compulsive gathering and sedition.
+
 - 1500 BCE: The Mokaya and Olmec peoples of modern-day Mexico fermented the pulp around cacao seeds into an alcoholic chicha-like beer. The bitter seeds were discarded until they realized that the beans had stimulating properties.
 
 - 1046 BCE: In the Zhou Dynasty in China, tea was commonly boiled into a thick topical paste for rheumatism or soup with scallions, ginger, orange peel, and salt.

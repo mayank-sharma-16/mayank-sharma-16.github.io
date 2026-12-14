@@ -4,18 +4,13 @@ title: People
 
 # List
 
-## Artists
-
-### Painters
-- Pablo Picasso
-
 ## Clinicians
 
 ### Physicians
 - Benjamin Rush
 - Thomas Trotter
 
-## Entertainers
+## Artists & Entertainers
 
 ### Actors
 - Amber Valletta
@@ -62,7 +57,10 @@ title: People
 ### Directors
 - Aaron Strand
 
-## Researchers
+### Singers
+- Doechii
+
+## Writers & Researchers
 
 ### Cognitive Scientists
 - Aaron Bornstein
@@ -77,3 +75,16 @@ title: People
 - Joseph Volpicelli
 - Mozes Lewenstein
 - Peter Wolf
+
+### Neuroscientists
+- George Miller Beard
+- [[nora-d-volkow|Nora D. Volkow]]
+
+### Philosophers
+- Hannah Pickard
+
+### Psychologists
+- [[alan-i-leshner|Alan I. Leshner]]
+
+### Sociologists
+- Georg Simmel

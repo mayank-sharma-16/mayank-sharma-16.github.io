@@ -18,6 +18,11 @@ title: AA Agnostica
 
 - 07-09-2010 CE: We Agnostics holds its first meeting, with founders including Larry Knight
 
+
 - 31-05-2011 CE: We Agnostics and Beyond Belief are removed from the official list of AA group meetings in the Greater Toronto Area (GTA)
 
+- 2011 CE: University of Wisconsin-Madison researchers led by David Gustafson initiate a multi-site consortium implementing A-CHESS (Addiction-Comprehensive Health Enhancement Support System), a smartphone recovery intervention featuring GPS geofencing alerts near high-risk bars and panic buttons.
+
 - 2013 CE: *Beyond Belief: Agnostic Musings for 12 Step Life* by Joe C. is published
+
+
