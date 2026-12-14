@@ -4,9 +4,18 @@ title: MankNotes
 
 ## Sections
 
+- [[about|About]]
 - [Games](/games)
 - [Tools](/tools)
 - [Wiki](/wiki)
+  - [[disorder|Disorder]]
+  - [[events|Events]]
+  - [[literature|Literature]]
+  - [[news|News]]
+  - [[organizations|Organizations]]
+  - [[people|People]]
+  - [[technology|Technology]]
+  - [[television-and-film|Television & Film]]
 
 ## Recently Modified
 

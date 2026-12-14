@@ -11677,6 +11677,119 @@ var blockquoteRegex = new RegExp(/(\[\[>\]\])\s*(.*)/, "g");
 var roamHighlightRegex = new RegExp(/\^\^(.+)\^\^/, "g");
 var roamItalicRegex = new RegExp(/__(.+)__/, "g");
 
+// quartz/plugins/transformers/autoLink.ts
+import fs2 from "fs";
+import path4 from "path";
+import matter2 from "gray-matter";
+import { visit as visit6 } from "unist-util-visit";
+var defaultOptions9 = {
+  minLength: 3,
+  // Avoid linking tiny common words like "AI" or "Go" unless desired
+  caseSensitive: false,
+  ignoreFolders: ["templates", "tools"]
+};
+function buildGlossary(contentDir, opts) {
+  const entries = [];
+  function walk(dir) {
+    for (const entry of fs2.readdirSync(dir, { withFileTypes: true })) {
+      const fullPath = path4.join(dir, entry.name);
+      const relPath = path4.relative(contentDir, fullPath);
+      if (entry.isDirectory()) {
+        if (!opts.ignoreFolders.includes(entry.name)) walk(fullPath);
+        continue;
+      }
+      if (!entry.name.endsWith(".md")) continue;
+      const raw = fs2.readFileSync(fullPath, "utf-8");
+      const { data } = matter2(raw);
+      const slug = slugifyFilePath(relPath);
+      const fileName = entry.name.replace(/\.md$/, "");
+      const terms = /* @__PURE__ */ new Set([fileName]);
+      if (typeof data.title === "string") terms.add(data.title);
+      if (Array.isArray(data.aliases)) {
+        data.aliases.forEach((alias) => {
+          if (typeof alias === "string") terms.add(alias);
+        });
+      }
+      for (const term of terms) {
+        const clean = term.trim();
+        if (clean.length >= opts.minLength && fileName.toLowerCase() !== "index") {
+          entries.push({ term: clean, slug });
+        }
+      }
+    }
+  }
+  __name(walk, "walk");
+  walk(contentDir);
+  return entries.sort((a, b) => b.term.length - a.term.length);
+}
+__name(buildGlossary, "buildGlossary");
+var AutoLink = /* @__PURE__ */ __name((userOpts) => {
+  const opts = { ...defaultOptions9, ...userOpts };
+  let glossary = null;
+  return {
+    name: "AutoLink",
+    markdownPlugins(ctx) {
+      return [
+        () => (tree, file) => {
+          if (!glossary) {
+            glossary = buildGlossary(ctx.argv.directory, opts);
+          }
+          const currentSlug = file.data.slug;
+          const linkedSlugs = /* @__PURE__ */ new Set();
+          const activeTerms = glossary.filter((g) => g.slug !== currentSlug);
+          if (activeTerms.length === 0) return;
+          const escapedTerms = activeTerms.map(
+            (g) => g.term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+          );
+          const flags = opts.caseSensitive ? "g" : "gi";
+          const regex = new RegExp(`\\b(${escapedTerms.join("|")})\\b`, flags);
+          const termToSlug = /* @__PURE__ */ new Map();
+          for (const item of activeTerms) {
+            const key = opts.caseSensitive ? item.term : item.term.toLowerCase();
+            if (!termToSlug.has(key)) termToSlug.set(key, item.slug);
+          }
+          visit6(tree, "text", (node, index, parent) => {
+            if (!parent || index === void 0) return;
+            const forbiddenParents = ["link", "linkReference", "heading", "code", "inlineCode"];
+            if (forbiddenParents.includes(parent.type)) return;
+            const text = node.value;
+            let match;
+            let lastIndex = 0;
+            const newNodes = [];
+            regex.lastIndex = 0;
+            while ((match = regex.exec(text)) !== null) {
+              const matchedText = match[0];
+              const lookupKey = opts.caseSensitive ? matchedText : matchedText.toLowerCase();
+              const targetSlug = termToSlug.get(lookupKey);
+              if (!targetSlug || linkedSlugs.has(targetSlug)) continue;
+              linkedSlugs.add(targetSlug);
+              if (match.index > lastIndex) {
+                newNodes.push({
+                  type: "text",
+                  value: text.slice(lastIndex, match.index)
+                });
+              }
+              newNodes.push({
+                type: "link",
+                url: `/${targetSlug}`,
+                children: [{ type: "text", value: matchedText }]
+              });
+              lastIndex = match.index + matchedText.length;
+            }
+            if (newNodes.length > 0) {
+              if (lastIndex < text.length) {
+                newNodes.push({ type: "text", value: text.slice(lastIndex) });
+              }
+              parent.children.splice(index, 1, ...newNodes);
+              return index + newNodes.length;
+            }
+          });
+        }
+      ];
+    }
+  };
+}, "AutoLink");
+
 // quartz/plugins/filters/draft.ts
 var RemoveDrafts = /* @__PURE__ */ __name(() => ({
   name: "RemoveDrafts",
@@ -11687,7 +11800,7 @@ var RemoveDrafts = /* @__PURE__ */ __name(() => ({
 }), "RemoveDrafts");
 
 // quartz/plugins/emitters/contentPage.tsx
-import path6 from "path";
+import path7 from "path";
 
 // quartz/components/Header.tsx
 import { jsx } from "preact/jsx-runtime";
@@ -11774,7 +11887,7 @@ function concatenateResources(...resources) {
 __name(concatenateResources, "concatenateResources");
 
 // quartz/components/renderPage.tsx
-import { visit as visit6 } from "unist-util-visit";
+import { visit as visit7 } from "unist-util-visit";
 import { styleText as styleText2 } from "util";
 import { jsx as jsx4, jsxs } from "preact/jsx-runtime";
 var headerRegex = new RegExp(/h[1-6]/);
@@ -11814,7 +11927,7 @@ function pageResources(baseDir, staticResources) {
 }
 __name(pageResources, "pageResources");
 function renderTranscludes(root, cfg, slug, componentData, visited) {
-  visit6(root, "element", (node, _index, _parent) => {
+  visit7(root, "element", (node, _index, _parent) => {
     if (node.tagName === "blockquote") {
       const classNames2 = node.properties?.className ?? [];
       if (classNames2.includes("transclude")) {
@@ -12133,11 +12246,11 @@ PageList.css = `
 
 // quartz/components/pages/TagContent.tsx
 import { Fragment as Fragment2, jsx as jsx10, jsxs as jsxs4 } from "preact/jsx-runtime";
-var defaultOptions9 = {
+var defaultOptions10 = {
   numPages: 10
 };
 var TagContent_default = /* @__PURE__ */ __name(((opts) => {
-  const options2 = { ...defaultOptions9, ...opts };
+  const options2 = { ...defaultOptions10, ...opts };
   const TagContent = /* @__PURE__ */ __name((props) => {
     const { tree, fileData, allFiles, cfg } = props;
     const slug = fileData.slug;
@@ -12241,59 +12354,59 @@ var FileTrieNode = class _FileTrieNode {
     this.displayNameOverride = name;
   }
   get slug() {
-    const path12 = joinSegments(...this.slugSegments);
+    const path13 = joinSegments(...this.slugSegments);
     if (this.isFolder) {
-      return joinSegments(path12, "index");
+      return joinSegments(path13, "index");
     }
-    return path12;
+    return path13;
   }
   get slugSegment() {
     return this.slugSegments[this.slugSegments.length - 1];
   }
-  makeChild(path12, file) {
-    const fullPath = [...this.slugSegments, path12[0]];
+  makeChild(path13, file) {
+    const fullPath = [...this.slugSegments, path13[0]];
     const child = new _FileTrieNode(fullPath, file);
     this.children.push(child);
     return child;
   }
-  insert(path12, file) {
-    if (path12.length === 0) {
+  insert(path13, file) {
+    if (path13.length === 0) {
       throw new Error("path is empty");
     }
     this.isFolder = true;
-    const segment = path12[0];
-    if (path12.length === 1) {
+    const segment = path13[0];
+    if (path13.length === 1) {
       if (segment === "index") {
         this.data ??= file;
       } else {
-        this.makeChild(path12, file);
+        this.makeChild(path13, file);
       }
-    } else if (path12.length > 1) {
-      const child = this.children.find((c) => c.slugSegment === segment) ?? this.makeChild(path12, void 0);
+    } else if (path13.length > 1) {
+      const child = this.children.find((c) => c.slugSegment === segment) ?? this.makeChild(path13, void 0);
       const fileParts = file.filePath.split("/");
-      child.fileSegmentHint = fileParts.at(-path12.length);
-      child.insert(path12.slice(1), file);
+      child.fileSegmentHint = fileParts.at(-path13.length);
+      child.insert(path13.slice(1), file);
     }
   }
   // Add new file to trie
   add(file) {
     this.insert(file.slug.split("/"), file);
   }
-  findNode(path12) {
-    if (path12.length === 0 || path12.length === 1 && path12[0] === "index") {
+  findNode(path13) {
+    if (path13.length === 0 || path13.length === 1 && path13[0] === "index") {
       return this;
     }
-    return this.children.find((c) => c.slugSegment === path12[0])?.findNode(path12.slice(1));
+    return this.children.find((c) => c.slugSegment === path13[0])?.findNode(path13.slice(1));
   }
-  ancestryChain(path12) {
-    if (path12.length === 0 || path12.length === 1 && path12[0] === "index") {
+  ancestryChain(path13) {
+    if (path13.length === 0 || path13.length === 1 && path13[0] === "index") {
       return [this];
     }
-    const child = this.children.find((c) => c.slugSegment === path12[0]);
+    const child = this.children.find((c) => c.slugSegment === path13[0]);
     if (!child) {
       return void 0;
     }
-    const childPath = child.ancestryChain(path12.slice(1));
+    const childPath = child.ancestryChain(path13.slice(1));
     if (!childPath) {
       return void 0;
     }
@@ -12341,7 +12454,7 @@ var FileTrieNode = class _FileTrieNode {
    * @returns array containing folder state for trie
    */
   getFolderPaths() {
-    return this.entries().filter(([_, node]) => node.isFolder).map(([path12, _]) => path12);
+    return this.entries().filter(([_, node]) => node.isFolder).map(([path13, _]) => path13);
   }
 };
 
@@ -12364,12 +12477,12 @@ __name(trieFromAllFiles, "trieFromAllFiles");
 
 // quartz/components/pages/FolderContent.tsx
 import { jsx as jsx11, jsxs as jsxs5 } from "preact/jsx-runtime";
-var defaultOptions10 = {
+var defaultOptions11 = {
   showFolderCount: true,
   showSubfolders: true
 };
 var FolderContent_default = /* @__PURE__ */ __name(((opts) => {
-  const options2 = { ...defaultOptions10, ...opts };
+  const options2 = { ...defaultOptions11, ...opts };
   const FolderContent = /* @__PURE__ */ __name((props) => {
     const { tree, fileData, allFiles, cfg } = props;
     const trie = props.ctx.trie ??= trieFromAllFiles(allFiles);
@@ -12664,8 +12777,8 @@ ${stylesheet.join("\n\n")}
 __name(joinStyles, "joinStyles");
 
 // quartz/util/og.tsx
-import { promises as fs2 } from "fs";
-import path4 from "path";
+import { promises as fs3 } from "fs";
+import path5 from "path";
 import readingTime from "reading-time";
 import { styleText as styleText4 } from "util";
 import { jsx as jsx16, jsxs as jsxs9 } from "preact/jsx-runtime";
@@ -12710,11 +12823,11 @@ __name(getSatoriFonts, "getSatoriFonts");
 async function fetchTtf(rawFontName, weight) {
   const fontName = rawFontName.replaceAll(" ", "+");
   const cacheKey = `${fontName}-${weight}`;
-  const cacheDir = path4.join(QUARTZ, ".quartz-cache", "fonts");
-  const cachePath = path4.join(cacheDir, cacheKey);
+  const cacheDir = path5.join(QUARTZ, ".quartz-cache", "fonts");
+  const cachePath = path5.join(cacheDir, cacheKey);
   try {
-    await fs2.access(cachePath);
-    return fs2.readFile(cachePath);
+    await fs3.access(cachePath);
+    return fs3.readFile(cachePath);
   } catch (error) {
   }
   const cssResponse = await fetch(
@@ -12735,8 +12848,8 @@ Warning: Failed to fetch font ${rawFontName} with weight ${weight}, got ${cssRes
   }
   const fontResponse = await fetch(match[1]);
   const fontData = Buffer.from(await fontResponse.arrayBuffer());
-  await fs2.mkdir(cacheDir, { recursive: true });
-  await fs2.writeFile(cachePath, fontData);
+  await fs3.mkdir(cacheDir, { recursive: true });
+  await fs3.writeFile(cachePath, fontData);
   return fontData;
 }
 __name(fetchTtf, "fetchTtf");
@@ -13008,21 +13121,21 @@ async function loadEmoji(code) {
 __name(loadEmoji, "loadEmoji");
 
 // quartz/plugins/emitters/helpers.ts
-import path5 from "path";
-import fs3 from "fs";
+import path6 from "path";
+import fs4 from "fs";
 var write = /* @__PURE__ */ __name(async ({ ctx, slug, ext, content }) => {
   const pathToPage = joinSegments(ctx.argv.output, slug + ext);
-  const dir = path5.dirname(pathToPage);
-  await fs3.promises.mkdir(dir, { recursive: true });
-  await fs3.promises.writeFile(pathToPage, content);
+  const dir = path6.dirname(pathToPage);
+  await fs4.promises.mkdir(dir, { recursive: true });
+  await fs4.promises.writeFile(pathToPage, content);
   return pathToPage;
 }, "write");
 
 // quartz/plugins/emitters/ogImage.tsx
-import fs4 from "node:fs/promises";
+import fs5 from "node:fs/promises";
 import { styleText as styleText5 } from "util";
 import { Fragment as Fragment3, jsx as jsx17, jsxs as jsxs10 } from "preact/jsx-runtime";
-var defaultOptions11 = {
+var defaultOptions12 = {
   colorScheme: "lightMode",
   width: 1200,
   height: 630,
@@ -13034,7 +13147,7 @@ async function generateSocialImage({ cfg, description, fonts, title, fileData },
   const iconPath = joinSegments(QUARTZ, "static", "icon.png");
   let iconBase64 = void 0;
   try {
-    const iconData = await fs4.readFile(iconPath);
+    const iconData = await fs5.readFile(iconPath);
     iconBase64 = `data:image/png;base64,${iconData.toString("base64")}`;
   } catch (err) {
     console.warn(styleText5("yellow", `Warning: Could not find icon at ${iconPath}`));
@@ -13088,7 +13201,7 @@ async function processOgImage(ctx, fileData, fonts, fullOptions) {
 __name(processOgImage, "processOgImage");
 var CustomOgImagesEmitterName = "CustomOgImages";
 var CustomOgImages = /* @__PURE__ */ __name((userOpts) => {
-  const fullOptions = { ...defaultOptions11, ...userOpts };
+  const fullOptions = { ...defaultOptions12, ...userOpts };
   return {
     name: CustomOgImagesEmitterName,
     getQuartzComponents() {
@@ -13165,8 +13278,8 @@ var Head_default = /* @__PURE__ */ __name((() => {
     const description = fileData.frontmatter?.socialDescription ?? fileData.frontmatter?.description ?? unescapeHTML(fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description);
     const { css, js, additionalHead } = externalResources;
     const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`);
-    const path12 = url.pathname;
-    const baseDir = fileData.slug === "404" ? path12 : pathToRoot(fileData.slug);
+    const path13 = url.pathname;
+    const baseDir = fileData.slug === "404" ? path13 : pathToRoot(fileData.slug);
     const iconPath = joinSegments(baseDir, "static/icon.png");
     const socialUrl = fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug);
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
@@ -13257,12 +13370,12 @@ var contentMeta_default = "";
 
 // quartz/components/ContentMeta.tsx
 import { jsx as jsx20 } from "preact/jsx-runtime";
-var defaultOptions12 = {
+var defaultOptions13 = {
   showReadingTime: true,
   showComma: true
 };
 var ContentMeta_default = /* @__PURE__ */ __name(((opts) => {
-  const options2 = { ...defaultOptions12, ...opts };
+  const options2 = { ...defaultOptions13, ...opts };
   function ContentMetadata({ cfg, fileData, displayClass }) {
     const text = fileData.text;
     if (text) {
@@ -13349,7 +13462,7 @@ var explorer_inline_default = "";
 
 // quartz/components/Explorer.tsx
 import { jsx as jsx24, jsxs as jsxs14 } from "preact/jsx-runtime";
-var defaultOptions13 = {
+var defaultOptions14 = {
   folderDefaultState: "collapsed",
   folderClickBehavior: "link",
   useSavedState: true,
@@ -13374,7 +13487,7 @@ var defaultOptions13 = {
 };
 var numExplorers = 0;
 var Explorer_default = /* @__PURE__ */ __name(((userOpts) => {
-  const opts = { ...defaultOptions13, ...userOpts };
+  const opts = { ...defaultOptions14, ...userOpts };
   const { OverflowList: OverflowList2, overflowListAfterDOMLoaded } = OverflowList_default();
   const Explorer = /* @__PURE__ */ __name(({ cfg, displayClass }) => {
     const id = `explorer-${numExplorers++}`;
@@ -13531,7 +13644,7 @@ var graph_default = "";
 
 // quartz/components/Graph.tsx
 import { jsx as jsx26, jsxs as jsxs15 } from "preact/jsx-runtime";
-var defaultOptions14 = {
+var defaultOptions15 = {
   localGraph: {
     drag: true,
     zoom: true,
@@ -13565,8 +13678,8 @@ var defaultOptions14 = {
 };
 var Graph_default = /* @__PURE__ */ __name(((opts) => {
   const Graph = /* @__PURE__ */ __name(({ displayClass, cfg }) => {
-    const localGraph = { ...defaultOptions14.localGraph, ...opts?.localGraph };
-    const globalGraph = { ...defaultOptions14.globalGraph, ...opts?.globalGraph };
+    const localGraph = { ...defaultOptions15.localGraph, ...opts?.localGraph };
+    const globalGraph = { ...defaultOptions15.globalGraph, ...opts?.globalGraph };
     return /* @__PURE__ */ jsxs15("div", { class: classNames(displayClass, "graph"), children: [
       /* @__PURE__ */ jsx26("h3", { children: i18n(cfg.locale).components.graph.title }),
       /* @__PURE__ */ jsxs15("div", { class: "graph-outer", children: [
@@ -13604,11 +13717,11 @@ var backlinks_default = "";
 
 // quartz/components/Backlinks.tsx
 import { jsx as jsx27, jsxs as jsxs16 } from "preact/jsx-runtime";
-var defaultOptions15 = {
+var defaultOptions16 = {
   hideWhenEmpty: true
 };
 var Backlinks_default = /* @__PURE__ */ __name(((opts) => {
-  const options2 = { ...defaultOptions15, ...opts };
+  const options2 = { ...defaultOptions16, ...opts };
   const { OverflowList: OverflowList2, overflowListAfterDOMLoaded } = OverflowList_default();
   const Backlinks = /* @__PURE__ */ __name(({
     fileData,
@@ -13639,12 +13752,12 @@ var search_inline_default = "";
 
 // quartz/components/Search.tsx
 import { jsx as jsx28, jsxs as jsxs17 } from "preact/jsx-runtime";
-var defaultOptions16 = {
+var defaultOptions17 = {
   enablePreview: true
 };
 var Search_default = /* @__PURE__ */ __name(((userOpts) => {
   const Search = /* @__PURE__ */ __name(({ displayClass, cfg }) => {
-    const opts = { ...defaultOptions16, ...userOpts };
+    const opts = { ...defaultOptions17, ...userOpts };
     const searchPlaceholder = i18n(cfg.locale).components.search.searchBarPlaceholder;
     return /* @__PURE__ */ jsxs17("div", { class: classNames(displayClass, "search"), children: [
       /* @__PURE__ */ jsxs17("button", { class: "search-button", children: [
@@ -13721,7 +13834,7 @@ var breadcrumbs_default = "";
 
 // quartz/components/Breadcrumbs.tsx
 import { jsx as jsx33, jsxs as jsxs20 } from "preact/jsx-runtime";
-var defaultOptions17 = {
+var defaultOptions18 = {
   spacerSymbol: "\u276F",
   rootName: "Home",
   resolveFrontmatterTitle: true,
@@ -13735,7 +13848,7 @@ function formatCrumb(displayName, baseSlug, currentSlug) {
 }
 __name(formatCrumb, "formatCrumb");
 var Breadcrumbs_default = /* @__PURE__ */ __name(((opts) => {
-  const options2 = { ...defaultOptions17, ...opts };
+  const options2 = { ...defaultOptions18, ...opts };
   const Breadcrumbs = /* @__PURE__ */ __name(({
     fileData,
     allFiles,
@@ -14145,7 +14258,7 @@ var ContentPage = /* @__PURE__ */ __name((userOpts) => {
           styleText6(
             "yellow",
             `
-Warning: you seem to be missing an \`index.md\` home page file at the root of your \`${ctx.argv.directory}\` folder (\`${path6.join(ctx.argv.directory, "index.md")} does not exist\`). This may cause errors when deploying.`
+Warning: you seem to be missing an \`index.md\` home page file at the root of your \`${ctx.argv.directory}\` folder (\`${path7.join(ctx.argv.directory, "index.md")} does not exist\`). This may cause errors when deploying.`
           )
         );
       }
@@ -14297,7 +14410,7 @@ var TagPage = /* @__PURE__ */ __name((userOpts) => {
 }, "TagPage");
 
 // quartz/plugins/emitters/folderPage.tsx
-import path7 from "path";
+import path8 from "path";
 async function* processFolderInfo(ctx, folderInfo, allFiles, opts, resources) {
   for (const [folder, folderContent] of Object.entries(folderInfo)) {
     const slug = joinSegments(folder, "index");
@@ -14346,10 +14459,10 @@ function computeFolderInfo(folders, content, locale) {
 }
 __name(computeFolderInfo, "computeFolderInfo");
 function _getFolders(slug) {
-  var folderName = path7.dirname(slug ?? "");
+  var folderName = path8.dirname(slug ?? "");
   const parentFolderNames = [folderName];
   while (folderName !== ".") {
-    folderName = path7.dirname(folderName ?? "");
+    folderName = path8.dirname(folderName ?? "");
     parentFolderNames.push(folderName);
   }
   return parentFolderNames;
@@ -14417,7 +14530,7 @@ var FolderPage = /* @__PURE__ */ __name((userOpts) => {
 // quartz/plugins/emitters/contentIndex.tsx
 import { toHtml as toHtml2 } from "hast-util-to-html";
 import { jsx as jsx39 } from "preact/jsx-runtime";
-var defaultOptions18 = {
+var defaultOptions19 = {
   enableSiteMap: true,
   enableRSS: true,
   rssLimit: 10,
@@ -14469,7 +14582,7 @@ function generateRSSFeed(cfg, idx, limit) {
 }
 __name(generateRSSFeed, "generateRSSFeed");
 var ContentIndex = /* @__PURE__ */ __name((opts) => {
-  opts = { ...defaultOptions18, ...opts };
+  opts = { ...defaultOptions19, ...opts };
   return {
     name: "ContentIndex",
     async *emit(ctx, content) {
@@ -14544,11 +14657,11 @@ var ContentIndex = /* @__PURE__ */ __name((opts) => {
 }, "ContentIndex");
 
 // quartz/plugins/emitters/aliases.ts
-import path8 from "path";
+import path9 from "path";
 async function* processFile(ctx, file) {
   const ogSlug = simplifySlug(file.data.slug);
   for (const aliasTarget of file.data.aliases ?? []) {
-    const aliasTargetSlug = isRelativeURL(aliasTarget) ? path8.normalize(path8.join(ogSlug, "..", aliasTarget)) : aliasTarget;
+    const aliasTargetSlug = isRelativeURL(aliasTarget) ? path9.normalize(path9.join(ogSlug, "..", aliasTarget)) : aliasTarget;
     const redirUrl = resolveRelative(aliasTargetSlug, ogSlug);
     yield write({
       ctx,
@@ -14588,14 +14701,14 @@ var AliasRedirects = /* @__PURE__ */ __name(() => ({
 }), "AliasRedirects");
 
 // quartz/plugins/emitters/assets.ts
-import path10 from "path";
-import fs5 from "fs";
+import path11 from "path";
+import fs6 from "fs";
 
 // quartz/util/glob.ts
-import path9 from "path";
+import path10 from "path";
 import { globby } from "globby";
 function toPosixPath(fp) {
-  return fp.split(path9.sep).join("/");
+  return fp.split(path10.sep).join("/");
 }
 __name(toPosixPath, "toPosixPath");
 async function glob(pattern, cwd, ignorePatterns) {
@@ -14616,9 +14729,9 @@ var copyFile = /* @__PURE__ */ __name(async (argv, fp) => {
   const src = joinSegments(argv.directory, fp);
   const name = slugifyFilePath(fp);
   const dest = joinSegments(argv.output, name);
-  const dir = path10.dirname(dest);
-  await fs5.promises.mkdir(dir, { recursive: true });
-  await fs5.promises.copyFile(src, dest);
+  const dir = path11.dirname(dest);
+  await fs6.promises.mkdir(dir, { recursive: true });
+  await fs6.promises.copyFile(src, dest);
   return dest;
 }, "copyFile");
 var Assets = /* @__PURE__ */ __name(() => {
@@ -14632,14 +14745,14 @@ var Assets = /* @__PURE__ */ __name(() => {
     },
     async *partialEmit(ctx, _content, _resources, changeEvents) {
       for (const changeEvent of changeEvents) {
-        const ext = path10.extname(changeEvent.path);
+        const ext = path11.extname(changeEvent.path);
         if (ext === ".md") continue;
         if (changeEvent.type === "add" || changeEvent.type === "change") {
           yield copyFile(ctx.argv, changeEvent.path);
         } else if (changeEvent.type === "delete") {
           const name = slugifyFilePath(changeEvent.path);
           const dest = joinSegments(ctx.argv.output, name);
-          await fs5.promises.unlink(dest);
+          await fs6.promises.unlink(dest);
         }
       }
     }
@@ -14647,7 +14760,7 @@ var Assets = /* @__PURE__ */ __name(() => {
 }, "Assets");
 
 // quartz/plugins/emitters/static.ts
-import fs6 from "fs";
+import fs7 from "fs";
 import { dirname } from "path";
 var Static = /* @__PURE__ */ __name(() => ({
   name: "Static",
@@ -14655,12 +14768,12 @@ var Static = /* @__PURE__ */ __name(() => ({
     const staticPath = joinSegments(QUARTZ, "static");
     const fps = await glob("**", staticPath, cfg.configuration.ignorePatterns);
     const outputStaticPath = joinSegments(argv.output, "static");
-    await fs6.promises.mkdir(outputStaticPath, { recursive: true });
+    await fs7.promises.mkdir(outputStaticPath, { recursive: true });
     for (const fp of fps) {
       const src = joinSegments(staticPath, fp);
       const dest = joinSegments(outputStaticPath, fp);
-      await fs6.promises.mkdir(dirname(dest), { recursive: true });
-      await fs6.promises.copyFile(src, dest);
+      await fs7.promises.mkdir(dirname(dest), { recursive: true });
+      await fs7.promises.copyFile(src, dest);
       yield dest;
     }
   },
@@ -15037,7 +15150,7 @@ var NotFoundPage = /* @__PURE__ */ __name(() => {
       const cfg = ctx.cfg.configuration;
       const slug = "404";
       const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`);
-      const path12 = url.pathname;
+      const path13 = url.pathname;
       const notFound = i18n(cfg.locale).pages.error.title;
       const [tree, vfile] = defaultProcessedContent({
         slug,
@@ -15045,7 +15158,7 @@ var NotFoundPage = /* @__PURE__ */ __name(() => {
         description: notFound,
         frontmatter: { title: notFound, tags: [] }
       });
-      const externalResources = pageResources(path12, resources);
+      const externalResources = pageResources(path13, resources);
       const componentData = {
         ctx,
         fileData: vfile.data,
@@ -15130,6 +15243,11 @@ var config = {
       }),
       ObsidianFlavoredMarkdown({ enableInHtmlEmbed: false }),
       GitHubFlavoredMarkdown(),
+      AutoLink({
+        minLength: 4,
+        caseSensitive: false,
+        ignoreFolders: ["tools", "templates"]
+      }),
       TableOfContents(),
       CrawlLinks({ markdownLinkResolution: "shortest" }),
       Description(),
@@ -15185,7 +15303,7 @@ var PerfTimer = class {
 
 // quartz/processors/parse.ts
 import { read } from "to-vfile";
-import path11 from "path";
+import path12 from "path";
 import workerpool from "workerpool";
 
 // quartz/util/log.ts
@@ -15217,7 +15335,7 @@ function createFileParser(ctx, fps) {
           file.value = plugin.textTransform(ctx, file.value.toString());
         }
         file.data.filePath = file.path;
-        file.data.relativePath = path11.posix.relative(argv.directory, file.path);
+        file.data.relativePath = path12.posix.relative(argv.directory, file.path);
         file.data.slug = slugifyFilePath(file.data.relativePath);
         const ast = processor.parse(file);
         const newAst = await processor.run(ast, file);
@@ -15256,7 +15374,7 @@ Failed to process html \`${file.data.filePath}\``, err);
 __name(createMarkdownParser, "createMarkdownParser");
 
 // quartz/util/sourcemap.ts
-import fs7 from "fs";
+import fs8 from "fs";
 import { fileURLToPath } from "url";
 var options = {
   // source map hack to get around query param
@@ -15265,7 +15383,7 @@ var options = {
     if (source.includes(".quartz-cache")) {
       let realSource = fileURLToPath(source.split("?", 2)[0] + ".map");
       return {
-        map: fs7.readFileSync(realSource, "utf8")
+        map: fs8.readFileSync(realSource, "utf8")
       };
     } else {
       return null;
