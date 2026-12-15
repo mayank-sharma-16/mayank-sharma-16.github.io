@@ -13408,6 +13408,15 @@ function Spacer({ displayClass }) {
 __name(Spacer, "Spacer");
 var Spacer_default = /* @__PURE__ */ __name((() => Spacer), "default");
 
+// quartz/components/styles/legacyToc.scss
+var legacyToc_default = "";
+
+// quartz/components/styles/toc.scss
+var toc_default = "";
+
+// quartz/components/scripts/toc.inline.ts
+var toc_inline_default = "";
+
 // quartz/components/OverflowList.tsx
 import { jsx as jsx22, jsxs as jsxs12 } from "preact/jsx-runtime";
 var OverflowList = /* @__PURE__ */ __name(({
@@ -13453,6 +13462,75 @@ document.addEventListener("nav", (e) => {
 
 // quartz/components/TableOfContents.tsx
 import { jsx as jsx23, jsxs as jsxs13 } from "preact/jsx-runtime";
+var defaultOptions14 = {
+  layout: "modern"
+};
+var numTocs = 0;
+var TableOfContents_default = /* @__PURE__ */ __name(((opts) => {
+  const layout = opts?.layout ?? defaultOptions14.layout;
+  const { OverflowList: OverflowList2, overflowListAfterDOMLoaded } = OverflowList_default();
+  const TableOfContents2 = /* @__PURE__ */ __name(({
+    fileData,
+    displayClass,
+    cfg
+  }) => {
+    if (!fileData.toc) {
+      return null;
+    }
+    const id = `toc-${numTocs++}`;
+    return /* @__PURE__ */ jsxs13("div", { class: classNames(displayClass, "toc"), children: [
+      /* @__PURE__ */ jsxs13(
+        "button",
+        {
+          type: "button",
+          class: fileData.collapseToc ? "collapsed toc-header" : "toc-header",
+          "aria-controls": id,
+          "aria-expanded": !fileData.collapseToc,
+          children: [
+            /* @__PURE__ */ jsx23("h3", { children: i18n(cfg.locale).components.tableOfContents.title }),
+            /* @__PURE__ */ jsx23(
+              "svg",
+              {
+                xmlns: "http://www.w3.org/2000/svg",
+                width: "24",
+                height: "24",
+                viewBox: "0 0 24 24",
+                fill: "none",
+                stroke: "currentColor",
+                "stroke-width": "2",
+                "stroke-linecap": "round",
+                "stroke-linejoin": "round",
+                class: "fold",
+                children: /* @__PURE__ */ jsx23("polyline", { points: "6 9 12 15 18 9" })
+              }
+            )
+          ]
+        }
+      ),
+      /* @__PURE__ */ jsx23(
+        OverflowList2,
+        {
+          id,
+          class: fileData.collapseToc ? "collapsed toc-content" : "toc-content",
+          children: fileData.toc.map((tocEntry) => /* @__PURE__ */ jsx23("li", { class: `depth-${tocEntry.depth}`, children: /* @__PURE__ */ jsx23("a", { href: `#${tocEntry.slug}`, "data-for": tocEntry.slug, children: tocEntry.text }) }, tocEntry.slug))
+        }
+      )
+    ] });
+  }, "TableOfContents");
+  TableOfContents2.css = toc_default;
+  TableOfContents2.afterDOMLoaded = concatenateResources(toc_inline_default, overflowListAfterDOMLoaded);
+  const LegacyTableOfContents = /* @__PURE__ */ __name(({ fileData, cfg }) => {
+    if (!fileData.toc) {
+      return null;
+    }
+    return /* @__PURE__ */ jsxs13("details", { class: "toc", open: !fileData.collapseToc, children: [
+      /* @__PURE__ */ jsx23("summary", { children: /* @__PURE__ */ jsx23("h3", { children: i18n(cfg.locale).components.tableOfContents.title }) }),
+      /* @__PURE__ */ jsx23("ul", { children: fileData.toc.map((tocEntry) => /* @__PURE__ */ jsx23("li", { class: `depth-${tocEntry.depth}`, children: /* @__PURE__ */ jsx23("a", { href: `#${tocEntry.slug}`, "data-for": tocEntry.slug, children: tocEntry.text }) }, tocEntry.slug)) })
+    ] });
+  }, "LegacyTableOfContents");
+  LegacyTableOfContents.css = legacyToc_default;
+  return layout === "modern" ? TableOfContents2 : LegacyTableOfContents;
+}), "default");
 
 // quartz/components/styles/explorer.scss
 var explorer_default = "";
@@ -13462,7 +13540,7 @@ var explorer_inline_default = "";
 
 // quartz/components/Explorer.tsx
 import { jsx as jsx24, jsxs as jsxs14 } from "preact/jsx-runtime";
-var defaultOptions14 = {
+var defaultOptions15 = {
   folderDefaultState: "collapsed",
   folderClickBehavior: "link",
   useSavedState: true,
@@ -13487,7 +13565,7 @@ var defaultOptions14 = {
 };
 var numExplorers = 0;
 var Explorer_default = /* @__PURE__ */ __name(((userOpts) => {
-  const opts = { ...defaultOptions14, ...userOpts };
+  const opts = { ...defaultOptions15, ...userOpts };
   const { OverflowList: OverflowList2, overflowListAfterDOMLoaded } = OverflowList_default();
   const Explorer = /* @__PURE__ */ __name(({ cfg, displayClass }) => {
     const id = `explorer-${numExplorers++}`;
@@ -13644,7 +13722,7 @@ var graph_default = "";
 
 // quartz/components/Graph.tsx
 import { jsx as jsx26, jsxs as jsxs15 } from "preact/jsx-runtime";
-var defaultOptions15 = {
+var defaultOptions16 = {
   localGraph: {
     drag: true,
     zoom: true,
@@ -13678,8 +13756,8 @@ var defaultOptions15 = {
 };
 var Graph_default = /* @__PURE__ */ __name(((opts) => {
   const Graph = /* @__PURE__ */ __name(({ displayClass, cfg }) => {
-    const localGraph = { ...defaultOptions15.localGraph, ...opts?.localGraph };
-    const globalGraph = { ...defaultOptions15.globalGraph, ...opts?.globalGraph };
+    const localGraph = { ...defaultOptions16.localGraph, ...opts?.localGraph };
+    const globalGraph = { ...defaultOptions16.globalGraph, ...opts?.globalGraph };
     return /* @__PURE__ */ jsxs15("div", { class: classNames(displayClass, "graph"), children: [
       /* @__PURE__ */ jsx26("h3", { children: i18n(cfg.locale).components.graph.title }),
       /* @__PURE__ */ jsxs15("div", { class: "graph-outer", children: [
@@ -13717,11 +13795,11 @@ var backlinks_default = "";
 
 // quartz/components/Backlinks.tsx
 import { jsx as jsx27, jsxs as jsxs16 } from "preact/jsx-runtime";
-var defaultOptions16 = {
+var defaultOptions17 = {
   hideWhenEmpty: true
 };
 var Backlinks_default = /* @__PURE__ */ __name(((opts) => {
-  const options2 = { ...defaultOptions16, ...opts };
+  const options2 = { ...defaultOptions17, ...opts };
   const { OverflowList: OverflowList2, overflowListAfterDOMLoaded } = OverflowList_default();
   const Backlinks = /* @__PURE__ */ __name(({
     fileData,
@@ -13752,12 +13830,12 @@ var search_inline_default = "";
 
 // quartz/components/Search.tsx
 import { jsx as jsx28, jsxs as jsxs17 } from "preact/jsx-runtime";
-var defaultOptions17 = {
+var defaultOptions18 = {
   enablePreview: true
 };
 var Search_default = /* @__PURE__ */ __name(((userOpts) => {
   const Search = /* @__PURE__ */ __name(({ displayClass, cfg }) => {
-    const opts = { ...defaultOptions17, ...userOpts };
+    const opts = { ...defaultOptions18, ...userOpts };
     const searchPlaceholder = i18n(cfg.locale).components.search.searchBarPlaceholder;
     return /* @__PURE__ */ jsxs17("div", { class: classNames(displayClass, "search"), children: [
       /* @__PURE__ */ jsxs17("button", { class: "search-button", children: [
@@ -13811,6 +13889,17 @@ var Footer_default = /* @__PURE__ */ __name(((opts) => {
 
 // quartz/components/DesktopOnly.tsx
 import { jsx as jsx30 } from "preact/jsx-runtime";
+var DesktopOnly_default = /* @__PURE__ */ __name(((component) => {
+  const Component = component;
+  const DesktopOnly = /* @__PURE__ */ __name((props) => {
+    return /* @__PURE__ */ jsx30(Component, { displayClass: "desktop-only", ...props });
+  }, "DesktopOnly");
+  DesktopOnly.displayName = component.displayName;
+  DesktopOnly.afterDOMLoaded = component?.afterDOMLoaded;
+  DesktopOnly.beforeDOMLoaded = component?.beforeDOMLoaded;
+  DesktopOnly.css = component?.css;
+  return DesktopOnly;
+}), "default");
 
 // quartz/components/MobileOnly.tsx
 import { jsx as jsx31 } from "preact/jsx-runtime";
@@ -13834,7 +13923,7 @@ var breadcrumbs_default = "";
 
 // quartz/components/Breadcrumbs.tsx
 import { jsx as jsx33, jsxs as jsxs20 } from "preact/jsx-runtime";
-var defaultOptions18 = {
+var defaultOptions19 = {
   spacerSymbol: "\u276F",
   rootName: "Home",
   resolveFrontmatterTitle: true,
@@ -13848,7 +13937,7 @@ function formatCrumb(displayName, baseSlug, currentSlug) {
 }
 __name(formatCrumb, "formatCrumb");
 var Breadcrumbs_default = /* @__PURE__ */ __name(((opts) => {
-  const options2 = { ...defaultOptions18, ...opts };
+  const options2 = { ...defaultOptions19, ...opts };
   const Breadcrumbs = /* @__PURE__ */ __name(({
     fileData,
     allFiles,
@@ -14126,7 +14215,10 @@ var sharedPageComponents = {
         }
       }),
       condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/graph", "condition")
-    })
+    }),
+    DesktopOnly_default(TableOfContents_default()),
+    DesktopOnly_default(Backlinks_default()),
+    DesktopOnly_default(Explorer_default())
   ],
   footer: Footer_default({
     links: {
@@ -14168,8 +14260,9 @@ var defaultContentPageLayout = {
         { Component: ReaderMode_default() }
       ]
     }),
-    Explorer_default(),
-    Backlinks_default()
+    DesktopOnly_default(TableOfContents_default()),
+    DesktopOnly_default(Backlinks_default()),
+    DesktopOnly_default(Explorer_default())
   ],
   right: []
 };
@@ -14530,7 +14623,7 @@ var FolderPage = /* @__PURE__ */ __name((userOpts) => {
 // quartz/plugins/emitters/contentIndex.tsx
 import { toHtml as toHtml2 } from "hast-util-to-html";
 import { jsx as jsx39 } from "preact/jsx-runtime";
-var defaultOptions19 = {
+var defaultOptions20 = {
   enableSiteMap: true,
   enableRSS: true,
   rssLimit: 10,
@@ -14582,7 +14675,7 @@ function generateRSSFeed(cfg, idx, limit) {
 }
 __name(generateRSSFeed, "generateRSSFeed");
 var ContentIndex = /* @__PURE__ */ __name((opts) => {
-  opts = { ...defaultOptions19, ...opts };
+  opts = { ...defaultOptions20, ...opts };
   return {
     name: "ContentIndex",
     async *emit(ctx, content) {

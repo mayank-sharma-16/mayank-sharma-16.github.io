@@ -58,6 +58,9 @@ export const sharedPageComponents: SharedLayout = {
       }),
       condition: (page) => page.fileData.slug === "tools/graph",
     }),
+    Component.DesktopOnly(Component.TableOfContents()),
+    Component.DesktopOnly(Component.Backlinks()),
+    Component.DesktopOnly(Component.Explorer()),
   ],
   footer: Component.Footer({
     links: {
@@ -101,10 +104,12 @@ export const defaultContentPageLayout: PageLayout = {
         { Component: Component.ReaderMode() },
       ],
     }),
-    Component.Explorer(),
-    Component.Backlinks()
+    Component.DesktopOnly(Component.TableOfContents()),
+    Component.DesktopOnly(Component.Backlinks()),
+    Component.DesktopOnly(Component.Explorer()),
   ],
   right: [],
+
 }
 
 // components for pages that display lists of pages (e.g. tags or folders)

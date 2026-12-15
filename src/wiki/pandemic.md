@@ -223,7 +223,9 @@ title: Pandemic
 
 - 1883 CE: Robert Koch isolates Vibrio cholerae
 
-- 1889 CE: Following the outbreak of H2N2/H3N8 influenza in St. Petersburg and Bukhara documented by physician Oskar Heyfelder in *St. Petersburger Medicinische Wochenschrift*, London neurologist Julius Althaus began cataloging acute post-viral delirium and "nervous exhaustion" among British patients. Morphine and brandy are prescribed as standard convalescence therapy.
+- 1889 CE: Following the outbreak of H2N2/H3N8 influenza in St. Petersburg and Bukhara documented by physician Oskar Heyfelder in *St. Petersburger Medicinische Wochenschrift*, London neurologist Julius Althaus began cataloging acute post-viral delirium and "nervous exhaustion" among British patients. Morphine and brandy are prescribed as standard convalescence therapy as almost 1 million people are killed.
+
+- 1899 CE: The Sixth Cholera Pandemic spreads from India across the Middle East, North Africa, Eastern Europe, and Russia
 
 - 1890 CE: London neurologist Julius Althaus published clinical cases in The Lancet ("*On Some Sequelae of Influenza*") showing that H2N2/H3N8 influenza directly induced severe melancholia and suicidal mania, creating a cohort of patients dependent on laudanum, brandy, and cocaine tonics prescribed specifically to treat post-viral "neurasthenia."
 
@@ -251,11 +253,17 @@ title: Pandemic
 
 - 1911 CE: Scottish medical missionary Dugald Christie records in *Thirty Years in Moukden* that terrified residents of Mukden turned to baijiu spirits and opium during the pneumonic plague lockdowns.
 
+- 1915 CE: Encephalitis Lethargica Pandemic (also called "Sleepy Sickness") began to spread
+
 - 1918 CE: At the Boston Psychopathic Hospital, psychiatrist Karl Menninger admitted 100 patients in a three-month span with acute post-influenzal delirium and "dementia praecox" (schizophrenia-like psychosis), while Vienna neurologist Constantin von Economo linked post-flu catatonia and psychosis to encephalitis lethargica.
 
 - 1918 CE: Editor George H. Simmons publishes an editorial in the *Journal of the American Medical Association (JAMA)* endorsing medicinal whiskey for H1N1 Spanish Flu convalescence across the United States.
 
 - 1918 CE: During peak H1N1 Spanish Flu mortality, the American Medical Association (AMA) overturned its prior anti-alcohol stance to endorse medicinal whiskey for influenza treatment
+
+- 1918 CE: The Influenza A (H1N1), also called the "Spanish Flu", emerges 
+
+- 1918 CE: Louse-borne typhus begins to spread from Russia across Eastern Europe after WWI and the Russian Civil War
 
 - 1919 CE: Australian physician J. H. L. Cumpston documents in *Influenza and Maritime Quarantine* in Australia (Service Publication No. 18) acute shortages of medicinal brandy and whisky caused by surging public demand during the pneumonic influenza wave in Sydney and Melbourne.
 
@@ -264,6 +272,8 @@ title: Pandemic
 - 1919 CE: Vienna neurologist Constantin von Economo linked post-flu basal ganglia damage (encephalitis lethargica) to severe catatonia, parkinsonism, and compulsive behavioral disorders.
 
 - 1919 CE: The U.S. Congress ratified the 18th Amendment and passed the Volstead Act, cutting legal alcohol supplies during peak pandemic bereavement.
+
+- 1920: The Spanish Flu has infected about one-third of the global population and kills 25-100 million people
 
 - 17-01-1920 CE: Enforcement of U.S. National Prohibition began on January 17 alongside the fourth H1N1 influenza wave
 
@@ -277,19 +287,33 @@ title: Pandemic
 
 - 1921 CE: New York State Hospital Commission statistician Horatio M. Pollock documented surging admissions at Manhattan State Hospital for toxic psychoses caused directly by bootleg liquor with methanol consumed during the 1918–1920 influenza waves and post-viral neurological damage.
 
+- 1923 CE: Over 800,000 people die as a result of the Sixth Cholera Pandemic
+
+- 1922 CE: The Russian typhus pandemic results in the deaths of 2-3 million people
+
+- 1926 CE: The "Sleepy Sickness" epidemic kills about 500,000 people around the world and left survivors with severe post-encephalitic parkinsonism
+
 - 1957 CE: British psychiatrist Denis Leigh documents in the *British Medical Journal (BMJ)* acute post-influenzal depressive states requiring barbiturate and amphetamine treatment following the Asian Flu wave in London.
 
 - 1957 CE: During the H2N2 "Asian Flu" outbreak, clinicians at Maudsley Hospital (London) and Johns Hopkins Hospital (Baltimore) recorded acute post-febrile psychoses, abnormal EEGs, and severe restlessness appearing 2 to 10 days after fever onset.
 
+- 1958 CE: The H2N2 flu kills around 1-4 million people globally
+
 - 1958 CE: Secondary H2N2 waves swept through Uusimaa County (Helsinki), Finland, creating a prenatal exposure cohort analyzed by Sarnoff Mednick to demonstrate elevated adult schizophrenia rates following second-trimester maternal influenza.
 
 - 1960 CE: The Third Plague Pandemic, which emerged first in 1855, reaches a total of 12 to 15 million lives killed before subsiding
+
+- 1961 CE: The Seventh Cholera Pandemic, originating in Sulawesi, Indonesia, spreads across Asia, Africa, Europe, and Latin America
 
 - 1968 CE: The H3N2 "Hong Kong Flu" arrived in San Francisco, California via returning Vietnam War military personnel, colliding with widespread heroin dependence among servicemen and triggering acute hospital delirium at Walter Reed Army Medical Center.
 
 - 1969 CE: Peak H3N2 mortality in London and New York City coincided with the rapid expansion of Vincent Dole and Marie Nyswander’s methadone maintenance program at Rockefeller University and Beth Israel Medical Center.
 
 - 1969 CE: Peak H3N2 respiratory hospitalizations in New York City forced Vincent Dole and Marie Nyswander at Beth Israel Medical Center to establish inpatient methadone stabilization protocols so opioid-dependent patients could survive viral pneumonia without leaving care against medical advice.
+
+- 1977 CE: A re-emergence of Influenza A (H1N1) in Russia emerges, primarily affecting individuals born after 1957
+
+- 1981 CE: HIV/AIDS is first recognized clinically
 
 - 1981 CE: UCLA immunologist Michael Gottlieb reported the first Pneumocystis pneumonia cases in Los Angeles, triggering acute panic and disenfranchised grief among patients at San Francisco General Hospital.
 
@@ -343,9 +367,13 @@ title: Pandemic
 
 - 1996 CE: Following David Ho’s breakthroughs with protease inhibitors (saquinavir, ritonavir, indinavir) and Highly Active Antiretroviral Therapy (HAART) presented at the XI International AIDS Conference in Vancouver, HIV mortality plummeted, shifting psychiatric care toward cytochrome P450 drug interactions between antiretrovirals, methadone, and antidepressants
 
+- 2002 CE: SARS-CoV originates in Guangdong, China
+
 - 2003 CE: During the SARS-CoV-1 outbreak in Toronto, Mount Sinai Hospital psychiatrist Robert Maunder documented acute stress disorder, quarantine isolation trauma, and PTSD symptoms in 29% to 35% of frontline hospital staff.
 
 - 2003 CE: Psychiatrist Robert Maunder documents in the Canadian Medical Association Journal (CMAJ) elevated acute stress and alcohol self-medication among healthcare staff quarantined at Mount Sinai Hospital in Toronto during the SARS-CoV-1 outbreak.
+
+- 2004 CE: SARS-CoV spreads to 29 countries and territories, infecting over 8000 people and killing 774 before it's contained
 
 - 2004 CE: Psychiatrist Chua Siew Eng documents in the Canadian Journal of Psychiatry elevated post-outbreak alcohol consumption and persistent psychological distress among SARS survivors and healthcare workers in Hong Kong.
 
@@ -355,21 +383,37 @@ title: Pandemic
 
 - 2009 CE: During the H1N1 "Swine Flu" pandemic, the Japanese Ministry of Health and FDA investigated neuropsychiatric adverse events like delirium and suicidal behavior, linked to oseltamivir (Tamiflu) and acute H1N1 encephalopathy in pediatric and young adult patients. 
 
+- 2009 CE: A novel Influenza A (H1N1)pdm09 strain emerges from Mexico, called "Swine Flue"
+
 - 08-2010 CE: The second H1N1 wave overlapped with the peak of U.S. OxyContin reformulation (August 2010), accelerating a nationwide shift from prescription opioids to illicit heroin in Appalachia and the Rust Belt while primary care clinics remained strained.
+
+- 2010 CE: Swine Flu infects 700 million to 1.4 billion people and kills 150k to 575k
+
+- 2013 CE: West African Ebola emerges in Guinea and spreads across Libera, Sierra Leone, and other countries
 
 - 2014 CE: During the West African Ebola epidemic, the closure of the Kissy Psychiatric Hospital in Freetown, Sierra Leone forced psychiatric nurse Andrew Muana and colleagues at Kenema Government Hospital to establish emergency decentralized psychological first aid units for Ebola survivors and bereaved families.
 
 - 2014 CE: UNODC researchers document in the *UNODC World Drug Report* that West African Ebola quarantine lockdowns and mass bereavement triggered widespread non-medical tramadol and ogogoro spirit consumption in Sierra Leone and Liberia.
 
+- 2015 CE: The Zika Virus spreads across Brazil, South and Central America, the Caribbean, and the Pacific. Researchers link it to microcephaly and Guillain-Barré syndrome.
+
 - 2015 CE: Mental health specialist Sarah Harrison documents in the International Medical Corps (IMC) Sierra Leone MHPSS Assessment Report over 45% PTSD prevalence accompanied by heavy alcohol and tramadol self-medication among Ebola survivors in Kenema District.
 
 - 2015 CE: Peak Ebola quarantine enforcement in Monrovia (Liberia), Conakry (Guinea), and Kenema District (Sierra Leone) produced severe survivor stigmatization, PTSD (affecting over 45% of surveyed survivors), and elevated alcohol and tramadol coping.
 
+- 2016 CE: The West African Ebola epidemic claims 11,300 people
+
 - 2016 CE: Public health researcher Mohammed Jalloh documents in BMJ Global Health elevated alcohol and non-medical tramadol use among bereaved communities in Sierra Leone one year after the West African Ebola outbreak.
+
+- 2019 CE: SARS-CoV-2, also called COVID-19, emerges in Wuhan China
 
 - 12-2019 CE: SARS-CoV-2 emerged in Wuhan, China, colliding directly with a U.S. synthetic opioid crisis documented by CDC NCHS data at over 70,000 annual overdose deaths.
 
-- 03-2020 CE: the DEA and SAMHSA invoked the Ryan Haight Act public health emergency exception to permit audio-only telehealth prescribing of buprenorphine (Suboxone) and take-home methadone; simultaneously, lockdowns and isolated drug use drove U.S. overdose deaths up ~30% to over 91,000, while Oregon voters passed Measure 110 decriminalizing drug possession.
+- 03-2020 CE: The DEA and SAMHSA invoked the Ryan Haight Act public health emergency exception to permit audio-only telehealth prescribing of buprenorphine (Suboxone) and take-home methadone
+
+- 2020 CE: Lockdowns and isolated drug use drove U.S. overdose deaths up about 30%, to over 91,000
+
+- 2020 CE: Oregon voters passed Measure 110 decriminalizing drug possession.
 
 - 2020 CE: Psychiatrist Nora Volkow documents in JAMA surging emergency department visits for opioid and stimulant overdoses across the United States during the initial COVID-19 stay-at-home orders.
 
@@ -386,6 +430,8 @@ title: Pandemic
 - 2022 CE: U.S. overdose deaths peaked at roughly 110,000
 
 - 2022 CE: Physician-researcher Brian P. Lee documents in *Annals of Internal Medicine* a sustained 20%+ increase in heavy alcohol consumption alongside surging alcohol-associated liver disease mortality following COVID-19 lockdowns.
+
+- 2022 CE: The WHO creates a Public Health Emergency of International Concern for the "Monkeypox virus", which breaks out in over 110 countries outside of historic hotspots
 
 - 29-12-2022 CE: President Joe Biden signed the Consolidated Appropriations Act, enacting the Mainstreaming Addiction Treatment (MAT) Act (eliminating the federal DATA-2000 "X-waiver" for buprenorphine) and the MATE Act.
 
@@ -404,3 +450,7 @@ title: Pandemic
 - 2025 CE: The DEA and HHS extended COVID-era telemedicine prescribing flexibilities for buprenorphine through the end of the year while NIDA's Monitoring the Future survey (University of Michigan) confirmed sustained post-pandemic lows in adolescent alcohol and illicit drug use alongside persistently elevated adult stimulant and alcohol-related liver mortality.
 
 - 01-06-2026 CE: SAMHSA formally decommissioned the Behavioral Waiver Notification System (BWNS) following the permanent post-pandemic integration of buprenorphine prescribing into general medical care, cementing hybrid telehealth and community naloxone distribution as standard infrastructure.
+
+- 2026: The following pandemics are considered ongoing: Seventh Cholera Pandemic (1.4m-9.3m); HIV/AIDS (45m)
+
+- 2026 CE: The COVID-19 virus strains are thought to have caused somewhere between 7.1 and 38 million deaths globally
