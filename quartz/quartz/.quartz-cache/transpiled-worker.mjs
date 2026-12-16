@@ -27,8 +27,8 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 
 // quartz/util/emojimap.json
 var require_emojimap = __commonJS({
-  "quartz/util/emojimap.json"(exports, module) {
-    module.exports = {
+  "quartz/util/emojimap.json"(exports, module2) {
+    module2.exports = {
       codePointToName: {
         "1F600": "grinning face",
         "1F603": "grinning face with big eyes",
@@ -12354,59 +12354,59 @@ var FileTrieNode = class _FileTrieNode {
     this.displayNameOverride = name;
   }
   get slug() {
-    const path13 = joinSegments(...this.slugSegments);
+    const path14 = joinSegments(...this.slugSegments);
     if (this.isFolder) {
-      return joinSegments(path13, "index");
+      return joinSegments(path14, "index");
     }
-    return path13;
+    return path14;
   }
   get slugSegment() {
     return this.slugSegments[this.slugSegments.length - 1];
   }
-  makeChild(path13, file) {
-    const fullPath = [...this.slugSegments, path13[0]];
+  makeChild(path14, file) {
+    const fullPath = [...this.slugSegments, path14[0]];
     const child = new _FileTrieNode(fullPath, file);
     this.children.push(child);
     return child;
   }
-  insert(path13, file) {
-    if (path13.length === 0) {
+  insert(path14, file) {
+    if (path14.length === 0) {
       throw new Error("path is empty");
     }
     this.isFolder = true;
-    const segment = path13[0];
-    if (path13.length === 1) {
+    const segment = path14[0];
+    if (path14.length === 1) {
       if (segment === "index") {
         this.data ??= file;
       } else {
-        this.makeChild(path13, file);
+        this.makeChild(path14, file);
       }
-    } else if (path13.length > 1) {
-      const child = this.children.find((c) => c.slugSegment === segment) ?? this.makeChild(path13, void 0);
+    } else if (path14.length > 1) {
+      const child = this.children.find((c) => c.slugSegment === segment) ?? this.makeChild(path14, void 0);
       const fileParts = file.filePath.split("/");
-      child.fileSegmentHint = fileParts.at(-path13.length);
-      child.insert(path13.slice(1), file);
+      child.fileSegmentHint = fileParts.at(-path14.length);
+      child.insert(path14.slice(1), file);
     }
   }
   // Add new file to trie
   add(file) {
     this.insert(file.slug.split("/"), file);
   }
-  findNode(path13) {
-    if (path13.length === 0 || path13.length === 1 && path13[0] === "index") {
+  findNode(path14) {
+    if (path14.length === 0 || path14.length === 1 && path14[0] === "index") {
       return this;
     }
-    return this.children.find((c) => c.slugSegment === path13[0])?.findNode(path13.slice(1));
+    return this.children.find((c) => c.slugSegment === path14[0])?.findNode(path14.slice(1));
   }
-  ancestryChain(path13) {
-    if (path13.length === 0 || path13.length === 1 && path13[0] === "index") {
+  ancestryChain(path14) {
+    if (path14.length === 0 || path14.length === 1 && path14[0] === "index") {
       return [this];
     }
-    const child = this.children.find((c) => c.slugSegment === path13[0]);
+    const child = this.children.find((c) => c.slugSegment === path14[0]);
     if (!child) {
       return void 0;
     }
-    const childPath = child.ancestryChain(path13.slice(1));
+    const childPath = child.ancestryChain(path14.slice(1));
     if (!childPath) {
       return void 0;
     }
@@ -12454,7 +12454,7 @@ var FileTrieNode = class _FileTrieNode {
    * @returns array containing folder state for trie
    */
   getFolderPaths() {
-    return this.entries().filter(([_, node]) => node.isFolder).map(([path13, _]) => path13);
+    return this.entries().filter(([_, node]) => node.isFolder).map(([path14, _]) => path14);
   }
 };
 
@@ -13278,8 +13278,8 @@ var Head_default = /* @__PURE__ */ __name((() => {
     const description = fileData.frontmatter?.socialDescription ?? fileData.frontmatter?.description ?? unescapeHTML(fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description);
     const { css, js, additionalHead } = externalResources;
     const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`);
-    const path13 = url.pathname;
-    const baseDir = fileData.slug === "404" ? path13 : pathToRoot(fileData.slug);
+    const path14 = url.pathname;
+    const baseDir = fileData.slug === "404" ? path14 : pathToRoot(fileData.slug);
     const iconPath = joinSegments(baseDir, "static/icon.png");
     const socialUrl = fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug);
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
@@ -14030,27 +14030,128 @@ var ConditionalRender_default = /* @__PURE__ */ __name(((config2) => {
   return ConditionalRender;
 }), "default");
 
+// quartz/components/GlobalTimeline.tsx
+import { jsx as jsx37 } from "preact/jsx-runtime";
+var GlobalTimeline_default = /* @__PURE__ */ __name((() => {
+  const GlobalTimeline = /* @__PURE__ */ __name(({ fileData }) => {
+    if (fileData.slug !== "tools/timeline") return null;
+    return /* @__PURE__ */ jsx37("div", { id: "global-timeline-container", children: /* @__PURE__ */ jsx37("p", { className: "timeline-status", children: "Loading timeline..." }) });
+  }, "GlobalTimeline");
+  GlobalTimeline.afterDOMLoaded = `
+    document.addEventListener("nav", () => {
+      const container = document.getElementById("global-timeline-container");
+      if (!container) return;
+
+      const jsonPath = new URL("../static/timeline.json", window.location.href).pathname;
+
+      fetch(jsonPath)
+        .then((res) => {
+          if (!res.ok) throw new Error("Failed to load timeline.json");
+          return res.json();
+        })
+        .then((events) => {
+          if (!Array.isArray(events) || events.length === 0) {
+            container.innerHTML = "<p>No timeline events found in wiki articles.</p>";
+            return;
+          }
+
+          const ul = document.createElement("ul");
+          ul.className = "global-timeline-list";
+
+          events.forEach((ev) => {
+            const li = document.createElement("li");
+            li.className = "global-timeline-item";
+
+            const dateEl = document.createElement("strong");
+            dateEl.textContent = ev.displayDate + ": ";
+
+            const textEl = document.createElement("span");
+            textEl.textContent = ev.synthesizedText + " ";
+
+            const sourcesSpan = document.createElement("span");
+            sourcesSpan.className = "timeline-sources";
+            sourcesSpan.appendChild(document.createTextNode("("));
+
+            ev.descriptions.forEach((d, idx) => {
+              const a = document.createElement("a");
+              a.href = "../" + d.sourceSlug;
+              a.className = "internal";
+              a.textContent = d.sourceTitle;
+              sourcesSpan.appendChild(a);
+
+              if (idx < ev.descriptions.length - 1) {
+                sourcesSpan.appendChild(document.createTextNode(", "));
+              }
+            });
+
+            sourcesSpan.appendChild(document.createTextNode(")"));
+
+            li.appendChild(dateEl);
+            li.appendChild(textEl);
+            li.appendChild(sourcesSpan);
+            ul.appendChild(li);
+          });
+
+          container.innerHTML = "";
+          container.appendChild(ul);
+        })
+        .catch((err) => {
+          console.error(err);
+          container.innerHTML = "<p>Error loading timeline data.</p>";
+        });
+    });
+  `;
+  GlobalTimeline.css = `
+    .global-timeline-list {
+      list-style: none;
+      padding-left: 1.25rem;
+      border-left: 2px solid var(--lightgray);
+      margin-top: 1.5rem;
+    }
+    .global-timeline-item {
+      position: relative;
+      margin-bottom: 1rem;
+      line-height: 1.5;
+    }
+    .global-timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -1.55rem;
+      top: 0.45rem;
+      width: 0.5rem;
+      height: 0.5rem;
+      border-radius: 50%;
+      background-color: var(--secondary);
+    }
+    .timeline-sources {
+      font-size: 0.85em;
+      color: var(--gray);
+    }
+  `;
+  return GlobalTimeline;
+}), "default");
+
 // quartz/components/scripts/pagechat.inline.ts
 var pagechat_inline_default = "";
 
 // quartz/components/PageChat.tsx
-import { jsx as jsx37, jsxs as jsxs21 } from "preact/jsx-runtime";
+import { jsx as jsx38, jsxs as jsxs21 } from "preact/jsx-runtime";
 var PageChat = /* @__PURE__ */ __name(() => {
   return /* @__PURE__ */ jsxs21("div", { id: "page-chat-root", children: [
-    /* @__PURE__ */ jsx37("button", { id: "page-chat-toggle", "aria-label": "Ask this page", children: "Ask Page AI" }),
+    /* @__PURE__ */ jsx38("button", { id: "page-chat-toggle", "aria-label": "Ask this page", children: "Ask Page AI" }),
     /* @__PURE__ */ jsxs21("div", { id: "page-chat-panel", hidden: true, children: [
       /* @__PURE__ */ jsxs21("div", { id: "page-chat-header", children: [
-        /* @__PURE__ */ jsx37("strong", { children: "Ask About This Page" }),
-        /* @__PURE__ */ jsx37("button", { id: "page-chat-close", "aria-label": "Close", children: "\u2715" })
+        /* @__PURE__ */ jsx38("strong", { children: "Ask About This Page" }),
+        /* @__PURE__ */ jsx38("button", { id: "page-chat-close", "aria-label": "Close", children: "\u2715" })
       ] }),
-      /* @__PURE__ */ jsx37("div", { id: "page-chat-status", children: 'Click "Load Model" to enable local Q&A (~750 MB one-time cache).' }),
+      /* @__PURE__ */ jsx38("div", { id: "page-chat-status", children: 'Click "Load Model" to enable local Q&A (~750 MB one-time cache).' }),
       /* @__PURE__ */ jsxs21("div", { id: "page-chat-progress-wrap", hidden: true, children: [
-        /* @__PURE__ */ jsx37("progress", { id: "page-chat-progress", value: "0", max: "100" }),
-        /* @__PURE__ */ jsx37("span", { id: "page-chat-progress-detail", children: "0 MB" })
+        /* @__PURE__ */ jsx38("progress", { id: "page-chat-progress", value: "0", max: "100" }),
+        /* @__PURE__ */ jsx38("span", { id: "page-chat-progress-detail", children: "0 MB" })
       ] }),
-      /* @__PURE__ */ jsx37("div", { id: "page-chat-answer" }),
+      /* @__PURE__ */ jsx38("div", { id: "page-chat-answer" }),
       /* @__PURE__ */ jsxs21("form", { id: "page-chat-form", children: [
-        /* @__PURE__ */ jsx37(
+        /* @__PURE__ */ jsx38(
           "input",
           {
             id: "page-chat-input",
@@ -14059,7 +14160,7 @@ var PageChat = /* @__PURE__ */ __name(() => {
             disabled: true
           }
         ),
-        /* @__PURE__ */ jsx37("button", { id: "page-chat-submit", type: "submit", children: "Load Model" })
+        /* @__PURE__ */ jsx38("button", { id: "page-chat-submit", type: "submit", children: "Load Model" })
       ] })
     ] })
   ] });
@@ -14111,9 +14212,9 @@ var Game2048_default = /* @__PURE__ */ __name((() => Game2048), "default");
 var coachstudio_inline_default = "";
 
 // quartz/components/CoachStudio.tsx
-import { jsx as jsx38 } from "preact/jsx-runtime";
+import { jsx as jsx39 } from "preact/jsx-runtime";
 var CoachStudio = /* @__PURE__ */ __name(() => {
-  return /* @__PURE__ */ jsx38("div", { id: "coach-studio-mount" });
+  return /* @__PURE__ */ jsx39("div", { id: "coach-studio-mount" });
 }, "CoachStudio");
 CoachStudio.afterDOMLoaded = coachstudio_inline_default;
 CoachStudio.css = `
@@ -14186,6 +14287,10 @@ var sharedPageComponents = {
     ConditionalRender_default({
       component: Game2048_default(),
       condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/2048", "condition")
+    }),
+    ConditionalRender_default({
+      component: GlobalTimeline_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/timeline", "condition")
     }),
     ConditionalRender_default({
       component: AkariGame_default(),
@@ -14622,7 +14727,7 @@ var FolderPage = /* @__PURE__ */ __name((userOpts) => {
 
 // quartz/plugins/emitters/contentIndex.tsx
 import { toHtml as toHtml2 } from "hast-util-to-html";
-import { jsx as jsx39 } from "preact/jsx-runtime";
+import { jsx as jsx40 } from "preact/jsx-runtime";
 var defaultOptions20 = {
   enableSiteMap: true,
   enableRSS: true,
@@ -14733,7 +14838,7 @@ var ContentIndex = /* @__PURE__ */ __name((opts) => {
       if (opts?.enableRSS) {
         return {
           additionalHead: [
-            /* @__PURE__ */ jsx39(
+            /* @__PURE__ */ jsx40(
               "link",
               {
                 rel: "alternate",
@@ -15243,7 +15348,7 @@ var NotFoundPage = /* @__PURE__ */ __name(() => {
       const cfg = ctx.cfg.configuration;
       const slug = "404";
       const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`);
-      const path13 = url.pathname;
+      const path14 = url.pathname;
       const notFound = i18n(cfg.locale).pages.error.title;
       const [tree, vfile] = defaultProcessedContent({
         slug,
@@ -15251,7 +15356,7 @@ var NotFoundPage = /* @__PURE__ */ __name(() => {
         description: notFound,
         frontmatter: { title: notFound, tags: [] }
       });
-      const externalResources = pageResources(path13, resources);
+      const externalResources = pageResources(path14, resources);
       const componentData = {
         ctx,
         fileData: vfile.data,
@@ -15272,6 +15377,308 @@ var NotFoundPage = /* @__PURE__ */ __name(() => {
     }
   };
 }, "NotFoundPage");
+
+// quartz/plugins/emitters/timeline.ts
+import module from "node:module";
+import { toString as toString3 } from "hast-util-to-string";
+import crypto from "crypto";
+import fs8 from "fs";
+import path12 from "path";
+if (typeof module.registerHooks === "function") {
+  module.registerHooks({
+    resolve(specifier, context, nextResolve) {
+      if (specifier === "sharp" && context.parentURL?.includes("transformers")) {
+        return { url: "virtual:no-sharp", shortCircuit: true };
+      }
+      return nextResolve(specifier, context);
+    },
+    load(url, context, nextLoad) {
+      if (url === "virtual:no-sharp") {
+        return {
+          format: "module",
+          source: "const noop = () => {}; export default noop;",
+          shortCircuit: true
+        };
+      }
+      return nextLoad(url, context);
+    }
+  });
+}
+function parseHistoricalDate(dateStr) {
+  const clean = dateStr.trim().toUpperCase();
+  const match = clean.match(/^(\d+)\s*(BCE|BC|CE|AD)?$/);
+  if (!match) return 0;
+  const year = parseInt(match[1], 10);
+  const era = match[2];
+  return era === "BCE" || era === "BC" ? -year : year;
+}
+__name(parseHistoricalDate, "parseHistoricalDate");
+function cosineSimilarity(vecA, vecB) {
+  let dot = 0;
+  let normA = 0;
+  let normB = 0;
+  for (let i = 0; i < vecA.length; i++) {
+    dot += vecA[i] * vecB[i];
+    normA += vecA[i] * vecA[i];
+    normB += vecB[i] * vecB[i];
+  }
+  if (normA === 0 || normB === 0) return 0;
+  return dot / (Math.sqrt(normA) * Math.sqrt(normB));
+}
+__name(cosineSimilarity, "cosineSimilarity");
+var transformersPromise = null;
+function loadTransformersNode() {
+  if (!transformersPromise) {
+    transformersPromise = import("@huggingface/transformers").then((mod) => {
+      mod.env.cacheDir = path12.resolve(".quartz-cache/hf-models");
+      mod.env.allowLocalModels = false;
+      return mod;
+    });
+  }
+  return transformersPromise;
+}
+__name(loadTransformersNode, "loadTransformersNode");
+var embedderPromise = null;
+async function getEmbedder() {
+  if (!embedderPromise) {
+    const { pipeline } = await loadTransformersNode();
+    embedderPromise = pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2", {
+      dtype: "q8"
+    });
+  }
+  return embedderPromise;
+}
+__name(getEmbedder, "getEmbedder");
+var textGeneratorPromise = null;
+async function getTextGenerator() {
+  if (!textGeneratorPromise) {
+    const { pipeline } = await loadTransformersNode();
+    textGeneratorPromise = pipeline("text2text-generation", "Xenova/flan-t5-small", {
+      dtype: "q8"
+    });
+  }
+  return textGeneratorPromise;
+}
+__name(getTextGenerator, "getTextGenerator");
+async function getEmbedding(text, cache) {
+  const normalized = text.trim().toLowerCase();
+  if (cache.embeddings[normalized]) {
+    return cache.embeddings[normalized];
+  }
+  const embedder = await getEmbedder();
+  const output = await embedder(text, { pooling: "mean", normalize: true });
+  const vector = Array.from(output.data);
+  cache.embeddings[normalized] = vector;
+  return vector;
+}
+__name(getEmbedding, "getEmbedding");
+async function synthesizeWithML(descriptions, cache) {
+  if (descriptions.length === 1) return descriptions[0].text;
+  const uniqueTexts = Array.from(
+    new Set(descriptions.map((d) => d.text.trim().replace(/\.$/, "")))
+  );
+  if (uniqueTexts.length === 1) return uniqueTexts[0] + ".";
+  const cacheKey = crypto.createHash("sha256").update(uniqueTexts.slice().sort().join("||")).digest("hex");
+  if (cache.syntheses[cacheKey]) {
+    return cache.syntheses[cacheKey];
+  }
+  const generator = await getTextGenerator();
+  const prompt = `Combine these descriptions of the same historical event into one clear, factual sentence:
+- ${uniqueTexts.join("\n- ")}`;
+  const output = await generator(prompt, {
+    max_new_tokens: 96,
+    do_sample: false
+  });
+  const result = (output[0]?.generated_text ?? uniqueTexts.join("; ")).trim();
+  cache.syntheses[cacheKey] = result;
+  return result;
+}
+__name(synthesizeWithML, "synthesizeWithML");
+async function extractLocationWithML(synthesizedText, sourceTitles, cache) {
+  const uniqueTitles = Array.from(new Set(sourceTitles)).join(", ");
+  const cacheKey = crypto.createHash("sha256").update(`${uniqueTitles}::${synthesizedText}`).digest("hex");
+  if (cacheKey in cache.locations) {
+    return cache.locations[cacheKey];
+  }
+  const generator = await getTextGenerator();
+  const prompt = [
+    "Identify the geographic location of this historical event in the format 'City, State, Country' or 'City, Country' or 'Region, Country'. Reply 'Unknown' if no real-world location applies.",
+    `Topic: ${uniqueTitles}`,
+    `Event: ${synthesizedText}`,
+    "Location:"
+  ].join("\n");
+  const output = await generator(prompt, {
+    max_new_tokens: 32,
+    do_sample: false
+  });
+  const raw = (output[0]?.generated_text ?? "").trim();
+  const cleaned = raw.replace(/\.$/, "").trim();
+  const isUnknown = !cleaned || cleaned.toLowerCase() === "unknown" || cleaned.toLowerCase() === "none" || cleaned.toLowerCase() === "n/a";
+  const result = isUnknown ? null : cleaned;
+  cache.locations[cacheKey] = result;
+  return result;
+}
+__name(extractLocationWithML, "extractLocationWithML");
+async function geocodeLocation(location, cache) {
+  if (!location) return null;
+  const key = location.trim().toLowerCase();
+  if (key in cache.coordinates) {
+    return cache.coordinates[key];
+  }
+  await new Promise((r) => setTimeout(r, 1100));
+  try {
+    const url = `https://openstreetmap.org{encodeURIComponent(location)}`;
+    const res = await fetch(url, {
+      headers: { "User-Agent": "QuartzWikiTimelineBuilder/1.0" }
+    });
+    const data = await res.json();
+    if (Array.isArray(data) && data.length > 0) {
+      const coords = { lat: parseFloat(data[0].lat), lng: parseFloat(data[0].lon) };
+      cache.coordinates[key] = coords;
+      return coords;
+    }
+  } catch {
+  }
+  cache.coordinates[key] = null;
+  return null;
+}
+__name(geocodeLocation, "geocodeLocation");
+var TimelineEmitter = /* @__PURE__ */ __name(() => {
+  return {
+    name: "TimelineEmitter",
+    async *emit({ argv }, content) {
+      const rawEvents = [];
+      for (const [tree, file] of content) {
+        const slug = file.data.slug;
+        if (!slug.startsWith("wiki/") || slug.endsWith("/index")) continue;
+        const title = file.data.frontmatter?.title ?? slug.split("/").pop() ?? slug;
+        const root = tree;
+        let underTimelineHeading = false;
+        let timelineHeadingLevel = 0;
+        for (const node of root.children) {
+          if (node.type === "element" && /^h[1-6]$/.test(node.tagName)) {
+            const level = parseInt(node.tagName[1], 10);
+            const headingText = toString3(node).trim().toLowerCase();
+            if (headingText === "timeline") {
+              underTimelineHeading = true;
+              timelineHeadingLevel = level;
+              continue;
+            } else if (underTimelineHeading && level <= timelineHeadingLevel) {
+              underTimelineHeading = false;
+            }
+          }
+          if (underTimelineHeading && node.type === "element" && node.tagName === "ul") {
+            for (const child of node.children) {
+              if (child.type === "element" && child.tagName === "li") {
+                const liClone = {
+                  ...child,
+                  children: child.children.filter(
+                    (c) => !(c.type === "element" && (c.tagName === "ul" || c.tagName === "ol"))
+                  )
+                };
+                const fullText = toString3(liClone).trim();
+                const colonIdx = fullText.indexOf(":");
+                if (colonIdx !== -1) {
+                  const displayDate = fullText.slice(0, colonIdx).trim();
+                  const text = fullText.slice(colonIdx + 1).trim();
+                  const year = parseHistoricalDate(displayDate);
+                  rawEvents.push({
+                    year,
+                    displayDate,
+                    text,
+                    sourceSlug: slug,
+                    sourceTitle: title
+                  });
+                }
+              }
+            }
+          }
+        }
+      }
+      const cacheDir = path12.resolve(".quartz-cache");
+      const cacheFile = path12.join(cacheDir, "timeline-ml-cache.json");
+      let cache = {
+        embeddings: {},
+        syntheses: {},
+        locations: {},
+        coordinates: {}
+      };
+      try {
+        const parsed = JSON.parse(await fs8.promises.readFile(cacheFile, "utf-8"));
+        cache = {
+          embeddings: parsed.embeddings ?? {},
+          syntheses: parsed.syntheses ?? {},
+          locations: parsed.locations ?? {},
+          coordinates: parsed.coordinates ?? {}
+        };
+      } catch {
+      }
+      const groupedTimeline = [];
+      const SIMILARITY_THRESHOLD = 0.65;
+      for (const item of rawEvents) {
+        const itemEmbedding = await getEmbedding(item.text, cache);
+        const existing = groupedTimeline.find(
+          (ev) => ev.year === item.year && cosineSimilarity(ev.embedding, itemEmbedding) >= SIMILARITY_THRESHOLD
+        );
+        if (existing) {
+          existing.descriptions.push({
+            text: item.text,
+            sourceSlug: item.sourceSlug,
+            sourceTitle: item.sourceTitle
+          });
+        } else {
+          groupedTimeline.push({
+            year: item.year,
+            displayDate: item.displayDate,
+            descriptions: [
+              {
+                text: item.text,
+                sourceSlug: item.sourceSlug,
+                sourceTitle: item.sourceTitle
+              }
+            ],
+            embedding: itemEmbedding,
+            synthesizedText: "",
+            location: null,
+            lat: null,
+            lng: null
+          });
+        }
+      }
+      groupedTimeline.sort((a, b) => a.year - b.year);
+      const cleanOutput = [];
+      for (const ev of groupedTimeline) {
+        const synthesizedText = await synthesizeWithML(ev.descriptions, cache);
+        const location = await extractLocationWithML(
+          synthesizedText,
+          ev.descriptions.map((d) => d.sourceTitle),
+          cache
+        );
+        const coords = await geocodeLocation(location, cache);
+        const finalEmbedding = (await getEmbedding(synthesizedText, cache)).map(
+          (n) => Math.round(n * 1e4) / 1e4
+        );
+        cleanOutput.push({
+          year: ev.year,
+          displayDate: ev.displayDate,
+          location,
+          lat: coords?.lat ?? null,
+          lng: coords?.lng ?? null,
+          descriptions: ev.descriptions,
+          synthesizedText,
+          embedding: finalEmbedding
+        });
+      }
+      await fs8.promises.mkdir(cacheDir, { recursive: true });
+      await fs8.promises.writeFile(cacheFile, JSON.stringify(cache, null, 2));
+      const staticDir = joinSegments(argv.output, "static");
+      const outputPath = joinSegments(staticDir, "timeline.json");
+      await fs8.promises.mkdir(staticDir, { recursive: true });
+      await fs8.promises.writeFile(outputPath, JSON.stringify(cleanOutput, null, 2));
+      yield outputPath;
+    }
+  };
+}, "TimelineEmitter");
 
 // quartz.config.ts
 var config = {
@@ -15362,7 +15769,8 @@ var config = {
       Favicon(),
       NotFoundPage(),
       // Comment out CustomOgImages to speed up build time
-      CustomOgImages()
+      CustomOgImages(),
+      TimelineEmitter()
     ]
   }
 };
@@ -15396,7 +15804,7 @@ var PerfTimer = class {
 
 // quartz/processors/parse.ts
 import { read } from "to-vfile";
-import path12 from "path";
+import path13 from "path";
 import workerpool from "workerpool";
 
 // quartz/util/log.ts
@@ -15428,7 +15836,7 @@ function createFileParser(ctx, fps) {
           file.value = plugin.textTransform(ctx, file.value.toString());
         }
         file.data.filePath = file.path;
-        file.data.relativePath = path12.posix.relative(argv.directory, file.path);
+        file.data.relativePath = path13.posix.relative(argv.directory, file.path);
         file.data.slug = slugifyFilePath(file.data.relativePath);
         const ast = processor.parse(file);
         const newAst = await processor.run(ast, file);
@@ -15467,7 +15875,7 @@ Failed to process html \`${file.data.filePath}\``, err);
 __name(createMarkdownParser, "createMarkdownParser");
 
 // quartz/util/sourcemap.ts
-import fs8 from "fs";
+import fs9 from "fs";
 import { fileURLToPath } from "url";
 var options = {
   // source map hack to get around query param
@@ -15476,7 +15884,7 @@ var options = {
     if (source.includes(".quartz-cache")) {
       let realSource = fileURLToPath(source.split("?", 2)[0] + ".map");
       return {
-        map: fs8.readFileSync(realSource, "utf8")
+        map: fs9.readFileSync(realSource, "utf8")
       };
     } else {
       return null;

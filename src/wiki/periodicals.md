@@ -14,14 +14,17 @@ title: Periodicals
 - Alcohol and Alcoholism
 - Alcoholism Treatment Quarterly
 - American Association of Industrial Nurses Journal
+- American Behavioral Scientist
 - American Journal of Drug and Alcohol Abuse
 - Annals of Internal Medicine
 - Annals of Neurology
 - Behaviour Research and Therapy
 - Behavior Therapy
 - Biological Psychiatry
+- British Medical Journal
 - Bulletin of the Society of Psychologists in Addictive Behaviors
 - Bulletin on Narcotics
+- Canadian Journal Psychiatry
 - Canadian Medical Association Journal (CMAJ)
 - Cannabis
 - Clinical Psychology & Psychotherapy
@@ -65,6 +68,7 @@ title: Periodicals
 - Münchener Medizinische Wochenschrift - Fortschritte der Medizin ("Munich Medical Weekly - Advances in Medicine")
 - New England Journal of Medicine
 - Nicotine & Tobacco Research
+- Pediatrics International
 - Psychological Bulletin
 - Psychological Review
 - Psychological Science
@@ -87,6 +91,7 @@ title: Periodicals
 - The Journal of Clinical Psychiatry (formerly: Diseases of the Nervous System)
 - The Journal of Inebriety (formerly: Quarterly Journal of Inebriety)
 - The Journal of Nervous and Mental Diseases (formerly: The Chicago Journal of Nervous and Mental Disease)
+- The Lancet
 
 ## Magazines and Newsletters
 

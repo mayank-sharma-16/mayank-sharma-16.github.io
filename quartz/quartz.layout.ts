@@ -31,6 +31,10 @@ export const sharedPageComponents: SharedLayout = {
       condition: (page) => page.fileData.slug === "tools/2048",
     }),
     Component.ConditionalRender({
+      component: Component.GlobalTimeline(),
+      condition: (page) => page.fileData.slug === "tools/timeline",
+    }),
+    Component.ConditionalRender({
       component: AkariGame(),
       condition: (page) => page.fileData.slug === "tools/akari",
     }),
