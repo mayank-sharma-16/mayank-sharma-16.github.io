@@ -14173,11 +14173,12 @@ var GlobalTimeline_default = /* @__PURE__ */ __name((() => {
       });
 
       const map = L.map("timeline-map", { worldCopyJump: true }).setView([25, 15], 2);
-      const tileUrl = ["https://", "{s}about:sanitized{z}/{x}/{y}{r}.png"].join("");
-      L.tileLayer(tileUrl, {
-        attribution: "&copy; OpenStreetMap &copy; CARTO",
+      const osmTileUrl = ["https://", "tile.openstreetmap.org/{z}/{x}/{y}.png"].join("");
+      L.tileLayer(osmTileUrl, {
+        attribution: "&copy; OpenStreetMap contributors",
         maxZoom: 18,
       }).addTo(map);
+      setTimeout(() => map.invalidateSize(), 100);
 
       let lassoPolygon = null;
       let lassoCoords = null;
@@ -14289,16 +14290,15 @@ var GlobalTimeline_default = /* @__PURE__ */ __name((() => {
             semanticBadge.textContent = "Encoding query...";
             const embedder = await getBrowserEmbedder();
             const out = await embedder(q, { pooling: "mean", normalize: true });
-            queryEmbedding = Array.from(out.data);
-            semanticBadge.textContent = "Keyword + Semantic";
+queryEmbedding = Array.from(out.data);
+semanticBadge.textContent = "Keyword + Semantic";
 applyFilters();
 } catch {
 semanticBadge.textContent = "Keyword only";
 }
 }, 250);
 });
-
-function applyFilters() {
+ function applyFilters() {
         const minY = parseInt(minYearInput.value, 10);
         const maxY = parseInt(maxYearInput.value, 10);
         const rawQuery = searchInput.value.trim().toLowerCase();
@@ -15892,11 +15892,22 @@ async function getEmbedder() {
   return embedderPromise;
 }
 __name(getEmbedder, "getEmbedder");
+var nerPromise = null;
+async function getNer() {
+  if (!nerPromise) {
+    const { pipeline } = await loadTransformersNode();
+    nerPromise = pipeline("token-classification", "Xenova/bert-base-NER", {
+      dtype: "q8"
+    });
+  }
+  return nerPromise;
+}
+__name(getNer, "getNer");
 var textGeneratorPromise = null;
 async function getTextGenerator() {
   if (!textGeneratorPromise) {
     const { pipeline } = await loadTransformersNode();
-    textGeneratorPromise = pipeline("text2text-generation", "Xenova/flan-t5-small", {
+    textGeneratorPromise = pipeline("text2text-generation", "Xenova/flan-t5-base", {
       dtype: "q8"
     });
   }
@@ -15939,25 +15950,53 @@ async function synthesizeWithML(descriptions, cache) {
 __name(synthesizeWithML, "synthesizeWithML");
 async function extractLocationWithML(synthesizedText, sourceTitles, cache) {
   const uniqueTitles = Array.from(new Set(sourceTitles)).join(", ");
-  const cacheKey = crypto.createHash("sha256").update(`${uniqueTitles}::${synthesizedText}`).digest("hex");
+  const cacheKey = crypto.createHash("sha256").update(`v2::${uniqueTitles}::${synthesizedText}`).digest("hex");
   if (cacheKey in cache.locations) {
     return cache.locations[cacheKey];
   }
+  const ner = await getNer();
+  const entities = await ner(synthesizedText, { ignore_labels: ["O"] });
+  const locSpans = [];
+  let current = "";
+  for (const ent of entities) {
+    if (ent.entity.endsWith("LOC") && ent.score > 0.6) {
+      if (ent.entity.startsWith("B-")) {
+        if (current) locSpans.push(current.trim());
+        current = ent.word.replace(/^##/, "");
+      } else if (ent.word.startsWith("##")) {
+        current += ent.word.slice(2);
+      } else {
+        current += " " + ent.word;
+      }
+    } else if (current) {
+      locSpans.push(current.trim());
+      current = "";
+    }
+  }
+  if (current) locSpans.push(current.trim());
+  const detectedPlaces = Array.from(new Set(locSpans.filter((s) => s.length > 2)));
   const generator = await getTextGenerator();
+  const contextLine = detectedPlaces.length > 0 ? `Mentioned places: ${detectedPlaces.join(", ")}` : `Article topic: ${uniqueTitles}`;
   const prompt = [
-    "Identify the geographic location of this historical event in the format 'City, State, Country' or 'City, Country' or 'Region, Country'. Reply 'Unknown' if no real-world location applies.",
-    `Topic: ${uniqueTitles}`,
+    "Convert the event's geographic location into 'City, State, Country', 'City, Country', or 'Region, Country'. Reply 'Unknown' if no real place applies.",
+    "Example: Archaeological evidence from northern Peru indicates humans chewed coca leaves. -> Northern Peru, Peru",
+    "Example: Pastoralist communities consolidate between the North Caucasus and the lower Volga River. -> North Caucasus, Russia",
+    "Example: Early PIE groups migrate southward toward Anatolia. -> Anatolia, Turkey",
+    "Example: Chemists patent naloxone in New York. -> New York, New York, United States",
     `Event: ${synthesizedText}`,
-    "Location:"
+    contextLine,
+    "Geographic location:"
   ].join("\n");
   const output = await generator(prompt, {
-    max_new_tokens: 32,
+    max_new_tokens: 24,
     do_sample: false
   });
-  const raw = (output[0]?.generated_text ?? "").trim();
-  const cleaned = raw.replace(/\.$/, "").trim();
-  const isUnknown = !cleaned || cleaned.toLowerCase() === "unknown" || cleaned.toLowerCase() === "none" || cleaned.toLowerCase() === "n/a";
-  const result = isUnknown ? null : cleaned;
+  let cleaned = (output[0]?.generated_text ?? "").replace(/^(geographic\s+)?location\s*:+\s*/i, "").replace(/\.$/, "").trim();
+  if (detectedPlaces.length === 0 && sourceTitles.some((t) => t.trim().toLowerCase() === cleaned.toLowerCase())) {
+    cleaned = "";
+  }
+  const invalid = ["", "unknown", "none", "n/a", "location", "unspecified"];
+  const result = invalid.includes(cleaned.toLowerCase()) ? null : cleaned;
   cache.locations[cacheKey] = result;
   return result;
 }
@@ -15970,8 +16009,8 @@ async function geocodeLocation(location, cache) {
   }
   await new Promise((r) => setTimeout(r, 1100));
   try {
-    const url = `https://openstreetmap.org{encodeURIComponent(location)}`;
-    const res = await fetch(url, {
+    const endpoint = ["https://", "nominatim.openstreetmap.org/search?format=json&limit=1&q="].join("");
+    const res = await fetch(endpoint + encodeURIComponent(location), {
       headers: { "User-Agent": "QuartzWikiTimelineBuilder/1.0" }
     });
     const data = await res.json();

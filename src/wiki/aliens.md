@@ -3,7 +3,7 @@ title: Aliens
 ---
 
 # Overview
-Researchers have found that serotonergic psychedelics consistently trigger the experience of encounters with autonomous but non-human intelligences. Drugs that act on 5-HT2A receptors disrupt normal information filtering and processing, so the brain is thought to project agency and archetypes onto the results of chaotic internal signals.
+Researchers have found that serotonergic psychedelics consistently trigger the experience of encounters with autonomous but non-human intelligences. Drugs that act on 5-HT2A receptors disrupt normal information filtering and processing, so the brain is thought to project agency and archetypes onto the results of chaotic internal signals. Philosophers and social scientists have discussed the way the discourse around aliens and extraterrestrial forces has been handled by political entities reflects their own agenda. For example, those who try to study the idea of extraterrestrial life scientifically or culturally are ridiculed because states rely on the idea that a rational group of human actors are an ultimate authority that can interpret and control the world. To question that is to be considered an irrational radical rather than a rational citizen who can be trusted with the power of state-sanctioned rationality.
 
 # Historical Context
 
@@ -158,6 +158,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 18-01-1644 CE: Massachusetts Bay Colony Governor John Winthrop records in his journal that near Boston Harbor, witnesses observed a bright light rising from the water toward the sky, joined by a second luminous orb that darted back and forth emitting sparks while a mysterious voice cried out across the water.
 
+- 1648 CE: European diplomats sign the Peace of Westphalia, codifying territorial state sovereignty in which human political authority is mapped exclusively onto bounded terrestrial geography, excluding non-human or extra-territorial jurisdiction.
+
 - 20-02-1661 CE: German astronomer Johannes Hevelius documents in *Mercurius in Sole Visus* that in Danzig (Gdańsk), residents observed seven glowing, bluish-white discs and cross-like formations hovering around the sun for several hours.
 
 - 08-04-1665 CE: Swedish and German broadsheets report that fishermen off Stralsund in Swedish Pomerania witnessed dark, flat-hat-shaped vessels (*scheiben*) hovering over the Baltic Sea after an apparent aerial clash, leaving behind strange physical residue on the shore and causing witnesses to fall ill with trembling and headaches.
@@ -167,6 +169,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1686 CE: French author Bernard Le Bovier de Fontenelle publishes *Entretiens sur la pluralité des mondes* (*Conversations on the Plurality of Worlds*), popularizing the idea of life on other planets across Europe.
 
 - 1686 CE: Scottish minister Robert Kirk completes *The Secret Commonwealth of Elves, Fauns, and Fairies* in Aberfoyle, Scotland, documenting Highland eyewitness accounts of subterranean and aerial humanoid beings called the *Sith*, who travel in swirling wind-vessels, abduct humans into timeless realms, and leave behind altered changelings.
+
+- 1690 CE: English philosopher John Locke publishes *Two Treatises of Government*, grounding legitimate political power in human rational labor and property ownership—an anthropocentric standard later used by colonial and modern states to deny political standing to non-human or unrecognizable intelligences.
 
 - 1716 CE: English astronomer Edmond Halley records in *Philosophical Transactions of the Royal Society* that on March 6 over London, a massive, stationary luminous cloud and glowing white beams illuminated the night sky brightly enough to read print, remaining visible for hours alongside pulsing orbs of light.
 
@@ -188,6 +192,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1790 CE: French police inspector Liabeuf files an official report in Alençon, Normandy, documenting eyewitness accounts from June 12 in which a massive, glowing, metallic-looking globe descended onto a hill, hissed loudly, burst open, and released a human-like figure dressed in tight-fitting clothing who spoke an unintelligible language before fleeing into the woods as the sphere exploded into powder.
 
+- 1795 CE: German philosopher Immanuel Kant publishes *Perpetual Peace: A Philosophical Sketch*, envisioning cosmopolitan law strictly as a federation of human republics while treating non-terrestrial rational beings (discussed in his *Universal Natural History*) as purely abstract thought experiments outside political governance.
+
 - 1799 CE: English chemist Humphry Davy inhales nitrous oxide in Bristol and records intense visionary encounters with non-human intelligences and cosmic geometries
 
 - 1800 CE: English chemist Humphry Davy publishes *Researches, Chemical and Philosophical*, compiling letters from poets Samuel Taylor Coleridge and Robert Southey describing nitrous oxide inhalations that induced sensations of leaving the body and floating through alien, non-terrestrial spaces.
@@ -205,6 +211,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 13-11-1833 CE: Eyewitnesses across North America—including future U.S. President Abraham Lincoln and abolitionist Frederick Douglass—document that alongside the Leonid meteor storm, a massive, glowing, serpent-like square of light hovered stationary near Niagara Falls for over an hour.
 
 - 1835 CE: The *New York Sun* publishes the six-part "Great Moon Hoax," falsely attributing to astronomer John Herschel the telescopic discovery of bison, unicorns, and winged humanoids on the Moon.
+
+- 1835 CE: French political thinker Alexis de Tocqueville publishes *Democracy in America*, analyzing how democratic states enforce "tyranny of the majority" through social ridicule and conformity—the exact sociological mechanism later deployed to marginalize UFO witnesses.
 
 - 1842 CE: American surgeon Crawford Long administers diethyl ether during a neck tumor operation in Jefferson, Georgia, launching surgical anesthesia and generating early clinical case reports of patients experiencing cosmic travel and encounters with strange beings under ether.
 
@@ -241,6 +249,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1857 CE: English physician John Snow publishes *On Chloroform and Other Anaesthetics: Their Action and Administration* (completed shortly before his death in 1858), cataloging exact vapor percentages required to pass quickly through the second degree of narcosis where dreaming and delirium peak.
 
 - 1858 CE: French poet Charles Baudelaire publishes *De l'idéal artificiel — Le Haschisch*, describing how high doses of hashish dissolve human identity and project the mind into strange, non-human landscapes.
+
+- 1859 CE: English philosopher John Stuart Mill publishes *On Liberty*, warning that modern society suppresses unorthodox claims not through formal censorship, but through social stigma and reputational ruin enforced by respectable opinion.
 
 - 1859 CE: French surgeon Paul Broca reports to the Société de Chirurgie in Paris on hypnotic and anesthetic states, comparing patient reports of vivid visual hallucinations under ether to somnambulistic trances.
 
@@ -296,6 +306,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1891 CE: American physician and ethnologist James Mooney documents Kiowa peyote use in Oklahoma, introducing dried mescaline buttons to Washington, D.C. scientists and triggering secular laboratory self-experiments.
 
+- 1892 CE: French philanthropist Clara Goguet Guzman establishes the 100,000-franc Pierre Guzman Prize in Paris, administered by the French Academy of Sciences, to be awarded to the first person to establish communication with another celestial body, explicitly excluding Mars as "too easy" amid public canal mania.
+
 - 1892 CE: American astronomer Edward Emerson Barnard records at Lick Observatory in California that on August 13, he observed a bright, round, star-like object near Venus in broad daylight that did not match any known planet or comet before vanishing.
 
 - 1892 CE: German chemist Albert Einhorn and European clinics investigate early synthetic local anesthetics, while British journals publish case series of "ether mania"—prolonged postoperative confusion lasting several days in elderly patients.
@@ -328,6 +340,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1898 CE: Havelock Ellis publishes "Mescal: A New Artificial Paradise" in *The Contemporary Review*, expanding on his 1987 London experiment
 
+- 1899 CE: Serbian-American inventor Nikola Tesla conducts high-voltage wireless experiments in Colorado Springs, recording rhythmic electrical signals that he publicly announces in 1901 CE as probable mathematical greetings from intelligent beings on Mars or Venus.
+
 - 1899 CE: British occultist and mountaineer Aleister Crowley experiments with ether, hashish, and mescaline in London, recording encounters with non-human intelligences as part of secularized, experimental psychological techniques.
 
 - 1900 CE: Swiss psychologist Théodore Flournoy publishes *Des Indes à la planète Mars* in Geneva, presenting a multi-year clinical case study of medium Hélène Smith (Catherine-Élise Müller) and demonstrating that her elaborate trance narratives of visiting Mars and speaking Martian were constructed by her subconscious cryptomnesia and dissociative imagination.
@@ -336,37 +350,84 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1904 CE: German chemist Alfred Einhorn synthesizes procaine (Novocain), enabling surgeons to compare awake local procedures against general anesthesia's high incidence of emergence dream recall.
 
+- 08-1907 CE: *The Wall Street Journal* publishes an editorial stating that the year's most extraordinary astronomical development is "proof by astronomical observations... that conscious, intelligent human life exists upon the planet Mars," reflecting widespread public debate sparked by Percival Lowell's canal maps.
+
 - 1907 CE: American nurse anesthetist Alice Magaw publishes "A Review of Over Fourteen Thousand Surgical Anesthesias" in *Surgery, Gynecology and Obstetrics* from the Mayo Clinic, reporting zero anesthesia deaths and noting that calm preoperative suggestion drastically reduces emergence excitement and fearful dreams.
+
 
 - 30-06-1908 CE: A massive aerial explosion flattens roughly 80 million trees across 2,150 square kilometers near the Podkamennaya Tunguska River in Siberia, Russia, sparking decades of debate ranging from a stony meteoroid airburst to speculative claims of an exploding alien spacecraft.
 
 - 1910 CE: American surgeon George Washington Crile publishes clinical data on postoperative psychosis and shock, linking intense preoperative fear and unblocked surgical pain impulses to post-anesthetic delirium.
 
+- 1911 CE: German judge Daniel Paul Schreber's memoir *Denkwürdigkeiten eines Nervenkranken* is analyzed by Sigmund Freud in his Schreber case study, establishing the classic psychoanalytic model of cosmic rays, extraterrestrial divine nerves, and planetary destruction delusions as externalized projections of repressed homosexual and paternal transference conflicts.
+
+- 1912 CE: Swiss psychoanalyst Carl Jung publishes *Wandlungen und Symbole der Libido* (translated as *Psychology of the Unconscious*), analyzing the visionary case of Frank Miller's cosmic voyages and dialogue with the non-human Aztec entity "Chiwantopel" as autonomous complexes emerging from the collective unconscious.
+
 - 1914 CE: British physician J. Blomfield publishes *Anaesthetics: A Practical Handbook* in London, detailing that female patients undergoing gynecological procedures under ether frequently report vivid erotic or conversational dreams during recovery.
 
 - 1917 CE: British military anesthetist Geoffrey Marshall publishes World War I casualty anesthesia findings in *The Lancet*, documenting severe emergence agitation and hallucinatory shock in soldiers anesthetized with ether after acute blood loss.
 
+- 1917 CE: German sociologist Max Weber delivers "Science as a Vocation" in Munich, defining the modern state's "disenchantment of the world" (*Entzauberung*) in which bureaucratic rationality must expel mysterious, unquantifiable phenomena to maintain administrative legitimacy.
+
+- 1919 CE: Hungarian psychoanalyst Viktor Tausk publishes "On the Origin of the 'Influencing Machine' in Schizophrenia" in *Internationale Zeitschrift für Psychoanalyse*, demonstrating how delusions of persecution by distant, telepathic, radiation-emitting apparatus represent dissociated, projected representations of the patient's own alienated body and genital sensations.
+
+- 1919 CE: Austrian founder of psychoanalysis Sigmund Freud publishes *Das Unheimliche* (*The Uncanny*), establishing the foundational psychodynamic framework in which seemingly alien or monstrous figures represent repressed, familiar infantile complexes and disowned aspects of the ego returning in estranged form.
+
+- 1919 CE: Max Weber delivers "Politics as a Vocation," defining the state as the human community that successfully claims the "monopoly of the legitimate use of physical force" within a given territory
+
+- 1920 CE: Italian inventor Guglielmo Marconi announces to the press from his yacht *Elettra* that his wireless stations picked up mysterious, unidentifiable rhythmic radio signals, sparking public debate with Nikola Tesla and astronomers over whether Mars was attempting to contact Earth.
+
+- 1921 CE: Sigmund Freud publishes *Group Psychology and the Analysis of the Ego*, outlining mass projection, shared ego ideals, and collective suggestibility mechanisms later applied by psychoanalysts to explain mass UFO sightings and flying saucer contactee movements.
+
 - 1923 CE: American pharmacologist Arno Luckhardt and J. B. Carter introduce ethylene gas anesthesia in Chicago, reporting faster recovery and lower rates of prolonged postoperative confusion than diethyl ether.
+
+- 21-08-1924 CE: During Mars's closest opposition to Earth, the U.S. government enforces a "National Radio Silence Day," instructing military and civilian radio operators to cease transmissions for five minutes every hour while Amherst College astronomer David Peck Todd uses a dirigible-borne receiver to listen for Martian radio signals.
+
+- 1924 CE: Hungarian psychoanalyst Sándor Ferenczi publishes *Thalassa: A Theory of Genitality*, framing human longing for outer space and cosmic origins as a biological and unconscious regression toward the intrauterine oceanic environment.
 
 - 1924 CE: American physician Ralph M. Waters introduces the closed-circuit carbon dioxide absorption system in Madison, Wisconsin, reducing hypercapnia-driven emergence delirium in surgical patients.
 
 - 1927 CE: German pharmacologist Kurt Beringer publishes *Der Meskalinrausch*, compiling clinical testimonies of subjects under mescaline who reported telepathic communication with strange, non-human beings.
 
+- 1927 CE: German philosopher Martin Heidegger publishes *Being and Time* (*Sein und Zeit*), critiquing modern metaphysics' anthropocentric subjectivity where humanity positions itself as the sole measure and center of reality
+
 - 1929 CE: Canadian pharmacologists George Lucas and Velyien Henderson discover the anesthetic properties of cyclopropane in Toronto, leading to clinical observations of rapid induction paired with frequent emergence excitement ("cyclopropane shock").
+
+- 1930 CE: British psychoanalyst Ernest Jones publishes *On the Nightmare*, analyzing nocturnal incubus and succubus abduction narratives as psychodynamic projections of repressed sexual wishes, guilt, and infantile ambivalence—a clinical model directly adapted to bedroom alien abduction accounts decades later.
 
 - 1930 CE: American anesthesiologist Ralph M. Waters begins clinical trials of cyclopropane at the University of Wisconsin, documenting high rates of vivid dream recall and occasional postoperative restlessness.
 
 - 1932 CE: German chemists Helmut Weese and Walter Scharpff introduce hexobarbital (Evipan), the first rapid-acting intravenous barbiturate anesthetic, prompting European clinical reports of brief, pleasant emergence dreams.
 
+- 1933 CE: German psychoanalyst Wilhelm Reich publishes *Character Analysis*, outlining the somatic muscular armoring that he later claims prevents humans from perceiving cosmic orgone energy and drives anxious, distorted reactions to unidentified aerial phenomena.
+
 - 1936 CE: American anesthesiologist John S. Lundy publishes clinical data on over 1,000 intravenous thiopental administrations at the Mayo Clinic, noting that slow titration minimizes postoperative disorientation and unpleasant dream recall.
+
+- 1936 CE: German-Hungarian sociologist Karl Mannheim publishes *Ideology and Utopia*, demonstrating how dominant ruling institutions classify destabilizing ideas as irrational "utopian" delusions to preserve existing power structures.
+
+- 30-10-1938 CE: Orson Welles broadcasts the *Mercury Theatre on the Air* radio adaptation of *The War of the Worlds* on CBS, triggering public panic, newspaper condemnation, and a 1940 Princeton University sociological study (*The Invasion from Mars*) by Hadley Cantril analyzing mass media suggestibility and public belief in alien invasion.
 
 - 1938 CE: Orson Welles broadcasts a radio drama adaptation of *The War of the Worlds* on CBS's *Mercury Theatre on the Air* in the style of breaking news bulletins, causing widespread alarm among listeners who mistake the fiction for an actual Martian invasion.
 
 - 1940 CE: British anesthetist R. R. Macintosh publishes clinical observations on Oxford Vaporizer ether administration in wartime Britain, confirming that precise vapor concentration reduces emergence delirium.
 
+- 1942 CE: American sociologist Robert K. Merton publishes "The Normative Structure of Science," outlining the institutional ethos of "organized skepticism" that Science and Technology Studies (STS) scholars later show hardened into dogmatic boundary-policing against anomalous aerial reports.
+
 - 16-04-1943 CE: Swiss chemist Albert Hofmann accidentally absorbs LSD-25 at Sandoz Laboratories in Basel, triggering the first modern synthetic psychedelic experience and initiating clinical research into drug-induced entity perceptions.
 
 - 1944 CE: American anesthesiologist Henry K. Beecher publishes combat anesthesia studies from the Mediterranean theater in *Annals of Surgery*, finding that severely wounded soldiers require less morphine and report fewer hallucinatory emergence episodes when relieved of battlefield anxiety.
+
+- 1946 CE: Austrian-American psychoanalyst Wilhelm Reich begins publishing accounts in *Orgone Energy Bulletin* interpreting unidentified flying objects ("EA" or Energy Alpha phenomena) through his psychodynamic and bio-energetic framework as cosmic manifestations of life-energy blocked by human emotional armoring.
+
+- 1946 CE: British psychoanalyst Melanie Klein publishes "Notes on Some Schizoid Mechanisms" in the *International Journal of Psycho-Analysis*, formalizing projective identification and paranoid-schizoid splitting—the core object-relations mechanisms used by subsequent analysts to explain how disowned internal persecutors are hallucinated as invasive extraterrestrial beings.
+
+- 24-06-1947 CE: Private pilot Kenneth Arnold reports nine crescent-shaped objects flying at supersonic speeds near Mount Rainier, Washington, initiating modern public debate over whether "flying saucers" are secret Soviet weapons, American prototypes, or extraterrestrial spacecraft.
+
+- 08-07-1947 CE: Roswell Army Air Field public information officer Walter Haut issues a press release stating the military recovered a "flying disc" near Roswell, New Mexico, before Brigadier General Roger Ramey retracts the claim hours later in Fort Worth, Texas, displaying weather balloon debris to reporters.
+
+- 23-09-1947 CE: U.S. Air Force Lieutenant General Nathan Twining sends a classified memo to Brigadier General George Schulgen concluding that reported flying discs are "real and not visionary or fictitious," prompting the establishment of Project Sign at Wright-Patterson Air Force Base.
+
+- 1947 CE: Following the summer flying saucer wave, U.S. Air Force intelligence officers adopt "national security" framing for aerial anomalies, translating unexplainable non-human possibilities into familiar Cold War geopolitical threats (Soviet reconnaissance) to fit state military bureaucracy.
 
 - 1947 CE: Private pilot Kenneth Arnold reports seeing nine crescent-shaped objects flying at high speed near Mount Rainier, Washington, leading newspapers to coin the term "flying saucer"
 
@@ -374,13 +435,29 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1947 CE: British anesthesiologist T. Cecil Gray publishes clinical series on the "Liverpool Technique" (thiopental, curare, nitrous oxide), inadvertently increasing reports of paralyzed intraoperative awareness without pain.
 
+- 01-1948 CE: Project Sign investigators initially draft an "Estimate of the Situation" concluding that UFOs are likely interplanetary spacecraft, which Air Force Chief of Staff General Hoyt Vandenberg rejects due to lack of physical proof, leading to the skeptical rebranding of the unit as Project Grudge in 1949 CE.
+
+- 02-1948 CE: The U.S. Air Force establishes Project Sign at Wright-Patterson Air Force Base in Dayton, Ohio, initiating the first formal military intelligence investigation to evaluate whether flying saucer reports represent domestic prototypes, Soviet aircraft, or interplanetary vehicles.
+
 - 1948 CE: Project Sign
 
-- 1949 CE: Project Grudge
+- 1949 CE: U.S. Air Force Project Grudge releases its final report dismissing 23% of unexplained UFO sightings as "psychological" or "misidentifications," establishing the bureaucratic precedent of converting unsolved physical anomalies into human perceptual failures.
+
+- 1950 CE: Retired Marine Corps Major Donald Keyhoe publishes *The Flying Saucers Are Real*, accusing the U.S. government of concealing evidence of extraterrestrial visitors and igniting decades of public conflict between civilian UFO researchers and Pentagon officials.
 
 - 1950 CE: Physicist Enrico Fermi poses the "Fermi Paradox" during a lunch conversation at Los Alamos National Laboratory, asking why humanity has found no empirical evidence of extraterrestrial civilizations despite the high probability of their existence in an ancient universe.
 
+- 1951 CE: Political theorist Hannah Arendt publishes *The Origins of Totalitarianism*, analyzing how modern state bureaucracies use secrecy, classification, and reality-control to insulate sovereign authority from unaccountable events.
+
+- 1951 CE: Hungarian-British psychoanalyst Nandor Fodor publishes *New Approaches to Dream Interpretation*, analyzing nocturnal paralysis, floating sensations, and encounters with strange entities in sleep as somatic re-enactments of birth trauma and intrauterine memory.
+
 - 1951 CE: American anesthesiologist Virginia Apgar and colleagues publish evaluations of obstetric anesthesia in New York, comparing maternal dream recall and neonatal depression across cyclopropane, ether, and regional blocks.
+
+- 19-07-1952 CE: Radar operators at Washington National Airport and Andrews Air Force Base track multiple unidentified targets over restricted Washington, D.C. airspace on two consecutive weekends, prompting a televised Pentagon press conference on July 29 where Major General John Samford attributes the blips to atmospheric temperature inversions.
+
+- 08-1952 CE: U.S. Air Force Captain Edward J. Ruppelt introduces the term "Unidentified Flying Object" (UFO) to replace "flying saucer" in official Project Blue Book reporting, attempting to standardize witness interviews and reduce sensationalism.
+
+- 20-11-1952 CE: Polish-American writer George Adamski claims to meet a telepathic, blond-haired "Space Brother" named Orthon from Venus near Desert Center, California, launching the 1950s "contactee" subculture and annual Giant Rock conventions organized by George Van Tassel.
 
 - 1952 CE: Project Blue Book
 
@@ -388,13 +465,31 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1952 CE: Polish-American writer George Adamski publishes *Flying Saucers Have Landed*, claiming he met a telepathic humanoid "Space Brother" from Venus in the California desert and launching the 1950s "contactee" movement.
 
+- 14-01-1953 CE: The CIA convenes the Robertson Panel—chaired by Caltech physicist H. P. Robertson—which concludes after reviewing Air Force UFO films that UFOs pose no direct physical threat, recommending a public debunking campaign via mass media and Disney to reduce national security clog of intelligence channels.
+
 - 13-04-1953 CE: CIA director Allen Dulles authorizes Project MKUltra, funding covert experiments with LSD, mescaline, and sensory deprivation to test altered states, telepathy, and anomalous perception.
 
 - 04-05-1953 CE: British writer Aldous Huxley ingests 400 milligrams of mescaline under Humphry Osmond's supervision in Los Angeles, describing autonomous, living, non-human forms in *The Doors of Perception*.
 
+- 24-11-1953 CE: U.S. Congressman William Bray (R-IN) introduces legislation and presses the House Armed Services Committee to investigate Air Force UFO secrecy following public outcry over the CIA Robertson Panel's debunking recommendations.
+
+- 1953 CE: CIA officer H. Marshall Durant drafts the secret "Durant Report" summarizing the Robertson Panel's January deliberations, explicitly recommending that civilian UFO groups like APRO be monitored for subversive potential and neutralized via mass-media ridicule.
+
+- 1953 CE: Wilhelm Reich conducts "cloudbuster" experiments in Rangeley, Maine, claiming to engage in energetic combat with UFOs ("core men") that he links psychodynamically to humanity's repressed sexual and emotional life force.
+
+- 1953 CE: U.S. Air Force intelligence officers and CIA analysts enforce the Robertson Panel's directives by deploying "debunking" campaigns through mainstream media, using institutional ridicule to protect the state's monopoly on airspace control and prevent public recognition of phenomena beyond military jurisdiction.
+
+- 1954 CE: American psychoanalyst Robert Lindner publishes "The Jet-Propelled Couch" in *Harper's Magazine* (collected in *The Fifty-Minute Hour* in 1955 CE), detailing his clinical treatment of "Kirk Allen," a government physicist who maintained a massive, multi-volume delusion of ruling an interplanetary empire until Lindner entered the fantasy to dissolve its defensive function against childhood emotional abandonment.
+
+- 1954 CE: Swiss analytical psychologist Carl Jung publishes his initial essay on flying saucers in the Swiss weekly *Die Weltwoche*, framing UFOs as "visionary rumors" and externalized projections of psychic dissociation split between East and West during the Cold War.
+
 - 1954 CE: American anesthesiologists Henry K. Beecher and Donald P. Todd publish a landmark study of 599,548 anesthesias across 10 university hospitals in *Annals of Surgery*, establishing large-scale perioperative outcome tracking alongside observations of curare-related emergence complications.
 
 - 1954 CE: Neurophysiologist John C. Lilly constructs the first sensory deprivation isolation tank at the National Institute of Mental Health, later combining tank sessions with LSD and ketamine to contact supposed extraterrestrial networks.
+
+- 1955 CE: U.S. Air Force releases Project Blue Book Special Report No. 14 (prepared by the Battelle Memorial Institute), statistically showing that 21.5% of 3,201 evaluated cases remained "Unknown" (and 33% among the highest-quality sightings), yet Secretary of the Air Force Donald Quarles publicly spins the report as proving UFOs do not exist.
+
+- 1956 CE: Donald Keyhoe becomes director of the National Investigations Committee on Aerial Phenomena (NICAP), recruiting former military officers, scientists, and intelligence officials to lobby Congress for public hearings on extraterrestrial hypotheses.
 
 - 1956 CE: Social psychologists Leon Festinger, Henry Riecken, and Stanley Schachter publish *When Prophecy Fails*, an observational field study infiltrating Dorothy Martin's UFO contactee group ("The Seekers") to formulate the theory of cognitive dissonance after a predicted alien flood fails to occur.
 
@@ -402,13 +497,31 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1956 CE: Hungarian chemist Stephen Szára synthesizes N,N-dimethyltryptamine (DMT) and self-administers intramuscular injections in Budapest, documenting rapid entry into an alternate realm populated by strange beings.
 
+- 1957 CE: Austrian-American psychoanalyst Wilhelm Reich publishes *Contact with Space: Oranur Second Report*, documenting his Rangeley, Maine clinical and atmospheric observations and interpreting UFOs ("EA" objects) as cosmic life-energy vehicles whose presence triggers acute emotional plague reactions in armored human psyches.
+
 - 1957 CE: French poet and painter Henri Michaux publishes *Misérable Miracle*, chronicling mescaline-induced encounters with swarming, microscopic, insectoid and alien-like entities.
 
 - 1957 CE: Brazilian farmer Antônio Vilas-Boas claims he was abducted aboard an egg-shaped craft by humanoid beings, marking one of the earliest widely publicized modern alien abduction narratives.
 
+- 08-08-1958 CE: U.S. Senate Permanent Subcommittee on Investigations staff under Senator John L. McClellan conduct preliminary inquiries into Air Force UFO censorship after NICAP director Donald Keyhoe's live CBS television microphone is cut during a broadcast on *The Armstrong Circle Theatre*.
+
+- 1958 CE: U.S. Air Force Regulation 200-2 (originally issued 1953, updated 1954 and 1958) strictly prohibits military personnel from publicly disclosing details of unsolved UFO sightings, enforcing state monopoly over anomalous airspace intelligence while publicly claiming the topic is trivial.
+
+- 1958 CE: Carl Jung publishes the original German edition *Ein moderner Mythus: Von Dingen, die am Himmel gesehen werden* in Zurich (prior to its 1959 English translation), analyzing circular flying saucers as compensatory mandala archetypes of the Self attempting to heal modern ego fragmentation.
+
+- 19-09-1959 CE: Physicists Giuseppe Cocconi and Philip Morrison publish "Searching for Interstellar Communications" in *Nature*, legitimizing the scientific search for extraterrestrial radio signals at the 1420 MHz hydrogen line as a serious astronomical discipline.
+
+- 1959 CE: British psychoanalyst Wilfred Bion publishes "Attacks on Linking" in the *International Journal of Psycho-Analysis*, introducing "nameless dread" and bizarre objects—fragmented, evacuated mental elements experienced by patients as hostile, mechanical, or alien presences intruding from outside.
+
 - 1959 CE: British anesthesiologist J. Parkhouse publishes clinical analyses of nitrous oxide analgesia in The Lancet, demonstrating that sub-anesthetic concentrations produce reliable auditory distortion, time dilation, and dream-like detachment.
 
 - 1959 CE: Swiss psychiatrist Carl Jung publishes *Flying Saucers: A Modern Myth of Things Seen in the Skies*, analyzing UFO sightings and extraterrestrial motifs as psychological projections and mandalas emerging from the collective unconscious during Cold War anxiety.
+
+- 08-04-1960 CE: Radio astronomer Frank Drake initiates Project Ozma at the National Radio Astronomy Observatory in Green Bank, West Virginia, scanning the stars Tau Ceti and Epsilon Eridani for artificial radio transmissions.
+
+- 04-1960 CE: The Brookings Institution submits its NASA-commissioned report *Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs* to the U.S. House Committee on Science and Astronautics, warning that the discovery of extraterrestrial intelligence could cause severe cultural and religious upheaval.
+
+- 15-07-1960 CE: U.S. Senate Preparedness Investigating Subcommittee and House Armed Services staff hold closed-door briefings with Air Force officials and NICAP representatives to examine unexplained radar-visual UFO tracks.
 
 - 08-1960 CE: Psychologist Timothy Leary ingests psilocybin mushrooms in Cuernavaca, Mexico, launching the Harvard Psilocybin Project and later theories linking psychedelics to extraterrestrial migration.
 
@@ -416,23 +529,63 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1961 CE: New Hampshire couple Betty and Barney Hill report being abducted by gray-skinned extraterrestrials in the White Mountains, establishing the standard psychological, medical-examination, and "missing time" tropes of modern abduction claims.
 
+- 11-1961 CE: Frank Drake convenes the first SETI conference at Green Bank, West Virginia, introducing the Drake Equation to estimate the number of communicative extraterrestrial civilizations in the Milky Way galaxy.
+
+- 1962 CE: American philosopher of science Thomas S. Kuhn publishes *The Structure of Scientific Revolutions*, showing how "normal science" suppresses anomalies that violate dominant paradigms—cited by sociologists to explain why state-funded science refuses to study UFOs.
+
 - 1962 CE: American anesthesiologist Robert D. Dripps and colleagues publish prospective observations on postanesthetic recovery in JAMA, categorizing emergence excitement, shivering, and transient hallucinations across general surgical cohorts.
+
+- 1962 CE: Wilfred Bion publishes *Learning from Experience*, formulating the container-contained model in which an infant's uncontained terror is projected outward into an impenetrable, unresponsive "alien" object when maternal reverie fails.
 
 - 1963 CE: British anesthesiologist W. D. Wylie publishes medico-legal analyses of awareness during anesthesia in the *Proceedings of the Royal Society of Medicine*, documenting patient psychological trauma from hearing surgical conversations while paralyzed.
 
 - 22-02-1964 CE: Betty and Barney Hill undergo medical hypnosis sessions with psychiatrist Benjamin Simon in Boston following their 1961 UFO abduction claim, introducing sedative- and hypnosis-assisted memory retrieval into ufology.
 
+- 24-04-1964 CE: Socorro, New Mexico police officer Lonnie Zamora reports seeing a white, egg-shaped craft with a red insignia and two small humanoid figures in white coveralls lift off from a desert gully, leaving burned brush and landing indentations investigated by Project Blue Book astronomer J. Allen Hynek.
+
 - 1964 CE: Neuroscientist John C. Lilly injects bottlenose dolphins with LSD in St. Thomas, U.S. Virgin Islands, attempting to establish interspecies communication as a model for decoding extraterrestrial languages.
 
 - 1965 CE: Undergraduate Terence McKenna smokes synthesized DMT in Berkeley, California, encountering what he famously terms "self-transforming machine elves" attempting to teach him a visible alien language.
 
+- 09-08-1966 CE: University of Colorado UFO Project coordinator Robert Low writes his infamous "trick" memo advising university administrators that the Air Force-funded study should be framed to appear objective to the public while internally demonstrating that UFOs are nonsense.
+
+- 03-1966 CE: Following widely publicized UFO sightings in Dexter and Hillsdale, Michigan, Project Blue Book scientific consultant J. Allen Hynek infamously attributes the lights to "swamp gas" at a March 25 press conference, sparking public mockery, congressional hearings chaired by L. Mendel Rivers, and demands for an independent scientific inquiry.
+
+- 05-04-1966 CE: The U.S. House Committee on Armed Services, chaired by Representative L. Mendel Rivers, holds an open congressional hearing on UFOs with Secretary of the Air Force Harold Brown and scientific consultant J. Allen Hynek following the Michigan "swamp gas" controversy.
+
+- 10-1966 CE: The U.S. Air Force contracts the University of Colorado—led by physicist Edward Condon—to conduct an independent scientific study of UFOs, resulting in internal conflict when memo leaks reveal project coordinator Robert Low framing the study to appear objective while aiming to dismiss extraterrestrial hypotheses.
+
+- 1966 CE: Sociologist Robert L. Hall publishes sociological analyses of UFO sightings and contactee groups, demonstrating how social contagion, group reinforcement, and institutional distrust shape public belief in extraterrestrial visitation.
+
+- 1966 CE: French philosopher Michel Foucault publishes *Les Mots et les Choses* (*The Order of Things*), analyzing how modern epistemes construct "Man" as both the sovereign subject and object of knowledge, marginalizing anomalies that destabilize state-sanctioned scientific rationality.
+
+- 1966 CE: French psychoanalyst Jacques Lacan delivers seminars developing his concepts of the Real and *objet petit a*, providing the structural psychoanalytic vocabulary used by later theorists to interpret the alien as an unassimilable trauma intruding upon the Symbolic order.
+
 - 1966 CE: University of Wyoming counseling psychologist R. Leo Sprinkle conducts early psychometric testing and hypnotic regressions with UFO contactees, pioneering clinical psychological profiling of individuals reporting non-human communication.
+
+- 1967 CE: United Nations Outer Space Treaty enters into force, projecting anthropocentric state sovereignty and international law into outer space ("province of all mankind") without any legal mechanism or protocol for encountering autonomous non-human intelligences.
+
+- 1967 CE: Dutch psychoanalyst Joost A. M. Meerloo publishes psychodynamic analyses of flying saucer hysteria and contactee claims, interpreting extraterrestrial visitation beliefs as collective regression to infantile dependency, repressed sexual conflicts, and a wish for omnipotent parental rescue.
+
+- 1967 CE: British psychoanalyst Donald Winnicott publishes "Mirror-role of Mother and Family in Child Development," demonstrating that when an infant looks into an unresponsive maternal face, the infant perceives a foreign, uncomprehending "alien" presence instead of its own reflected self.
 
 - 1967 CE: American anesthesiologist Edmond I. Eger II and colleagues define Minimum Alveolar Concentration (MAC) in Anesthesiology, establishing the quantitative dosing standard used to prevent light-plane dreaming and intraoperative awareness.
 
 - 1967 CE: Computer scientist Jacques Vallée begins comparing modern UFO abduction reports with medieval fairy folklore and psychedelic visions, later proposing that UFOs act as a consciousness-altering control system.
 
+- 29-07-1968 CE: The U.S. House Committee on Science and Astronautics holds a landmark symposium on Unidentified Flying Objects in Washington, D.C., taking formal testimony and written papers from six prominent scientists—including Carl Sagan, J. Allen Hynek, James E. McDonald, Robert M. L. Baker Jr., Carl Hart, and James A. Harder—who debate extraterrestrial vs. atmospheric explanations.
+
+- 1968 CE: British psychoanalyst Michael Balint publishes *The Basic Fault*, describing how early pre-verbal relational deficits leave patients feeling like estranged, non-human outsiders navigating a hostile, incomprehensible world.
+
 - 1968 CE: Swiss author Erich von Däniken publishes *Chariots of the Gods?*, popularizing the "ancient astronaut" hypothesis that extraterrestrials visited Earth in antiquity and engineered human monuments and religions.
+
+- 09-01-1969 CE: The University of Colorado releases the *Scientific Study of Unidentified Flying Objects* (the Condon Report), concluding that 21 years of UFO study added nothing to scientific knowledge and recommending the termination of Project Blue Book, which the Air Force officially closes on December 17, 1969.
+
+- 1969 CE: Sociologist Marcello Truzzi begins publishing foundational papers in the sociology of the paranormal (leading to *Zetetic Scholar*), analyzing how scientific and state establishments use the label "pseudo-science" to dismiss anomalies without empirical investigation.
+
+- 1969 CE: Atmospheric physicist James E. McDonald delivers major public lectures and testifies before scientific panels challenging the Condon Report's methodology, arguing that elite scientific ridicule had suppressed legitimate physical data on extraterrestrial craft.
+
+- 12-1969 CE: Despite opposition from Edward Condon, the American Association for the Advancement of Science (AAAS) holds a landmark symposium on UFOs in Boston organized by Thornton Page and Carl Sagan, debating atmospheric physics, sociology, and extraterrestrial hypotheses on equal academic footing.
 
 - 1969 CE: British anesthesiologist M. E. Tunstall introduces the Isolated Forearm Technique (IFT) in *The Lancet* during cesarean sections, revealing that patients under light general anesthesia frequently respond to verbal commands during surgery despite having zero postoperative recall.
 
@@ -440,23 +593,57 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 04-03-1971 CE: Terence and Dennis McKenna conduct "The Experiment at La Chorrera" in the Colombian Amazon using psilocybin mushrooms and *ayahuasca*, claiming to merge with a hyperdimensional alien consciousness.
 
+- 1971 CE: French Marxist philosopher Louis Althusser publishes "Ideology and Ideological State Apparatuses," detailing how media, academia, and psychiatry interpellate citizens into accepting state-approved definitions of reality.
+
 - 1972 CE: American anesthesiologists publish prospective evaluations of enflurane (Ethrane) in *Anesthesia & Analgesia*, reporting emergence dream rates of roughly 10% and occasional electroencephalographic spike-wave excitement during recovery.
 
+- 1972 CE: Former Project Blue Book scientific advisor J. Allen Hynek publishes *The UFO Experience: A Scientific Inquiry*, breaking publicly with Air Force skepticism, introducing the "Close Encounters of the First, Second, and Third Kind" classification system, and founding the Center for UFO Studies (CUFOS) in 1973 CE.
+
+- 1972 CE: Political scientist Graham Allison publishes *Essence of Decision*, introducing bureaucratic politics models used by policy scholars to explain how defense agencies compartmentalize and bury UAP data to avoid inter-agency embarrassment and loss of budget control.
+
 - 1972 CE: John C. Lilly publishes *The Center of the Cyclone*, detailing high-dose LSD and isolation-tank sessions in which two luminous extraterrestrial guides warn him of future machine intelligence.
+
+- 05-1973 CE: French Minister of Defense Robert Galley states in a national radio interview with journalist Jean-Claude Bourret that unexplained aerial phenomena are real and under serious investigation by French military radar teams, breaking the European taboo on official UFO acknowledgment.
+
+- 1973 CE: Anthropologist Mary Douglas publishes *Natural Symbols*, demonstrating how human institutions classify anomalies that cross cultural boundaries as "dirt" or "pollution" that must be tabooed to protect social order.
 
 - 1973 CE: Timothy Leary receives what he calls the "Starseed Transmissions" via LSD while imprisoned in Folsom State Prison, proposing that DNA and psychedelics encode instructions from extraterrestrials to migrate into space.
 
 - 02-03-1974 CE: Science fiction writer Philip K. Dick experiences his "2-3-74" visions after receiving sodium pentothal for dental surgery, attributing the visions to an extraterrestrial satellite intelligence named VALIS.
 
+- 16-11-1974 CE: Astronomers Frank Drake and Carl Sagan transmit the Arecibo Message—a 1,679-bit binary radio signal—toward globular cluster M13 from Puerto Rico, sparking public and scientific debate led by British astronomer Martin Ryle over the existential risks of actively broadcasting Earth's location to unknown aliens.
+
+- 1974 CE: Sociologist Roy Wallis publishes sociological case studies on the Aetherius Society and UFO contactee movements, analyzing how authoritarian charisma and millenarian prophecy sustain extraterrestrial belief systems after failed predictions.
+
+- 1974 CE: French psychoanalyst Jean Laplanche begins formulating his theory of "enigmatic signifiers" (developed in *New Foundations for Psychoanalysis*), arguing that the adult caregiver's unconscious sexual messages implant an unassimilable, "alien" internal core within the infant psyche.
+
+- 1974 CE: American psychoanalyst Robert J. Stoller publishes clinical studies on perversion, trauma, and eroticized script-making, establishing psychodynamic models of how early boundary violations are transformed into structured, repetitive abduction and examination fantasies.
+
 - 1974 CE: Clinical trials of lorazepam premedication published in *Anaesthesia* demonstrate potent anterograde amnesia, reducing patient recall of unpleasant emergence hallucinations while prolonging postoperative drowsiness.
 
 - 1974 CE: John C. Lilly uses intramuscular ketamine daily and announces contact with the Earth Coincidence Control Office (ECCO), an extraterrestrial hierarchy managing human synchronicities.
 
+- 1975 CE: Sociologist Barry Barnes and David Bloor formalize the Strong Programme in the Sociology of Scientific Knowledge at the University of Edinburgh, establishing symmetrical methods for analyzing why state and academic institutions reject anomalous claims regardless of empirical merit.
+
+- 1975 CE: Michel Foucault publishes *Discipline and Punish*, detailing how modern state power operates through normalization, surveillance, and scientific pathologization, mechanisms later identified by sociologists as the primary tools used to ridicule UFO witnesses into silence.
+
 - 1975 CE: Terence and Dennis McKenna publish *The Invisible Landscape*, proposing that endogenous tryptamines and psilocybin act as molecular transceivers for extraterrestrial intelligence.
+
+- 1975 CE: British psychoanalyst Donald Meltzer publishes *Explorations in Autism*, analyzing how autistic withdrawal creates a "two-dimensional" and "claustrum" mental geography where external reality is experienced as an unnavigable outer space populated by mechanical, non-human objects.
+
+- 1976 CE: Astronomers Carl Sagan and Thornton Page publish *UFO's: A Scientific Debate* (based on the 1969 AAAS symposium), framing the mainstream academic consensus that while witnesses are sincere, physical evidence fails to support extraterrestrial visitation.
+
+- 1976 CE: U.S. Freedom of Information Act (FOIA) amendments trigger the release of thousands of previously classified CIA, FBI, and Air Force UFO documents, exposing a decades-long contradiction between public state ridicule and intense private intelligence interest.
 
 - 1976 CE: Parapsychologist Andrija Puharich conducts laboratory experiments involving Uri Geller and psychoactive substances, claiming to receive direct radio-like transmissions from an extraterrestrial intelligence network.
 
+- 1976 CE: French psychoanalyst Didier Anzieu publishes *The Skin-Ego* (*Le Moi-peau*), explaining how ruptures in early tactile containment produce fantasies of bodily penetration, abduction, and invasive scrutiny by alien examiners.
+
 - 1976 CE: NASA's Viking 1 and Viking 2 landers conduct biological experiments on Martian soil; while the Labeled Release experiment detects gas emissions initially interpreted by lead investigator Gilbert Levin as potential microbial metabolism, the consensus among NASA scientists concludes the results were caused by non-biological soil chemistry.
+
+- 01-05-1977 CE: France's national space agency CNES establishes GEPAN (Groupe d'Étude des Phénomènes Aérospatiaux Non-identifiés) in Toulouse—later renamed SEPRA and GEIPAN—creating the world's first permanent civilian government scientific agency dedicated to investigating UAP reports.
+
+- 15-08-1977 CE: Astronomer Jerry Ehman detects a 72-second narrowband radio signal at Ohio State University's Big Ear observatory, writing "Wow!" in the margin of the computer printout and fueling decades of scientific debate over natural versus artificial extraterrestrial origins.
 
 - 1977 CE: Psychologist Alvin Lawson and physicist William McCall conduct a landmark controlled study in California comparing hypnotic regression narratives of self-reported alien abductees against non-abductee control subjects asked to imagine an abduction, finding indistinguishable narrative structures and imagery.
 
@@ -464,33 +651,79 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1977 CE: Ohio State University's Big Ear radio telescope detects the "Wow! signal," a strong 72-second narrowband radio transmission from the constellation Sagittarius that remains unexplained and unrepeated.
 
+- 27-11-1978 CE: At the 33rd session of the United Nations General Assembly, Grenada Prime Minister Eric Gairy leads formal committee hearings featuring J. Allen Hynek, Jacques Vallée, and Stanton Friedman to urge the creation of a UN agency for extraterrestrial and UFO research.
+
+- 1978 CE: Literary and cultural theorist Edward Said publishes *Orientalism*, analyzing how Western imperial power constructs the "Other" as inferior, irrational, or subordinate to mirror and validate European state sovereignty—a framework applied by anthropologists to how states project human hierarchies onto extraterrestrials.
+
+- 1978 CE: French-Bulgarian psychoanalyst Julia Kristeva publishes *Powers of Horror: An Essay on Abjection* (translated into English in 1982), formulating the psychodynamic theory of the "abject"—bodily fluids, hybridity, and porous boundaries—widely applied to alien body-horror and reproductive abduction narratives.
+
+- 1978 CE: American psychoanalyst Heinz Kohut publishes *The Search for the Self*, detailing how severe narcissistic injury and fragmentation anxiety manifest clinically in dreams of outer space, cold celestial voids, and alien beings observing the crumbling self.
+
 - 1978 CE: American psychologist Leo Zeff begins distributing MDMA to therapists across the United States, with several practitioners documenting clients recalling repressed UFO abductions during sessions.
 
 - 1978 CE: American anesthesiologist J. A. Aldrete and colleagues refine the Aldrete Scoring System for Post-Anesthesia Care Unit (PACU) discharge, standardizing quantitative tracking of post-anesthetic consciousness and orientation.
 
+- 18-01-1979 CE: The British House of Lords holds a three-hour parliamentary debate on Unidentified Flying Objects initiated by Lord Clancarty (Brinsley Le Poer Trench), with peers debating defense radar tracks, Cold War security, and extraterrestrial hypotheses.
+
+- 1979 CE: Sociologist Ron Westrum publishes "Knowledge About Sea-Serpents" and comparative anomaly papers, identifying the "fallacy of centrality"—where state officials assume that if non-human craft existed, they would already know about them through official channels.
+
+- 1979 CE: American psychoanalyst Christopher Bollas begins formulating his concept of the "unthought known" (published in *The Shadow of the Object* in 1987), explaining how pre-verbal somatic trauma is externalized into uncanny, alien-like presences when an individual lacks symbolic language for early relational injury.
+
+- 1980 CE: Carl Sagan premieres the PBS television series *Cosmos*, contrasting rigorous astrobiological search methods (SETI) against popular UFO abduction and ancient-astronaut claims with his widely cited aphorism that "extraordinary claims require extraordinary evidence."
+
 - 1980 CE: Roswell researcher Charles Berlitz and William Moore publish *The Roswell Incident*, reviving the 1947 New Mexico debris recovery as a major government alien spacecraft and body cover-up narrative.
+
+- 1980 CE: Sociologists David M. Jacobs and Ron Westrum publish historical and sociological studies on the "ufology" movement, tracing the institutional divide between credentialed academic science and amateur civilian investigative networks.
+
+- 1981 CE: French philosopher Jean Baudrillard publishes *Simulacra and Simulation*, arguing that postmodern state power replaces unmanageable reality with hyperreal media simulations, turning serious inquiries into extraterrestrial presence into consumable pop-culture entertainment.
+
+- 1981 CE: French psychoanalyst Béla Grunberger publishes *Narcissism: Psychoanalytic Essays*, interpreting cosmic and extraterrestrial fantasies as regressions to foetal omnipotence and monadic narcissism freed from Oedipal and bodily limitations.
+
+- 1981 CE: Skeptical investigator Philip J. Klass, astronomer Carl Sagan, and philosopher Paul Kurtz form the UFO Subcommittee within the Committee for the Scientific Investigation of Claims of the Paranormal (CSICOP), establishing an organized skeptical counterweight to abduction and crash-retrieval claims.
 
 - 1981 CE: Psychologists Sheryl C. Wilson and Theodore X. Barber formally define the "fantasy-prone personality" construct in *Imagery: Current Theory, Research, and Application*, identifying a subset of healthy individuals whose vivid, hallucinatory imaginations and hypnotic responsiveness explain many paranormal and alien-encounter reports.
 
 - 1981 CE: Clinical trials introducing isoflurane (Forane) into widespread U.S. practice report rapid emergence and low rates of severe postoperative hallucinations compared to earlier halogenated ethers.
 
+- 13-03-1982 CE: U.S. Senator William Proxmire awards NASA's SETI program his "Golden Fleece Award" for wasting taxpayer funds searching for "little green men," terminating federal SETI funding until Carl Sagan persuades Proxmire to restore it in 1983 CE.
+
 - 1982 CE: Psychologist Robert A. Baker publishes a controlled study in *The Skeptical Inquirer* demonstrating that subjects given leading hypnotic cues and prior exposure to UFO media readily generate detailed, emotionally convincing alien abduction memories.
 
 - 1983 CE: Ethnopharmacologist Dennis McKenna and colleagues publish early chemical analyses of *ayahuasca* brews, prompting scientific theories on how monoamine oxidase inhibitors unlock access to non-human entity realms.
+
+- 1983 CE: Sociologist Thomas F. Gieryn publishes "Boundary-Work and the Demarcation of Science from Non-Science" in the *American Sociological Review*, providing the primary STS framework explaining how scientists protect state funding and prestige by actively expelling UFO research from legitimate inquiry.
+
+- 1983 CE: French psychiatrists and psychoanalytically oriented clinicians Mavrakis and Bocquet publish a clinical case series evaluating six patients reporting extraterrestrial contact, interpreting five cases as paranoid delusional states (paraphrenia) structured around projective defense mechanisms.
 
 - 1983 CE:  British anesthesiologist R. S. Cormack and colleagues publish studies on midazolam co-induction in Anaesthesia, confirming significant reductions in postoperative dream recall compared to thiopental alone.
 
 - 1984 CE: Clinical psychologists Elizabeth Slater and colleagues conduct blind psychological evaluations (MMPI, Rorschach, WAIS) on nine self-reported alien abductees commissioned by Budd Hopkins, finding no overt psychosis alongside elevated identity disturbance, interpersonal wariness, and rich fantasy life.
 
+- 1985 CE: Anthropologist Michael Taussig publishes essays on the "nervous system" of the state and "public secrets", illuminating how governments manage phenomena that everyone knows exist in classified files yet must publicly deny to preserve institutional authority.
+
 - 1985 CE: Abduction researcher Budd Hopkins utilizes clinical hypnosis and mild sedatives to regress hundreds of subjects, standardizing the narrative of medical examinations by grey aliens.
 
+- 1985 CE: French psychoanalyst André Green publishes *On Private Madness*, introducing the "dead mother" complex and negative hallucination to explain how an emotionally absent caregiver leaves an internal psychic void frequently symbolized in dreams as dark outer space and robotic, emotionless beings.
+
 - 02-1987 CE: Horror writer Whitley Strieber publishes *Communion*, comparing his encounters with "visitors" in upstate New York to neuropsychological ego dissolution and altered states.
+
+- 1987 CE: Novelist Whitley Strieber publishes *Communion* and artist Budd Hopkins publishes *Intruders*, propelling alien abduction claims onto the *New York Times* bestseller list and sparking intense public debate among psychologists, therapists, and skeptics over hypnotic regression.
+
+- 1987 CE: Anthropologist and folklorist Eddie Bullard publishes comparative folkloric studies demonstrating that modern alien abduction accounts follow the exact narrative morphology of traditional European fairy-abduction and shamanic-journey folklore.
 
 - 1987 CE: American anesthesiologist Bernard V. Wetchler publishes outpatient anesthesia recovery studies documenting that rapid-acting agents like propofol and alfentanil yield higher rates of lucid, pleasant dream recall in ambulatory surgery centers.
 
 - 1987 CE: Folklorist Thomas E. Bullard publishes *UFO Abductions: The Measure of a Mystery*, a comparative psychological and structural analysis of nearly 300 abduction cases mapping standardized narrative sequences across witnesses.
 
+- 1988 CE: Sociologist Hilary Evans and John Spencer publish *Phenomenon: Forty Years of Flying Saucers*, assembling sociological essays arguing that official disbelief serves to protect state and scientific elites from admitting impotence in the face of unexplained aerial phenomena.
+
 - 1988 CE: Psychologists Nicholas P. Spanos, Patricia A. Cross, and colleagues publish a controlled study in the *Journal of Abnormal Psychology* comparing 49 UFO experiencers against community controls, finding no elevated psychopathology but higher scores on absorption, fantasy proneness, and paranormal belief.
+
+- 1988 CE: Sociologist Ron Westrum publishes "Social Intelligence About Anomalies: The Case of UFOs" in *Social Studies of Science*, demonstrating how bureaucratic hierarchies and state agencies systematically suppress or ignore anomalous data that threatens organizational competence and sovereign control.
+
+- 1989 CE: Slovenian Lacanian philosopher and psychoanalyst Slavoj Žižek publishes *The Sublime Object of Ideology*, applying Lacanian psychoanalysis to popular culture and framing the "Alien" as the traumatic, viscous Real that resists symbolization and exposes the inconsistency of the Big Other.
+
+- 1989 CE: American psychoanalyst Thomas H. Ogden publishes *The Primitive Edge of Experience*, defining the "autistic-contiguous position" in which disruptions to sensory surface continuity evoke terror of falling into boundless, alien space.
 
 - 1989 CE: Canadian neuroscientist Michael Persinger publishes clinical and laboratory studies proposing that transient micro-seizures or magnetic stimulation of the temporal lobes ("temporal lobe transients") generate the sensed presence, floating sensations, and luminous visions reported in alien encounters.
 
@@ -500,21 +733,53 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 11-1990 CE: Psychiatrist Rick Strassman begins the first DEA-approved human clinical study of intravenous DMT at the University of New Mexico, administering roughly 400 doses to 60 volunteers.
 
+- 1990 CE: Political scientist James C. Scott publishes *Domination and the Arts of Resistance*, analyzing "public transcripts" versus "hidden transcripts" to explain why pilots, military officers, and citizens conceal UFO encounters in public while discussing them privately.
+
 - 1990 CE: Psychologist Kenneth Ring publishes *The Omega Project*, comparing 74 near-death experiencers with 97 UFO encounter experiencers and identifying shared psychological traits including childhood trauma, high dissociative tendencies, and heightened sensitivity to non-ordinary states.
+
+- 1991 CE: Roper Organization conducts a nationwide poll commissioned by Robert Bigelow, Budd Hopkins, and David Jacobs surveying 5,947 American adults; the authors' 1992 report claims that 2% of Americans (roughly 3.7 million people) exhibit "indicator experiences" of alien abduction, sparking fierce statistical and methodological criticism from psychologists and sociologists.
+
+- 1991 CE: French anthropologist and sociologist Bruno Latour publishes *We Have Never Been Modern*, critiquing the modern constitutional divide that separates human political society from non-human agency, showing how state institutions purify anomalies to preserve anthropocentric political order.
+
+- 1991 CE: British psychoanalyst Hanna Segal publishes *Dream, Phantasy and Art*, analyzing how concrete symbolic equations—where symbols are experienced as literal things rather than representations—cause internal persecutory anxieties to be perceived as physical alien implants and spacecraft.
+
+- 1991 CE: British psychoanalyst Hanna Segal publishes *Dream, Phantasy and Art*, applying Kleinian object-relations concepts of splitting and projective identification to explain how intolerable internal persecution is evacuated into external, omnipotent cosmic entities.
 
 - 1991 CE: Cognitive psychologist Elizabeth Loftus and Katherine Ketcham publish *Witness for the Defense*, applying experimental false-memory and post-event misinformation research to critique the reliability of hypnotically recovered alien abduction testimonies.
 
 - 1991 CE: Terence McKenna delivers lectures on the "Stoned Ape" hypothesis, arguing that psilocybin mushrooms catalyzed human language, art, and cosmic awareness.
 
+- 13-06-1992 CE: Psychiatrist John E. Mack, physicist David Pritchard, and Budd Hopkins host a five-day Abduction Study Conference at the Massachusetts Institute of Technology (MIT), bringing academics, sociologists, and abduction claimants together to debate the physical and psychological reality of alien encounters.
+
 - 29-07-1992 CE: Video game designer Ed Annunziata releases *Ecco the Dolphin*, directly inspired by John C. Lilly's ketamine, sensory deprivation, and extraterrestrial dolphin communication experiments.
+
+- 1992 CE: Sociologist Erich Goode and Nachman Ben-Yehuda publish *Moral Panics: The Social Construction of Deviance*, illustrating how elites mobilize media and psychiatric labels to pathologize subcultures—including UFO abduction communities—that challenge mainstream institutional narratives.
+
+- 1992 CE: American psychiatrist and psychoanalyst John E. Mack begins conducting clinical interviews with over 200 alien abduction experiencers in Cambridge, Massachusetts, concluding that their encounters represent genuine ontological trauma rather than classical neurotic screen memories.
 
 - 1992 CE: Psychologist John F. Schumaker and colleagues publish empirical studies examining the correlation between hypnotizability, dissociation, and endorsement of extraterrestrial visitation beliefs in undergraduate cohorts.
 
+- 09-1993 CE: U.S. Senator Richard Bryan passes legislation permanently canceling NASA's High Resolution Microwave Survey (SETI), forcing the SETI Institute to rely exclusively on private philanthropy for Project Phoenix.
+
 - 1993 CE: American anesthesiologists publish randomized controlled trials demonstrating that adding low-dose midazolam (0.03–0.05 mg/kg) to ketamine anesthesia reduces unpleasant emergence hallucinations by over 50%.
+
+- 1993 CE: American psychoanalyst Lawrence Rifkin and clinical commentators publish critiques in psychoanalytic and psychiatric forums arguing that alien abduction reports function as hysterical screen memories and dissociative defenses concealing childhood sexual abuse.
+
+- 1993 CE: American psychoanalyst Donald B. Spence publishes critiques of historical versus narrative truth in recovered-memory and abduction therapies, demonstrating how suggestive psychoanalytic or hypnotic inquiry co-constructs coherent alien abduction narratives out of fragmented affective states.
 
 - 1993 CE: Psychologist Nicholas P. Spanos and colleagues publish a follow-up study in the *Journal of Abnormal Psychology* showing that intense, sleep-related abduction narratives correlate strongly with esoteric belief systems and fantasy proneness rather than clinical mental illness.
 
+- 1994 CE: U.S. Air Force releases *The Roswell Report: Fact versus Fiction in the New Mexico Desert*, declassifying Project Mogul to reassert state technological mastery and explain away the 1947 incident as a triumph of American Cold War engineering rather than a loss of airspace sovereignty.
+
 - 1994 CE: Psychologists Leonard S. Newman and Roy F. Baumeister publish "Toward an Explanation of the UFO Abduction Phenomenon: Hypnotic Elaboration, Extraterrestrial Sadomasochism, and Spurious Memories" in *Psychological Inquiry*, modeling abduction narratives as self-generated escape mechanisms from self-awareness.
+
+- 1994 CE: Psychoanalyst Robert S. Wallerstein and American Psychoanalytic Association members debate recovered memory and abduction therapies, warning that hypnotic regression in transference settings reinforces iatrogenic fantasies of extraterrestrial medical experimentation.
+
+- 1994 CE: Psychoanalytically informed trauma theorists and psychiatrists debate Harvard psychiatrist John E. Mack's *Abduction* in academic journals, contrasting Mack's transpersonal validation with classical psychodynamic interpretations of screen memories masking early relational or sexual trauma.
+
+- 1995 CE: Anthropologist Debbora Battaglia and cultural anthropologists begin examining Raëlian and UFO contactee communities as postmodern technological religions that replace traditional deities with extraterrestrial genetic engineers.
+
+- 1995 CE: British Kleinian psychoanalyst Ronald Britton publishes papers on belief and psychic reality (later collected in *Belief and Imagination* in 1998 CE), showing how patients use impenetrable cosmic or extraterrestrial belief systems to defend against catastrophic depressive anxiety.
 
 - 1995 CE: Swedish anesthesiologist R. Sandin and colleagues publish early prospective studies in Acta Anaesthesiologica Scandinavica using structured postoperative interviews to track explicit awareness and dreaming in non-cardiac surgery.
 
@@ -522,19 +787,61 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1995 CE: Rick Strassman concludes his University of New Mexico DMT trials after over half of his volunteers report interacting with intelligent insectoid, reptilian, and alien beings inside clinical rooms.
 
+- 1996 CE: Cultural theorist and sociologist Jodi Dean publishes early research, arguing that official dismissal and ridicule of UFO witnesses function as a state-aligned boundary-policing mechanism that defines rational citizenship around obedience to institutional authority.
+
+- 1996 CE: American psychoanalyst Robert M. Young publishes Kleinian analyses of science fiction and extraterrestrial imagery in *Mental Space*, interpreting alien medical probes and hive-minds as projections of infantile persecutory anxiety and fears of engulfment by the bad breast.
+
+- 1996 CE: Sociologist Jodi Dean publishes early academic analyses on UFO conspiracy culture, arguing that public belief in alien abductions reflects deep skepticism toward Cold War state secrecy and scientific gatekeeping.
+
+- 1996 CE: American psychoanalyst Harold P. Blum publishes clinical analyses of screen memories and trauma reconstruction, demonstrating how bizarre sci-fi and extraterrestrial abduction scenarios disguise real, unbearable early domestic violence.
+
 - 1996 CE: Sleep researchers Kazuhiko Fukuda and colleagues publish cross-cultural surveys comparing Japanese *kanashibari* (sleep paralysis) episodes with Western alien abduction descriptions, demonstrating how identical REM-sleep muscle atonia and hypnagogic hallucinations are interpreted through local cultural scripts.
 
 - 1996 CE: NASA scientists announce the discovery of microscopic structures resembling fossilized bacteria inside Martian meteorite ALH84001, sparking global headlines and White House remarks before subsequent research attributes the formations to inorganic geological processes.
+
+- 24-06-1997 CE: The U.S. Air Force publishes *The Roswell Report: Case Closed*, attributing 1950s eyewitness accounts of recovered alien bodies near Roswell to anthropomorphic high-altitude crash-test dummies dropped during Project High Dive, triggering backlash from UFO researchers.
+
+- 29-09-1997 CE: Billionaire Laurance Rockefeller funds a closed-door scientific workshop at Pocantico, New York—moderated by Stanford astrophysicist Peter Sturrock—where UFO investigators present physical and radar evidence to an independent panel of nine mainstream scientists, who conclude in 1998 CE that some physical phenomena warrant continued scientific investigation without confirming extraterrestrial craft.
+
+- 1997 CE: Sociologist Bill Ellis publishes folkloric and sociological analyses of the "Men in Black" mythos, showing how legends of dark-suited state agents silencing UFO witnesses personify the citizen's dread of coercive state epistemic enforcement.
+
+- 1997 CE: Lacanian theorist Slavoj Žižek publishes *The Plague of Fantasies*, analyzing alien abduction and conspiracy narratives as fundamental fantasies constructed to stage and contain jouissance and existential dread in late capitalism.
+
+- 1997 CE: Slovenian Lacanian theorist Slavoj Žižek publishes *The Plague of Fantasies*, analyzing Ridley Scott's *Alien* and abduction lore to show how the alien creature embodies the traumatic, pre-symbolic *lamella*—an indestructible organ of pure *jouissance* outside the Symbolic order.
 
 - 1997 CE: Thousands of residents across Arizona and Nevada observe the "Phoenix Lights," a massive V-shaped formation of lights moving silently across the night sky, which the U.S. Air Force later attributes to flares dropped during military training exercises.
 
 - 1997 CE: Psychologists June Chequers, Stephen Joseph, and colleagues publish a study in *Personality and Individual Differences* finding significant positive correlations between schizotypal personality traits, cognitive disorganization, and UFO/extraterrestrial belief.
 
+- 1998 CE: Political scientist James C. Scott publishes *Seeing Like a State*, demonstrating how modern states simplify complex, illegible realities into standardized administrative categories, explaining why military bureaucracies force anomalous UAPs into binary boxes ("foreign drone" or "sensor clutter").
+
+- 1998 CE: American psychoanalyst Sue Grand publishes *The Reproduction of Evil: A Clinical and Cultural Perspective*, examining how severe dissociative trauma produces perceptions of non-human perpetrators during nocturnal terror states.
+
+- 1998 CE: Political theorist Jodi Dean publishes *Aliens in America: Conspiracy Cultures from Outerspace to Cyberspace*, deploying Lacanian and psychodynamic frameworks to argue that alien abduction narratives externalize postmodern paranoia, blurred ego boundaries, and distrust of symbolic authority.
+
+- 1998 CE: Jodi Dean publishes *Aliens in America* based on earlier research about ideas of rational citizenship shaped by the discourse around extraterrestrial life
+
 - 1998 CE: The FDA approves Bispectral Index (BIS) processed EEG monitoring (developed by Aspect Medical Systems), initiating large-scale clinical trials measuring how depth-of-anesthesia tracking affects intraoperative awareness and dream recall.
+
+- 1998 CE: Critical theorist Giorgio Agamben publishes the English translation of *Homo Sacer*
+
+- 07-1999 CE: The independent French association COMETA—composed of retired French generals, defense analysts, and aerospace engineers—releases *Les OVNI et la Défense: À quoi doit-on se préparer?* to President Jacques Chirac and Prime Minister Lionel Jospin, concluding that the extraterrestrial hypothesis is the most rational explanation for certain unexplained military radar-visual cases.
+
+- 1999 CE: Anthropologist Michael Taussig publishes *Defacement*
 
 - 1999 CE: Cognitive neuroscientist J. Allan Cheyne and colleagues publish a large-scale survey study in *Consciousness and Cognition* analyzing 1,273 sleep paralysis episodes, classifying "Intruder" and "Incubus" hallucinations (sensed presence, chest pressure, hovering figures) as the neurocognitive template for bedroom alien abductions.
 
+- 2000 CE: The United Kingdom Ministry of Defence completes its classified four-year scientific intelligence study *Unidentified Aerial Phenomena in the UK Air Defence Region* (Project Condign, declassified in 2006 CE), concluding that UAP sightings are real atmospheric plasma and meteorological phenomena with no evidence of extraterrestrial craft.
+
+- 2000 CE: British psychoanalyst Donald Campbell publishes clinical papers on pre-suicide and psychotic states, noting how fantasies of being retrieved by an alien mothership function as a disguised wish for peaceful annihilation and escape from intolerable depressive pain.
+
 - 2000 CE: Rick Strassman publishes *DMT: The Spirit Molecule*, proposing that endogenous surges of pineal DMT during trauma or sleep may trigger classic alien abduction experiences.
+
+- 09-05-2001 CE: Physician Steven Greer convenes the Disclosure Project press conference at the National Press Club in Washington, D.C., featuring over 20 retired military, intelligence, and FAA witnesses testifying to alleged government cover-ups of extraterrestrial craft and zero-point energy.
+
+- 2001 CE: Critical theorist Giorgio Agamben publishes *Homo Sacer* (English translation 1998) and State of Exception (2003 CE), examining how sovereign power suspends normal legal and epistemic rules when confronted with existential anomalies that threaten the state's monopoly on exception.
+
+- 2001 CE: Psychoanalyst and developmental theorist Peter Fonagy and colleagues formalize the concept of the "alien self" in *Affect Regulation, Mentalization, and the Development of the Self*, describing how unmirrored, traumatizing caregiver states are internalized as a persecutory foreign entity inside the psyche that must be externalized onto outside figures.
 
 - 2001 CE: Psychologist Andrew Patry and Luc G. Pelletier publish empirical research in *Personality and Individual Differences* testing predictors of extraterrestrial belief, demonstrating that imaginative absorption and social reinforcement significantly drive abduction and visitation beliefs.
 
@@ -548,19 +855,41 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 02-2003 CE: Harvard psychologists Richard J. McNally and Susan A. Clancy publish psychophysiological findings in *Psychological Science* showing that 10 claimed alien abductees exhibit heart rate, skin conductance, and facial muscle responses to personalized abduction scripts equal to or greater than PTSD patients listening to combat or assault trauma scripts.
 
+- 2003 CE: Critical theorist Giorgio Agamben publishes *State of Exception*, examining how sovereign power suspends normal legal and epistemic rules when confronted with existential anomalies that threaten the state's monopoly on exception.
+
+- 2003 CE: Sociologist Peter Knight publishes *Conspiracy Culture: From Kennedy to the X-Files*, analyzing how late-20th-century U.S. state secrecy around UFOs transformed public skepticism of government into a permanent cultural trope.
+
+- 2003 CE: Sociologist Christopher Partridge publishes *UFO Religions*, compiling sociological and anthropological studies on how extraterrestrial beliefs secularize traditional religious frameworks into scientistic cosmologies.
+
 - 2003 CE: Anesthesiologists publish clinical trials in Anesthesia & Analgesia demonstrating that intraoperative dexmedetomidine infusion (0.5 µg/kg) reduces sevoflurane-induced emergence delirium in children from 47% to 10%.
+
+- 2003 CE: Psychoanalytic film theorist Barbara Creed publishes *The Monstrous-Feminine: Film, Feminism, Psychoanalysis*, applying Julia Kristeva's theory of abjection to show how alien reproductive horror and xenomorph queens externalize archaic male dread of the maternal womb.
 
 - 2004 CE: U.S. Navy fighter pilots from the USS Nimitz carrier strike group record infrared video and radar tracks of a white, oval-shaped "Tic Tac" object off the coast of Southern California.
 
+- 2004 CE: Psychodynamic clinicians publish commentaries on Gregg Araki's *Mysterious Skin* and contemporary abduction case histories, illustrating how screen memories of alien abduction operate as protective ego defenses shielding the conscious mind from intolerable childhood abuse.
+
 - 2004 CE: Psychologists Richard J. McNally and Susan A. Clancy publish *Abducted: How People Come to Believe They Were Kidnapped by Aliens*, synthesizing clinical interviews and cognitive experiments showing how sleep paralysis hallucinations become structured abduction narratives via cultural media and hypnosis.
+
+- 2005 CE: Anthropologist Debbora Battaglia publishes *E.T. Culture: Anthropology in Outerspaces*, examining how scientists, SETI researchers, abductees, and ufologists construct competing cultural definitions of "the alien."
+
+- 2005 CE: British psychoanalyst Alessandra Lemma publishes *Under the Skin: A Psychoanalytic Study of Body Modification*, examining fantasies of alien bodily transformation and surgical alteration as attempts to master early somatopsychic alienation.
 
 - 2005 CE: Harvard researchers Richard J. McNally and Susan A. Clancy publish a comparative study in *Consciousness and Cognition* examining sleep paralysis and recovered memory mechanisms in both alien abduction claimants and childhood sexual abuse claimants, confirming REM sleep discordance as a shared driver of nocturnal intruder hallucinations.
 
 - 2005 CE: British anesthesiologist I. F. Russell publishes Isolated Forearm Technique studies in Anaesthesia showing that up to 37% of paralyzed patients under neuromuscular blockade respond to hand-squeeze commands during surgery even when BIS scores appear adequately deep.
 
+- 07-11-2006 CE: Dozens of United Airlines employees and pilots report a metallic, disc-shaped object hovering silently over Gate C17 at Chicago O'Hare International Airport before punching a clean circular hole through the overcast cloud layer, prompting public disputes with the FAA after FOIA requests overturn initial agency denials of radar and tower logs.
+
+- 2006 CE: International Relations scholar Daniel Deudney publishes *Bounding Power*, analyzing how planetary geopolitics and space security remain trapped in anthropocentric state-centric security dilemmas that cannot accommodate non-human cosmic actors.
+
 - 2006 CE: Australian anesthesiologist Kate Leslie and colleagues publish a prospective study of 300 patients in *Anesthesiology* investigating dream content during propofol versus desflurane anesthesia, finding a 27% overall dream incidence and showing dreams closely resemble normal rapid-eye-movement (REM) sleep dreams.
 
 - 2006 CE: Underground psychonauts popularize *Salvia divinorum* extracts online, generating thousands of trip reports describing sudden transport into mechanical factories operated by alien overseers.
+
+- 2007 CE: Former Arizona Governor Fife Symington holds a press conference in Washington, D.C. alongside international military pilots and officials—moderated by journalist Leslie Kean—publicly retracting his 1997 ridicule of the Phoenix Lights and confirming he witnessed a massive, silent, delta-shaped craft.
+
+- 2007 CE: American relational psychoanalyst Philip M. Bromberg publishes *Awakening the Dreamer*, explaining how dissociated self-states ("not-me" experiences) intrude into consciousness during hypnagogic states as uncanny, alien intruders.
 
 - 2007 CE: British researchers publish a controlled study at the University of Brighton comparing 26 alien abduction experiencers against 26 education-matched controls across the Big Five personality factors, emotional intelligence, and fantasy sub-scales, finding no significant differences in general personality pathology or emotional intelligence.
 
@@ -568,43 +897,123 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 2008 CE: Psychologists Andreas Hergovich, Reinhard Schott, and Christoph Arendasy publish an empirical study in *Personality and Individual Differences* demonstrating that schizotypy and paranormal ideation strongly predict extraterrestrial visitation beliefs in adolescents and adults.
 
+- 2008 CE: The British Ministry of Defence begins releasing tens of thousands of pages of historical UFO files through The National Archives in Kew, fueling public debate in British media over Cold War radar interceptions and the Rendlesham Forest incident.
+
 - 2008 CE: American anesthesiologist Michael S. Avidan and colleagues publish the B-Unaware trial (1,941 high-risk patients) in the *New England Journal of Medicine*, finding a 0.21% awareness incidence in both BIS-guided and end-tidal anesthetic gas groups (2 cases each).
 
 - 2009 CE: Psychologist Stuart Appelle, Steven Jay Lynn, and Leonard Newman publish an updated synthesis in *Varieties of Anomalous Experience*, concluding that alien abduction reports arise from an interaction between sleep-related hallucinations, hypnotic suggestion, and normal non-pathological dissociative traits.
 
+- 2009 CE: American psychoanalyst Salman Akhtar publishes *Comprehensive Dictionary of Psychoanalysis* and essays on the "extraterrestrial" in clinical dreams, cataloging how space aliens in free association symbolize radical emotional alienation, immigrant displacement, and unintegrated self-states.
+
+- 2009 CE: Political theorist Jane Bennett and Bruno Latour's Actor-Network Theory gain traction in International Relations, prompting scholars to critique the discipline's anthropocentric blindness to non-human agency in global and cosmic politics.
+
 - 24-08-2010 CE: Psychologist Viren Swami and colleagues publish a study of 433 adults in *Personality and Individual Differences* ("Alien psychology"), finding that belief in extraterrestrial visitation and government cover-ups is significantly predicted by paranormal ideation, the unusual experiences facet of schizotypy, Openness to Experience, and lower formal educational attainment.
+
+- 2010 CE: Political scientists Alexander Wendt and Raymond Duvall respond to critics of "Sovereignty and the UFO," elaborating how the modern state's anthropocentric ontology renders non-human sovereignty literally unthinkable within international law and military doctrine.
+
+- 2010 CE: Political theorist Jane Bennett publishes *Vibrant Matter: A Political Ecology of Things*, challenging anthropocentric political theory's refusal to grant agency to non-human forces and showing how state power mirrors itself in exclusively human terms.
+
+- 2010 CE: The Royal Society in London hosts a high-profile international scientific conference titled "The Detection of Extra-Terrestrial Life and the Consequences for Science and Society," bringing together astronomers, anthropologists, sociologists, and UN officials to debate societal readiness for alien contact.
+
+- 2010 CE: French psychoanalyst Élisabeth Roudinesco and Lacanian clinicians publish commentaries on contemporary conspiracy and extraterrestrial narratives, framing the belief in hidden alien overlords as a neurotic attempt to restore a consistent "Other of the Other" in a fragmented postmodern world.
 
 - 2010 CE: Independent researchers compile the "DMT Nexus" entity census, categorizing hundreds of recurring psychedelic beings including mantis insectoids, machine elves, and grey aliens.
 
 - 2010 CE: Pediatric researchers publish a meta-analysis in Pediatric Anesthesia evaluating 37 trials, confirming that prophylactic alpha-2 agonists (clonidine and dexmedetomidine) reduce pediatric emergence agitation risk by approximately 65%.
 
+- 2011 CE: Sociologist Trevor Pinch and Harry Collins publish updated STS analyses of fringe science and anomalies, demonstrating that institutional rejection of UFO evidence relies on social consensus and reputational risk rather than decisive falsification.
+
+- 2011 CE: Anthropologist Steven J. Dick and NASA host symposia examining the cultural, philosophical, and theological impacts of astrobiology, contrasting empirical biosignature searches with popular extraterrestrial visitation myths.
+
+- 2011 CE: Sleep researcher Baland Jalal and V. S. Ramachandran publish neurocognitive models in *Medical Hypotheses* explaining how temporoparietal junction disruption during sleep paralysis generates out-of-body floating sensations and distorted human-like alien silhouettes.
+
+- 2012 CE: Anthropologist Debbora Battaglia publishes ethnographic analyses on "E.T. culture" and terrestrial sovereignty, examining how state space programs and SETI protocols project human bureaucratic, colonial, and communicative norms onto outer space while dismissing uninvited terrestrial anomalies.
+
+- 2012 CE: Psychoanalytic film and cultural theorists publish Lacanian and Kleinian analyses of Ridley Scott's *Prometheus*, interpreting the search for extraterrestrial "Engineers" as a narcissistic defense against mortality and an Oedipal confrontation with the primal father.
+
 - 2012 CE: Neurobiologist Andrew Gallimore publishes theoretical papers modeling the DMT state as an alternate informational reality inhabited by autonomous, alien-like intelligences.
+
+- 2012 CE: Sociologist Joseph O. Baker and Christopher Bader publish quantitative sociological surveys analyzing demographic predictors of UFO and alien visitation beliefs in the United States, showing that belief peaks among individuals distrustful of both institutional science and organized religion.
 
 - 2012 CE: Anesthesiologists publish a multicenter randomized trial in *Anesthesiology* showing that maintaining end-tidal sevoflurane washout via a gradual emergence protocol reduces adult PACU emergence agitation compared to abrupt discontinuation.
 
+- 29-04-2013 CE: Six former members of the U.S. Congress convene a five-day "Citizen Hearing on Disclosure" at the National Press Club in Washington, D.C., taking 30 hours of testimony from 40 military and civilian researchers on extraterrestrial presence and government secrecy.
+
+- 2013 CE: Historian of science Michael D. Gordin publishes The Pseudoscience Wars, showing how the state-scientific establishment polices the boundary between legitimate science and fringe claims to defend federal research budgets and authority.
+
+- 2013 CE: Psychologist Viren Swami and colleagues publish multivariate analyses confirming that fantasy proneness and conspiratorial ideation jointly mediate the relationship between paranormal beliefs and endorsement of extraterrestrial abduction narratives
+
 - 2013 CE: A prospective observational study of 1,359 adult surgical patients published in the *Journal of Clinical Anesthesia* identifies male sex, younger age, breast/abdominal surgery, and volatile anesthetics as independent predictors of adult emergence agitation (overall incidence 4.7%).
 
+- 2013 CE: Psychoanalytic critic Todd McGowan publishes *Enjoying What We Don't Have: The Political Project of Psychoanalysis*, analyzing cinematic alien encounters (such as *Close Encounters of the Third Kind* and *Solaris*) as stagings of the Lacanian object-cause of desire (*objet petit a*).
+
+- 2014 CE: Political scientist Alexander Wendt and Raymond Duvall publish "Sovereignty and the UFO" in *Political Theory*, arguing that modern state sovereignty actively represses serious scientific inquiry into UFOs because an autonomous non-human intelligence threatens anthropocentric political authority.
+
 - 2014 CE: Researcher David Luke publishes surveys comparing entity encounters across DMT, psilocybin, and ketamine with non-drug alien abduction testimonies.
+
+- 2015 CE: International Relations scholar Audra Mitchell publishes "Posthuman Security" in *Security Dialogue*, critiquing traditional state security frameworks for anthropomorphizing threats exclusively as rival human states while erasing non-human and planetary agencies.
+
+- 2015 CE: Sociologist Joseph O. Baker and Christopher Bader publish *Paranormal America*, demonstrating empirically that institutional science and state-aligned media enforce strict "epistemic boundaries" around UFOs to maintain cultural authority and marginalize populist challenges to official knowledge.
+
+- 2015 CE: Researchers publish cross-cultural sleep paralysis studies comparing cohorts in Egypt, Denmark, and the United States, demonstrating that cultural priming dictates whether identical hypnopompic hallucinations are interpreted as jinn, ghosts, or extraterrestrials.
+
+- 2015 CE: Psychodynamic trauma researchers publish clinical papers in psychoanalytic journals examining how severe early attachment trauma and somatic dissociation manifest in adult patients as recurring dreams and waking convictions of nocturnal visitation by non-human examiners.
 
 - 2015 CE: Researchers publish a prospective cohort study of 1,000 adult patients in *Anaesthesia* using the Nursing Delirium Screening Scale (Nu-DESC) in the PACU, reporting immediate postanesthetic delirium in 4.3% of patients and linking it to prolonged hospital stays.
 
 - 11-04-2016 CE: Neuroscientist Robin Carhart-Harris and Imperial College London researchers publish the first brain-imaging scans of subjects under LSD, sparking debate over whether psychedelics filter out or generate alien-entity perceptions.
 
+- 2016 CE: Relational psychoanalyst Jessica Benjamin publishes papers on recognition and the "moral third," illustrating how total breakdowns in mutual recognition leave traumatized subjects feeling reduced to subhuman specimens observed by detached, alien researchers.
+
 - 2016 CE: An international multicenter cohort study (the IFT-2 study) published in *Anesthesiology* tests 260 surgical patients with the Isolated Forearm Technique, finding connected consciousness (hand-squeeze responses) in 4.6% of patients immediately after laryngoscopy, though zero patients had explicit postoperative recall.
 
+- 19-10-2017 CE: Astronomers at the Pan-STARRS observatory in Hawaii discover 1I/'Oumuamua, the first known interstellar object passing through the Solar System; Harvard astrophysicist Avi Loeb subsequently sparks international scientific debate by arguing in peer-reviewed papers and his 2021 book Extraterrestrial that its unusual acceleration and geometry could indicate an artificial alien light sail.
+
+- 16-12-2017 CE: The New York Times and Politico publish investigative reports revealing the Pentagon's $22 million Advanced Aerospace Threat Identification Program (AATIP), led by Luis Elizondo, alongside declassified U.S. Navy fighter jet videos ("FLIR," "Gimbal," and "GoFast") of unidentified aerial objects.
+
 - 2017 CE: *The New York Times* reveals the existence of the Pentagon's Advanced Aerospace Threat Identification Program (AATIP) and publishes declassified U.S. Navy cockpit videos ("FLIR," "Gimbal," and "GoFast") of unidentified aerial encounters.
+
+- 2017 CE: Cultural anthropologist Joseph Masco publishes studies on the U.S. national security state and secret classification systems, illustrating how extreme compartmentalization creates "epistemic bubbles" where the state conceals anomalies even from its own elected representatives.
+
+- 2017 CE: Following the December *New York Times* revelation of the Pentagon's AATIP program, political commentators and sociologists note how state officials rebranded "UFOs" into "Unidentified Anomalous Phenomena" (UAP) and framed them strictly through national security and "airspace domain awareness" to re-assimilate the anomaly back into familiar military-state sovereignty.
 
 - 2018 CE: Clinical pharmacologist Rick Strassman and Andrew Gallimore propose an intravenous target-controlled infusion protocol (DMTx) to extend DMT sessions for prolonged communication with perceived entities.
 
 - 2018 CE: Researchers publish a randomized controlled trial in JAMA (the ENGAGES trial, 1,232 older patients) finding that EEG-guided anesthetic administration did not significantly reduce postoperative delirium in the first 5 days (26.0% vs. 23.0%) compared to usual care.
 
+- 2018 CE: Historian Greg Eghigian publishes historical analyses of the global UFO phenomenon (leading to his 2024 book *After the Flying Saucers Came*), tracing how Cold War aviation, pulp science fiction, and state secrecy co-produced modern alien beliefs.
+
+- 2018 CE: Relational psychoanalysts publish clinical case studies exploring how patients presenting with "starseed" or extraterrestrial-origin identities use cosmic alienation narratives to metabolize profound childhood emotional neglect and schizoid detachment.
+
+- 20-09-2019 CE: Roughly 150 people gather outside the gates of Area 51 in Rachel, Nevada, following a viral Facebook joke event ("Storm Area 51, They Can't Stop All of Us") that drew over 2 million RSVPs, prompting official warnings from the U.S. Air Force and widespread sociological commentary on internet meme culture and UFO lore.
+
 - 19-11-2019 CE: Imperial College London researchers publish the first EEG brainwave recordings of subjects inhaling DMT, showing brain activity patterns resembling waking immersion during alien entity encounters.
+
+- 2019 CE: Political theorist Jairus Victor Grove publishes *Savage Ecology*, arguing that modern Euro-American state sovereignty is built on the fantasy of total human control over nature and space, causing institutions to repress any evidence of superior non-human intelligence.
+
+- 2019 CE: Political theorist Jairus Victor Grove publishes *Savage Ecology: War and Geopolitics at the End of the World*, critiquing how Eurocentric state sovereignty anthropomorphizes geopolitical power and represses radical non-human contingencies—including ecological collapse and extraterrestrial possibilities—that exceed state control.
+
+- 2019 CE: Psychologists publish psychometric studies investigating schizotypy and anomalous beliefs, demonstrating that the cognitive-perceptual (positive) dimension of schizotypy accounts for the overlap between paranormal beliefs and extraterrestrial contact claims
 
 - 2019 CE: Anesthesiologists publish a systematic review and meta-analysis in the *British Journal of Anaesthesia* analyzing 24 studies of adult emergence delirium, finding pooled incidence rates of 5% to 21% depending on surgical type and screening instrument.
 
+- 2019 CE: Italian psychoanalyst Giuseppe Civitarese publishes post-Bionian analyses of dreaming and waking dream thought, interpreting alien figures in clinical sessions as unrepresented beta-elements awaiting alpha-function transformation.
+
 - 28-04-2020 CE: Johns Hopkins University researchers led by Alan K. Davis publish a survey of 2,561 inhaled-DMT users, finding that respondents frequently describe encountered beings as conscious, intelligent aliens or guides.
 
+- 2020 CE: U.S. Department of Defense establishes the Unidentified Aerial Phenomena Task Force (UAPTF) on August 14, shifting public discourse from "extraterrestrial visitors" to "flight safety and national security threats", a move political theorists identify as re-domesticating an existential anomaly into standard military bureaucracy.
+
+- 2020 CE: Historian of religion Diana Walsh Pasulka publishes *American Cosmic: UFOs, Religion, Technology*, an ethnographic study of Silicon Valley engineers, aerospace scientists, and invisible-college researchers investigating alleged anomalous crash materials.
+
 - 2020 CE: A prospective observational study of 620 patients undergoing endoscopic procedures under propofol sedation published in *Surgical Endoscopy* reports dream recall in 31.5% of patients, with 88% describing the dreams as pleasant and correlated with higher patient satisfaction.
+
+- 2021 CE: Legal scholars and International Relations researchers publish papers in *Space Policy* analyzing the June 2021 ODNI UAP report, noting that framing UAPs solely as potential Russian or Chinese hypersonic drones allows the Pentagon to request increased defense appropriations without conceding loss of sovereign air supremacy.
+
+- 2021 CE: Italian analytical psychologist Mariella Saletti publishes "The Alien and Other Extraordinary Figures in Psychoanalysis and Sandplay Therapy" in the *Journal of Sandplay Therapy*, synthesizing Jungian shadow archetypes with Fonagy's concept of the "alien self" to interpret alien figures as invasive, compensatory images of the dissociated psyche.
+
+- 2021 CE: Cognitive researchers publish empirical analyses in Heliyon applying partial correlations to separate general paranormal beliefs from pure astrobiological beliefs, showing that belief in non-visiting extraterrestrial life does not correlate with schizotypy or dissociation, unlike belief in alien visitation
+
+- 2021 CE: Sociologist Eghigian and political commentators analyze the U.S. Office of the Director of National Intelligence (ODNI) June 25 preliminary UAP report, highlighting how the state's bureaucratic categorization of 143 unexplained encounters as "airborne clutter" or "foreign adversary systems" preserves the illusion of state omniscience without confronting non-human sovereignty.
 
 - 2021 CE: A naturalistic field study published in *Frontiers in Psychology* analyzes home DMT sessions, documenting widespread reports of insectoid "experimenters" and serpentine beings paralleling UFO abduction narratives.
 
@@ -612,11 +1021,33 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 2021 CE: Researchers publish a multicenter observational study in *Anesthesiology* evaluating dream induction during propofol anesthesia, demonstrating that guided preoperative imagery produces positive dream recall in over 60% of surgical patients.
 
+- 17-05-2022 CE: The U.S. House Intelligence Counterterrorism, Counterintelligence, and Counterproliferation Subcommittee holds the first open congressional hearing on UFOs/UAPs in over 50 years, featuring testimony from Pentagon officials Ronald Moultrie and Scott Bray.
+
+- 2022 CE: Sociologists of science examine NASA's October announcement of its Independent Study Team on UAPs, highlighting how NASA administrator Bill Nelson repeatedly emphasized "scientific rigor" and distance from "UFO enthusiasts" to perform institutional boundary-work and protect agency credibility.
+
 - 2022 CE: A systematic review and meta-analysis published in *Journal of Clinical Anesthesia* (18 randomized trials, 2,140 patients) confirms that intraoperative esketamine reduces postoperative pain scores while increasing transient emergence hallucinations (risk ratio 2.45) when administered without benzodiazepine co-induction.
+
+- 2022 CE: Psychoanalytic scholar Patricia Gherovici and Lacanian clinical contributors analyze contemporary "starseed" and extraterrestrial-identification narratives as sinthomatic constructions that stabilize identity when traditional symbolic identifications fail.
 
 - 2022 CE: Researchers at Imperial College London conduct the first clinical trial using extended intravenous DMT (DMTx) on 11 volunteers, tracking sustained interactions with perceived nonhuman intelligences.
 
 - 2022 CE: The U.S. Department of Defense establishes the All-domain Anomaly Resolution Office (AARO) to investigate UAP reports across air, sea, and space.
+
+- 19-04-2023 CE: The U.S. Senate Armed Services Subcommittee on Emerging Threats and Capabilities holds an open hearing with All-domain Anomaly Resolution Office (AARO) director Sean Kirkpatrick, who testifies that out of over 650 tracked UAP cases, AARO has found "no credible evidence thus far of extraterrestrial activity, off-world technology, or objects that defy the known laws of physics."
+
+- 19-07-2023 CE: U.S. Senate Majority Leader Chuck Schumer and Senator Mike Rounds introduce the bipartisan Unidentified Anomalous Phenomena Disclosure Act (UAPDA) as an amendment to the FY2024 National Defense Authorization Act, proposing eminent domain over any "recovered technologies of unknown origin and biological evidence of non-human intelligence" (later stripped of eminent domain provisions before passage).
+
+- 26-07-2023 CE: Former intelligence officer David Grusch testifies under oath alongside former Navy pilots Ryan Graves and David Fravor before a U.S. House Oversight subcommittee, alleging that the U.S. government operates a secret multi-decade UAP crash-retrieval and reverse-engineering program and possesses "non-human biologics."
+
+- 13-09-2023 CE: Journalist Jaime Maussan presents two alleged mummified "non-human" bodies to the Mexican Congress in Mexico City, triggering immediate condemnation from scientists at the National Autonomous University of Mexico (UNAM) and forensic anthropologists, who identify the specimens as manipulated human and animal remains.
+
+- 14-09-2023 CE: NASA releases its Independent Study Team report on UAPs—chaired by astrophysicist David Spergel—in Washington, D.C., concluding there is no evidence UAPs are extraterrestrial in origin while appointing Mark McInerney as NASA's first Director of UAP Research to reduce stigma and improve sensor data.
+
+- 07-11-2023 CE: Mexican journalist Jaime Maussan hosts a second public session before the Mexican Chamber of Deputies in Mexico City featuring Peruvian physicians and researchers asserting that the alleged "tridactyl" mummies are authentic non-human biological specimens, drawing renewed condemnation from Peru's Ministry of Culture and forensic archaeologists.
+
+- 26-07-2023 CE: A House Oversight UAP hearing is held with David Grusch
+
+- 2023 CE: Political scientists and international relations scholars revisit Wendt and Duvall's "Sovereignty and the UFO" thesis during the July U.S. House Oversight UAP hearings, arguing that the Pentagon's resistance to congressional disclosure and AARO's dismissal of "non-human biologics" exemplify how the national security state protects its anthropocentric legitimacy against existential threats to its authority.
 
 - 2023 CE: Cognitive scientist Donald Hoffman and psychedelic researchers collaborate on mathematical models suggesting perceptual interfaces might allow psychedelics to detect non-human conscious agents.
 
@@ -624,12 +1055,38 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 2023 CE: Former intelligence officer David Grusch testifies under oath before a U.S. House Oversight subcommittee, alleging that the U.S. government operates a secret multi-decade UAP crash-retrieval and reverse-engineering program and possesses "non-human biologics".
 
+- 08-03-2024 CE: The Pentagon's All-domain Anomaly Resolution Office (AARO) releases Volume I of its Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, concluding that claims of secret UAP reverse-engineering programs and extraterrestrial technology are unsubstantiated and stem from circular reporting among a small group of insiders.
+
+- 13-11-2024 CE: A joint U.S. House Oversight subcommittee holds a second high-profile public hearing on UAPs featuring testimony from retired Rear Admiral Tim Gallaudet, Luis Elizondo, journalist Michael Shellenberger, and former NASA administrator Michael Gold regarding alleged unacknowledged UAP programs and underwater anomalies.
+
+- 19-11-2024 CE: The U.S. Senate Armed Services Subcommittee on Emerging Threats and Capabilities holds an open hearing with incoming AARO director Jon Kosloski, who testifies on newly resolved UAP cases alongside several genuinely anomalous military sightings while reiterating that AARO has found no verifiable evidence of extraterrestrial beings or technology.
+
+- 11-2024 CE: Waves of unidentified drone and luminous orb sightings reported over military installations and residential areas in New Jersey and the northeastern United States trigger bipartisan congressional demands for transparency, FBI and FAA investigations, and widespread public debate over foreign surveillance versus non-human phenomena.
+
+- 2024 CE: Historian Greg Eghigian publishes *After the Flying Saucers Came: A Global History of the UFO Phenomenon*, documenting how Cold War and post-Cold War governments consistently utilized ridicule, psychiatric framing, and national security classification to neutralize UFO witnesses who challenged the state's sovereign monopoly over reality.
+
+- 2024 CE: Astrobiology and psychology researchers publish "Inferring their minds and analysing our beliefs: on the contribution of (exo)psychology to the search for extraterrestrial intelligence" in the *International Journal of Astrobiology*, formalizing "exopsychology" to model how human cognitive biases and anthropomorphism shape beliefs about alien minds
+
+- 2024 CE: Contemporary Lacanian and object-relations scholars publish essays in psychoanalytic cultural studies analyzing renewed public fascination with UAPs and "non-human biologics" as a collective symptom of ecological dread, technological alienation, and the collapse of symbolic trust.
+
 - 2024 CE: Independent psychedelic research groups publish open-source entity-mapping taxonomies comparing clinical DMTx transcripts with historical UFO contactee reports.
 
 - 2024 CE: AARO releases its congressionally mandated *Historical Record Report*, concluding that decades of U.S. government investigations have found no verifiable evidence of extraterrestrial technology, off-world spacecraft, or reverse-engineering programs.
 
 - 2024 CE: A large retrospective cohort study of 42,000 surgical patients published in *British Journal of Anaesthesia* analyzes electronic PACU nursing records, identifying an overall adult emergence delirium rate of 3.8%, peaking at 9.4% in emergency trauma surgeries and 7.1% in otolaryngologic procedures.
 
+- 17-04-2025 CE: Astrophysicist Nikku Madhusudhan and University of Cambridge researchers announce the tentative detection of dimethyl sulfide (DMS) and dimethyl disulfide (DMDS) biosignature gases in the atmosphere of exoplanet K2-18b using the James Webb Space Telescope, sparking intense public and scientific debate over statistical significance and potential extraterrestrial life.
+
+- 06-2025 CE: Canada's Office of the Chief Science Advisor Mona Nemer releases the Sky Canada Project report, recommending that the federal government establish a formal, transparent public-reporting and scientific analysis service for UAP observations to counter misinformation and stigma.
+
+- 09-09-2025 CE: The U.S. House Oversight Task Force on the Declassification of Federal Secrets holds a public hearing titled "Restoring Public Trust Through UAP Transparency and Whistleblower Protection," taking testimony from U.S. Air Force veterans Jeffrey Nuccetelli and Dylan Borland, Navy Chief Alexandro Wiggins, and journalist George Knapp regarding military UAP encounters and whistleblower protections.
+
+- 2025 CE: Contemporary object-relations and neuropsychoanalytic authors publish papers integrating Mark Solms's affective neuroscience with Freudian projection theory, modeling nocturnal alien visitation hallucinations as REM-dreaming predictive errors shaped by early attachment insecurity.
+
 - 2025 CE: Researchers publish a multicenter randomized trial in *Anesthesiology* evaluating remimazolam versus propofol for general anesthesia in 600 adult patients, finding comparable intraoperative awareness rates (0%) alongside significantly lower vivid dream recall in the remimazolam cohort (4.8% vs. 19.3%).
 
 - 18-03-2026 CE: Computational neurobiologist Andrew Gallimore and a research team launch a psychedelic research retreat on the Caribbean island of Bequia (dubbed a "SETI for the mind") to attempt sustained two-way communication with nonhuman entities during extended DMT sessions.
+
+- 19-04-2026 CE: Researchers publish *"The Neuroscience and Psychology of the Alien Abduction Phenomenon: A Review"* in *World Futures*, integrating predictive processing models (where the brain generates high-confidence alien inferences during ambiguous REM-intrusion states) with personality traits like absorption and dissociation.
+
+- 26-11-2026 CE: Canada's House of Commons Standing Committee on Science and Research votes unanimously (11–0) to launch its first parliamentary study of UAPs in decades, summoning Chief Science Advisor Mona Nemer alongside defense, transport, and aviation officials for four witness hearings.

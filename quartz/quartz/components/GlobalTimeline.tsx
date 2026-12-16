@@ -151,11 +151,12 @@ export default (() => {
       });
 
       const map = L.map("timeline-map", { worldCopyJump: true }).setView([25, 15], 2);
-      const tileUrl = ["https://", "{s}about:sanitized{z}/{x}/{y}{r}.png"].join("");
-      L.tileLayer(tileUrl, {
-        attribution: "&copy; OpenStreetMap &copy; CARTO",
+      const osmTileUrl = ["https://", "tile.openstreetmap.org/{z}/{x}/{y}.png"].join("");
+      L.tileLayer(osmTileUrl, {
+        attribution: "&copy; OpenStreetMap contributors",
         maxZoom: 18,
       }).addTo(map);
+      setTimeout(() => map.invalidateSize(), 100);
 
       let lassoPolygon = null;
       let lassoCoords = null;
@@ -267,16 +268,15 @@ export default (() => {
             semanticBadge.textContent = "Encoding query...";
             const embedder = await getBrowserEmbedder();
             const out = await embedder(q, { pooling: "mean", normalize: true });
-            queryEmbedding = Array.from(out.data);
-            semanticBadge.textContent = "Keyword + Semantic";
+queryEmbedding = Array.from(out.data);
+semanticBadge.textContent = "Keyword + Semantic";
 applyFilters();
 } catch {
 semanticBadge.textContent = "Keyword only";
 }
 }, 250);
 });
-
-function applyFilters() {
+ function applyFilters() {
         const minY = parseInt(minYearInput.value, 10);
         const maxY = parseInt(maxYearInput.value, 10);
         const rawQuery = searchInput.value.trim().toLowerCase();

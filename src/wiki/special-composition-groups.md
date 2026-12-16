@@ -144,6 +144,8 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 
 - 1947 CE: The first "colored" A.A. group forms in Harlem, New York
 
+- 1948 CE: Alcoholics Victorious is founded, recognizing that the "Higher Power" of A.A. as Jesus Christ and explicitly incorporating the Bible
+
 - 1949 CE: Charlie Polacheck works as a live television director for *Captain Video and His Video Rangers*.
 
 - 1949 CE: Ed S approached Bill W to start a "specialty" group for gay men, leading to a queer AA group in Boston that unfortunately didn't last long 
@@ -192,6 +194,8 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 
 - 1960 CE: Charlie Polacheck serves as a television producer for *The Clear Horizon*.
 
+- 1962 CE: Joe McQuany becomes sober after a stay in an "insane asylum"
+
 - 1962 CE: The Ontario Human Rights Code takes effect, the first of its kind in Canada that requires every person be treated equally and without discrimination, including over religious belief.
 
 - 02-1964 CE: The first national conference for women in A.A. is held in Kansas City, Missouri. 45 women were in attendance and "The Language of the Heart Will Be Spoken Here" is made the permanent motto for the event
@@ -209,6 +213,8 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 - 15-09-1970 CE: Charlie Polacheck attends his first Alcoholics Anonymous meeting at a Roman Catholic Church in Los Angeles, California, after his wife encourages him to go. He reports feeling discouraged by the religious emphasis.
 
 - 16-09-1970 CE: Charlie Polacheck attends a second Alcoholics Anonymous meeting with less religious emphasis in Los Angeles, California with a Venice Beach acquaintance. He achieves permanent sobriety. 
+
+- 1973 CE: Charlie Parmley arrives at Little Rock, Arkansas for an Al-Anon convention and meets Joe McQuany, bonding over their mutual studies of the A.A. Big Book.
 
 - 1973 CE: The A.A. General Service Conference addresses whether gay groups should be listed as separate "special purpose" groups. The debate was considered too controversial at the time, so the issue was tabled.
 
@@ -232,7 +238,11 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 
 - 1976 CE: An AA Trustees Literature Subcommittee notes
 
+- 1976 CE:
+
 - 1976 CE: While visiting his sons in Austin, Texas, Charlie Polacheck attends a freethinking Alcoholics Anonymous meeting at the Morseland Group led by a University of Texas physics department member.
+
+- 1977 CE: Charlie Parmley and Joe McQuany start Joe & Charlie's Traveling Step Work Circus as a study program of the Big Book that they conducted on the road with widely distributed tapes of their seminars 
 
 - 01-01-1980 CE: We Agnostics co-founder Megan D achieves sobriety in Los Angeles, California
 
@@ -240,7 +250,9 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 
 - 05-1980 CE: Megan D and Charlie Polacheck come together to discuss starting a group for atheists
 
-- 03-06-1980 CE: The 1980 A.A. International Convention (the Seventh International Convention to celebrate the 45th anniversary of A.A.), under the theme "The Joy of Living". Marty Mann gives her last public appearance here.
+- 03-06-1980 CE: The 1980 A.A. International Convention (the Seventh International Convention to celebrate the 45th anniversary of A.A.), under the theme "The Joy of Living" is held. Marty Mann gives her last public appearance here. Joe McQuany and Charlie Parmley speak as well, witth 100 sets of their tapes given away as door prizes for attendees
+
+- 1980 CE: Joe & Charlie claim their tape sets reach an estimated 200,000 members across Australia, New Zealand, England, Scotland, Ireland, Germany, Switzerland, Sweden, and the Netherlands
 
 - 22-06-1980 CE: Marty Mann passes away at the age of 75
 
@@ -266,6 +278,8 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 
 - 1987 CE: Ada Halbeirch and Henry Hellmuth co-found a *We Agnostics* Alcoholics Anonymous meeting at the Crossroads club in Delray Beach, Florida.
 
+- 26-01-1988 CE: A meeting of the founders of "Primary Purpose" is held in Dallas after being organized by Cliff Bishop, who was one of Charlie Parmley's sponsees
+
 - 02-1988 CE: Secular Humanist Society of New York is founded, with John Yablon cited as one of the co-founders
 
 - 1988 CE: The Crossroads club clashes over the We Agnostics group until they're kicked out, leading Ada and Henry to move the meeting to a Unitarian Fellowship church in Boca Raton. 
@@ -274,7 +288,11 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 
 - 1989 CE: The A.A. World Services publishes *AA and the Gay/Lesbian Alcoholic*
 
+- 1990 CE: Celebrate Recovery was founded under the premise that A.A. is too vague when referring to God as a Higher Power, centering Jesus Christ and removing "as we understood Him" from mentions of God
+
 - 14-06-1991 CE: Don S achieves sobriety through traditional A.A.
+
+- 12-1995 CE: Wally P launches Back to Basics
 
 - 2000 CE: Charlie Polacheck relocates permanently from Los Angeles, California, to Austin, Texas to be closer to his sons
 
@@ -291,6 +309,8 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 - 10-03-2003 CE: John Yablon passes away.
 
 - 2005 CE: New York secular Alcoholics Anonymous co-founder Ada Halbeirch dies with 29 years of sobriety.
+
+- 25-10-2007 CE: Joe McQuany dies
 
 - 24-09-2009 CE: Beyond Belief is founded by Joe C as the first AA meeting for nonbelievers in Canada.
 
@@ -310,6 +330,8 @@ Special Composition Groups are a term used to refer to Alcoholics Anonymous meet
 
 
 - 04-04-2011 CE: Mary Clare L, an A.A. GSO staffer, replies in an email that "If we are aware that an AA Group listed here at GSO has in any way modified the AA Steps we do not list them"
+
+- 21-04-2011 CE: Charlie Parmley dies
 
 - 05-05-2011 CE: The A.A. Indianapolis Intergroup once again rejects the Indianapolis We Agnostics group from listings or inclusion as a legitimate A.A. group, giving no reason or notification this time.
 

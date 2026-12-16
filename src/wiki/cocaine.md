@@ -7,7 +7,7 @@ Cocaine is an alkaloid derived from coca plants (primarily *Erythroxylum coca*) 
 
 # Timeline
 
-- 6000 BCE: Archaeological evidence from northern Peru indicates humans chewed coca leaves with lime to release alkaloids
+- 6000 BCE: Excavations in the Nanchoc Valley of northern Peru uncover chewed coca leaves (*Erythroxylum novogranatense*) alongside precipitated calcite (burnt lime) inside residential house floors, proving early Holocene inhabitants extracted cocaine alkaloids using an alkaline catalyst.
 
 - 1532: Spanish conquistadors arrived in the Incan Empire. At first, they condemn coca as idolatrous, though they later legalize it and tax it.
 

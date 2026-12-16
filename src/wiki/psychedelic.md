@@ -14,3 +14,7 @@ The most common examples include:
 - [[mescaline|Mescaline]]: a natural compound derived from cacti like peyote and San Pedro
 
 - [[dimethyltryptamine|Dimethyltryptamine (DMT)]]: a compound found in plants and brewed as [[ayahuasca|ayahuasca]]
+
+# Historical Context
+
+## Timeline

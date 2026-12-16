@@ -332,6 +332,23 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
 # Historical Context
 
 ## Timeline
+- 10000 BCE: Human crania excavated at the Mesolithic site of Taforalt in northeastern Morocco exhibit healed circular and scraped openings drilled into the parietal bone, representing the earliest confirmed surgical trepanations practiced to relieve intracranial pressure, neurological trauma, or perceived spiritual affliction.
+
+- 6500 BCE: Excavations at the Neolithic burial site of Ensisheim in Alsace, France uncover 40 trepanned human skulls out of 120 interred individuals, including a 50-year-old male with two healed cranial openings, demonstrating widespread prehistoric neurosurgical intervention for seizures, headaches, or behavioral disturbances.
+
+- 5700 BCE: Neolithic pile-dwelling settlements at La Marmotta submerged beneath Lake Bracciano in central Italy yield preserved seeds and capsules of cultivated opium poppy (*Papaver somniferum*), establishing early Mediterranean poppy domestication.
+
+- 5400 BCE: Pottery jars excavated at the Neolithic settlement of Hajji Firuz Tepe in Iran's northern Zagros Mountains contain yellowish chemical residues of calcium tartrate mixed with terebinth tree resin, establishing the earliest known chemical evidence of grape wine production and preservation.
+
+- 5200 BCE: Wooden mortars and pestles recovered from Guitarrero Cave in the Callejón de Huaylas valley of Peru appear alongside charred plant remains of *Trichocereus* (San Pedro) cactus, indicating early Andean preparation of mescaline-containing psychoactive brews.
+
+- 5000 BCE: Neolithic human skulls recovered from burials across Peru, France, and the Danube basin display healed bone margins around bored or scraped cranial holes, marking institutionalized ritual and therapeutic trepanation aimed at releasing "evil spirits" believed to cause psychosis, mania, or epilepsy.
+
+
+- 3000 BCE: Sumerian cuneiform tablets from Nippur and Ur document the earliest written records of melancholia and behavioral disturbances attributed to demonic possession (*gidim*) or divine wrath, treated by *āšipu* (exorcist-priests) using incantations, purgatives, and ritual fumigations.
+
+- 2600 BCE: Egyptian physician Imhotep is among others use the material later recorded into the *Ebers Papyrus* to classify severe depressive states and hysterical symptoms as physical disorders of the heart (*ib*) and wandering uterus, prescribing herbal sedatives, aromatherapy, and temple sleep therapy.
+
 - 2000 BCE: Pre-ceramic coastal societies in Peru (such as Caral-Supe and Ventarrón) establish ritual and botanical healing traditions, categorizing respiratory, parasitic, and trauma conditions treated with psychoactive and medicinal flora like *San Pedro* (*Echinopsis pachanoi*) and coca.
 
 - 1825 BCE: The *Kahun Gynecological Papyrus*, the oldest known medical document from ancient Egypt, is produced and describes a process of examining the reported symptoms, presenting the findings to the patient, and suggesting treatments. The papyrus describes 34 cases in forms like "A treatment for a woman who suffers from X, Y, Z...", including an identification sentence labeling the affliction, like "tremor of the womb." There are also several methods for determining pregnancy and irregularities with it. [^0]

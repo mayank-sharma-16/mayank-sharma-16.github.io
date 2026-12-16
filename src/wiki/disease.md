@@ -19,3 +19,10 @@ In that sense, defining the dichotomy of "disease" vs "health" is a lot like att
 
 # Links
 - [^0]: [[https://link.springer.com/article/10.1038/sj.embor.7400195|What is a disease?]]
+
+# Historical Context
+
+## Timeline
+- 6500 BCE: Excavations at the Neolithic burial site of Ensisheim in Alsace, France uncover 40 trepanned human skulls out of 120 interred individuals, including a 50-year-old male with two healed cranial openings, demonstrating widespread prehistoric neurosurgical intervention for seizures, headaches, or behavioral disturbances.
+
+- 3300 BCE: Mummified remains of Ötzi the Iceman discovered in the Ötztal Alps carry two walnut-sized fruiting bodies of birch polypore (*Fomitopsis betulina*) threaded onto leather thongs, used for their antibiotic and mild laxative polyporenic acids against intestinal whipworm parasites.
