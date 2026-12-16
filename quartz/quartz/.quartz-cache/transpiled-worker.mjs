@@ -14031,82 +14031,512 @@ var ConditionalRender_default = /* @__PURE__ */ __name(((config2) => {
 }), "default");
 
 // quartz/components/GlobalTimeline.tsx
-import { jsx as jsx37 } from "preact/jsx-runtime";
+import { jsx as jsx37, jsxs as jsxs21 } from "preact/jsx-runtime";
 var GlobalTimeline_default = /* @__PURE__ */ __name((() => {
   const GlobalTimeline = /* @__PURE__ */ __name(({ fileData }) => {
     if (fileData.slug !== "tools/timeline") return null;
-    return /* @__PURE__ */ jsx37("div", { id: "global-timeline-container", children: /* @__PURE__ */ jsx37("p", { className: "timeline-status", children: "Loading timeline..." }) });
+    return /* @__PURE__ */ jsxs21("div", { id: "global-timeline-wrapper", children: [
+      /* @__PURE__ */ jsxs21("div", { className: "timeline-map-header", children: [
+        /* @__PURE__ */ jsxs21("div", { className: "timeline-map-controls", children: [
+          /* @__PURE__ */ jsx37("button", { type: "button", id: "timeline-lasso-btn", className: "timeline-btn", children: "Draw Map Lasso" }),
+          /* @__PURE__ */ jsx37(
+            "button",
+            {
+              type: "button",
+              id: "timeline-clear-lasso-btn",
+              className: "timeline-btn secondary",
+              disabled: true,
+              children: "Clear Lasso"
+            }
+          )
+        ] }),
+        /* @__PURE__ */ jsx37("span", { id: "timeline-map-status", className: "timeline-meta", children: "Showing all locations" })
+      ] }),
+      /* @__PURE__ */ jsx37("div", { id: "timeline-map" }),
+      /* @__PURE__ */ jsxs21("div", { className: "timeline-filters-bar", children: [
+        /* @__PURE__ */ jsxs21("div", { className: "timeline-filter-group", children: [
+          /* @__PURE__ */ jsxs21("label", { htmlFor: "timeline-search-input", children: [
+            "Search",
+            " ",
+            /* @__PURE__ */ jsx37("span", { id: "timeline-semantic-badge", className: "semantic-badge", children: "Keyword + Semantic" })
+          ] }),
+          /* @__PURE__ */ jsx37(
+            "input",
+            {
+              type: "text",
+              id: "timeline-search-input",
+              placeholder: "Search keywords or concepts (e.g., 'overthrow of kings')..."
+            }
+          )
+        ] }),
+        /* @__PURE__ */ jsxs21("div", { className: "timeline-filter-group timeline-time-group", children: [
+          /* @__PURE__ */ jsxs21("label", { children: [
+            "Time Period: ",
+            /* @__PURE__ */ jsx37("strong", { id: "timeline-year-label", children: "All Years" })
+          ] }),
+          /* @__PURE__ */ jsxs21("div", { className: "timeline-range-inputs", children: [
+            /* @__PURE__ */ jsx37("input", { type: "number", id: "timeline-min-year", placeholder: "Min year" }),
+            /* @__PURE__ */ jsx37("span", { children: "to" }),
+            /* @__PURE__ */ jsx37("input", { type: "number", id: "timeline-max-year", placeholder: "Max year" }),
+            /* @__PURE__ */ jsx37("button", { type: "button", id: "timeline-reset-time-btn", className: "timeline-btn secondary", children: "Reset" })
+          ] })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsx37("div", { id: "timeline-result-count", className: "timeline-meta" }),
+      /* @__PURE__ */ jsx37("div", { id: "global-timeline-container", children: /* @__PURE__ */ jsx37("p", { className: "timeline-status", children: "Loading timeline..." }) })
+    ] });
   }, "GlobalTimeline");
   GlobalTimeline.afterDOMLoaded = `
-    document.addEventListener("nav", () => {
+    function decodeEmbedding(b64) {
+      if (!b64) return null;
+      const bin = atob(b64);
+      const len = bin.length;
+      const arr = new Int8Array(len);
+      for (let i = 0; i < len; i++) {
+        arr[i] = bin.charCodeAt(i);
+      }
+      return arr;
+    }
+
+    function isPointInPolygon(lat, lng, polygonLatLngs) {
+      let inside = false;
+      for (let i = 0, j = polygonLatLngs.length - 1; i < polygonLatLngs.length; j = i++) {
+        const xi = polygonLatLngs[i][0], yi = polygonLatLngs[i][1];
+        const xj = polygonLatLngs[j][0], yj = polygonLatLngs[j][1];
+        const intersect = ((yi > lng) !== (yj > lng)) &&
+          (lat < (xj - xi) * (lng - yi) / ((yj - yi) || 1e-12) + xi);
+        if (intersect) inside = !inside;
+      }
+      return inside;
+    }
+
+    function cosineSim(a, b) {
+      if (!a || !b || a.length !== b.length) return 0;
+      let dot = 0, na = 0, nb = 0;
+      for (let i = 0; i < a.length; i++) {
+        dot += a[i] * b[i];
+        na += a[i] * a[i];
+        nb += b[i] * b[i];
+      }
+      return (na && nb) ? dot / (Math.sqrt(na) * Math.sqrt(nb)) : 0;
+    }
+
+    function formatYear(y) {
+      return y < 0 ? Math.abs(y) + " BCE" : y + " CE";
+    }
+
+    function loadLeaflet() {
+      if (window.L) return Promise.resolve(window.L);
+      return new Promise((resolve, reject) => {
+        const host = ["https://", "unpkg.com"].join("");
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = host + "/leaflet@1.9.4/dist/leaflet.css";
+        document.head.appendChild(css);
+
+        const script = document.createElement("script");
+        script.src = host + "/leaflet@1.9.4/dist/leaflet.js";
+        script.onload = () => resolve(window.L);
+        script.onerror = reject;
+        document.head.appendChild(script);
+      });
+    }
+
+    let browserEmbedderPromise = null;
+    function getBrowserEmbedder() {
+      if (!browserEmbedderPromise) {
+        const cdn = ["https://", "cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.0"].join("");
+        browserEmbedderPromise = import(/* @vite-ignore */ cdn)
+          .then(({ pipeline }) => pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2", { dtype: "q8" }));
+      }
+      return browserEmbedderPromise;
+    }
+
+    document.addEventListener("nav", async () => {
       const container = document.getElementById("global-timeline-container");
-      if (!container) return;
+      const mapEl = document.getElementById("timeline-map");
+      if (!container || !mapEl) return;
 
       const jsonPath = new URL("../static/timeline.json", window.location.href).pathname;
+      const [events, L] = await Promise.all([
+        fetch(jsonPath).then((r) => r.json()),
+        loadLeaflet(),
+      ]);
 
-      fetch(jsonPath)
-        .then((res) => {
-          if (!res.ok) throw new Error("Failed to load timeline.json");
-          return res.json();
-        })
-        .then((events) => {
-          if (!Array.isArray(events) || events.length === 0) {
-            container.innerHTML = "<p>No timeline events found in wiki articles.</p>";
-            return;
+      if (!Array.isArray(events) || events.length === 0) {
+        container.innerHTML = "<p>No timeline events found in wiki articles.</p>";
+        return;
+      }
+
+      events.forEach((ev) => {
+        ev._vec = ev.emb ? decodeEmbedding(ev.emb) : ev.embedding;
+      });
+
+      const map = L.map("timeline-map", { worldCopyJump: true }).setView([25, 15], 2);
+      const tileUrl = ["https://", "{s}about:sanitized{z}/{x}/{y}{r}.png"].join("");
+      L.tileLayer(tileUrl, {
+        attribution: "&copy; OpenStreetMap &copy; CARTO",
+        maxZoom: 18,
+      }).addTo(map);
+
+      let lassoPolygon = null;
+      let lassoCoords = null;
+      let isDrawingLasso = false;
+      let activeMarkers = [];
+      let queryEmbedding = null;
+
+      const minDataYear = Math.min(...events.map((e) => e.year));
+      const maxDataYear = Math.max(...events.map((e) => e.year));
+
+      const minYearInput = document.getElementById("timeline-min-year");
+      const maxYearInput = document.getElementById("timeline-max-year");
+      const yearLabel = document.getElementById("timeline-year-label");
+      const searchInput = document.getElementById("timeline-search-input");
+      const lassoBtn = document.getElementById("timeline-lasso-btn");
+      const clearLassoBtn = document.getElementById("timeline-clear-lasso-btn");
+      const mapStatus = document.getElementById("timeline-map-status");
+      const resultCount = document.getElementById("timeline-result-count");
+      const semanticBadge = document.getElementById("timeline-semantic-badge");
+
+      minYearInput.value = minDataYear;
+      maxYearInput.value = maxDataYear;
+
+      let tempPoints = [];
+      let tempPolyline = null;
+
+      lassoBtn.addEventListener("click", () => {
+        isDrawingLasso = !isDrawingLasso;
+        if (isDrawingLasso) {
+          lassoBtn.textContent = "Drag on map to draw...";
+          lassoBtn.classList.add("active");
+          map.dragging.disable();
+          mapEl.style.cursor = "crosshair";
+        } else {
+          lassoBtn.textContent = "Draw Map Lasso";
+          lassoBtn.classList.remove("active");
+          map.dragging.enable();
+          mapEl.style.cursor = "";
+        }
+      });
+
+      map.on("mousedown", (e) => {
+        if (!isDrawingLasso) return;
+        tempPoints = [[e.latlng.lat, e.latlng.lng]];
+        if (tempPolyline) map.removeLayer(tempPolyline);
+        if (lassoPolygon) map.removeLayer(lassoPolygon);
+        tempPolyline = L.polyline(tempPoints, { color: "#e63946", weight: 2, dashArray: "4,4" }).addTo(map);
+      });
+
+      map.on("mousemove", (e) => {
+        if (!isDrawingLasso || tempPoints.length === 0) return;
+        tempPoints.push([e.latlng.lat, e.latlng.lng]);
+        tempPolyline.setLatLngs(tempPoints);
+      });
+
+      map.on("mouseup", () => {
+        if (!isDrawingLasso || tempPoints.length < 3) return;
+        if (tempPolyline) map.removeLayer(tempPolyline);
+        lassoCoords = tempPoints;
+        lassoPolygon = L.polygon(lassoCoords, {
+          color: "#e63946",
+          fillColor: "#e63946",
+          fillOpacity: 0.15,
+          weight: 2,
+        }).addTo(map);
+
+        tempPoints = [];
+        isDrawingLasso = false;
+        lassoBtn.textContent = "Redraw Lasso";
+        lassoBtn.classList.remove("active");
+        clearLassoBtn.disabled = false;
+        map.dragging.enable();
+        mapEl.style.cursor = "";
+        mapStatus.textContent = "Filtered by custom map lasso";
+        applyFilters();
+      });
+
+      clearLassoBtn.addEventListener("click", () => {
+        if (lassoPolygon) map.removeLayer(lassoPolygon);
+        lassoPolygon = null;
+        lassoCoords = null;
+        clearLassoBtn.disabled = true;
+        lassoBtn.textContent = "Draw Map Lasso";
+        mapStatus.textContent = "Showing all locations";
+        applyFilters();
+      });
+
+      document.getElementById("timeline-reset-time-btn").addEventListener("click", () => {
+        minYearInput.value = minDataYear;
+        maxYearInput.value = maxDataYear;
+        applyFilters();
+      });
+      minYearInput.addEventListener("input", applyFilters);
+      maxYearInput.addEventListener("input", applyFilters);
+
+      let searchTimer = null;
+      searchInput.addEventListener("input", () => {
+        clearTimeout(searchTimer);
+        const q = searchInput.value.trim();
+        if (!q) {
+          queryEmbedding = null;
+          applyFilters();
+          return;
+        }
+        applyFilters();
+
+        searchTimer = setTimeout(async () => {
+          try {
+            semanticBadge.textContent = "Encoding query...";
+            const embedder = await getBrowserEmbedder();
+            const out = await embedder(q, { pooling: "mean", normalize: true });
+            queryEmbedding = Array.from(out.data);
+            semanticBadge.textContent = "Keyword + Semantic";
+applyFilters();
+} catch {
+semanticBadge.textContent = "Keyword only";
+}
+}, 250);
+});
+
+function applyFilters() {
+        const minY = parseInt(minYearInput.value, 10);
+        const maxY = parseInt(maxYearInput.value, 10);
+        const rawQuery = searchInput.value.trim().toLowerCase();
+
+        yearLabel.textContent =
+          (isNaN(minY) ? formatYear(minDataYear) : formatYear(minY)) +
+          " \u2014 " +
+          (isNaN(maxY) ? formatYear(maxDataYear) : formatYear(maxY));
+
+        const filtered = events
+          .map((ev) => {
+            if (!isNaN(minY) && ev.year < minY) return null;
+            if (!isNaN(maxY) && ev.year > maxY) return null;
+
+            if (lassoCoords) {
+              if (ev.lat == null || ev.lng == null) return null;
+              if (!isPointInPolygon(ev.lat, ev.lng, lassoCoords)) return null;
+            }
+
+            let relevance = 1;
+            if (rawQuery) {
+              const haystack = (
+                ev.synthesizedText +
+                " " +
+                (ev.location || "") +
+                " " +
+                ev.descriptions.map((d) => d.sourceTitle + " " + d.text).join(" ")
+              ).toLowerCase();
+
+              const keywordHit = haystack.includes(rawQuery);
+              const semanticScore = queryEmbedding ? cosineSim(queryEmbedding, ev._vec) : 0;
+
+              if (!keywordHit && semanticScore < 0.35) return null;
+              relevance = (keywordHit ? 0.5 : 0) + semanticScore;
+            }
+
+            return { ev, relevance };
+          })
+          .filter(Boolean);
+
+        if (rawQuery && queryEmbedding) {
+          filtered.sort((a, b) => b.relevance - a.relevance);
+        }
+
+        renderMapMarkers(filtered.map((f) => f.ev));
+        renderTimelineList(filtered.map((f) => f.ev));
+      }
+
+      function renderMapMarkers(visibleEvents) {
+        activeMarkers.forEach((m) => map.removeLayer(m));
+        activeMarkers = [];
+
+        visibleEvents.forEach((ev) => {
+          if (ev.lat == null || ev.lng == null) return;
+          const marker = L.circleMarker([ev.lat, ev.lng], {
+            radius: 6,
+            fillColor: "#2b6cb0",
+            color: "#ffffff",
+            weight: 1.5,
+            opacity: 1,
+            fillOpacity: 0.85,
+          }).addTo(map);
+
+          marker.bindPopup(
+            \`<strong>\${ev.displayDate}</strong> (\${ev.location})<br/>\${ev.synthesizedText}\`
+          );
+          activeMarkers.push(marker);
+        });
+      }
+
+      function renderTimelineList(visibleEvents) {
+        resultCount.textContent = \`Showing \${visibleEvents.length} of \${events.length} events\`;
+
+        if (visibleEvents.length === 0) {
+          container.innerHTML = "<p>No events match your current map, time, and search filters.</p>";
+          return;
+        }
+
+        const ul = document.createElement("ul");
+        ul.className = "global-timeline-list";
+
+        visibleEvents.forEach((ev) => {
+          const li = document.createElement("li");
+          li.className = "global-timeline-item";
+
+          const dateEl = document.createElement("strong");
+          dateEl.textContent = ev.displayDate;
+          li.appendChild(dateEl);
+
+          if (ev.location) {
+            const locEl = document.createElement("span");
+            locEl.className = "timeline-location";
+            locEl.textContent = " \xB7 " + ev.location;
+            li.appendChild(locEl);
           }
 
-          const ul = document.createElement("ul");
-          ul.className = "global-timeline-list";
+          li.appendChild(document.createTextNode(": "));
 
-          events.forEach((ev) => {
-            const li = document.createElement("li");
-            li.className = "global-timeline-item";
+          const textEl = document.createElement("span");
+          textEl.textContent = ev.synthesizedText + " ";
+          li.appendChild(textEl);
 
-            const dateEl = document.createElement("strong");
-            dateEl.textContent = ev.displayDate + ": ";
+          const sourcesSpan = document.createElement("span");
+          sourcesSpan.className = "timeline-sources";
+          sourcesSpan.appendChild(document.createTextNode("("));
 
-            const textEl = document.createElement("span");
-            textEl.textContent = ev.synthesizedText + " ";
+          ev.descriptions.forEach((d, idx) => {
+            const a = document.createElement("a");
+            a.href = "../" + d.sourceSlug;
+            a.className = "internal";
+            a.textContent = d.sourceTitle;
+            sourcesSpan.appendChild(a);
 
-            const sourcesSpan = document.createElement("span");
-            sourcesSpan.className = "timeline-sources";
-            sourcesSpan.appendChild(document.createTextNode("("));
-
-            ev.descriptions.forEach((d, idx) => {
-              const a = document.createElement("a");
-              a.href = "../" + d.sourceSlug;
-              a.className = "internal";
-              a.textContent = d.sourceTitle;
-              sourcesSpan.appendChild(a);
-
-              if (idx < ev.descriptions.length - 1) {
-                sourcesSpan.appendChild(document.createTextNode(", "));
-              }
-            });
-
-            sourcesSpan.appendChild(document.createTextNode(")"));
-
-            li.appendChild(dateEl);
-            li.appendChild(textEl);
-            li.appendChild(sourcesSpan);
-            ul.appendChild(li);
+            if (idx < ev.descriptions.length - 1) {
+              sourcesSpan.appendChild(document.createTextNode(", "));
+            }
           });
 
-          container.innerHTML = "";
-          container.appendChild(ul);
-        })
-        .catch((err) => {
-          console.error(err);
-          container.innerHTML = "<p>Error loading timeline data.</p>";
+          sourcesSpan.appendChild(document.createTextNode(")"));
+          li.appendChild(sourcesSpan);
+          ul.appendChild(li);
         });
+
+        container.innerHTML = "";
+        container.appendChild(ul);
+      }
+
+      applyFilters();
     });
   `;
   GlobalTimeline.css = `
+    #global-timeline-wrapper {
+      margin-top: 1rem;
+    }
+    .timeline-map-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .timeline-map-controls {
+      display: flex;
+      gap: 0.5rem;
+    }
+    #timeline-map {
+      width: 100%;
+      height: 360px;
+      border-radius: 8px;
+      border: 1px solid var(--lightgray);
+      margin-bottom: 1rem;
+      z-index: 1;
+    }
+    .timeline-filters-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      padding: 0.85rem;
+      background: var(--light);
+      border: 1px solid var(--lightgray);
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+    }
+    @media (max-width: 700px) {
+      .timeline-filters-bar {
+        grid-template-columns: 1fr;
+      }
+    }
+    .timeline-filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .timeline-filter-group label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .semantic-badge {
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      background: var(--highlight);
+      color: var(--secondary);
+    }
+    #timeline-search-input,
+    .timeline-range-inputs input {
+      padding: 0.4rem 0.6rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 6px;
+      background: var(--light);
+      color: var(--dark);
+      font-size: 0.9rem;
+    }
+    .timeline-range-inputs {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .timeline-range-inputs input {
+      width: 6.5rem;
+    }
+    .timeline-btn {
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid var(--secondary);
+      background: var(--secondary);
+      color: var(--light);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .timeline-btn.secondary {
+      background: transparent;
+      color: var(--dark);
+      border-color: var(--lightgray);
+    }
+    .timeline-btn.active {
+      background: #e63946;
+      border-color: #e63946;
+      color: #fff;
+    }
+    .timeline-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .timeline-meta {
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
     .global-timeline-list {
       list-style: none;
       padding-left: 1.25rem;
       border-left: 2px solid var(--lightgray);
-      margin-top: 1.5rem;
+      margin-top: 1rem;
     }
     .global-timeline-item {
       position: relative;
@@ -14123,6 +14553,11 @@ var GlobalTimeline_default = /* @__PURE__ */ __name((() => {
       border-radius: 50%;
       background-color: var(--secondary);
     }
+    .timeline-location {
+      font-size: 0.85em;
+      font-weight: 500;
+      color: var(--secondary);
+    }
     .timeline-sources {
       font-size: 0.85em;
       color: var(--gray);
@@ -14135,22 +14570,22 @@ var GlobalTimeline_default = /* @__PURE__ */ __name((() => {
 var pagechat_inline_default = "";
 
 // quartz/components/PageChat.tsx
-import { jsx as jsx38, jsxs as jsxs21 } from "preact/jsx-runtime";
+import { jsx as jsx38, jsxs as jsxs22 } from "preact/jsx-runtime";
 var PageChat = /* @__PURE__ */ __name(() => {
-  return /* @__PURE__ */ jsxs21("div", { id: "page-chat-root", children: [
+  return /* @__PURE__ */ jsxs22("div", { id: "page-chat-root", children: [
     /* @__PURE__ */ jsx38("button", { id: "page-chat-toggle", "aria-label": "Ask this page", children: "Ask Page AI" }),
-    /* @__PURE__ */ jsxs21("div", { id: "page-chat-panel", hidden: true, children: [
-      /* @__PURE__ */ jsxs21("div", { id: "page-chat-header", children: [
+    /* @__PURE__ */ jsxs22("div", { id: "page-chat-panel", hidden: true, children: [
+      /* @__PURE__ */ jsxs22("div", { id: "page-chat-header", children: [
         /* @__PURE__ */ jsx38("strong", { children: "Ask About This Page" }),
         /* @__PURE__ */ jsx38("button", { id: "page-chat-close", "aria-label": "Close", children: "\u2715" })
       ] }),
       /* @__PURE__ */ jsx38("div", { id: "page-chat-status", children: 'Click "Load Model" to enable local Q&A (~750 MB one-time cache).' }),
-      /* @__PURE__ */ jsxs21("div", { id: "page-chat-progress-wrap", hidden: true, children: [
+      /* @__PURE__ */ jsxs22("div", { id: "page-chat-progress-wrap", hidden: true, children: [
         /* @__PURE__ */ jsx38("progress", { id: "page-chat-progress", value: "0", max: "100" }),
         /* @__PURE__ */ jsx38("span", { id: "page-chat-progress-detail", children: "0 MB" })
       ] }),
       /* @__PURE__ */ jsx38("div", { id: "page-chat-answer" }),
-      /* @__PURE__ */ jsxs21("form", { id: "page-chat-form", children: [
+      /* @__PURE__ */ jsxs22("form", { id: "page-chat-form", children: [
         /* @__PURE__ */ jsx38(
           "input",
           {
@@ -15426,6 +15861,14 @@ function cosineSimilarity(vecA, vecB) {
   return dot / (Math.sqrt(normA) * Math.sqrt(normB));
 }
 __name(cosineSimilarity, "cosineSimilarity");
+function encodeEmbeddingBase64(vec) {
+  const int8 = new Int8Array(vec.length);
+  for (let i = 0; i < vec.length; i++) {
+    int8[i] = Math.max(-127, Math.min(127, Math.round(vec[i] * 127)));
+  }
+  return Buffer.from(int8.buffer).toString("base64");
+}
+__name(encodeEmbeddingBase64, "encodeEmbeddingBase64");
 var transformersPromise = null;
 function loadTransformersNode() {
   if (!transformersPromise) {
@@ -15655,9 +16098,7 @@ var TimelineEmitter = /* @__PURE__ */ __name(() => {
           cache
         );
         const coords = await geocodeLocation(location, cache);
-        const finalEmbedding = (await getEmbedding(synthesizedText, cache)).map(
-          (n) => Math.round(n * 1e4) / 1e4
-        );
+        const rawEmb = await getEmbedding(synthesizedText, cache);
         cleanOutput.push({
           year: ev.year,
           displayDate: ev.displayDate,
@@ -15666,15 +16107,15 @@ var TimelineEmitter = /* @__PURE__ */ __name(() => {
           lng: coords?.lng ?? null,
           descriptions: ev.descriptions,
           synthesizedText,
-          embedding: finalEmbedding
+          emb: encodeEmbeddingBase64(rawEmb)
         });
       }
       await fs8.promises.mkdir(cacheDir, { recursive: true });
-      await fs8.promises.writeFile(cacheFile, JSON.stringify(cache, null, 2));
+      await fs8.promises.writeFile(cacheFile, JSON.stringify(cache));
       const staticDir = joinSegments(argv.output, "static");
       const outputPath = joinSegments(staticDir, "timeline.json");
       await fs8.promises.mkdir(staticDir, { recursive: true });
-      await fs8.promises.writeFile(outputPath, JSON.stringify(cleanOutput, null, 2));
+      await fs8.promises.writeFile(outputPath, JSON.stringify(cleanOutput));
       yield outputPath;
     }
   };

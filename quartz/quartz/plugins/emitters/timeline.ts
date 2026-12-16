@@ -81,6 +81,15 @@ function cosineSimilarity(vecA: number[], vecB: number[]): number {
   return dot / (Math.sqrt(normA) * Math.sqrt(normB))
 }
 
+// Quantize normalized float vector [-1, 1] into compact 384-byte Base64 Int8 string
+function encodeEmbeddingBase64(vec: number[]): string {
+  const int8 = new Int8Array(vec.length)
+  for (let i = 0; i < vec.length; i++) {
+    int8[i] = Math.max(-127, Math.min(127, Math.round(vec[i] * 127)))
+  }
+  return Buffer.from(int8.buffer).toString("base64")
+}
+
 let transformersPromise: Promise<typeof import("@huggingface/transformers")> | null = null
 function loadTransformersNode() {
   if (!transformersPromise) {
@@ -299,18 +308,18 @@ export const TimelineEmitter: QuartzEmitterPlugin = () => {
       }
 
       const cacheDir = path.resolve(".quartz-cache")
-      const cacheFile = path.join(cacheDir, "timeline-ml-cache.json")
-      let cache: TimelineCache = {
-        embeddings: {},
-        syntheses: {},
-        locations: {},
-        coordinates: {},
-      }
-      try {
-        const parsed = JSON.parse(await fs.promises.readFile(cacheFile, "utf-8"))
-        cache = {
-          embeddings: parsed.embeddings ?? {},
-          syntheses: parsed.syntheses ?? {},
+const cacheFile = path.join(cacheDir, "timeline-ml-cache.json")
+let cache: TimelineCache = {
+embeddings: {},
+syntheses: {},
+locations: {},
+coordinates: {},
+}
+try {
+const parsed = JSON.parse(await fs.promises.readFile(cacheFile, "utf-8"))
+cache = {
+embeddings: parsed.embeddings ?? {},
+syntheses: parsed.syntheses ?? {},
 locations: parsed.locations ?? {},
 coordinates: parsed.coordinates ?? {},
 }
@@ -361,9 +370,7 @@ ev.descriptions.map((d) => d.sourceTitle),
 cache,
 )
 const coords = await geocodeLocation(location, cache)
-const finalEmbedding = (await getEmbedding(synthesizedText, cache)).map(
-(n) => Math.round(n * 10000) / 10000,
-)
+const rawEmb = await getEmbedding(synthesizedText, cache)
 cleanOutput.push({
 year: ev.year,
 displayDate: ev.displayDate,
@@ -372,15 +379,16 @@ lat: coords?.lat ?? null,
 lng: coords?.lng ?? null,
 descriptions: ev.descriptions,
 synthesizedText,
-embedding: finalEmbedding,
+emb: encodeEmbeddingBase64(rawEmb),
 })
 }
 await fs.promises.mkdir(cacheDir, { recursive: true })
-await fs.promises.writeFile(cacheFile, JSON.stringify(cache, null, 2))
+await fs.promises.writeFile(cacheFile, JSON.stringify(cache))
 const staticDir = joinSegments(argv.output, "static")
 const outputPath = joinSegments(staticDir, "timeline.json") as FilePath
 await fs.promises.mkdir(staticDir, { recursive: true })
-await fs.promises.writeFile(outputPath, JSON.stringify(cleanOutput, null, 2))
+// Minified JSON keeps total size well under Cloudflare Pages' 25 MiB limit
+await fs.promises.writeFile(outputPath, JSON.stringify(cleanOutput))
 yield outputPath
 },
 }

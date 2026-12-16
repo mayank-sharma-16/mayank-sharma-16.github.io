@@ -2317,75 +2317,456 @@ footer ul {
   align-items: center;
   justify-content: center;
 }
-/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiQzpcXFVzZXJzXFwybWF5YVxcc2NyYXRjaFxcbWF5YW5rLXNoYXJtYS0xNi5naXRodWIuaW9cXHF1YXJ0elxccXVhcnR6XFxjb21wb25lbnRzXFxzdHlsZXMiLCJzb3VyY2VzIjpbImJyZWFkY3J1bWJzLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7O0FBSUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTs7QUFMSjtFQU9FO0VBQ0E7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmJyZWFkY3J1bWItY29udGFpbmVyIHtcbiAgbWFyZ2luOiAwO1xuICBtYXJnaW4tdG9wOiAwLjc1cmVtO1xuICBwYWRkaW5nOiAwO1xuICBkaXNwbGF5OiBmbGV4O1xuICBmbGV4LWRpcmVjdGlvbjogcm93O1xuICBmbGV4LXdyYXA6IHdyYXA7XG4gIGdhcDogMC41cmVtO1xufVxuXG4uYnJlYWRjcnVtYi1lbGVtZW50IHtcbiAgcCB7XG4gICAgbWFyZ2luOiAwO1xuICAgIG1hcmdpbi1sZWZ0OiAwLjVyZW07XG4gICAgcGFkZGluZzogMDtcbiAgICBsaW5lLWhlaWdodDogbm9ybWFsO1xuICB9XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsZXgtZGlyZWN0aW9uOiByb3c7XG4gIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gIGp1c3RpZnktY29udGVudDogY2VudGVyO1xufVxuIl19 */`;import{jsx as jsx33,jsxs as jsxs20}from"preact/jsx-runtime";var defaultOptions19={spacerSymbol:"\u276F",rootName:"Home",resolveFrontmatterTitle:!0,showCurrentPage:!0};function formatCrumb(displayName,baseSlug,currentSlug){return{displayName:displayName.replaceAll("-"," "),path:resolveRelative(baseSlug,currentSlug)}}__name(formatCrumb,"formatCrumb");var Breadcrumbs_default=__name((opts=>{let options2={...defaultOptions19,...opts},Breadcrumbs=__name(({fileData,allFiles,displayClass,ctx})=>{let trie=ctx.trie??=trieFromAllFiles(allFiles),slugParts=fileData.slug.split("/"),pathNodes=trie.ancestryChain(slugParts);if(!pathNodes)return null;let crumbs=pathNodes.map((node,idx)=>{let crumb=formatCrumb(node.displayName,fileData.slug,simplifySlug(node.slug));return idx===0&&(crumb.displayName=options2.rootName),idx===pathNodes.length-1&&(crumb.path=""),crumb});return options2.showCurrentPage||crumbs.pop(),jsx33("nav",{class:classNames(displayClass,"breadcrumb-container"),"aria-label":"breadcrumbs",children:crumbs.map((crumb,index)=>jsxs20("div",{class:"breadcrumb-element",children:[jsx33("a",{href:crumb.path,children:crumb.displayName}),index!==crumbs.length-1&&jsx33("p",{children:` ${options2.spacerSymbol} `})]}))})},"Breadcrumbs");return Breadcrumbs.css=breadcrumbs_default,Breadcrumbs}),"default");import{Fragment as Fragment5,jsx as jsx34}from"preact/jsx-runtime";import{jsx as jsx35}from"preact/jsx-runtime";var Flex_default=__name((config2=>{let Flex=__name(props=>{let direction=config2.direction??"row",wrap=config2.wrap??"nowrap",gap=config2.gap??"1rem";return jsx35("div",{class:classNames(props.displayClass,"flex-component"),style:`flex-direction: ${direction}; flex-wrap: ${wrap}; gap: ${gap};`,children:config2.components.map(c=>{let grow=c.grow?1:0,shrink=c.shrink??!0?1:0,basis=c.basis??"auto",order=c.order??0,align=c.align??"center",justify=c.justify??"center";return jsx35("div",{style:`flex-grow: ${grow}; flex-shrink: ${shrink}; flex-basis: ${basis}; order: ${order}; align-self: ${align}; justify-self: ${justify};`,children:jsx35(c.Component,{...props})})})})},"Flex");return Flex.afterDOMLoaded=concatenateResources(...config2.components.map(c=>c.Component.afterDOMLoaded)),Flex.beforeDOMLoaded=concatenateResources(...config2.components.map(c=>c.Component.beforeDOMLoaded)),Flex.css=concatenateResources(...config2.components.map(c=>c.Component.css)),Flex}),"default");import{jsx as jsx36}from"preact/jsx-runtime";var ConditionalRender_default=__name((config2=>{let ConditionalRender=__name(props=>config2.condition(props)?jsx36(config2.component,{...props}):null,"ConditionalRender");return ConditionalRender.afterDOMLoaded=config2.component.afterDOMLoaded,ConditionalRender.beforeDOMLoaded=config2.component.beforeDOMLoaded,ConditionalRender.css=config2.component.css,ConditionalRender}),"default");import{jsx as jsx37}from"preact/jsx-runtime";var GlobalTimeline_default=__name((()=>{let GlobalTimeline=__name(({fileData})=>fileData.slug!=="tools/timeline"?null:jsx37("div",{id:"global-timeline-container",children:jsx37("p",{className:"timeline-status",children:"Loading timeline..."})}),"GlobalTimeline");return GlobalTimeline.afterDOMLoaded=`
-    document.addEventListener("nav", () => {
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiQzpcXFVzZXJzXFwybWF5YVxcc2NyYXRjaFxcbWF5YW5rLXNoYXJtYS0xNi5naXRodWIuaW9cXHF1YXJ0elxccXVhcnR6XFxjb21wb25lbnRzXFxzdHlsZXMiLCJzb3VyY2VzIjpbImJyZWFkY3J1bWJzLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7O0FBSUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTs7QUFMSjtFQU9FO0VBQ0E7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmJyZWFkY3J1bWItY29udGFpbmVyIHtcbiAgbWFyZ2luOiAwO1xuICBtYXJnaW4tdG9wOiAwLjc1cmVtO1xuICBwYWRkaW5nOiAwO1xuICBkaXNwbGF5OiBmbGV4O1xuICBmbGV4LWRpcmVjdGlvbjogcm93O1xuICBmbGV4LXdyYXA6IHdyYXA7XG4gIGdhcDogMC41cmVtO1xufVxuXG4uYnJlYWRjcnVtYi1lbGVtZW50IHtcbiAgcCB7XG4gICAgbWFyZ2luOiAwO1xuICAgIG1hcmdpbi1sZWZ0OiAwLjVyZW07XG4gICAgcGFkZGluZzogMDtcbiAgICBsaW5lLWhlaWdodDogbm9ybWFsO1xuICB9XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsZXgtZGlyZWN0aW9uOiByb3c7XG4gIGFsaWduLWl0ZW1zOiBjZW50ZXI7XG4gIGp1c3RpZnktY29udGVudDogY2VudGVyO1xufVxuIl19 */`;import{jsx as jsx33,jsxs as jsxs20}from"preact/jsx-runtime";var defaultOptions19={spacerSymbol:"\u276F",rootName:"Home",resolveFrontmatterTitle:!0,showCurrentPage:!0};function formatCrumb(displayName,baseSlug,currentSlug){return{displayName:displayName.replaceAll("-"," "),path:resolveRelative(baseSlug,currentSlug)}}__name(formatCrumb,"formatCrumb");var Breadcrumbs_default=__name((opts=>{let options2={...defaultOptions19,...opts},Breadcrumbs=__name(({fileData,allFiles,displayClass,ctx})=>{let trie=ctx.trie??=trieFromAllFiles(allFiles),slugParts=fileData.slug.split("/"),pathNodes=trie.ancestryChain(slugParts);if(!pathNodes)return null;let crumbs=pathNodes.map((node,idx)=>{let crumb=formatCrumb(node.displayName,fileData.slug,simplifySlug(node.slug));return idx===0&&(crumb.displayName=options2.rootName),idx===pathNodes.length-1&&(crumb.path=""),crumb});return options2.showCurrentPage||crumbs.pop(),jsx33("nav",{class:classNames(displayClass,"breadcrumb-container"),"aria-label":"breadcrumbs",children:crumbs.map((crumb,index)=>jsxs20("div",{class:"breadcrumb-element",children:[jsx33("a",{href:crumb.path,children:crumb.displayName}),index!==crumbs.length-1&&jsx33("p",{children:` ${options2.spacerSymbol} `})]}))})},"Breadcrumbs");return Breadcrumbs.css=breadcrumbs_default,Breadcrumbs}),"default");import{Fragment as Fragment5,jsx as jsx34}from"preact/jsx-runtime";import{jsx as jsx35}from"preact/jsx-runtime";var Flex_default=__name((config2=>{let Flex=__name(props=>{let direction=config2.direction??"row",wrap=config2.wrap??"nowrap",gap=config2.gap??"1rem";return jsx35("div",{class:classNames(props.displayClass,"flex-component"),style:`flex-direction: ${direction}; flex-wrap: ${wrap}; gap: ${gap};`,children:config2.components.map(c=>{let grow=c.grow?1:0,shrink=c.shrink??!0?1:0,basis=c.basis??"auto",order=c.order??0,align=c.align??"center",justify=c.justify??"center";return jsx35("div",{style:`flex-grow: ${grow}; flex-shrink: ${shrink}; flex-basis: ${basis}; order: ${order}; align-self: ${align}; justify-self: ${justify};`,children:jsx35(c.Component,{...props})})})})},"Flex");return Flex.afterDOMLoaded=concatenateResources(...config2.components.map(c=>c.Component.afterDOMLoaded)),Flex.beforeDOMLoaded=concatenateResources(...config2.components.map(c=>c.Component.beforeDOMLoaded)),Flex.css=concatenateResources(...config2.components.map(c=>c.Component.css)),Flex}),"default");import{jsx as jsx36}from"preact/jsx-runtime";var ConditionalRender_default=__name((config2=>{let ConditionalRender=__name(props=>config2.condition(props)?jsx36(config2.component,{...props}):null,"ConditionalRender");return ConditionalRender.afterDOMLoaded=config2.component.afterDOMLoaded,ConditionalRender.beforeDOMLoaded=config2.component.beforeDOMLoaded,ConditionalRender.css=config2.component.css,ConditionalRender}),"default");import{jsx as jsx37,jsxs as jsxs21}from"preact/jsx-runtime";var GlobalTimeline_default=__name((()=>{let GlobalTimeline=__name(({fileData})=>fileData.slug!=="tools/timeline"?null:jsxs21("div",{id:"global-timeline-wrapper",children:[jsxs21("div",{className:"timeline-map-header",children:[jsxs21("div",{className:"timeline-map-controls",children:[jsx37("button",{type:"button",id:"timeline-lasso-btn",className:"timeline-btn",children:"Draw Map Lasso"}),jsx37("button",{type:"button",id:"timeline-clear-lasso-btn",className:"timeline-btn secondary",disabled:!0,children:"Clear Lasso"})]}),jsx37("span",{id:"timeline-map-status",className:"timeline-meta",children:"Showing all locations"})]}),jsx37("div",{id:"timeline-map"}),jsxs21("div",{className:"timeline-filters-bar",children:[jsxs21("div",{className:"timeline-filter-group",children:[jsxs21("label",{htmlFor:"timeline-search-input",children:["Search"," ",jsx37("span",{id:"timeline-semantic-badge",className:"semantic-badge",children:"Keyword + Semantic"})]}),jsx37("input",{type:"text",id:"timeline-search-input",placeholder:"Search keywords or concepts (e.g., 'overthrow of kings')..."})]}),jsxs21("div",{className:"timeline-filter-group timeline-time-group",children:[jsxs21("label",{children:["Time Period: ",jsx37("strong",{id:"timeline-year-label",children:"All Years"})]}),jsxs21("div",{className:"timeline-range-inputs",children:[jsx37("input",{type:"number",id:"timeline-min-year",placeholder:"Min year"}),jsx37("span",{children:"to"}),jsx37("input",{type:"number",id:"timeline-max-year",placeholder:"Max year"}),jsx37("button",{type:"button",id:"timeline-reset-time-btn",className:"timeline-btn secondary",children:"Reset"})]})]})]}),jsx37("div",{id:"timeline-result-count",className:"timeline-meta"}),jsx37("div",{id:"global-timeline-container",children:jsx37("p",{className:"timeline-status",children:"Loading timeline..."})})]}),"GlobalTimeline");return GlobalTimeline.afterDOMLoaded=`
+    function decodeEmbedding(b64) {
+      if (!b64) return null;
+      const bin = atob(b64);
+      const len = bin.length;
+      const arr = new Int8Array(len);
+      for (let i = 0; i < len; i++) {
+        arr[i] = bin.charCodeAt(i);
+      }
+      return arr;
+    }
+
+    function isPointInPolygon(lat, lng, polygonLatLngs) {
+      let inside = false;
+      for (let i = 0, j = polygonLatLngs.length - 1; i < polygonLatLngs.length; j = i++) {
+        const xi = polygonLatLngs[i][0], yi = polygonLatLngs[i][1];
+        const xj = polygonLatLngs[j][0], yj = polygonLatLngs[j][1];
+        const intersect = ((yi > lng) !== (yj > lng)) &&
+          (lat < (xj - xi) * (lng - yi) / ((yj - yi) || 1e-12) + xi);
+        if (intersect) inside = !inside;
+      }
+      return inside;
+    }
+
+    function cosineSim(a, b) {
+      if (!a || !b || a.length !== b.length) return 0;
+      let dot = 0, na = 0, nb = 0;
+      for (let i = 0; i < a.length; i++) {
+        dot += a[i] * b[i];
+        na += a[i] * a[i];
+        nb += b[i] * b[i];
+      }
+      return (na && nb) ? dot / (Math.sqrt(na) * Math.sqrt(nb)) : 0;
+    }
+
+    function formatYear(y) {
+      return y < 0 ? Math.abs(y) + " BCE" : y + " CE";
+    }
+
+    function loadLeaflet() {
+      if (window.L) return Promise.resolve(window.L);
+      return new Promise((resolve, reject) => {
+        const host = ["https://", "unpkg.com"].join("");
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = host + "/leaflet@1.9.4/dist/leaflet.css";
+        document.head.appendChild(css);
+
+        const script = document.createElement("script");
+        script.src = host + "/leaflet@1.9.4/dist/leaflet.js";
+        script.onload = () => resolve(window.L);
+        script.onerror = reject;
+        document.head.appendChild(script);
+      });
+    }
+
+    let browserEmbedderPromise = null;
+    function getBrowserEmbedder() {
+      if (!browserEmbedderPromise) {
+        const cdn = ["https://", "cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.0"].join("");
+        browserEmbedderPromise = import(/* @vite-ignore */ cdn)
+          .then(({ pipeline }) => pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2", { dtype: "q8" }));
+      }
+      return browserEmbedderPromise;
+    }
+
+    document.addEventListener("nav", async () => {
       const container = document.getElementById("global-timeline-container");
-      if (!container) return;
+      const mapEl = document.getElementById("timeline-map");
+      if (!container || !mapEl) return;
 
       const jsonPath = new URL("../static/timeline.json", window.location.href).pathname;
+      const [events, L] = await Promise.all([
+        fetch(jsonPath).then((r) => r.json()),
+        loadLeaflet(),
+      ]);
 
-      fetch(jsonPath)
-        .then((res) => {
-          if (!res.ok) throw new Error("Failed to load timeline.json");
-          return res.json();
-        })
-        .then((events) => {
-          if (!Array.isArray(events) || events.length === 0) {
-            container.innerHTML = "<p>No timeline events found in wiki articles.</p>";
-            return;
+      if (!Array.isArray(events) || events.length === 0) {
+        container.innerHTML = "<p>No timeline events found in wiki articles.</p>";
+        return;
+      }
+
+      events.forEach((ev) => {
+        ev._vec = ev.emb ? decodeEmbedding(ev.emb) : ev.embedding;
+      });
+
+      const map = L.map("timeline-map", { worldCopyJump: true }).setView([25, 15], 2);
+      const tileUrl = ["https://", "{s}about:sanitized{z}/{x}/{y}{r}.png"].join("");
+      L.tileLayer(tileUrl, {
+        attribution: "&copy; OpenStreetMap &copy; CARTO",
+        maxZoom: 18,
+      }).addTo(map);
+
+      let lassoPolygon = null;
+      let lassoCoords = null;
+      let isDrawingLasso = false;
+      let activeMarkers = [];
+      let queryEmbedding = null;
+
+      const minDataYear = Math.min(...events.map((e) => e.year));
+      const maxDataYear = Math.max(...events.map((e) => e.year));
+
+      const minYearInput = document.getElementById("timeline-min-year");
+      const maxYearInput = document.getElementById("timeline-max-year");
+      const yearLabel = document.getElementById("timeline-year-label");
+      const searchInput = document.getElementById("timeline-search-input");
+      const lassoBtn = document.getElementById("timeline-lasso-btn");
+      const clearLassoBtn = document.getElementById("timeline-clear-lasso-btn");
+      const mapStatus = document.getElementById("timeline-map-status");
+      const resultCount = document.getElementById("timeline-result-count");
+      const semanticBadge = document.getElementById("timeline-semantic-badge");
+
+      minYearInput.value = minDataYear;
+      maxYearInput.value = maxDataYear;
+
+      let tempPoints = [];
+      let tempPolyline = null;
+
+      lassoBtn.addEventListener("click", () => {
+        isDrawingLasso = !isDrawingLasso;
+        if (isDrawingLasso) {
+          lassoBtn.textContent = "Drag on map to draw...";
+          lassoBtn.classList.add("active");
+          map.dragging.disable();
+          mapEl.style.cursor = "crosshair";
+        } else {
+          lassoBtn.textContent = "Draw Map Lasso";
+          lassoBtn.classList.remove("active");
+          map.dragging.enable();
+          mapEl.style.cursor = "";
+        }
+      });
+
+      map.on("mousedown", (e) => {
+        if (!isDrawingLasso) return;
+        tempPoints = [[e.latlng.lat, e.latlng.lng]];
+        if (tempPolyline) map.removeLayer(tempPolyline);
+        if (lassoPolygon) map.removeLayer(lassoPolygon);
+        tempPolyline = L.polyline(tempPoints, { color: "#e63946", weight: 2, dashArray: "4,4" }).addTo(map);
+      });
+
+      map.on("mousemove", (e) => {
+        if (!isDrawingLasso || tempPoints.length === 0) return;
+        tempPoints.push([e.latlng.lat, e.latlng.lng]);
+        tempPolyline.setLatLngs(tempPoints);
+      });
+
+      map.on("mouseup", () => {
+        if (!isDrawingLasso || tempPoints.length < 3) return;
+        if (tempPolyline) map.removeLayer(tempPolyline);
+        lassoCoords = tempPoints;
+        lassoPolygon = L.polygon(lassoCoords, {
+          color: "#e63946",
+          fillColor: "#e63946",
+          fillOpacity: 0.15,
+          weight: 2,
+        }).addTo(map);
+
+        tempPoints = [];
+        isDrawingLasso = false;
+        lassoBtn.textContent = "Redraw Lasso";
+        lassoBtn.classList.remove("active");
+        clearLassoBtn.disabled = false;
+        map.dragging.enable();
+        mapEl.style.cursor = "";
+        mapStatus.textContent = "Filtered by custom map lasso";
+        applyFilters();
+      });
+
+      clearLassoBtn.addEventListener("click", () => {
+        if (lassoPolygon) map.removeLayer(lassoPolygon);
+        lassoPolygon = null;
+        lassoCoords = null;
+        clearLassoBtn.disabled = true;
+        lassoBtn.textContent = "Draw Map Lasso";
+        mapStatus.textContent = "Showing all locations";
+        applyFilters();
+      });
+
+      document.getElementById("timeline-reset-time-btn").addEventListener("click", () => {
+        minYearInput.value = minDataYear;
+        maxYearInput.value = maxDataYear;
+        applyFilters();
+      });
+      minYearInput.addEventListener("input", applyFilters);
+      maxYearInput.addEventListener("input", applyFilters);
+
+      let searchTimer = null;
+      searchInput.addEventListener("input", () => {
+        clearTimeout(searchTimer);
+        const q = searchInput.value.trim();
+        if (!q) {
+          queryEmbedding = null;
+          applyFilters();
+          return;
+        }
+        applyFilters();
+
+        searchTimer = setTimeout(async () => {
+          try {
+            semanticBadge.textContent = "Encoding query...";
+            const embedder = await getBrowserEmbedder();
+            const out = await embedder(q, { pooling: "mean", normalize: true });
+            queryEmbedding = Array.from(out.data);
+            semanticBadge.textContent = "Keyword + Semantic";
+applyFilters();
+} catch {
+semanticBadge.textContent = "Keyword only";
+}
+}, 250);
+});
+
+function applyFilters() {
+        const minY = parseInt(minYearInput.value, 10);
+        const maxY = parseInt(maxYearInput.value, 10);
+        const rawQuery = searchInput.value.trim().toLowerCase();
+
+        yearLabel.textContent =
+          (isNaN(minY) ? formatYear(minDataYear) : formatYear(minY)) +
+          " \u2014 " +
+          (isNaN(maxY) ? formatYear(maxDataYear) : formatYear(maxY));
+
+        const filtered = events
+          .map((ev) => {
+            if (!isNaN(minY) && ev.year < minY) return null;
+            if (!isNaN(maxY) && ev.year > maxY) return null;
+
+            if (lassoCoords) {
+              if (ev.lat == null || ev.lng == null) return null;
+              if (!isPointInPolygon(ev.lat, ev.lng, lassoCoords)) return null;
+            }
+
+            let relevance = 1;
+            if (rawQuery) {
+              const haystack = (
+                ev.synthesizedText +
+                " " +
+                (ev.location || "") +
+                " " +
+                ev.descriptions.map((d) => d.sourceTitle + " " + d.text).join(" ")
+              ).toLowerCase();
+
+              const keywordHit = haystack.includes(rawQuery);
+              const semanticScore = queryEmbedding ? cosineSim(queryEmbedding, ev._vec) : 0;
+
+              if (!keywordHit && semanticScore < 0.35) return null;
+              relevance = (keywordHit ? 0.5 : 0) + semanticScore;
+            }
+
+            return { ev, relevance };
+          })
+          .filter(Boolean);
+
+        if (rawQuery && queryEmbedding) {
+          filtered.sort((a, b) => b.relevance - a.relevance);
+        }
+
+        renderMapMarkers(filtered.map((f) => f.ev));
+        renderTimelineList(filtered.map((f) => f.ev));
+      }
+
+      function renderMapMarkers(visibleEvents) {
+        activeMarkers.forEach((m) => map.removeLayer(m));
+        activeMarkers = [];
+
+        visibleEvents.forEach((ev) => {
+          if (ev.lat == null || ev.lng == null) return;
+          const marker = L.circleMarker([ev.lat, ev.lng], {
+            radius: 6,
+            fillColor: "#2b6cb0",
+            color: "#ffffff",
+            weight: 1.5,
+            opacity: 1,
+            fillOpacity: 0.85,
+          }).addTo(map);
+
+          marker.bindPopup(
+            \`<strong>\${ev.displayDate}</strong> (\${ev.location})<br/>\${ev.synthesizedText}\`
+          );
+          activeMarkers.push(marker);
+        });
+      }
+
+      function renderTimelineList(visibleEvents) {
+        resultCount.textContent = \`Showing \${visibleEvents.length} of \${events.length} events\`;
+
+        if (visibleEvents.length === 0) {
+          container.innerHTML = "<p>No events match your current map, time, and search filters.</p>";
+          return;
+        }
+
+        const ul = document.createElement("ul");
+        ul.className = "global-timeline-list";
+
+        visibleEvents.forEach((ev) => {
+          const li = document.createElement("li");
+          li.className = "global-timeline-item";
+
+          const dateEl = document.createElement("strong");
+          dateEl.textContent = ev.displayDate;
+          li.appendChild(dateEl);
+
+          if (ev.location) {
+            const locEl = document.createElement("span");
+            locEl.className = "timeline-location";
+            locEl.textContent = " \xB7 " + ev.location;
+            li.appendChild(locEl);
           }
 
-          const ul = document.createElement("ul");
-          ul.className = "global-timeline-list";
+          li.appendChild(document.createTextNode(": "));
 
-          events.forEach((ev) => {
-            const li = document.createElement("li");
-            li.className = "global-timeline-item";
+          const textEl = document.createElement("span");
+          textEl.textContent = ev.synthesizedText + " ";
+          li.appendChild(textEl);
 
-            const dateEl = document.createElement("strong");
-            dateEl.textContent = ev.displayDate + ": ";
+          const sourcesSpan = document.createElement("span");
+          sourcesSpan.className = "timeline-sources";
+          sourcesSpan.appendChild(document.createTextNode("("));
 
-            const textEl = document.createElement("span");
-            textEl.textContent = ev.synthesizedText + " ";
+          ev.descriptions.forEach((d, idx) => {
+            const a = document.createElement("a");
+            a.href = "../" + d.sourceSlug;
+            a.className = "internal";
+            a.textContent = d.sourceTitle;
+            sourcesSpan.appendChild(a);
 
-            const sourcesSpan = document.createElement("span");
-            sourcesSpan.className = "timeline-sources";
-            sourcesSpan.appendChild(document.createTextNode("("));
-
-            ev.descriptions.forEach((d, idx) => {
-              const a = document.createElement("a");
-              a.href = "../" + d.sourceSlug;
-              a.className = "internal";
-              a.textContent = d.sourceTitle;
-              sourcesSpan.appendChild(a);
-
-              if (idx < ev.descriptions.length - 1) {
-                sourcesSpan.appendChild(document.createTextNode(", "));
-              }
-            });
-
-            sourcesSpan.appendChild(document.createTextNode(")"));
-
-            li.appendChild(dateEl);
-            li.appendChild(textEl);
-            li.appendChild(sourcesSpan);
-            ul.appendChild(li);
+            if (idx < ev.descriptions.length - 1) {
+              sourcesSpan.appendChild(document.createTextNode(", "));
+            }
           });
 
-          container.innerHTML = "";
-          container.appendChild(ul);
-        })
-        .catch((err) => {
-          console.error(err);
-          container.innerHTML = "<p>Error loading timeline data.</p>";
+          sourcesSpan.appendChild(document.createTextNode(")"));
+          li.appendChild(sourcesSpan);
+          ul.appendChild(li);
         });
+
+        container.innerHTML = "";
+        container.appendChild(ul);
+      }
+
+      applyFilters();
     });
   `,GlobalTimeline.css=`
+    #global-timeline-wrapper {
+      margin-top: 1rem;
+    }
+    .timeline-map-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .timeline-map-controls {
+      display: flex;
+      gap: 0.5rem;
+    }
+    #timeline-map {
+      width: 100%;
+      height: 360px;
+      border-radius: 8px;
+      border: 1px solid var(--lightgray);
+      margin-bottom: 1rem;
+      z-index: 1;
+    }
+    .timeline-filters-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      padding: 0.85rem;
+      background: var(--light);
+      border: 1px solid var(--lightgray);
+      border-radius: 8px;
+      margin-bottom: 0.75rem;
+    }
+    @media (max-width: 700px) {
+      .timeline-filters-bar {
+        grid-template-columns: 1fr;
+      }
+    }
+    .timeline-filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .timeline-filter-group label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .semantic-badge {
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      background: var(--highlight);
+      color: var(--secondary);
+    }
+    #timeline-search-input,
+    .timeline-range-inputs input {
+      padding: 0.4rem 0.6rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 6px;
+      background: var(--light);
+      color: var(--dark);
+      font-size: 0.9rem;
+    }
+    .timeline-range-inputs {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .timeline-range-inputs input {
+      width: 6.5rem;
+    }
+    .timeline-btn {
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid var(--secondary);
+      background: var(--secondary);
+      color: var(--light);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .timeline-btn.secondary {
+      background: transparent;
+      color: var(--dark);
+      border-color: var(--lightgray);
+    }
+    .timeline-btn.active {
+      background: #e63946;
+      border-color: #e63946;
+      color: #fff;
+    }
+    .timeline-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .timeline-meta {
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
     .global-timeline-list {
       list-style: none;
       padding-left: 1.25rem;
       border-left: 2px solid var(--lightgray);
-      margin-top: 1.5rem;
+      margin-top: 1rem;
     }
     .global-timeline-item {
       position: relative;
@@ -2402,11 +2783,16 @@ footer ul {
       border-radius: 50%;
       background-color: var(--secondary);
     }
+    .timeline-location {
+      font-size: 0.85em;
+      font-weight: 500;
+      color: var(--secondary);
+    }
     .timeline-sources {
       font-size: 0.85em;
       color: var(--gray);
     }
-  `,GlobalTimeline}),"default");var pagechat_inline_default='var g=null,E=!1;function C(i){return`${(i/(1024*1024)).toFixed(1)} MB`}function v(){let i=document.querySelector("h1.article-title, .article-title, h1")?.textContent?.trim()||document.title,u=document.querySelector(".center article")||document.querySelector("article")||document.querySelector(".page-content");if(!u)return console.warn("PageChat: No <article> element found."),{title:i,sections:[]};let s=[],l=i||"Overview",r=[];if(u.querySelectorAll("h1, h2, h3, h4, p, li, blockquote, pre").forEach(e=>{if(e.closest("nav, .footnotes"))return;let t=e.tagName.toLowerCase(),o=e.innerText?.trim();if(!o||t==="h1"&&o.replace(/#$/,"").trim()===l)return;let p=t==="h1"||t==="h2"||t==="h3"||t==="h4",m=t==="p"&&e.children.length===1&&e.firstElementChild?.tagName.toLowerCase()==="strong"&&o.length<80;if(p||m)r.length>0&&(s.push({heading:l,content:r.join(`\n`)}),r=[]),l=o.replace(/#$/,"").replace(/:$/,"").trim();else{if(t==="p"&&e.parentElement?.tagName.toLowerCase()==="li")return;r.push(t==="li"?`\\u2022 ${o}`:o)}}),r.length>0&&s.push({heading:l,content:r.join(`\n`)}),s.length===0){let e=(u.innerText||"").replace(/\\n{3,}/g,`\n\n`).trim();e&&s.push({heading:i||"Overview",content:e})}return console.group(`PageChat Sections \\u2014 "${i}" (${s.length} sections)`),console.log(s),console.groupEnd(),{title:i,sections:s}}document.addEventListener("nav",()=>{let i=document.getElementById("page-chat-toggle"),u=document.getElementById("page-chat-close"),s=document.getElementById("page-chat-panel"),l=document.getElementById("page-chat-form"),r=document.getElementById("page-chat-input"),a=document.getElementById("page-chat-submit"),e=document.getElementById("page-chat-status"),t=document.getElementById("page-chat-progress-wrap"),o=document.getElementById("page-chat-progress"),p=document.getElementById("page-chat-progress-detail"),m=document.getElementById("page-chat-answer");!i||!s||!l||(E&&(r.disabled=!1,a.disabled=!1,a.textContent="Ask",t&&(t.hidden=!0),e&&(e.textContent="Ready \\u2014 single-question mode.")),i.onclick=()=>{s.hidden=!s.hidden},u&&(u.onclick=()=>{s.hidden=!0}),l.onsubmit=x=>{if(x.preventDefault(),!g){g=new Worker("/static/llm-worker.bundle.js",{type:"module"}),a.disabled=!0,t&&(t.hidden=!1),o&&o.removeAttribute("value"),e&&(e.textContent="Initializing runtime & connecting to Hugging Face..."),g.onerror=c=>{console.error("LLM Worker ErrorEvent:",c);let d=[c.message,c.filename,c.lineno?`line ${c.lineno}`:""].filter(Boolean).join(" \\u2014 ");t&&(t.hidden=!0),e&&(e.textContent=`Worker error: ${d||"See console"}`),a.disabled=!1,g=null},g.onmessage=c=>{let{type:d,progress:n,token:k,message:w,sources:h}=c.data;if(d==="progress"&&n){let f=n.file?n.file.split("/").pop():"model";if(n.status==="initiate"||n.status==="download")e&&(e.textContent=`Fetching ${f}...`);else if(n.status==="progress"){if(typeof n.progress=="number"&&o&&(o.value=n.progress),e){let y=typeof n.progress=="number"?` (${Math.round(n.progress)}%)`:"";e.textContent=`Downloading ${f}${y}`}if(p&&typeof n.loaded=="number"){let y=typeof n.total=="number"?` / ${C(n.total)}`:"";p.textContent=`${C(n.loaded)}${y}`}}else n.status==="done"&&(e&&(e.textContent=`Downloaded ${f}. Compiling shaders...`),o&&o.removeAttribute("value"))}else if(d==="ready")E=!0,t&&(t.hidden=!0),r.disabled=!1,a.disabled=!1,a.textContent="Ask",e&&(e.textContent="Ready \\u2014 single-question mode."),r.focus();else if(d==="token"&&m)m.textContent=k;else if(d==="done"&&e){let f=Array.isArray(h)&&h.length>0?` (${h.join(", ")})`:"";e.textContent=`Answered from page${f}.`,a.disabled=!1}else d==="error"&&e&&(t&&(t.hidden=!0),e.textContent=`Error: ${w}`,a.disabled=!1)},g.postMessage({type:"init"});return}let b=r.value.trim();if(!E||!b)return;let{title:B,sections:$}=v();m&&(m.textContent=""),e&&(e.textContent="Searching page & thinking..."),a.disabled=!0,g.postMessage({type:"ask",pageTitle:B,sections:$,question:b})})});\n';import{jsx as jsx38,jsxs as jsxs21}from"preact/jsx-runtime";var PageChat=__name(()=>jsxs21("div",{id:"page-chat-root",children:[jsx38("button",{id:"page-chat-toggle","aria-label":"Ask this page",children:"Ask Page AI"}),jsxs21("div",{id:"page-chat-panel",hidden:!0,children:[jsxs21("div",{id:"page-chat-header",children:[jsx38("strong",{children:"Ask About This Page"}),jsx38("button",{id:"page-chat-close","aria-label":"Close",children:"\u2715"})]}),jsx38("div",{id:"page-chat-status",children:'Click "Load Model" to enable local Q&A (~750 MB one-time cache).'}),jsxs21("div",{id:"page-chat-progress-wrap",hidden:!0,children:[jsx38("progress",{id:"page-chat-progress",value:"0",max:"100"}),jsx38("span",{id:"page-chat-progress-detail",children:"0 MB"})]}),jsx38("div",{id:"page-chat-answer"}),jsxs21("form",{id:"page-chat-form",children:[jsx38("input",{id:"page-chat-input",type:"text",placeholder:"Ask a question about this note...",disabled:!0}),jsx38("button",{id:"page-chat-submit",type:"submit",children:"Load Model"})]})]})]}),"PageChat");PageChat.afterDOMLoaded=pagechat_inline_default;PageChat.css=`
+  `,GlobalTimeline}),"default");var pagechat_inline_default='var g=null,E=!1;function C(i){return`${(i/(1024*1024)).toFixed(1)} MB`}function v(){let i=document.querySelector("h1.article-title, .article-title, h1")?.textContent?.trim()||document.title,u=document.querySelector(".center article")||document.querySelector("article")||document.querySelector(".page-content");if(!u)return console.warn("PageChat: No <article> element found."),{title:i,sections:[]};let s=[],l=i||"Overview",r=[];if(u.querySelectorAll("h1, h2, h3, h4, p, li, blockquote, pre").forEach(e=>{if(e.closest("nav, .footnotes"))return;let t=e.tagName.toLowerCase(),o=e.innerText?.trim();if(!o||t==="h1"&&o.replace(/#$/,"").trim()===l)return;let p=t==="h1"||t==="h2"||t==="h3"||t==="h4",m=t==="p"&&e.children.length===1&&e.firstElementChild?.tagName.toLowerCase()==="strong"&&o.length<80;if(p||m)r.length>0&&(s.push({heading:l,content:r.join(`\n`)}),r=[]),l=o.replace(/#$/,"").replace(/:$/,"").trim();else{if(t==="p"&&e.parentElement?.tagName.toLowerCase()==="li")return;r.push(t==="li"?`\\u2022 ${o}`:o)}}),r.length>0&&s.push({heading:l,content:r.join(`\n`)}),s.length===0){let e=(u.innerText||"").replace(/\\n{3,}/g,`\n\n`).trim();e&&s.push({heading:i||"Overview",content:e})}return console.group(`PageChat Sections \\u2014 "${i}" (${s.length} sections)`),console.log(s),console.groupEnd(),{title:i,sections:s}}document.addEventListener("nav",()=>{let i=document.getElementById("page-chat-toggle"),u=document.getElementById("page-chat-close"),s=document.getElementById("page-chat-panel"),l=document.getElementById("page-chat-form"),r=document.getElementById("page-chat-input"),a=document.getElementById("page-chat-submit"),e=document.getElementById("page-chat-status"),t=document.getElementById("page-chat-progress-wrap"),o=document.getElementById("page-chat-progress"),p=document.getElementById("page-chat-progress-detail"),m=document.getElementById("page-chat-answer");!i||!s||!l||(E&&(r.disabled=!1,a.disabled=!1,a.textContent="Ask",t&&(t.hidden=!0),e&&(e.textContent="Ready \\u2014 single-question mode.")),i.onclick=()=>{s.hidden=!s.hidden},u&&(u.onclick=()=>{s.hidden=!0}),l.onsubmit=x=>{if(x.preventDefault(),!g){g=new Worker("/static/llm-worker.bundle.js",{type:"module"}),a.disabled=!0,t&&(t.hidden=!1),o&&o.removeAttribute("value"),e&&(e.textContent="Initializing runtime & connecting to Hugging Face..."),g.onerror=c=>{console.error("LLM Worker ErrorEvent:",c);let d=[c.message,c.filename,c.lineno?`line ${c.lineno}`:""].filter(Boolean).join(" \\u2014 ");t&&(t.hidden=!0),e&&(e.textContent=`Worker error: ${d||"See console"}`),a.disabled=!1,g=null},g.onmessage=c=>{let{type:d,progress:n,token:k,message:w,sources:h}=c.data;if(d==="progress"&&n){let f=n.file?n.file.split("/").pop():"model";if(n.status==="initiate"||n.status==="download")e&&(e.textContent=`Fetching ${f}...`);else if(n.status==="progress"){if(typeof n.progress=="number"&&o&&(o.value=n.progress),e){let y=typeof n.progress=="number"?` (${Math.round(n.progress)}%)`:"";e.textContent=`Downloading ${f}${y}`}if(p&&typeof n.loaded=="number"){let y=typeof n.total=="number"?` / ${C(n.total)}`:"";p.textContent=`${C(n.loaded)}${y}`}}else n.status==="done"&&(e&&(e.textContent=`Downloaded ${f}. Compiling shaders...`),o&&o.removeAttribute("value"))}else if(d==="ready")E=!0,t&&(t.hidden=!0),r.disabled=!1,a.disabled=!1,a.textContent="Ask",e&&(e.textContent="Ready \\u2014 single-question mode."),r.focus();else if(d==="token"&&m)m.textContent=k;else if(d==="done"&&e){let f=Array.isArray(h)&&h.length>0?` (${h.join(", ")})`:"";e.textContent=`Answered from page${f}.`,a.disabled=!1}else d==="error"&&e&&(t&&(t.hidden=!0),e.textContent=`Error: ${w}`,a.disabled=!1)},g.postMessage({type:"init"});return}let b=r.value.trim();if(!E||!b)return;let{title:B,sections:$}=v();m&&(m.textContent=""),e&&(e.textContent="Searching page & thinking..."),a.disabled=!0,g.postMessage({type:"ask",pageTitle:B,sections:$,question:b})})});\n';import{jsx as jsx38,jsxs as jsxs22}from"preact/jsx-runtime";var PageChat=__name(()=>jsxs22("div",{id:"page-chat-root",children:[jsx38("button",{id:"page-chat-toggle","aria-label":"Ask this page",children:"Ask Page AI"}),jsxs22("div",{id:"page-chat-panel",hidden:!0,children:[jsxs22("div",{id:"page-chat-header",children:[jsx38("strong",{children:"Ask About This Page"}),jsx38("button",{id:"page-chat-close","aria-label":"Close",children:"\u2715"})]}),jsx38("div",{id:"page-chat-status",children:'Click "Load Model" to enable local Q&A (~750 MB one-time cache).'}),jsxs22("div",{id:"page-chat-progress-wrap",hidden:!0,children:[jsx38("progress",{id:"page-chat-progress",value:"0",max:"100"}),jsx38("span",{id:"page-chat-progress-detail",children:"0 MB"})]}),jsx38("div",{id:"page-chat-answer"}),jsxs22("form",{id:"page-chat-form",children:[jsx38("input",{id:"page-chat-input",type:"text",placeholder:"Ask a question about this note...",disabled:!0}),jsx38("button",{id:"page-chat-submit",type:"submit",children:"Load Model"})]})]})]}),"PageChat");PageChat.afterDOMLoaded=pagechat_inline_default;PageChat.css=`
   #page-chat-toggle {
     position: fixed; bottom: 1.25rem; right: 1.25rem; z-index: 999;
     padding: 0.6rem 1rem; border-radius: 999px; border: 1px solid var(--lightgray);
@@ -3611,10 +3997,10 @@ iframe.pdf {
       const event = new CustomEvent("nav", { detail: { url: document.body.dataset.slug } })
       document.dispatchEvent(event)
     `)}__name(addGlobalPageResources,"addGlobalPageResources");var ComponentResources=__name(()=>({name:"ComponentResources",async*emit(ctx,_content,_resources){let cfg=ctx.cfg.configuration,componentResources=getComponentResources(ctx),googleFontsStyleSheet="";if(cfg.theme.fontOrigin!=="local"){if(cfg.theme.fontOrigin==="googleFonts"&&!cfg.theme.cdnCaching){let theme=ctx.cfg.configuration.theme;if(googleFontsStyleSheet=await(await fetch(googleFontHref(theme))).text(),theme.typography.title){let title=ctx.cfg.configuration.pageTitle,response2=await fetch(googleFontSubsetHref(theme,title));googleFontsStyleSheet+=`
-${await response2.text()}`}if(!cfg.baseUrl)throw new Error("baseUrl must be defined when using Google Fonts without cfg.theme.cdnCaching");let{processedStylesheet,fontFiles}=await processGoogleFonts(googleFontsStyleSheet,cfg.baseUrl);googleFontsStyleSheet=processedStylesheet;for(let fontFile of fontFiles){let res=await fetch(fontFile.url);if(!res.ok)throw new Error(`Failed to fetch font ${fontFile.filename}`);let buf=await res.arrayBuffer();yield write({ctx,slug:joinSegments("static","fonts",fontFile.filename),ext:`.${fontFile.extension}`,content:Buffer.from(buf)})}}}addGlobalPageResources(ctx,componentResources);let stylesheet=joinStyles(ctx.cfg.configuration.theme,googleFontsStyleSheet,...componentResources.css,custom_default),[prescript,postscript]=await Promise.all([joinScripts(componentResources.beforeDOMLoaded),joinScripts(componentResources.afterDOMLoaded)]);yield write({ctx,slug:"index",ext:".css",content:transform({filename:"index.css",code:Buffer.from(stylesheet),minify:!0,targets:{safari:984576,ios_saf:984576,edge:7536640,firefox:6684672,chrome:7143424},include:Features.MediaQueries}).code.toString()}),yield write({ctx,slug:"prescript",ext:".js",content:prescript}),yield write({ctx,slug:"postscript",ext:".js",content:postscript})},async*partialEmit(){}}),"ComponentResources");var NotFoundPage=__name(()=>{let opts={...sharedPageComponents,pageBody:__default(),beforeBody:[],left:[],right:[]},{head:Head,pageBody,footer:Footer}=opts,Body2=Body_default();return{name:"404Page",getQuartzComponents(){return[Head,Body2,pageBody,Footer]},async*emit(ctx,_content,resources){let cfg=ctx.cfg.configuration,slug="404",path15=new URL(`https://${cfg.baseUrl??"example.com"}`).pathname,notFound=i18n(cfg.locale).pages.error.title,[tree,vfile]=defaultProcessedContent({slug,text:notFound,description:notFound,frontmatter:{title:notFound,tags:[]}}),externalResources=pageResources(path15,resources),componentData={ctx,fileData:vfile.data,externalResources,cfg,children:[],tree,allFiles:[]};yield write({ctx,content:renderPage(cfg,slug,componentData,opts,externalResources),slug,ext:".html"})},async*partialEmit(){}}},"NotFoundPage");import module from"node:module";import{toString as toString3}from"hast-util-to-string";import crypto from"crypto";import fs8 from"fs";import path13 from"path";typeof module.registerHooks=="function"&&module.registerHooks({resolve(specifier,context,nextResolve){return specifier==="sharp"&&context.parentURL?.includes("transformers")?{url:"virtual:no-sharp",shortCircuit:!0}:nextResolve(specifier,context)},load(url,context,nextLoad){return url==="virtual:no-sharp"?{format:"module",source:"const noop = () => {}; export default noop;",shortCircuit:!0}:nextLoad(url,context)}});function parseHistoricalDate(dateStr){let match=dateStr.trim().toUpperCase().match(/^(\d+)\s*(BCE|BC|CE|AD)?$/);if(!match)return 0;let year=parseInt(match[1],10),era=match[2];return era==="BCE"||era==="BC"?-year:year}__name(parseHistoricalDate,"parseHistoricalDate");function cosineSimilarity(vecA,vecB){let dot=0,normA=0,normB=0;for(let i=0;i<vecA.length;i++)dot+=vecA[i]*vecB[i],normA+=vecA[i]*vecA[i],normB+=vecB[i]*vecB[i];return normA===0||normB===0?0:dot/(Math.sqrt(normA)*Math.sqrt(normB))}__name(cosineSimilarity,"cosineSimilarity");var transformersPromise=null;function loadTransformersNode(){return transformersPromise||(transformersPromise=import("@huggingface/transformers").then(mod=>(mod.env.cacheDir=path13.resolve(".quartz-cache/hf-models"),mod.env.allowLocalModels=!1,mod))),transformersPromise}__name(loadTransformersNode,"loadTransformersNode");var embedderPromise=null;async function getEmbedder(){if(!embedderPromise){let{pipeline}=await loadTransformersNode();embedderPromise=pipeline("feature-extraction","Xenova/all-MiniLM-L6-v2",{dtype:"q8"})}return embedderPromise}__name(getEmbedder,"getEmbedder");var textGeneratorPromise=null;async function getTextGenerator(){if(!textGeneratorPromise){let{pipeline}=await loadTransformersNode();textGeneratorPromise=pipeline("text2text-generation","Xenova/flan-t5-small",{dtype:"q8"})}return textGeneratorPromise}__name(getTextGenerator,"getTextGenerator");async function getEmbedding(text,cache){let normalized=text.trim().toLowerCase();if(cache.embeddings[normalized])return cache.embeddings[normalized];let output=await(await getEmbedder())(text,{pooling:"mean",normalize:!0}),vector=Array.from(output.data);return cache.embeddings[normalized]=vector,vector}__name(getEmbedding,"getEmbedding");async function synthesizeWithML(descriptions,cache){if(descriptions.length===1)return descriptions[0].text;let uniqueTexts=Array.from(new Set(descriptions.map(d=>d.text.trim().replace(/\.$/,""))));if(uniqueTexts.length===1)return uniqueTexts[0]+".";let cacheKey=crypto.createHash("sha256").update(uniqueTexts.slice().sort().join("||")).digest("hex");if(cache.syntheses[cacheKey])return cache.syntheses[cacheKey];let generator=await getTextGenerator(),prompt=`Combine these descriptions of the same historical event into one clear, factual sentence:
+${await response2.text()}`}if(!cfg.baseUrl)throw new Error("baseUrl must be defined when using Google Fonts without cfg.theme.cdnCaching");let{processedStylesheet,fontFiles}=await processGoogleFonts(googleFontsStyleSheet,cfg.baseUrl);googleFontsStyleSheet=processedStylesheet;for(let fontFile of fontFiles){let res=await fetch(fontFile.url);if(!res.ok)throw new Error(`Failed to fetch font ${fontFile.filename}`);let buf=await res.arrayBuffer();yield write({ctx,slug:joinSegments("static","fonts",fontFile.filename),ext:`.${fontFile.extension}`,content:Buffer.from(buf)})}}}addGlobalPageResources(ctx,componentResources);let stylesheet=joinStyles(ctx.cfg.configuration.theme,googleFontsStyleSheet,...componentResources.css,custom_default),[prescript,postscript]=await Promise.all([joinScripts(componentResources.beforeDOMLoaded),joinScripts(componentResources.afterDOMLoaded)]);yield write({ctx,slug:"index",ext:".css",content:transform({filename:"index.css",code:Buffer.from(stylesheet),minify:!0,targets:{safari:984576,ios_saf:984576,edge:7536640,firefox:6684672,chrome:7143424},include:Features.MediaQueries}).code.toString()}),yield write({ctx,slug:"prescript",ext:".js",content:prescript}),yield write({ctx,slug:"postscript",ext:".js",content:postscript})},async*partialEmit(){}}),"ComponentResources");var NotFoundPage=__name(()=>{let opts={...sharedPageComponents,pageBody:__default(),beforeBody:[],left:[],right:[]},{head:Head,pageBody,footer:Footer}=opts,Body2=Body_default();return{name:"404Page",getQuartzComponents(){return[Head,Body2,pageBody,Footer]},async*emit(ctx,_content,resources){let cfg=ctx.cfg.configuration,slug="404",path15=new URL(`https://${cfg.baseUrl??"example.com"}`).pathname,notFound=i18n(cfg.locale).pages.error.title,[tree,vfile]=defaultProcessedContent({slug,text:notFound,description:notFound,frontmatter:{title:notFound,tags:[]}}),externalResources=pageResources(path15,resources),componentData={ctx,fileData:vfile.data,externalResources,cfg,children:[],tree,allFiles:[]};yield write({ctx,content:renderPage(cfg,slug,componentData,opts,externalResources),slug,ext:".html"})},async*partialEmit(){}}},"NotFoundPage");import module from"node:module";import{toString as toString3}from"hast-util-to-string";import crypto from"crypto";import fs8 from"fs";import path13 from"path";typeof module.registerHooks=="function"&&module.registerHooks({resolve(specifier,context,nextResolve){return specifier==="sharp"&&context.parentURL?.includes("transformers")?{url:"virtual:no-sharp",shortCircuit:!0}:nextResolve(specifier,context)},load(url,context,nextLoad){return url==="virtual:no-sharp"?{format:"module",source:"const noop = () => {}; export default noop;",shortCircuit:!0}:nextLoad(url,context)}});function parseHistoricalDate(dateStr){let match=dateStr.trim().toUpperCase().match(/^(\d+)\s*(BCE|BC|CE|AD)?$/);if(!match)return 0;let year=parseInt(match[1],10),era=match[2];return era==="BCE"||era==="BC"?-year:year}__name(parseHistoricalDate,"parseHistoricalDate");function cosineSimilarity(vecA,vecB){let dot=0,normA=0,normB=0;for(let i=0;i<vecA.length;i++)dot+=vecA[i]*vecB[i],normA+=vecA[i]*vecA[i],normB+=vecB[i]*vecB[i];return normA===0||normB===0?0:dot/(Math.sqrt(normA)*Math.sqrt(normB))}__name(cosineSimilarity,"cosineSimilarity");function encodeEmbeddingBase64(vec){let int8=new Int8Array(vec.length);for(let i=0;i<vec.length;i++)int8[i]=Math.max(-127,Math.min(127,Math.round(vec[i]*127)));return Buffer.from(int8.buffer).toString("base64")}__name(encodeEmbeddingBase64,"encodeEmbeddingBase64");var transformersPromise=null;function loadTransformersNode(){return transformersPromise||(transformersPromise=import("@huggingface/transformers").then(mod=>(mod.env.cacheDir=path13.resolve(".quartz-cache/hf-models"),mod.env.allowLocalModels=!1,mod))),transformersPromise}__name(loadTransformersNode,"loadTransformersNode");var embedderPromise=null;async function getEmbedder(){if(!embedderPromise){let{pipeline}=await loadTransformersNode();embedderPromise=pipeline("feature-extraction","Xenova/all-MiniLM-L6-v2",{dtype:"q8"})}return embedderPromise}__name(getEmbedder,"getEmbedder");var textGeneratorPromise=null;async function getTextGenerator(){if(!textGeneratorPromise){let{pipeline}=await loadTransformersNode();textGeneratorPromise=pipeline("text2text-generation","Xenova/flan-t5-small",{dtype:"q8"})}return textGeneratorPromise}__name(getTextGenerator,"getTextGenerator");async function getEmbedding(text,cache){let normalized=text.trim().toLowerCase();if(cache.embeddings[normalized])return cache.embeddings[normalized];let output=await(await getEmbedder())(text,{pooling:"mean",normalize:!0}),vector=Array.from(output.data);return cache.embeddings[normalized]=vector,vector}__name(getEmbedding,"getEmbedding");async function synthesizeWithML(descriptions,cache){if(descriptions.length===1)return descriptions[0].text;let uniqueTexts=Array.from(new Set(descriptions.map(d=>d.text.trim().replace(/\.$/,""))));if(uniqueTexts.length===1)return uniqueTexts[0]+".";let cacheKey=crypto.createHash("sha256").update(uniqueTexts.slice().sort().join("||")).digest("hex");if(cache.syntheses[cacheKey])return cache.syntheses[cacheKey];let generator=await getTextGenerator(),prompt=`Combine these descriptions of the same historical event into one clear, factual sentence:
 - ${uniqueTexts.join(`
 - `)}`,result=((await generator(prompt,{max_new_tokens:96,do_sample:!1}))[0]?.generated_text??uniqueTexts.join("; ")).trim();return cache.syntheses[cacheKey]=result,result}__name(synthesizeWithML,"synthesizeWithML");async function extractLocationWithML(synthesizedText,sourceTitles,cache){let uniqueTitles=Array.from(new Set(sourceTitles)).join(", "),cacheKey=crypto.createHash("sha256").update(`${uniqueTitles}::${synthesizedText}`).digest("hex");if(cacheKey in cache.locations)return cache.locations[cacheKey];let generator=await getTextGenerator(),prompt=["Identify the geographic location of this historical event in the format 'City, State, Country' or 'City, Country' or 'Region, Country'. Reply 'Unknown' if no real-world location applies.",`Topic: ${uniqueTitles}`,`Event: ${synthesizedText}`,"Location:"].join(`
-`),cleaned=((await generator(prompt,{max_new_tokens:32,do_sample:!1}))[0]?.generated_text??"").trim().replace(/\.$/,"").trim(),result=!cleaned||cleaned.toLowerCase()==="unknown"||cleaned.toLowerCase()==="none"||cleaned.toLowerCase()==="n/a"?null:cleaned;return cache.locations[cacheKey]=result,result}__name(extractLocationWithML,"extractLocationWithML");async function geocodeLocation(location,cache){if(!location)return null;let key=location.trim().toLowerCase();if(key in cache.coordinates)return cache.coordinates[key];await new Promise(r=>setTimeout(r,1100));try{let data=await(await fetch("https://openstreetmap.org{encodeURIComponent(location)}",{headers:{"User-Agent":"QuartzWikiTimelineBuilder/1.0"}})).json();if(Array.isArray(data)&&data.length>0){let coords={lat:parseFloat(data[0].lat),lng:parseFloat(data[0].lon)};return cache.coordinates[key]=coords,coords}}catch{}return cache.coordinates[key]=null,null}__name(geocodeLocation,"geocodeLocation");var TimelineEmitter=__name(()=>({name:"TimelineEmitter",async*emit({argv},content){let rawEvents=[];for(let[tree,file]of content){let slug=file.data.slug;if(!slug.startsWith("wiki/")||slug.endsWith("/index"))continue;let title=file.data.frontmatter?.title??slug.split("/").pop()??slug,root=tree,underTimelineHeading=!1,timelineHeadingLevel=0;for(let node of root.children){if(node.type==="element"&&/^h[1-6]$/.test(node.tagName)){let level=parseInt(node.tagName[1],10);if(toString3(node).trim().toLowerCase()==="timeline"){underTimelineHeading=!0,timelineHeadingLevel=level;continue}else underTimelineHeading&&level<=timelineHeadingLevel&&(underTimelineHeading=!1)}if(underTimelineHeading&&node.type==="element"&&node.tagName==="ul"){for(let child of node.children)if(child.type==="element"&&child.tagName==="li"){let liClone={...child,children:child.children.filter(c=>!(c.type==="element"&&(c.tagName==="ul"||c.tagName==="ol")))},fullText=toString3(liClone).trim(),colonIdx=fullText.indexOf(":");if(colonIdx!==-1){let displayDate=fullText.slice(0,colonIdx).trim(),text=fullText.slice(colonIdx+1).trim(),year=parseHistoricalDate(displayDate);rawEvents.push({year,displayDate,text,sourceSlug:slug,sourceTitle:title})}}}}}let cacheDir=path13.resolve(".quartz-cache"),cacheFile=path13.join(cacheDir,"timeline-ml-cache.json"),cache={embeddings:{},syntheses:{},locations:{},coordinates:{}};try{let parsed=JSON.parse(await fs8.promises.readFile(cacheFile,"utf-8"));cache={embeddings:parsed.embeddings??{},syntheses:parsed.syntheses??{},locations:parsed.locations??{},coordinates:parsed.coordinates??{}}}catch{}let groupedTimeline=[],SIMILARITY_THRESHOLD=.65;for(let item of rawEvents){let itemEmbedding=await getEmbedding(item.text,cache),existing=groupedTimeline.find(ev=>ev.year===item.year&&cosineSimilarity(ev.embedding,itemEmbedding)>=SIMILARITY_THRESHOLD);existing?existing.descriptions.push({text:item.text,sourceSlug:item.sourceSlug,sourceTitle:item.sourceTitle}):groupedTimeline.push({year:item.year,displayDate:item.displayDate,descriptions:[{text:item.text,sourceSlug:item.sourceSlug,sourceTitle:item.sourceTitle}],embedding:itemEmbedding,synthesizedText:"",location:null,lat:null,lng:null})}groupedTimeline.sort((a,b)=>a.year-b.year);let cleanOutput=[];for(let ev of groupedTimeline){let synthesizedText=await synthesizeWithML(ev.descriptions,cache),location=await extractLocationWithML(synthesizedText,ev.descriptions.map(d=>d.sourceTitle),cache),coords=await geocodeLocation(location,cache),finalEmbedding=(await getEmbedding(synthesizedText,cache)).map(n=>Math.round(n*1e4)/1e4);cleanOutput.push({year:ev.year,displayDate:ev.displayDate,location,lat:coords?.lat??null,lng:coords?.lng??null,descriptions:ev.descriptions,synthesizedText,embedding:finalEmbedding})}await fs8.promises.mkdir(cacheDir,{recursive:!0}),await fs8.promises.writeFile(cacheFile,JSON.stringify(cache,null,2));let staticDir=joinSegments(argv.output,"static"),outputPath=joinSegments(staticDir,"timeline.json");await fs8.promises.mkdir(staticDir,{recursive:!0}),await fs8.promises.writeFile(outputPath,JSON.stringify(cleanOutput,null,2)),yield outputPath}}),"TimelineEmitter");function getStaticResourcesFromPlugins(ctx){let staticResources={css:[],js:[],additionalHead:[]};for(let transformer of[...ctx.cfg.plugins.transformers,...ctx.cfg.plugins.emitters]){let res=transformer.externalResources?transformer.externalResources(ctx):{};res?.js&&staticResources.js.push(...res.js),res?.css&&staticResources.css.push(...res.css),res?.additionalHead&&staticResources.additionalHead.push(...res.additionalHead)}if(ctx.argv.serve){let wsUrl=ctx.argv.remoteDevHost?`wss://${ctx.argv.remoteDevHost}:${ctx.argv.wsPort}`:`ws://localhost:${ctx.argv.wsPort}`;staticResources.js.push({loadTime:"afterDOMReady",contentType:"inline",script:`
+`),cleaned=((await generator(prompt,{max_new_tokens:32,do_sample:!1}))[0]?.generated_text??"").trim().replace(/\.$/,"").trim(),result=!cleaned||cleaned.toLowerCase()==="unknown"||cleaned.toLowerCase()==="none"||cleaned.toLowerCase()==="n/a"?null:cleaned;return cache.locations[cacheKey]=result,result}__name(extractLocationWithML,"extractLocationWithML");async function geocodeLocation(location,cache){if(!location)return null;let key=location.trim().toLowerCase();if(key in cache.coordinates)return cache.coordinates[key];await new Promise(r=>setTimeout(r,1100));try{let data=await(await fetch("https://openstreetmap.org{encodeURIComponent(location)}",{headers:{"User-Agent":"QuartzWikiTimelineBuilder/1.0"}})).json();if(Array.isArray(data)&&data.length>0){let coords={lat:parseFloat(data[0].lat),lng:parseFloat(data[0].lon)};return cache.coordinates[key]=coords,coords}}catch{}return cache.coordinates[key]=null,null}__name(geocodeLocation,"geocodeLocation");var TimelineEmitter=__name(()=>({name:"TimelineEmitter",async*emit({argv},content){let rawEvents=[];for(let[tree,file]of content){let slug=file.data.slug;if(!slug.startsWith("wiki/")||slug.endsWith("/index"))continue;let title=file.data.frontmatter?.title??slug.split("/").pop()??slug,root=tree,underTimelineHeading=!1,timelineHeadingLevel=0;for(let node of root.children){if(node.type==="element"&&/^h[1-6]$/.test(node.tagName)){let level=parseInt(node.tagName[1],10);if(toString3(node).trim().toLowerCase()==="timeline"){underTimelineHeading=!0,timelineHeadingLevel=level;continue}else underTimelineHeading&&level<=timelineHeadingLevel&&(underTimelineHeading=!1)}if(underTimelineHeading&&node.type==="element"&&node.tagName==="ul"){for(let child of node.children)if(child.type==="element"&&child.tagName==="li"){let liClone={...child,children:child.children.filter(c=>!(c.type==="element"&&(c.tagName==="ul"||c.tagName==="ol")))},fullText=toString3(liClone).trim(),colonIdx=fullText.indexOf(":");if(colonIdx!==-1){let displayDate=fullText.slice(0,colonIdx).trim(),text=fullText.slice(colonIdx+1).trim(),year=parseHistoricalDate(displayDate);rawEvents.push({year,displayDate,text,sourceSlug:slug,sourceTitle:title})}}}}}let cacheDir=path13.resolve(".quartz-cache"),cacheFile=path13.join(cacheDir,"timeline-ml-cache.json"),cache={embeddings:{},syntheses:{},locations:{},coordinates:{}};try{let parsed=JSON.parse(await fs8.promises.readFile(cacheFile,"utf-8"));cache={embeddings:parsed.embeddings??{},syntheses:parsed.syntheses??{},locations:parsed.locations??{},coordinates:parsed.coordinates??{}}}catch{}let groupedTimeline=[],SIMILARITY_THRESHOLD=.65;for(let item of rawEvents){let itemEmbedding=await getEmbedding(item.text,cache),existing=groupedTimeline.find(ev=>ev.year===item.year&&cosineSimilarity(ev.embedding,itemEmbedding)>=SIMILARITY_THRESHOLD);existing?existing.descriptions.push({text:item.text,sourceSlug:item.sourceSlug,sourceTitle:item.sourceTitle}):groupedTimeline.push({year:item.year,displayDate:item.displayDate,descriptions:[{text:item.text,sourceSlug:item.sourceSlug,sourceTitle:item.sourceTitle}],embedding:itemEmbedding,synthesizedText:"",location:null,lat:null,lng:null})}groupedTimeline.sort((a,b)=>a.year-b.year);let cleanOutput=[];for(let ev of groupedTimeline){let synthesizedText=await synthesizeWithML(ev.descriptions,cache),location=await extractLocationWithML(synthesizedText,ev.descriptions.map(d=>d.sourceTitle),cache),coords=await geocodeLocation(location,cache),rawEmb=await getEmbedding(synthesizedText,cache);cleanOutput.push({year:ev.year,displayDate:ev.displayDate,location,lat:coords?.lat??null,lng:coords?.lng??null,descriptions:ev.descriptions,synthesizedText,emb:encodeEmbeddingBase64(rawEmb)})}await fs8.promises.mkdir(cacheDir,{recursive:!0}),await fs8.promises.writeFile(cacheFile,JSON.stringify(cache));let staticDir=joinSegments(argv.output,"static"),outputPath=joinSegments(staticDir,"timeline.json");await fs8.promises.mkdir(staticDir,{recursive:!0}),await fs8.promises.writeFile(outputPath,JSON.stringify(cleanOutput)),yield outputPath}}),"TimelineEmitter");function getStaticResourcesFromPlugins(ctx){let staticResources={css:[],js:[],additionalHead:[]};for(let transformer of[...ctx.cfg.plugins.transformers,...ctx.cfg.plugins.emitters]){let res=transformer.externalResources?transformer.externalResources(ctx):{};res?.js&&staticResources.js.push(...res.js),res?.css&&staticResources.css.push(...res.css),res?.additionalHead&&staticResources.additionalHead.push(...res.additionalHead)}if(ctx.argv.serve){let wsUrl=ctx.argv.remoteDevHost?`wss://${ctx.argv.remoteDevHost}:${ctx.argv.wsPort}`:`ws://localhost:${ctx.argv.wsPort}`;staticResources.js.push({loadTime:"afterDOMReady",contentType:"inline",script:`
         const socket = new WebSocket('${wsUrl}')
         // reload(true) ensures resources like images and scripts are fetched again in firefox
         socket.addEventListener('message', () => document.location.reload(true))
