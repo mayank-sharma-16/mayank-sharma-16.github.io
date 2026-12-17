@@ -351,9 +351,12 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
 
 - 2000 BCE: Pre-ceramic coastal societies in Peru (such as Caral-Supe and Ventarrón) establish ritual and botanical healing traditions, categorizing respiratory, parasitic, and trauma conditions treated with psychoactive and medicinal flora like *San Pedro* (*Echinopsis pachanoi*) and coca.
 
-- 1825 BCE: The *Kahun Gynecological Papyrus*, the oldest known medical document from ancient Egypt, is produced and describes a process of examining the reported symptoms, presenting the findings to the patient, and suggesting treatments. The papyrus describes 34 cases in forms like "A treatment for a woman who suffers from X, Y, Z...", including an identification sentence labeling the affliction, like "tremor of the womb." There are also several methods for determining pregnancy and irregularities with it. [^0]
+- 1950 BCE: Middle Kingdom Egyptian literary papyrus Dialogue of a Man with His Ba (Papyrus Berlin 3024) preserves the earliest surviving first-person psychological text debating suicidal ideation, existential despair, and emotional isolation, framing death as a relief from social alienation.
+
+- 1825 BCE: The *Kahun Gynecological Papyrus*, the oldest known medical document from ancient Egypt, is produced and describes a process of examining the reported symptoms, presenting the findings to the patient, and suggesting treatments. The papyrus describes 34 cases in forms like "A treatment for a woman who suffers from X, Y, Z...", including an identification sentence labeling the affliction, like "tremor of the womb." There are also several methods for determining pregnancy and irregularities with it. Treatments include fumigation with aromatic resins and ibis-shaped wax figures to draw the organ back into place [^0]
 
 - 1800 BCE: Egyptian scribes compile the Ramesseum Papyri (III, IV, and V), categorizing pediatric disorders, muscular stiffness, and ocular diseases alongside diagnostic physical examinations. IV contains the earliest written documentation of women's pain during sex.
+
 
 - 1754 BCE: King Hammurabi promulgates the Code of Hammurabi in Babylon, defining legal categories for surgical injuries, eye conditions, and physical impairments alongside practitioner liability.
 
@@ -370,6 +373,8 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
 - 1300 BCE: New Kingdom Egyptian scribes compile the *Chester Beatty Medical Papyrus VI*, specifically classifying anorectal and gastrointestinal disorders.
 
 - 1200 BCE: Egyptian physicians compile the *Berlin Papyrus* (Papyrus Brugsch 3038), systematically classifying diagnostic tests for fertility, pregnancy, and chronic thoracic/abdominal pain.
+
+- 1200 BCE: Hymns in Book 6 of the Sanskrit *Atharvaveda* classify acute psychosis and mania (unmada) as possession by malevolent spirits (bhutas), prescribing herbal decoctions of kustha (Saussurea lappa), sacred fire oblations (homa), and protective amulets alongside Rigvedic ritual ingestion of psychoactive Soma.
 
 - 1069 BCE: Babylonian scholar Esagil-kin-apli compiles the *Sakikkū ("Diagnostic Handbook")* under King Adad-apla-iddina, systematically arranging symptoms from head to foot alongside prognostic rules and subtypes of epilepsy and neurological disorders.
 
@@ -576,6 +581,8 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
 - 1785 CE: Hausa *boka* healers and *mallamai* scholars in northern Nigeria integrate indigenous *bori* spirit-possession classifications (mapping specific spirits to distinct neurological, motor, and emotional symptoms) with Sokoto Islamic medicine.
 
 - 1791 CE: Peruvian physician Hipólito Unanue establishes the Anatomical Amphitheater in Lima and publishes *Observaciones sobre el clima de Lima* (1806), classifying coastal tropical fevers, tetanus, and climate-linked neurological syndromes.
+
+- 1791 CE: U.S. Congress enacts the first federal excise tax on distilled spirits ("Whiskey Tax"), sparking the 1794 Whiskey Rebellion among frontier farmers in western Pennsylvania who used rye whiskey as liquid currency.
 
 - 1793 CE: Philippe Pinel initiates moral treatment at Bicêtre Hospital in Paris
 

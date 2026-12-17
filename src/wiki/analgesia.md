@@ -6,6 +6,9 @@ title: Analgesia
 Analgesics are compounds that relieve the experience of pain while maintaining consciousness. Anesthetics cause the loss of consciousness, so while anesthetics are routinely used in surgery, analgesics are used to address pain in a more ordinary daily context. Colloquially, analgesics are referred to as "[[painkillers|painkillers]]," and they can come in the form of opioids, NSAIDs, and acetaminophen so they have the potential to be addictive.
 
 # Historical Context
+- 50000 BCE: Dental calculus from a Neanderthal individual excavated at Spy Cave in Belgium preserves DNA and chemical residues of poplar bark (*Populus*, containing natural salicylic acid) alongside *Penicillium* mold, showing targeted self-medication for dental abscesses and pain relief.
+
+- 14500 BCE: Dental remains of a Late Upper Paleolithic individual (Riparo Fredian) excavated in Tuscany, Italy exhibit an enlarged dental pulp chamber scraped with flint points and packed with a mixture of bitumen, plant fibers, and hair as an antiseptic dental filling to relieve pulpitis pain.
 
 - 4000 BCE: Sumerians cultivate [[poppy|opium poppy]] (Papaver somniferum), referring to it as Hul Gil ("joy plant"), recording the medicinal use of willow bark for pain and inflammation.
 

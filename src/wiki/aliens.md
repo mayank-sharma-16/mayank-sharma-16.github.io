@@ -262,9 +262,13 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1864 CE: The Royal Medical and Chirurgical Society of London publishes the *Report of the Chloroform Committee*, analyzing 109 fatal and hundreds of non-fatal cases and noting that excitement and delirious struggling during induction or recovery occurred disproportionately in adult males and habitual drinkers.
 
+- 1865 CE: French novelist Jules Verne publishes *De la Terre à la Lune* (*From the Earth to the Moon*) in Paris, establishing hard-science aerospace plausibility for extraterrestrial voyages and inspiring early rocket pioneers Konstantin Tsiolkovsky and Robert Goddard.
+
 - 1868 CE: American dentist Thomas W. Evans demonstrates pure nitrous oxide anesthesia in London at the Dental Hospital, sparking British clinical reports of brief, vivid, dream-like euphoria during dental emergence.
 
 - 1869 CE: American physician and author Oliver Wendell Holmes Sr. publishes essays on anesthesia, coining the term "anaesthesia" and describing his own chloroform experience of approaching an all-encompassing, non-human cosmic secret before waking.
+
+- 1870 CE: American author Edward Everett Hale publishes "The Brick Moon" in *The Atlantic Monthly*, depicting the first fictional artificial space station and human habitation beyond Earth.
 
 - 1870 CE: English physician Benjamin Ward Richardson publishes experimental trials on methylene bichloride and ether in *The Medical Times and Gazette*, documenting patient descriptions of kaleidoscopic visual hallucinations during emergence.
 
@@ -283,6 +287,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1877 CE: Italian astronomer Giovanni Schiaparelli maps linear features on Mars he calls *canali* (channels), which is mistranslated into English as "canals" and sparks widespread claims of artificial Martian engineering.
 
 - 1878 CE: British physician J. T. Clover introduces his portable regulating ether inhaler in London, reporting that gradual vapor titration sharply reduces patient reports of suffocation nightmares and violent emergence delirium.
+
+- 1880 CE: British writer Percy Greg publishes *Across the Zodiac* in London, introducing an antigravity spacecraft ("apergy") and a detailed utopian Martian civilization with its own constructed alien language.
 
 - 1880 CE: British merchant ship *Patna* reports in the *Quarterly Journal of the Royal Meteorological Society* that on May 15 in the Persian Gulf, crew members observed two enormous, glowing, wheel-like rings of light rotating rapidly just above the surface of the water alongside the vessel for twenty minutes.
 
@@ -328,6 +334,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 22-04-1897 CE: The *Dallas Morning News* publishes an eyewitness report from Aurora, Texas, claiming that a cigar-shaped airship crashed into Judge J. S. Proctor's windmill on April 17, killing a small, non-human pilot whose remains were buried in the local cemetery.
 
+- 1897 CE: German writer Kurd Lasswitz publishes *Auf zwei Planeten* (*Two Planets*) in Weimar, depicting technologically advanced, peaceful Martians establishing a polar base on Earth that degenerates into a colonial protectorate, profoundly influencing Wernher von Braun and German rocketry.
+
 - 1897 CE: French decadent writer Jean Lorrain publishes *Sensations et souvenirs*, chronicling his habitual inhalation of diethyl ether in Paris and the resulting hallucinations of grotesque, non-human beings and alternate dimensions.
 
 - 1897 CE: British physician Havelock Ellis performs his Good Friday self-experiment in London where he and two poets observed living, non-human figures moving through unearthly architecture.
@@ -348,6 +356,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1901 CE: English physician Frederic Hewitt publishes the second edition of *Anaesthetics and Their Administration*, providing statistical breakdowns of emergence phenomena across nitrous oxide, ether, and chloroform mixtures (A.C.E. mixture).
 
+- 1901 CE: British author H. G. Wells publishes *The First Men in the Moon* in London, introducing the insectoid, hive-minded Selenites and pioneering the trope of specialized subterranean alien castes.
+
 - 1904 CE: German chemist Alfred Einhorn synthesizes procaine (Novocain), enabling surgeons to compare awake local procedures against general anesthesia's high incidence of emergence dream recall.
 
 - 08-1907 CE: *The Wall Street Journal* publishes an editorial stating that the year's most extraordinary astronomical development is "proof by astronomical observations... that conscious, intelligent human life exists upon the planet Mars," reflecting widespread public debate sparked by Percival Lowell's canal maps.
@@ -363,6 +373,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1912 CE: Swiss psychoanalyst Carl Jung publishes *Wandlungen und Symbole der Libido* (translated as *Psychology of the Unconscious*), analyzing the visionary case of Frank Miller's cosmic voyages and dialogue with the non-human Aztec entity "Chiwantopel" as autonomous complexes emerging from the collective unconscious.
 
+- 1912 CE: American author Edgar Rice Burroughs publishes *Under the Moons of Mars* (later titled *A Princess of Mars*) in *The All-Story* magazine, creating the planetary romance genre with Barsoom's multi-armed Green Martians and inspiring generations of space scientists including Carl Sagan.
+
 - 1914 CE: British physician J. Blomfield publishes *Anaesthetics: A Practical Handbook* in London, detailing that female patients undergoing gynecological procedures under ether frequently report vivid erotic or conversational dreams during recovery.
 
 - 1917 CE: British military anesthetist Geoffrey Marshall publishes World War I casualty anesthesia findings in *The Lancet*, documenting severe emergence agitation and hallucinatory shock in soldiers anesthetized with ether after acute blood loss.
@@ -375,11 +387,15 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1919 CE: Max Weber delivers "Politics as a Vocation," defining the state as the human community that successfully claims the "monopoly of the legitimate use of physical force" within a given territory
 
+- 1920 CE: Scottish novelist David Lindsay publishes *A Voyage to Arcturus* in London, using an alien world and non-human sensory organs to stage a philosophical critique of human morality and perception.
+
 - 1920 CE: Italian inventor Guglielmo Marconi announces to the press from his yacht *Elettra* that his wireless stations picked up mysterious, unidentifiable rhythmic radio signals, sparking public debate with Nikola Tesla and astronomers over whether Mars was attempting to contact Earth.
 
 - 1921 CE: Sigmund Freud publishes *Group Psychology and the Analysis of the Ego*, outlining mass projection, shared ego ideals, and collective suggestibility mechanisms later applied by psychoanalysts to explain mass UFO sightings and flying saucer contactee movements.
 
 - 1923 CE: American pharmacologist Arno Luckhardt and J. B. Carter introduce ethylene gas anesthesia in Chicago, reporting faster recovery and lower rates of prolonged postoperative confusion than diethyl ether.
+
+- 1923 CE: Russian writer Aleksey Tolstoy publishes *Aelita* in Moscow, blending a Soviet engineer's flight to Mars with a proletarian revolution led by Martian workers against their ruling elite.
 
 - 21-08-1924 CE: During Mars's closest opposition to Earth, the U.S. government enforces a "National Radio Silence Day," instructing military and civilian radio operators to cease transmissions for five minutes every hour while Amherst College astronomer David Peck Todd uses a dirigible-borne receiver to listen for Martian radio signals.
 
@@ -391,7 +407,11 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1927 CE: German philosopher Martin Heidegger publishes *Being and Time* (*Sein und Zeit*), critiquing modern metaphysics' anthropocentric subjectivity where humanity positions itself as the sole measure and center of reality
 
+- 1928 CE: American writer E. E. "Doc" Smith serializes *The Skylark of Space* in *Amazing Stories*, launching the "space opera" subgenre with interstellar travel and encounters with alien civilizations across the galaxy.
+
 - 1929 CE: Canadian pharmacologists George Lucas and Velyien Henderson discover the anesthetic properties of cyclopropane in Toronto, leading to clinical observations of rapid induction paired with frequent emergence excitement ("cyclopropane shock").
+
+- 1930 CE: British philosopher and author Olaf Stapledon publishes *Last and First Men* in London, tracing two billion years of future human evolution across Venus and Neptune and transforming science fiction's cosmic timescale.
 
 - 1930 CE: British psychoanalyst Ernest Jones publishes *On the Nightmare*, analyzing nocturnal incubus and succubus abduction narratives as psychodynamic projections of repressed sexual wishes, guilt, and infantile ambivalence—a clinical model directly adapted to bedroom alien abduction accounts decades later.
 
@@ -401,13 +421,21 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1933 CE: German psychoanalyst Wilhelm Reich publishes *Character Analysis*, outlining the somatic muscular armoring that he later claims prevents humans from perceiving cosmic orgone energy and drives anxious, distorted reactions to unidentified aerial phenomena.
 
+- 1934 CE: American writer Stanley G. Weinbaum publishes "A Martian Odyssey" in *Wonder Stories*, introducing Tweel—an ostrich-like Martian whose intelligence is genuinely non-human rather than a simple villain or human stand-in.
+
 - 1936 CE: American anesthesiologist John S. Lundy publishes clinical data on over 1,000 intravenous thiopental administrations at the Mayo Clinic, noting that slow titration minimizes postoperative disorientation and unpleasant dream recall.
 
 - 1936 CE: German-Hungarian sociologist Karl Mannheim publishes *Ideology and Utopia*, demonstrating how dominant ruling institutions classify destabilizing ideas as irrational "utopian" delusions to preserve existing power structures.
 
+- 1937 CE: Olaf Stapledon publishes *Star Maker* in London, depicting a telepathic cosmic journey across galaxies inhabited by diverse alien species—including symbiotic nautiloids and conscious stars—while conceptualizing what later became known as Dyson spheres.
+
+- 06-1938 CE: Writer Jerry Siegel and artist Joe Shuster debut Superman in *Action Comics* #1 in New York, transforming the alien refugee archetype into the foundational icon of American superhero mythology.
+
 - 30-10-1938 CE: Orson Welles broadcasts the *Mercury Theatre on the Air* radio adaptation of *The War of the Worlds* on CBS, triggering public panic, newspaper condemnation, and a 1940 Princeton University sociological study (*The Invasion from Mars*) by Hadley Cantril analyzing mass media suggestibility and public belief in alien invasion.
 
 - 1938 CE: Orson Welles broadcasts a radio drama adaptation of *The War of the Worlds* on CBS's *Mercury Theatre on the Air* in the style of breaking news bulletins, causing widespread alarm among listeners who mistake the fiction for an actual Martian invasion.
+
+- 1938 CE: American writer John W. Campbell Jr. publishes "Who Goes There?" (under the pen name Don A. Stuart) in *Astounding Science-Fiction*, introducing a shape-shifting, cell-assimilating alien organism trapped in Antarctica that defined Cold War paranoia and inspired three feature films.
 
 - 1940 CE: British anesthetist R. R. Macintosh publishes clinical observations on Oxford Vaporizer ether administration in wartime Britain, confirming that precise vapor concentration reduces emergence delirium.
 
@@ -445,7 +473,13 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1950 CE: Retired Marine Corps Major Donald Keyhoe publishes *The Flying Saucers Are Real*, accusing the U.S. government of concealing evidence of extraterrestrial visitors and igniting decades of public conflict between civilian UFO researchers and Pentagon officials.
 
+- 1950 CE: American author Ray Bradbury publishes *The Martian Chronicles* in New York, using the colonization of Mars and the extinction of native telepathic Martians as a direct allegory for European colonialism, McCarthyism, and nuclear annihilation.
+
 - 1950 CE: Physicist Enrico Fermi poses the "Fermi Paradox" during a lunch conversation at Los Alamos National Laboratory, asking why humanity has found no empirical evidence of extraterrestrial civilizations despite the high probability of their existence in an ancient universe.
+
+- 04-05-1951 CE: Director Christian Nyby and producer Howard Hawks release *The Thing from Another World*, adapting John W. Campbell's novella into a Cold War atomic-age thriller portraying the extraterrestrial as an emotionless, intellectual vegetable monster.
+
+- 28-09-1951 CE: Director Robert Wise releases *The Day the Earth Stood Still* (adapted from Harry Bates's 1940 story "Farewell to the Master"), introducing humanoid alien emissary Klaatu and robot Gort to warn humanity against nuclear proliferation.
 
 - 1951 CE: Political theorist Hannah Arendt publishes *The Origins of Totalitarianism*, analyzing how modern state bureaucracies use secrecy, classification, and reality-control to insulate sovereign authority from unaccountable events.
 
@@ -473,6 +507,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 24-11-1953 CE: U.S. Congressman William Bray (R-IN) introduces legislation and presses the House Armed Services Committee to investigate Air Force UFO secrecy following public outcry over the CIA Robertson Panel's debunking recommendations.
 
+- 1953 CE: British author Arthur C. Clarke publishes *Childhood's End* in New York, depicting the demonic-looking alien Overlords who impose peaceful utopia on Earth while guiding humanity's children into a transcendent cosmic hive mind.
+
 - 1953 CE: CIA officer H. Marshall Durant drafts the secret "Durant Report" summarizing the Robertson Panel's January deliberations, explicitly recommending that civilian UFO groups like APRO be monitored for subversive potential and neutralized via mass-media ridicule.
 
 - 1953 CE: Wilhelm Reich conducts "cloudbuster" experiments in Rangeley, Maine, claiming to engage in energetic combat with UFOs ("core men") that he links psychodynamically to humanity's repressed sexual and emotional life force.
@@ -488,6 +524,10 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1954 CE: Neurophysiologist John C. Lilly constructs the first sensory deprivation isolation tank at the National Institute of Mental Health, later combining tank sessions with LSD and ketamine to contact supposed extraterrestrial networks.
 
 - 1955 CE: U.S. Air Force releases Project Blue Book Special Report No. 14 (prepared by the Battelle Memorial Institute), statistically showing that 21.5% of 3,201 evaluated cases remained "Unknown" (and 33% among the highest-quality sightings), yet Secretary of the Air Force Donald Quarles publicly spins the report as proving UFOs do not exist.
+
+- 02-02-1956 CE: Director Don Siegel releases *Invasion of the Body Snatchers* (based on Jack Finney's 1954 novel *The Body Snatchers*), using emotionless alien "pod people" as an enduring cultural metaphor for both McCarthyist conformity and communist infiltration.
+
+- 15-03-1956 CE: Director Fred M. Wilcox releases *Forbidden Planet* in Hollywood, introducing the extinct Krell civilization and the "Monsters from the Id," translating Freudian subconscious repression into alien technological annihilation.
 
 - 1956 CE: Donald Keyhoe becomes director of the National Investigations Committee on Aerial Phenomena (NICAP), recruiting former military officers, scientists, and intelligence officials to lobby Congress for public hearings on extraterrestrial hypotheses.
 
@@ -537,6 +577,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1962 CE: Wilfred Bion publishes *Learning from Experience*, formulating the container-contained model in which an infant's uncontained terror is projected outward into an impenetrable, unresponsive "alien" object when maternal reverie fails.
 
+- 23-11-1963 CE: BBC Television broadcasts the first episode of *Doctor Who* in London, establishing a renegade humanoid alien Time Lord in a police box as a cornerstone of British popular culture.
+
 - 1963 CE: British anesthesiologist W. D. Wylie publishes medico-legal analyses of awareness during anesthesia in the *Proceedings of the Royal Society of Medicine*, documenting patient psychological trauma from hearing surgical conversations while paralyzed.
 
 - 22-02-1964 CE: Betty and Barney Hill undergo medical hypnosis sessions with psychiatrist Benjamin Simon in Boston following their 1961 UFO abduction claim, introducing sedative- and hypnosis-assisted memory retrieval into ufology.
@@ -544,6 +586,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 24-04-1964 CE: Socorro, New Mexico police officer Lonnie Zamora reports seeing a white, egg-shaped craft with a red insignia and two small humanoid figures in white coveralls lift off from a desert gully, leaving burned brush and landing indentations investigated by Project Blue Book astronomer J. Allen Hynek.
 
 - 1964 CE: Neuroscientist John C. Lilly injects bottlenose dolphins with LSD in St. Thomas, U.S. Virgin Islands, attempting to establish interspecies communication as a model for decoding extraterrestrial languages.
+
+- 1965 CE: American author Frank Herbert publishes *Dune* in Philadelphia, shifting science fiction away from green extraterrestrials toward complex interstellar human-derived societies, ecological determinism, and giant non-human sandworms.
 
 - 1965 CE: Undergraduate Terence McKenna smokes synthesized DMT in Berkeley, California, encountering what he famously terms "self-transforming machine elves" attempting to teach him a visible alien language.
 
@@ -554,6 +598,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 05-04-1966 CE: The U.S. House Committee on Armed Services, chaired by Representative L. Mendel Rivers, holds an open congressional hearing on UFOs with Secretary of the Air Force Harold Brown and scientific consultant J. Allen Hynek following the Michigan "swamp gas" controversy.
 
 - 10-1966 CE: The U.S. Air Force contracts the University of Colorado—led by physicist Edward Condon—to conduct an independent scientific study of UFOs, resulting in internal conflict when memo leaks reveal project coordinator Robert Low framing the study to appear objective while aiming to dismiss extraterrestrial hypotheses.
+
+- 08-09-1966 CE: Creator Gene Roddenberry premieres *Star Trek* on NBC, introducing the half-Vulcan science officer Spock and utilizing alien species (Klingons, Romulans) to allegorize Cold War geopolitics, civil rights, and multicultural diplomacy.
 
 - 1966 CE: Sociologist Robert L. Hall publishes sociological analyses of UFO sightings and contactee groups, demonstrating how social contagion, group reinforcement, and institutional distrust shape public belief in extraterrestrial visitation.
 
@@ -573,6 +619,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1967 CE: Computer scientist Jacques Vallée begins comparing modern UFO abduction reports with medieval fairy folklore and psychedelic visions, later proposing that UFOs act as a consciousness-altering control system.
 
+- 02-04-1968 CE: Director Stanley Kubrick releases *2001: A Space Odyssey* (co-written with Arthur C. Clarke), depicting unseen extraterrestrial intelligence via black monoliths that catalyze human tool use and evolutionary transcendence.
+
 - 29-07-1968 CE: The U.S. House Committee on Science and Astronautics holds a landmark symposium on Unidentified Flying Objects in Washington, D.C., taking formal testimony and written papers from six prominent scientists—including Carl Sagan, J. Allen Hynek, James E. McDonald, Robert M. L. Baker Jr., Carl Hart, and James A. Harder—who debate extraterrestrial vs. atmospheric explanations.
 
 - 1968 CE: British psychoanalyst Michael Balint publishes *The Basic Fault*, describing how early pre-verbal relational deficits leave patients feeling like estranged, non-human outsiders navigating a hostile, incomprehensible world.
@@ -580,6 +628,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1968 CE: Swiss author Erich von Däniken publishes *Chariots of the Gods?*, popularizing the "ancient astronaut" hypothesis that extraterrestrials visited Earth in antiquity and engineered human monuments and religions.
 
 - 09-01-1969 CE: The University of Colorado releases the *Scientific Study of Unidentified Flying Objects* (the Condon Report), concluding that 21 years of UFO study added nothing to scientific knowledge and recommending the termination of Project Blue Book, which the Air Force officially closes on December 17, 1969.
+
+- 1969 CE: American author Ursula K. Le Guin publishes *The Left Hand of Darkness* in New York, introducing the ambisexual inhabitants of the planet Gethen to dismantle binary gender norms in anthropological science fiction.
 
 - 1969 CE: Sociologist Marcello Truzzi begins publishing foundational papers in the sociology of the paranormal (leading to *Zetetic Scholar*), analyzing how scientific and state establishments use the label "pseudo-science" to dismiss anomalies without empirical investigation.
 
@@ -597,6 +647,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1972 CE: American anesthesiologists publish prospective evaluations of enflurane (Ethrane) in *Anesthesia & Analgesia*, reporting emergence dream rates of roughly 10% and occasional electroencephalographic spike-wave excitement during recovery.
 
+- 1972 CE: Soviet director Andrei Tarkovsky releases *Solaris* (adapting Stanisław Lem's 1961 Polish novel), depicting a sentient planetary ocean that materializes humans' repressed grief and memory, challenging anthropocentric assumptions that aliens can ever be understood.
+
 - 1972 CE: Former Project Blue Book scientific advisor J. Allen Hynek publishes *The UFO Experience: A Scientific Inquiry*, breaking publicly with Air Force skepticism, introducing the "Close Encounters of the First, Second, and Third Kind" classification system, and founding the Center for UFO Studies (CUFOS) in 1973 CE.
 
 - 1972 CE: Political scientist Graham Allison publishes *Essence of Decision*, introducing bureaucratic politics models used by policy scholars to explain how defense agencies compartmentalize and bury UAP data to avoid inter-agency embarrassment and loss of budget control.
@@ -604,6 +656,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1972 CE: John C. Lilly publishes *The Center of the Cyclone*, detailing high-dose LSD and isolation-tank sessions in which two luminous extraterrestrial guides warn him of future machine intelligence.
 
 - 05-1973 CE: French Minister of Defense Robert Galley states in a national radio interview with journalist Jean-Claude Bourret that unexplained aerial phenomena are real and under serious investigation by French military radar teams, breaking the European taboo on official UFO acknowledgment.
+
+- 1973 CE: Arthur C. Clarke publishes *Rendezvous with Rama* in London, pioneering the "Big Dumb Object" subgenre through astronauts exploring a silent, 50-kilometer cylindrical alien starship passing indifferently through the Solar System.
 
 - 1973 CE: Anthropologist Mary Douglas publishes *Natural Symbols*, demonstrating how human institutions classify anomalies that cross cultural boundaries as "dirt" or "pollution" that must be tabooed to protect social order.
 
@@ -643,7 +697,11 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 01-05-1977 CE: France's national space agency CNES establishes GEPAN (Groupe d'Étude des Phénomènes Aérospatiaux Non-identifiés) in Toulouse—later renamed SEPRA and GEIPAN—creating the world's first permanent civilian government scientific agency dedicated to investigating UAP reports.
 
+- 25-05-1977 CE: Director George Lucas releases *Star Wars* in theaters, revitalizing blockbuster cinema and global pop culture with diverse, lived-in alien species (Wookiees, Jawas, Rodians) integrated into a mythic space-opera universe.
+
 - 15-08-1977 CE: Astronomer Jerry Ehman detects a 72-second narrowband radio signal at Ohio State University's Big Ear observatory, writing "Wow!" in the margin of the computer printout and fueling decades of scientific debate over natural versus artificial extraterrestrial origins.
+
+- 16-11-1977 CE: Director Steven Spielberg releases *Close Encounters of the Third Kind*, drawing directly on J. Allen Hynek's classification system to portray extraterrestrial contact as a benign, quasi-spiritual musical communion.
 
 - 1977 CE: Psychologist Alvin Lawson and physicist William McCall conduct a landmark controlled study in California comparing hypnotic regression narratives of self-reported alien abductees against non-abductee control subjects asked to imagine an abduction, finding indistinguishable narrative structures and imagery.
 
@@ -664,6 +722,10 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1978 CE: American anesthesiologist J. A. Aldrete and colleagues refine the Aldrete Scoring System for Post-Anesthesia Care Unit (PACU) discharge, standardizing quantitative tracking of post-anesthetic consciousness and orientation.
 
 - 18-01-1979 CE: The British House of Lords holds a three-hour parliamentary debate on Unidentified Flying Objects initiated by Lord Clancarty (Brinsley Le Poer Trench), with peers debating defense radar tracks, Cold War security, and extraterrestrial hypotheses.
+
+- 25-05-1979 CE: Director Ridley Scott releases *Alien* in theaters, introducing H. R. Giger's biomechanical Xenomorph and redefining extraterrestrial horror around corporate expendability, parasitic reproduction, and bodily violation.
+
+- 12-10-1979 CE: British author Douglas Adams publishes *The Hitchhiker's Guide to the Galaxy* in London (adapted from his 1978 BBC radio series), satirizing bureaucratic absurdity and human self-importance through Earth's demolition for a hyperspace bypass.
 
 - 1979 CE: Sociologist Ron Westrum publishes "Knowledge About Sea-Serpents" and comparative anomaly papers, identifying the "fallacy of centrality"—where state officials assume that if non-human craft existed, they would already know about them through official channels.
 
@@ -687,7 +749,13 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 13-03-1982 CE: U.S. Senator William Proxmire awards NASA's SETI program his "Golden Fleece Award" for wasting taxpayer funds searching for "little green men," terminating federal SETI funding until Carl Sagan persuades Proxmire to restore it in 1983 CE.
 
+- 11-06-1982 CE: Director Steven Spielberg releases *E.T. the Extra-Terrestrial*, transforming the cultural image of the alien into an empathetic, child-friendly companion and setting global box-office records.
+
+- 25-06-1982 CE: Director John Carpenter releases *The Thing* in theaters, updating Campbell's shapeshifting alien with practical special effects that embodied 1980s anxieties over bodily contagion and radical interpersonal distrust.
+
 - 1982 CE: Psychologist Robert A. Baker publishes a controlled study in *The Skeptical Inquirer* demonstrating that subjects given leading hypnotic cues and prior exposure to UFO media readily generate detailed, emotionally convincing alien abduction memories.
+
+- 01-05-1983 CE: Creator Kenneth Johnson premieres the miniseries *V* on NBC, casting reptilian extraterrestrials disguised as friendly human visitors as a direct allegory for the rise of fascism and authoritarian collaboration.
 
 - 1983 CE: Ethnopharmacologist Dennis McKenna and colleagues publish early chemical analyses of *ayahuasca* brews, prompting scientific theories on how monoamine oxidase inhibitors unlock access to non-human entity realms.
 
@@ -699,6 +767,10 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1984 CE: Clinical psychologists Elizabeth Slater and colleagues conduct blind psychological evaluations (MMPI, Rorschach, WAIS) on nine self-reported alien abductees commissioned by Budd Hopkins, finding no overt psychosis alongside elevated identity disturbance, interpersonal wariness, and rich fantasy life.
 
+- 1985 CE: American author Carl Sagan publishes *Contact* in New York, modeling how humanity's political, religious, and scientific institutions would react to decoding a prime-number radio message from the star Vega.
+
+- 1985 CE: American author Orson Scott Card publishes *Ender's Game* in New York, exploring military child-soldier conditioning and the moral tragedy of xenocide against an insectoid alien species ("Formics") caused by interspecies communication failure.
+
 - 1985 CE: Anthropologist Michael Taussig publishes essays on the "nervous system" of the state and "public secrets", illuminating how governments manage phenomena that everyone knows exist in classified files yet must publicly deny to preserve institutional authority.
 
 - 1985 CE: Abduction researcher Budd Hopkins utilizes clinical hypnosis and mild sedatives to regress hundreds of subjects, standardizing the narrative of medical examinations by grey aliens.
@@ -706,6 +778,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1985 CE: French psychoanalyst André Green publishes *On Private Madness*, introducing the "dead mother" complex and negative hallucination to explain how an emotionally absent caregiver leaves an internal psychic void frequently symbolized in dreams as dark outer space and robotic, emotionless beings.
 
 - 02-1987 CE: Horror writer Whitley Strieber publishes *Communion*, comparing his encounters with "visitors" in upstate New York to neuropsychological ego dissolution and altered states.
+
+- 1987 CE: American author Octavia E. Butler publishes *Dawn* (first volume of the *Xenogenesis* trilogy), introducing the three-gendered, gene-trading Oankali aliens who rescue human nuclear survivors while forcing biological hybridization, interrogating race, consent, and colonialism.
 
 - 1987 CE: Novelist Whitley Strieber publishes *Communion* and artist Budd Hopkins publishes *Intruders*, propelling alien abduction claims onto the *New York Times* bestseller list and sparking intense public debate among psychologists, therapists, and skeptics over hypnotic regression.
 
@@ -715,11 +789,15 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1987 CE: Folklorist Thomas E. Bullard publishes *UFO Abductions: The Measure of a Mystery*, a comparative psychological and structural analysis of nearly 300 abduction cases mapping standardized narrative sequences across witnesses.
 
+- 03-11-1988 CE: Director John Carpenter releases *They Live* in theaters, using skeletal, consumer-capitalist aliens concealed behind subliminal media messages ("OBEY," "CONSUME") as an explicit critique of Reagan-era neoliberalism.
+
 - 1988 CE: Sociologist Hilary Evans and John Spencer publish *Phenomenon: Forty Years of Flying Saucers*, assembling sociological essays arguing that official disbelief serves to protect state and scientific elites from admitting impotence in the face of unexplained aerial phenomena.
 
 - 1988 CE: Psychologists Nicholas P. Spanos, Patricia A. Cross, and colleagues publish a controlled study in the *Journal of Abnormal Psychology* comparing 49 UFO experiencers against community controls, finding no elevated psychopathology but higher scores on absorption, fantasy proneness, and paranormal belief.
 
 - 1988 CE: Sociologist Ron Westrum publishes "Social Intelligence About Anomalies: The Case of UFOs" in *Social Studies of Science*, demonstrating how bureaucratic hierarchies and state agencies systematically suppress or ignore anomalous data that threatens organizational competence and sovereign control.
+
+- 14-08-1989 CE: Director James Cameron releases *The Abyss*, depicting non-terrestrial aquatic intelligences ("NTIs") living in the Mariana Trench that intervene against Cold War nuclear brinkmanship.
 
 - 1989 CE: Slovenian Lacanian philosopher and psychoanalyst Slavoj Žižek publishes *The Sublime Object of Ideology*, applying Lacanian psychoanalysis to popular culture and framing the "Alien" as the traumatic, viscous Real that resists symbolization and exposes the inconsistency of the Big Other.
 
@@ -759,6 +837,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1992 CE: Psychologist John F. Schumaker and colleagues publish empirical studies examining the correlation between hypnotizability, dissociation, and endorsement of extraterrestrial visitation beliefs in undergraduate cohorts.
 
+- 10-09-1993 CE: Creator Chris Carter premieres *The X-Files* on Fox, mainstreaming 1990s alien-abduction tropes, black-oil bioweapons, and government-syndicate conspiracy lore into global television culture.
+
 - 09-1993 CE: U.S. Senator Richard Bryan passes legislation permanently canceling NASA's High Resolution Microwave Survey (SETI), forcing the SETI Institute to rely exclusively on private philanthropy for Project Phoenix.
 
 - 1993 CE: American anesthesiologists publish randomized controlled trials demonstrating that adding low-dose midazolam (0.03–0.05 mg/kg) to ketamine anesthesia reduces unpleasant emergence hallucinations by over 50%.
@@ -787,6 +867,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 1995 CE: Rick Strassman concludes his University of New Mexico DMT trials after over half of his volunteers report interacting with intelligent insectoid, reptilian, and alien beings inside clinical rooms.
 
+- 03-07-1996 CE: Director Roland Emmerich releases *Independence Day*, reviving 1950s destructive alien-invasion spectacle for post-Cold War blockbuster audiences with massive city-destroying saucers.
+
 - 1996 CE: Cultural theorist and sociologist Jodi Dean publishes early research, arguing that official dismissal and ridicule of UFO witnesses function as a state-aligned boundary-policing mechanism that defines rational citizenship around obedience to institutional authority.
 
 - 1996 CE: American psychoanalyst Robert M. Young publishes Kleinian analyses of science fiction and extraterrestrial imagery in *Mental Space*, interpreting alien medical probes and hive-minds as projections of infantile persecutory anxiety and fears of engulfment by the bad breast.
@@ -800,6 +882,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 1996 CE: NASA scientists announce the discovery of microscopic structures resembling fossilized bacteria inside Martian meteorite ALH84001, sparking global headlines and White House remarks before subsequent research attributes the formations to inorganic geological processes.
 
 - 24-06-1997 CE: The U.S. Air Force publishes *The Roswell Report: Case Closed*, attributing 1950s eyewitness accounts of recovered alien bodies near Roswell to anthropomorphic high-altitude crash-test dummies dropped during Project High Dive, triggering backlash from UFO researchers.
+
+- 02-07-1997 CE: Director Barry Sonnenfeld releases *Men in Black* (based on Lowell Cunningham's comic book), turning UFO conspiracy folklore into a comedic immigration-policing allegory in New York City.
 
 - 29-09-1997 CE: Billionaire Laurance Rockefeller funds a closed-door scientific workshop at Pocantico, New York—moderated by Stanford astrophysicist Peter Sturrock—where UFO investigators present physical and radar evidence to an independent panel of nine mainstream scientists, who conclude in 1998 CE that some physical phenomena warrant continued scientific investigation without confirming extraterrestrial craft.
 
@@ -838,6 +922,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 2000 CE: Rick Strassman publishes *DMT: The Spirit Molecule*, proposing that endogenous surges of pineal DMT during trauma or sleep may trigger classic alien abduction experiences.
 
 - 09-05-2001 CE: Physician Steven Greer convenes the Disclosure Project press conference at the National Press Club in Washington, D.C., featuring over 20 retired military, intelligence, and FAA witnesses testifying to alleged government cover-ups of extraterrestrial craft and zero-point energy.
+
+- 14-11-2001 CE: Developer Bungie releases *Halo: Combat Evolved* for the Xbox, establishing the religious alien hegemony known as the Covenant and ancient ringworld megastructures as foundational pillars of modern video game mythology.
 
 - 2001 CE: Critical theorist Giorgio Agamben publishes *Homo Sacer* (English translation 1998) and State of Exception (2003 CE), examining how sovereign power suspends normal legal and epistemic rules when confronted with existential anomalies that threaten the state's monopoly on exception.
 
@@ -887,7 +973,7 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 2006 CE: Underground psychonauts popularize *Salvia divinorum* extracts online, generating thousands of trip reports describing sudden transport into mechanical factories operated by alien overseers.
 
-- 2007 CE: Former Arizona Governor Fife Symington holds a press conference in Washington, D.C. alongside international military pilots and officials—moderated by journalist Leslie Kean—publicly retracting his 1997 ridicule of the Phoenix Lights and confirming he witnessed a massive, silent, delta-shaped craft.
+- 2007 CE: Former Arizona Governor Fife Symington holds a press conference moderated by journalist Leslie Kean in Washington, D.C. alongside international military pilots and officials publicly retracting his 1997 ridicule of the Phoenix Lights and confirming he witnessed a massive, silent, delta-shaped craft.
 
 - 2007 CE: American relational psychoanalyst Philip M. Bromberg publishes *Awakening the Dreamer*, explaining how dissociated self-states ("not-me" experiences) intrude into consciousness during hypnagogic states as uncanny, alien intruders.
 
@@ -895,11 +981,15 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 08-2008 CE: Anomalistic psychologist Christopher C. French and colleagues publish a study in *Cortex* comparing 19 UK alien contact experiencers with matched controls, finding significantly higher dissociativity, absorption, hallucination proneness, fantasy proneness, and sleep paralysis incidence among experiencers, while failing to replicate elevated DRM false-memory rates.
 
+- 2008 CE: Chinese science fiction author Liu Cixin publishes *The Dark Forest*, formulating the "Dark Forest" cosmic sociology hypothesis in which alien civilizations remain silent and preemptively destroy others to survive.
+
 - 2008 CE: Psychologists Andreas Hergovich, Reinhard Schott, and Christoph Arendasy publish an empirical study in *Personality and Individual Differences* demonstrating that schizotypy and paranormal ideation strongly predict extraterrestrial visitation beliefs in adolescents and adults.
 
 - 2008 CE: The British Ministry of Defence begins releasing tens of thousands of pages of historical UFO files through The National Archives in Kew, fueling public debate in British media over Cold War radar interceptions and the Rendlesham Forest incident.
 
 - 2008 CE: American anesthesiologist Michael S. Avidan and colleagues publish the B-Unaware trial (1,941 high-risk patients) in the *New England Journal of Medicine*, finding a 0.21% awareness incidence in both BIS-guided and end-tidal anesthetic gas groups (2 cases each).
+
+- 18-12-2009 CE: Director James Cameron releases Avatar, depicting human corporate-military extraction of unobtanium on the moon Pandora against the indigenous humanoid Na'vi as an anti-imperialist environmental allegory.
 
 - 2009 CE: Psychologist Stuart Appelle, Steven Jay Lynn, and Leonard Newman publish an updated synthesis in *Varieties of Anomalous Experience*, concluding that alien abduction reports arise from an interaction between sleep-related hallucinations, hypnotic suggestion, and normal non-pathological dissociative traits.
 
@@ -947,6 +1037,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 2013 CE: Psychoanalytic critic Todd McGowan publishes *Enjoying What We Don't Have: The Political Project of Psychoanalysis*, analyzing cinematic alien encounters (such as *Close Encounters of the Third Kind* and *Solaris*) as stagings of the Lacanian object-cause of desire (*objet petit a*).
 
+- 2014 CE: American author Jeff VanderMeer publishes Annihilation (first novel of the Southern Reach trilogy), depicting an incomprehensible extraterrestrial biome ("Area X") that refracts terrestrial DNA and resists all human categorization.
+
 - 2014 CE: Political scientist Alexander Wendt and Raymond Duvall publish "Sovereignty and the UFO" in *Political Theory*, arguing that modern state sovereignty actively represses serious scientific inquiry into UFOs because an autonomous non-human intelligence threatens anthropocentric political authority.
 
 - 2014 CE: Researcher David Luke publishes surveys comparing entity encounters across DMT, psilocybin, and ketamine with non-drug alien abduction testimonies.
@@ -962,6 +1054,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 2015 CE: Researchers publish a prospective cohort study of 1,000 adult patients in *Anaesthesia* using the Nursing Delirium Screening Scale (Nu-DESC) in the PACU, reporting immediate postanesthetic delirium in 4.3% of patients and linking it to prolonged hospital stays.
 
 - 11-04-2016 CE: Neuroscientist Robin Carhart-Harris and Imperial College London researchers publish the first brain-imaging scans of subjects under LSD, sparking debate over whether psychedelics filter out or generate alien-entity perceptions.
+
+- 11-11-2016 CE: Director Denis Villeneuve releases Arrival (adapting Ted Chiang's 1998 novella "Story of Your Life"), portraying heptapod aliens whose nonlinear written language rewires human temporal perception, shifting cinematic focus from warfare to linguistic anthropology.
 
 - 2016 CE: Relational psychoanalyst Jessica Benjamin publishes papers on recognition and the "moral third," illustrating how total breakdowns in mutual recognition leave traumatized subjects feeling reduced to subhuman specimens observed by detached, alien researchers.
 
@@ -1021,6 +1115,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 
 - 2021 CE: Researchers publish a multicenter observational study in *Anesthesiology* evaluating dream induction during propofol anesthesia, demonstrating that guided preoperative imagery produces positive dream recall in over 60% of surgical patients.
 
+- 22-07-2022 CE: Director Jordan Peele releases Nope in theaters, reimagining the flying saucer not as a piloted spacecraft but as a territorial, biological atmospheric predator ("Jean Jacket") to critique Hollywood spectacle and exploitation.
+
 - 17-05-2022 CE: The U.S. House Intelligence Counterterrorism, Counterintelligence, and Counterproliferation Subcommittee holds the first open congressional hearing on UFOs/UAPs in over 50 years, featuring testimony from Pentagon officials Ronald Moultrie and Scott Bray.
 
 - 2022 CE: Sociologists of science examine NASA's October announcement of its Independent Study Team on UAPs, highlighting how NASA administrator Bill Nelson repeatedly emphasized "scientific rigor" and distance from "UFO enthusiasts" to perform institutional boundary-work and protect agency credibility.
@@ -1056,6 +1152,8 @@ Researchers have found that serotonergic psychedelics consistently trigger the e
 - 2023 CE: Former intelligence officer David Grusch testifies under oath before a U.S. House Oversight subcommittee, alleging that the U.S. government operates a secret multi-decade UAP crash-retrieval and reverse-engineering program and possesses "non-human biologics".
 
 - 08-03-2024 CE: The Pentagon's All-domain Anomaly Resolution Office (AARO) releases Volume I of its Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, concluding that claims of secret UAP reverse-engineering programs and extraterrestrial technology are unsubstantiated and stem from circular reporting among a small group of insiders.
+
+- 21-03-2024 CE: Showrunners David Benioff, D. B. Weiss, and Alexander Woo premiere 3 Body Problem on Netflix (adapting Liu Cixin's trilogy), bringing the Trisolaran invasion crisis and the Dark Forest deterrence dilemma to a massive global streaming audience.
 
 - 13-11-2024 CE: A joint U.S. House Oversight subcommittee holds a second high-profile public hearing on UAPs featuring testimony from retired Rear Admiral Tim Gallaudet, Luis Elizondo, journalist Michael Shellenberger, and former NASA administrator Michael Gold regarding alleged unacknowledged UAP programs and underwater anomalies.
 

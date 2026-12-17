@@ -31,45 +31,51 @@ Caffeine is the most commonly used drug in the world with as much as 90% of the 
 
 - 59 BCE: Wang Bao, a Chinese scholar, writes *The Contract for a Youth (Tong Yue)* the earliest reference to buying and preparing tea. "Boiling tea" and "buying tea in Wuyang" are listed humorously in the list of chores that a servent is ordered to perform.
 
-- 805: The Buddhist monk Saicho brings tea seeds from China to Japan
+- 805 CE: The Buddhist monk Saicho brings tea seeds from China to Japan
 
-- 850: A legend describes the goatherd Kaldi as discovering that eating coffee cherries led to energized goats in the Ethiopia highlands
+- 850 CE: A legend describes the goatherd Kaldi as discovering that eating coffee cherries led to energized goats in the Ethiopia highlands
 
-- 900: Oromo tribes crush roasted coffee beans and mix them with animal fat, like ghee or sheep fat, which are then rolled into high-calorie stimulant balls that can be easily packed for long travels. 
+- 900 CE: Oromo tribes crush roasted coffee beans and mix them with animal fat, like ghee or sheep fat, which are then rolled into high-calorie stimulant balls that can be easily packed for long travels. 
 
-- 1050: Ceremonial beakers found at Cahokia contain residue of a caffeinated yaupon holly ("black drank"), likely used ritually and obtained through long-distance trade. Although it does not actually induce vomitting, it was called Ilex vomitoria since it was consumed in fasting and purging rituals; European botanists misinterpreted its use and effects.
+- 1050 CE: Ceremonial beakers found at Cahokia contain residue of a caffeinated yaupon holly ("black drank"), likely used ritually and obtained through long-distance trade. Although it does not actually induce vomitting, it was called Ilex vomitoria since it was consumed in fasting and purging rituals; European botanists misinterpreted its use and effects.
 
-- 1453: As the Ottoman Empire's expansion connects Arabia with Anatolia, coffee is introduced to Constantinople
+- 1453 CE: As the Ottoman Empire's expansion connects Arabia with Anatolia, coffee is introduced to Constantinople
 
-- 1475: Kiva Han opens in Constantinople as a dedicated coffeehouse
+- 1475 CE: Kiva Han opens in Constantinople as a dedicated coffeehouse
 
-- 1511: Authorities in Mecca briefly ban coffee and coffeehouses over political disputes
+- 1511 CE: Authorities in Mecca briefly ban coffee and coffeehouses over political disputes
 
-- 1519: Spanish conquistadors encounter Aztec cacao beverages in Tenochtitlan and begin import cacao to Europe
+- 1519 CE: Spanish conquistadors encounter Aztec cacao beverages in Tenochtitlan and begin import cacao to Europe
 
-- 1600: Pope Clement VIII is urged by Catholic advisors in Vatican City to ban coffee as "Satan's drink" due to its association with origins in the Islamic world. The Pope tasted a cup and joked that it would be a pity to only let non-Christians enjoy it, including a playful baptism of it.
+- 1600 CE: Pope Clement VIII is urged by Catholic advisors in Vatican City to ban coffee as "Satan's drink" due to its association with origins in the Islamic world. The Pope tasted a cup and joked that it would be a pity to only let non-Christians enjoy it, including a playful baptism of it.
 
-- 1600: Merchants import coffee beans into Venice, Italy.
+- 1600 CE: Merchants import coffee beans into Venice, Italy.
 
-- 1610: The Dutch East India Company brings shipments of Chinese tea to Europe
+- 1610 CE: The Dutch East India Company brings shipments of Chinese tea to Europe
 
-- 1616: Dutch traders acquire coffee plants from Mocha (Yemen) with the intention of cultivating them in Amsterdam, Netherlands.
+- 1611 CE: Dutch merchants introduce coffee (*Coffea arabica*) beans from Mocha (Yemen) to Amsterdam, initiating northern European maritime trade in caffeinated beverages.
 
-- 1645: Europe's first coffeehouse opens in Venice, Italy.
+- 1616 CE: Dutch traders acquire coffee plants from Mocha (Yemen) with the intention of cultivating them in Amsterdam, Netherlands.
 
-- 1652: London's first coffeehouse opens on St. Michael's Alley
+- 1645 CE: Europe's first coffeehouse opens in Venice, Italy.
 
-- 1662: Catherine of Braganza marries King Charles II, which accelerates the popularity of tea among the English court
+- 1652 CE: London's first coffeehouse opens on St. Michael's Alley
 
-- 1670: Jesuit missionaries expand their cultivation of herbs to include yerba mate (Ilex paraguariensis) in South America
+- 1662 CE: Catherine of Braganza marries King Charles II, which accelerates the popularity of tea among the English court
 
-- 1670: Baba Budan, a Sufi pilgrim, breaks the Arab monopoly on coffee seeds by smuggling seven green coffee beans out of Mocha, Yemen and planting them in Chikmagalur, Karnataka, India.
+- 1670 CE: Jesuit missionaries expand their cultivation of herbs to include yerba mate (Ilex paraguariensis) in South America
 
-- 1675: King Charles II of England issues a proclamation banning coffeehouses as "seminaries of sedition", though he revoked the ban 11 days after widespread backlash.
+- 1670 CE: Baba Budan, a Sufi pilgrim, breaks the Arab monopoly on coffee seeds by smuggling seven green coffee beans out of Mocha, Yemen and planting them in Chikmagalur, Karnataka, India.
 
-- 1690: The Dutch establish commercial coffee cultivation operates in Java, Indonesia, which challenges Yemen's near-monopoly in the trade
+- 1675 CE: King Charles II of England issues a proclamation banning coffeehouses as "seminaries of sedition", though he revoked the ban 11 days after widespread backlash.
 
-- 1723: Gabriel de Clieu, a French naval officer, transports a coffee seedling to Martinique to start coffee production in the Caribbean
+- 1690 CE: The Dutch establish commercial coffee cultivation operates in Java, Indonesia, which challenges Yemen's near-monopoly in the trade
+
+- 1715 CE: London coffeehouses and chocolate houses reach peak civic prominence as caffeine-fueled centers of political debate, mercantile insurance (Lloyd's), and literary journalism, displacing morning ale drinking among urban professionals.
+
+- 1723 CE: Gabriel de Clieu, a French naval officer, transports a coffee seedling to Martinique to start coffee production in the Caribbean
+
+- 1725 CE: French botanist Antoine de Jussieu presents a memoir to the Académie des Sciences in Paris describing the cultivation, harvesting, and stimulant properties of coffee (*Coffea arabica*) transported to French Caribbean colonies in Martinique.
 
 - 1746: King Gustav III of Sweden commutes the death sentences of identical twins on the condition that one drinks three pots of coffee daily and the other does the same with tea. As a crude twin study, the goal was to see which beverage was more deadly. Instead, both twins outlived the physicians monitoring them and the king, who was assassinated.
 

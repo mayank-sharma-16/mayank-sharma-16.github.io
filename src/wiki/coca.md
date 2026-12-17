@@ -13,3 +13,5 @@ Fun fact, the United States has authorized exactly one commercial organization t
 - 3000 BCE: A mummified adult male excavated at the coastal site of Asia in southern Peru retains hair samples testing positive via gas chromatography–mass spectrometry for benzoylecgonine, the primary human metabolite of chewed coca leaves.
 
 - 2000 BCE: Mummified human remains from the Chinchorro and early Alto Ramírez cultures of the Azapa Valley in northern Chile test positive in hair and bone collagen for benzoylecgonine and ecgonine methyl ester, proving sustained systemic cocaine ingestion from chewing coca leaves (Erythroxylum) among Atacama Desert populations.
+
+- 1780 CE: Bourbon colonial authorities in Peru and Bolivia formalize state regulation and taxation of *chicha* (fermented maize beer) and coca leaf distribution to indigenous silver miners at Potosí following the Túpac Amaru II rebellion.

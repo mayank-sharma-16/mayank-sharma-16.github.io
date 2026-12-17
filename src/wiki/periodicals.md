@@ -6,6 +6,7 @@ title: Periodicals
 
 ## Journals
 - Addiction
+- Addictive Behaviors
 - Addiction Biology
 - Addiction Research & Theory (formerly: Addiction Research)
 - Addiction Science & Clinical Practice
@@ -13,6 +14,7 @@ title: Periodicals
 - Alcohol
 - Alcohol and Alcoholism
 - Alcoholism Treatment Quarterly
+- Alcoholism: Clinical and Experimental Research
 - American Association of Industrial Nurses Journal
 - American Behavioral Scientist
 - American Journal of Drug and Alcohol Abuse
@@ -41,6 +43,7 @@ title: Periodicals
 - JAMA Psychiatry (formerly: Archives of General Psychiatry)
 - JCI Insight
 - Journal of Abnormal Psychology
+- Journal of Addiction Medicine
 - Journal of Addictive Diseases (formerly: Advances in Alcohol & Substance Abuse)
 - Journal of Behavior Therapy and Experimental Psychiatry
 - Journal of Behavioral Addictions
@@ -66,6 +69,7 @@ title: Periodicals
 - Mental Health and Substance Use
 - Mental Hygiene
 - Münchener Medizinische Wochenschrift - Fortschritte der Medizin ("Munich Medical Weekly - Advances in Medicine")
+- Neuropsychompharmacology
 - New England Journal of Medicine
 - Nicotine & Tobacco Research
 - Pediatrics International
