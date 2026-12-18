@@ -10,16 +10,13 @@ slug: recovery/literature/magazines/aa-grapevine
 
 - 1944 CE: Shortly after *The Grapevine* launches in June, early subscribers lodge outraged complaints that check endorsements stamped "The A.A. Grapevine" publicly expose their alcoholism and break their anonymity, forcing editors to shorten the bank stamp simply to "Grapevine," while an overwhelming flood of amateur verse prompts a strict, permanent ban on poetry submissions.
 
-- 12-1994 CE: Lois W. publishess her personal story in the December issue of the A.A. Grapevine.
-
-
 - 04-1945 CE: The April issue sparks internal debate over outside affiliation and scientific study when Yale researcher E.M. Jellinek publishes a questionnaire in *The Grapevine* to gather data for his alcoholism phase chart, raising questions among traditionalists about participating in external medical research.
 
 - 12-1945 CE: AA groups formally designate *The Grapevine* as the national journal of Alcoholics Anonymous and the magazine launches its humorous feature "Barley Corn"
 
 - 1945 CE: Johns Hopkins University psychiatry professor Dr. Robert V. Seliger publishes a guest article in *The Grapevine* titled "Psychiatry Questions A.A.," bringing formal outside psychiatric critique of AA's therapeutic methods directly into the magazine's pages for public examination.
 
-- 1945 CE: E.M. Jellinek uses responses from hundreds of readers to develop his chart on the phases of alcohol addiction, 
+- 1945 CE: E.M. Jellinek uses responses from hundreds of readers to develop his chart on the phases of alcohol addiction 
 
 - 1946 CE: A trademark dispute with an FBI newsletter using a similar name forces the magazine to officially rebrand from *The Grapevine* to *The A.A. Grapevine*, while Bill W.'s April essay introducing the Twelve Traditions sparks intense Fellowship debate over anonymity, outside endorsements, and whether AA needs formal rules.
 
@@ -88,6 +85,8 @@ slug: recovery/literature/magazines/aa-grapevine
 - 1989 CE: Sociologist Harrison M. Trice and organizational researchers analyze *AA Grapevine* archives in peer-reviewed studies of workplace alcoholism programs and mutual-aid socialization, treating the magazine as an institutional record of organizational culture.
 
 - 1994 CE: Marking its 50th anniversary, *AA Grapevine* transitions to featuring full-color covers on most monthly issues.
+
+- 12-1994 CE: Lois W. publishess her personal story in the December issue of the A.A. Grapevine.
 
 - 1994 CE: Religious studies scholar Ernest Kurtz utilizes *AA Grapevine* back issues in scholarly articles examining the evolution of AA spirituality and secularization in late-20th-century American recovery.
 

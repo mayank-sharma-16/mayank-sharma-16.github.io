@@ -69,6 +69,8 @@ title: Periodicals
 - Mental Health and Substance Use
 - Mental Hygiene
 - Münchener Medizinische Wochenschrift - Fortschritte der Medizin ("Munich Medical Weekly - Advances in Medicine")
+- Nature
+- Neuron
 - Neuropsychompharmacology
 - New England Journal of Medicine
 - Nicotine & Tobacco Research

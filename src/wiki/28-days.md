@@ -15,7 +15,6 @@ title: 28 Days
 As a depiction of rehabilitation centers and early sobriety, this movie draws heavily on real aspects of recovery and treatment. However, its reviews included a 33% on Rotten Tomatoes and a 6.1/10 on IMDb, signaling that it received mixed or negative feedback from audiences and critics. 
 
 # Quotes
-
 - *Well, there's my excuse. I'm late because my tits caught on fire.*
 
 - *You make it impossible to love you.*

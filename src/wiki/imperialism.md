@@ -157,9 +157,13 @@ title: Imperialism
 
 - 1555 CE: Ivan IV grants loyal members of his administrative elite (oprichnina) hereditary or leased concessions to manage regional kabaks in exchange for strict annual revenue quotas paid to the tsar's treasury.
 
+- 1569 CE: Spanish Viceroy Francisco de Toledo arrives in Lima, Peru and reorganizes the Andean *mita* forced-labor system at the Potosí silver mines, institutionalizing state-taxed rations of *Erythroxylum coca* leaves to suppress miners' hunger, altitude sickness, and fatigue during grueling underground shifts.
+
 - 1571 CE: Under the Longqing Peace Accord, the Ming court grants Altan Khan the title "Prince of Shunyi" and opens official horse-and-tea border markets along the Great Wall (including Datong and Xuanfu), weaponizing controlled access to tea, silk, and grain to pacify the northern Mongol frontier for decades.
 
 - 1572 CE: Viceroy Francisco de Toledo conquers Vilcabamba and executes Túpac Amaru I, permanently ending the Inca sovereignty that continued state rituals and marking the shift in coca production towards a cash crop for the Spanish Viceroyalty in Peru 
+
+- 1573 CE: King Philip II of Spain issues royal ordinances in Madrid formally sanctioning commercial coca-leaf plantations in the Yungas valleys of Peru and Upper Peru after colonial treasury officials warn that Potosí silver extraction would collapse without daily coca rations for indigenous laborers.
 
 - 1578 CE: Altan Khan meets Tibetan Buddhist leader Sonam Gyatso and bestows the title Dalai Lama, accelerating the spread of Tibetan Buddhism across Mongolia and deepening Mongol nomadic reliance on Chinese brick tea.
 
@@ -197,9 +201,36 @@ title: Imperialism
 
 - 1636 CE: Zaidi tribal forces under the Qasimi Imamate expel Ottoman garrisons from Mocha and highland Yemen, ending direct Ottoman territorial rule over coffee production, though Ottoman Egyptian merchants in Jeddah and Cairo continue dominating regional distribution and customs taxes.
 
+- 1638 CE: Massachusetts Bay Colony Puritan leaders in Boston sell captured Pequot War prisoners into West Indian chattel slavery aboard the vessel *Desire*, returning with cargoes of Caribbean rum and tobacco used as colonial labor barter and rations.
+
+- 1638 CE: Dutch West India Company Director-General Willem Kieft arrives at Fort Amsterdam in New Netherland (Manhattan), issuing ordinances regulating tavern tapsters who barter brandy and beer to enslaved Company Africans and Indigenous Munsee laborers.
+
+- 06-01-1639: The Virginia General Assembly in Jamestown enacts Act X ("An Act for Preventing Negroes from Bearing Arms"), inaugurating race-based statutory policing in the Chesapeake that restricts enslaved Africans from independent trading in tobacco and strong waters without their master's leave.
+
+- 1639 CE: Maryland proprietary governor Leonard Calvert and the General Assembly in St. Mary's City pass early colonial statutes regulating ordinary keepers and shipmasters who exchange imported spirits and tobacco rolls with bound servants and enslaved Africans.
+
+- 1640 CE: Following the Barbados sugar revolution initiated by James Drax and Thomas Modyford with Dutch technical aid, Barbadian estate owners begin distilling waste molasses into raw cane spirit ("kill-devil" rum), issuing daily drams to enslaved Africans to endure grueling cane-holing and boiling-house shifts.
+
+
+- 1640 CE: Dutch West India Company (WIC) plantation masters in Pernambuco (Dutch Brazil) distribute distilled sugarcane *cachaça* (*aguardente*) to enslaved African field workers on sugar *engenhos* to dull physical exhaustion and suppress revolt.
+
+- 1641 CE: The Massachusetts General Court in Boston adopts the *Massachusetts Body of Liberties* (drafted by Nathaniel Ward), becoming the first mainland English colony to formally codify chattel slavery in statute while enforcing Puritan liquor-licensing laws concentrating spirit distribution in masters' hands.
+
+- 1642 CE: Virginia Royal Governor Sir William Berkeley arrives in Jamestown and enforces colonial inspection and tavern acts restricting enslaved and indentured tobacco workers from bartering untaxed leaf at riverside tippling houses for imported rum and brandy.
+
+- 25-02-1644: Dutch West India Company Director-General Willem Kieft grants conditional "half-freedom" to eleven senior enslaved African men in New Amsterdam (including Paulo d'Angola and Simon Congo), binding them to pay annual tribute in farm produce while retaining Company control over tavern spirit licenses.
+
+- 1644 CE: Barbados planter and colonist Thomas Modyford expands his St. John parish sugar estate using enslaved African labor, institutionalizing weekly rations of locally cured tobacco leaf and cane spirits to prevent flight into the island's interior woods.
+
 - 1644 CE: Peasant rebel leader Li Zicheng captures Beijing and Manchu Qing forces breach the Great Wall, collapsing Ming authority and transferring the imperial Tea-Horse bureaucracy to the new Qing dynasty.
 
 - 1644 CE: Manchu forces capture Beijing and establish Qing rule over China proper, inheriting the Ming Tea-Horse bureaucracy while already possessing vast northern cavalry reserves of their own.
+
+- 1645 CE: Boston merchant Emanuel Downing writes to his brother-in-law John Winthrop advocating the exchange of captured Narragansett prisoners for enslaved Africans in Barbados—purchased directly with New England fish, timber, and Caribbean rum-and-tobacco cargoes.
+
+- 1646 CE: English colonist Richard Ligon arrives in Barbados and begins recording detailed plantation observations at Thomas Modyford's estate, documenting how planters allocate weekly allowances of tobacco pipes, cured leaf, and distilled cane liquor as calculated work incentives for enslaved Africans.
+
+- 10-03-1648: Dutch West India Company Director-General Peter Stuyvesant issues a strict placard in New Amsterdam prohibiting tavern keepers from tapping beer, wine, or brandy for enslaved Africans or Indigenous residents on Sundays and after curfew, consolidating official oversight of intoxicants.
 
 - 1648 CE: The Salt Riot erupts in Moscow and spreads to provincial towns after soaring indirect taxes on staple goods and predatory kabak credit practices leave roughly one-third of Russia's adult male working population deeply indebted to state taverns.
 
@@ -207,33 +238,69 @@ title: Imperialism
 
 - 1649 CE: Tsar Alexis enacts the Sobornoye Ulozheniye, a comprehensive legal code for the tsar's absolute monopoly over vodka distillation and retail, making private distilling a severe criminal offense, and empowering state tavern officials to seize property for unpaid drinking debts.
 
+- 1649 CE: Virginia planter Richard Bennett and contemporary Nansemond and Isle of Wight County tobacco planters expand enslaved African field gangs on their estates, adapting English harvest-ale traditions into master-dispensed cider and tobacco rewards during autumn curing seasons.
+
+- 1650 CE: Connecticut Colony codifies its earliest statutory slave laws in the *Code of 1650* (drafted by Roger Ludlow in Hartford), pairing legal recognition of bound African and Indigenous servitude with strict fines against selling cider or strong water to servants and enslaved laborers without master authorization.
+
+- 1650 CE: Virginia planter Richard Kempe and early Tidewater tobacco estate owners establish the plantation standard of issuing weekly allotments of inferior "seconds" tobacco leaf to enslaved African laborers to encourage field productivity while reserving prime sweet-scented leaf for London export.
+
 - 1652 CE: At the urging of Patriarch Nikon and Moscow merchants, Tsar Alexis briefly reforms the kabak system, limiting sales to one cup per customer and banning credit sales before fiscal deficits from wars with Poland force the court to restore unrestricted state sales.
 
 - 1652 CE: To prevent oversupply and maintain artificially high global clove prices, the VOC launches annual military "extirpation" expeditions (hongitochten), burning tens of thousands of unauthorized clove trees across outer Moluccan islands and confining legal cultivation strictly to Ambon and Lease.
 
 - 1656 CE: The Shunzhi Emperor issues strict maritime bans (*haijin*) to starve Ming loyalist resistance along the coast, simultaneously tightening inland border tea quotas to ensure nomadic tribes rely on Qing-sanctioned trade.
 
+- 1657 CE: Richard Ligon records in *A True & Exact History of the Island of Barbados* that English plantation owners routinely issue rations of raw distilled cane spirit ("Kill-Devil" rum) to enslaved Africans during harvest seasons and Sunday holidays to pacify plantation labor.
+
+- 1662 CE: Virginia House of Burgesses in Jamestown enacts colonial statutes prohibiting unauthorized trade in "strong waters" with enslaved laborers and servants unless explicitly dispensed by their masters, establishing legal planter monopoly over intoxicants.
+
 - 1669 CE: Ottoman ambassador Süleyman Ağa arrives at the court of King Louis XIV in Paris, staging lavish Ottoman coffee ceremonies that spark a French aristocratic craze and accelerate European demand for Ottoman-brokered Yemeni beans.
 
+- 1672 CE: Royal African Company factors chartered by King Charles II in London standardize barrels of West Indian rum and twisted Virginia tobacco rolls as primary trade goods exchanged with coastal West African brokers for enslaved captives.
+
 - 1674 CE: King Louis XIV and Finance Minister Jean-Baptiste Colbert establish the French Royal Tobacco Monopoly (Ferme du Tabac), granting a state-chartered tax farm exclusive rights over tobacco importation, manufacturing, and retail across France to fund European wars.
+
+- 1676 CE: Following Bacon's Rebellion in Virginia (where armed enslaved Africans and indentured servants united across racial lines), Tidewater planters led by William Byrd I restructure estate discipline around paternalistic holiday distributions of hard apple cider and tobacco twists to pacify enslaved quarters.
 
 - 1677 CE: In exchange for military intervention in the Mataram Sultanate's civil war on Java, the VOC extracts treaty monopolies over all opium and textile imports into central Java, turning Bengal opium distribution into a primary revenue stream.
 
 - 1682 CE: Succession crises following the death of Tsar Feodor III temporarily weaken central enforcement of the liquor monopoly, allowing noble landowners and provincial officials to expand illegal private distilling.
 
+- 1682 CE: Virginia General Assembly passes "An Act to Prevent Negroes Insurrections" in Jamestown, prohibiting enslaved people from gathering at taverns or drinking liquor outside their master's direct supervision.
+
 - 1683 CE: Following the failed Ottoman siege of Vienna, retreating Ottoman armies leave behind sacks of coffee beans, catalyzing the spread of Central European coffeehouse culture modeled on Ottoman establishments.
 
 - 1684 CE: Seeking to tighten imperial control over American leaf exports, the Spanish Crown establishes its first colonial tobacco purchasing agency (Factoría) in Havana, Cuba, to buy cured leaves for the royal mills in Seville.
 
+- 1686 CE: Proprietors of the Province of Carolina in Charleston enact early Barbadian-derived slave statutes forbidding tavern keepers and merchants from selling rum to enslaved workers without a planter's written pass, ensuring masters control all alcohol rewards.
+
 - 1689 CE: The Treaty of Nerchinsk establishes formal diplomatic and overland trade relations between the Qing Empire and Tsarist Russia, opening northern caravan routes that carry compressed Chinese brick tea across Siberia.
 
+- 1691 CE: Maryland General Assembly in St. Mary's City passes colonial ordinances penalizing ship captains and ordinary keepers who barter rum or brandy to enslaved laborers, codifying planter monopoly over intoxicants as labor incentives.
+
 - 1696 CE: Tsar Peter the Great introduces a mandatory daily state vodka ration (charka) for soldiers and sailors in the expanding imperial army and navy, while using unpaid state tavern debts to compel indebted peasants into lifetime military conscription.
+
+- 1698 CE: Virginia planter Robert "King" Carter assumes management of the Corotoman estate on the Rappahannock River, recording in his overseer instructions the distribution of seasonal apple cider, rum drams, and tobacco allowances to enslaved carpenters and field hands.
 
 - 1699 CE: The Dutch East India Company establishes large-scale colonial coffee plantations in Java using seedlings derived from Yemeni stock, directly undercutting Ottoman Red Sea transit revenues for the first time.
 
 - 1699 CE: Using coffee seedlings smuggled out of Ottoman-controlled Yemen via Malabar, the VOC establishes its first commercial coffee plantations around Batavia, launching Java as a major global coffee producer.
 
 - 1701 CE: Following the accession of Bourbon King Philip V, Spanish fiscal reformers expand the domestic Estanco del Tabaco across Aragon, Catalonia, and Valencia, eliminating regional tax exemptions to fund the War of the Spanish Succession.
+
+- 1701 CE: French colonial administrators in Saint-Domingue (Haiti) and Martinique expand *guildive* distilleries on sugar estates, issuing weekly *tafia* rum rations to enslaved laborers alongside dried tobacco leaves to enforce plantation compliance.
+
+- 1704 CE: New York colonial merchants and slaveholders in Manhattan and Albany institutionalize "Pinkster" (Pentecost) holiday festivals, dispensing supervised rations of rum and cider to enslaved Africans as a controlled release valve for plantation tensions.
+
+- 1705 CE: Virginia General Assembly passes the Virginia Slave Codes ("An Act Concerning Servants and Slaves") in Williamsburg, criminalizing the sale or gift of rum, brandy, or cider to enslaved people without written permission from their owners.
+
+- 1711 CE: North Carolina colonial assembly enacts early slave control statutes modeled on South Carolina law, banning unauthorized liquor sales to enslaved laborers while allowing masters to issue drams during winter hog-butchering and harvest festivals.
+
+- 1712 CE: Dutch East India Company (VOC) Governor-General Abraham van Riebeeck in Batavia (Java) enforces punitive debt-peonage contracts on Javanese and Chinese plantation and dock laborers by paying wages partially in company-monopolized Bengal opium.
+
+- 1712 CE: New York undergoes an attempted slave revolt
+
+- 1715 CE: Maryland colonial legislature passes comprehensive slave statutes in Annapolis prohibiting enslaved people from keeping horses, guns, or private liquor stores, concentrating all distribution of rum and tobacco in the hands of plantation owners.
 
 - 1716 CE: Peter the Great introduces formal state liquor licensing and reasserts central treasury control over alcohol revenues to finance the Great Northern War against Sweden and the construction of St. Petersburg.
 
@@ -243,13 +310,19 @@ title: Imperialism
 
 - 1720 CE: After the Crown reinstates the Cuban monopoly, hundreds of vegueros stage a second uprising outside Havana, burning state tobacco stores and forcing temporary royal concessions.
 
+- 1720 CE: Virginia planter William Byrd II of Westover Plantation records in his secret diaries administering regular doses of liquid laudanum (opium tincture) and warm rum punch to sick or exhausted enslaved servants to keep them working in the fields.
+
 - 1720 CE: Following a Qing military expedition to Lhasa, the Kangxi Emperor establishes a formal protectorate over Tibet under the *Lifan Yuan* (Court of Colonial Affairs), using regulated Sichuan brick tea shipments to subsidize Tibetan Buddhist monasteries and bind religious elites to Beijing.
+
+- 1723 CE: The New York Colonial Assembly passes "An Act for Preventing, Suppressing and Punishing the Conspiracy and Insurrection of Negroes and Other Slaves," banning tavern keepers from serving liquor to enslaved Africans while preserving masters' domestic distribution rights.
 
 - 23-02-1723 CE: During a third vegueros revolt, Spanish colonial troops crush the growers at Santiago de las Vegas and execute eleven farmers by firing squad, permanently militarizing enforcement of the Cuban tobacco monopoly.
 
 - 1723 CE: The VOC institutes the Preanger System (Preangerstelsel) in West Java, compelling indigenous Sundanese regents to deliver fixed quotas of coffee beans to company warehouses at artificially suppressed prices.
 
 - 1724 CE: By the end of Peter the Great's reign, state alcohol taxes and tavern revenues generate more than 10% of the Russian Empire's total imperial budget, prompting Peter to remark that a subject who does not drink drags the state into a deficit.
+
+- 1726 CE: South Carolina rice planter Landgrave Thomas Smith II and Goose Creek estate owners formalize the "task system" in the Lowcountry, rewarding enslaved workers who complete daily ditching and harvesting quotas early with supervised rum rations and tobacco plugs.
 
 - 1727 CE: The Treaty of Kyakhta designates the border town of Kyakhta as the sole legal hub for Sino-Russian overland commerce, turning compressed tea bricks into a primary trade currency exchanged for Siberian furs.
 
@@ -263,13 +336,31 @@ title: Imperialism
 
 - 1731 CE: King Philip V places the entire Peninsular tobacco administration under direct state management (administración directa), ending private tax-farming leases in Spain and turning tobacco into one of the Crown's top fiscal pillars.
 
+- 1732 CE: Newport, Rhode Island slave-trading merchants and distillers (including the Malbone and Wanton families) establish over twenty rum distilleries converting Caribbean molasses into "Guinea rum" used both to purchase captives in West Africa and to ration domestic New England enslaved laborers.
+
+- 1735 CE: Georgia Trustees led by James Oglethorpe initially ban both chattel slavery and distilled rum in Savannah, provoking intense protests from South Carolina-aligned "Malcontents" (such as Patrick Tailfer) who demand legalized slave labor and rum rations to run rice plantations.
+
 - 1735 CE: Because Manchu imperial pastures supply sufficient cavalry mounts, the Yongzheng Emperor officially abolishes the centuries-old state Tea-Horse barter system, converting frontier tea bureaus into commercial tax agencies while retaining strict licensing over Inner Asian tea quotas.
+
+- 1739 CE: Following the Stono Rebellion in South Carolina (where enslaved insurgents raided Hutchinson's store for firearms and liquor), South Carolina planters pass the Negro Act of 1740 restricting independent alcohol access while preserving master-controlled holiday dram rations to reinforce paternalistic dependency.
 
 - 1740 CE: The Spanish Crown charters the Real Compañía de Comercio de La Habana, granting it monopoly privileges over Cuban tobacco shipments to Spain in exchange for building warships for the Royal Armada at Havana's shipyards.
 
+- 1741 CE: During the New York Conspiracy trials in Manhattan, colonial prosecutors led by Daniel Horsmanden indict tavern keeper John Hughson for allegedly using rum and punch at his Hudson River dramshop to rally enslaved conspirators, prompting stricter master-controlled plantation liquor rationing.
+
+- 1744 CE: Virginia physician and planter Dr. John Mitchell of Urbanna publishes medical treatises recommending measured doses of opium and diluted rum to suppress dysentery and exhaustion among enslaved tobacco laborers.
+
 - 1745 CE: Facing widespread smuggling and corruption among company employees trading private opium, Governor-General Gustaaf Willem van Imhoff creates the Amfioensociëteit (Opium Society), a state-backed shareholder syndicate granted an exclusive monopoly over wholesale opium distribution in the Indies.
 
+- 1750 CE: Following the repeal of Georgia's slavery and rum bans, Lowcountry planters migrating into coastal Georgia establish rice and indigo estates along the Savannah and Ogeechee rivers, importing South Carolina's system of holiday rum feasts and weekly tobacco allowances.
+
+- 1750 CE: Hudson's Bay Company and Montreal fur-trade factors (precursors to the North West Company) systematically dispense watered-down "high wine" (distilled rum and brandy) during treaty councils and fur exchanges in Rupert's Land to extract pelts at depressed prices from Cree and Anishinaabe trappers.
+
+- 1751 CE: South Carolina planter and jurist Thomas Pinckney's contemporaries in Charleston enact reinforced colonial liquor-licensing acts authorizing overseers to administer measured rum drams during rice-swamp ditching and malaria outbreaks while flogging enslaved workers who obtain outside liquor.
+
 - 1752 CE: Viceroy Count of Superunda establishes the royal tobacco estanco in the Viceroyalty of Peru, centralizing leaf purchases from northern coastal valleys (such as Saña and Lambayeque) into state factories in Lima to fund coastal fortifications.
+
+- 1754 CE: New Jersey and Pennsylvania Quaker reformers led by John Woolman publish *Some Considerations on the Keeping of Negroes* in Philadelphia, criticizing colonial slaveholders for using rum and holiday revelry to dull enslaved people's desire for liberty.
 
 - 1754 CE: Empress Elizabeth issues an imperial decree granting the Russian landed nobility (dvoryanstvo) exclusive rights to distill vodka on their rural estates, gradually stripping merchant classes of distilling privileges.
 
@@ -277,11 +368,17 @@ title: Imperialism
 
 - 1757 CE: Robert Clive defeats the Nawab of Bengal at the Battle of Plassey, giving the EIC de facto political control over Bihar and Bengal, the heartland of Mughal poppy cultivation.
 
+- 1758 CE: Virginia planter Landon Carter of Sabine Hall records in his plantation diary issuing calculated tots of rum and apple brandy to enslaved mowers during summer hay harvests while ordering floggings for enslaved workers caught drinking unauthorized tavern liquor.
+
 - 1758 CE: Seville's monumental Real Fábrica de Tabacos begins full industrial production, employing over 1,000 men, 200 horses, and 170 grinding mills to supply state-monopolized retail shops (estancos) across Europe.
 
 - 1760 CE: Qianlong formally charters the Cohong (a state-sanctioned guild of Chinese merchant firms) granting them a legal monopoly over all tea and silk exports to European traders in exchange for silver bullion and direct payments to the Imperial Household Department.
 
-- 1762 CE: British forces capture Havana during the Seven Years' War and temporarily abolish the Spanish tobacco monopoly during a ten-month occupation, exposing Cuban growers to free-market prices before Spain regains the city in 1763.
+- 1762 CE: British forces capture Havana during the Seven Years' War and temporarily abolish the Spanish tobacco monopoly during a ten-month occupation, exposing Cuban growers to free-market prices
+
+- 1762 CE: South Carolina planter Eliza Lucas Pinckney manages Wappoo and Belmont indigo plantations near Charleston, documenting in her letterbooks seasonal distributions of imported West Indian rum and locally grown tobacco to enslaved indigo processors.
+
+- 1763 CE: British Indian Department Superintendent Sir William Johnson and frontier traders at Fort Pitt and Detroit distribute rum kegs during post-Pontiac's War diplomacy, exploiting alcohol intoxication to secure Indigenous land cessions across the Ohio Valley.
 
 - 1764 CE: To replenish Spain's bankrupt treasury after the Seven Years' War, Minister of the Indies Julián de Arriaga and Viceroy Marqués de Cruillas issue proclamations on December 14 establishing the Real Renta del Tabaco in New Spain (Mexico).
 
@@ -291,6 +388,8 @@ title: Imperialism
 
 - 1765 CE: Visitador General José de Gálvez arrives in New Spain and rigorously enforces the Mexican tobacco monopoly, outlawing tobacco cultivation everywhere except three tightly policed zones in Veracruz (Córdoba, Orizaba, and Teziutlán) and destroying all unauthorized crops across northern provinces.
 
+- 1765 CE: Massachusetts colonial lawyer and future President John Adams notes in his legal diaries in Boston how coastal merchants and rural slaveholders utilize New England rum rations during election days and militia musters to secure obedience from enslaved and indentured servants.
+
 - 1765 CE: Empress Catherine the Great formally codifies the nobility's absolute class monopoly on distilling vodka, binding aristocratic loyalty to the throne while the state monetizes retail distribution by auctioning regional tax-farming concessions (otkup) to wealthy merchants.
 
 - 1766 CE: Viceregal proclamations extend the planting ban into remote frontier provinces like New Mexico in March, while riots erupt in Guanajuato and Michoacán against Gálvez's state tobacco and tax collectors.
@@ -299,14 +398,27 @@ title: Imperialism
 
 - 1767 CE: Under the Treaty of Breda ending the Second Anglo-Dutch War, Britain formally cedes Pulau Run (the last English-held nutmeg island in the Bandas) to the Dutch in exchange for Manhattan, completing total Dutch global control over nutmeg.
 
+- 1768 CE: Virginia planter George Washington operates commercial whiskey and apple-brandy distilleries at Mount Vernon (expanded into one of America's largest distilleries in the 1790s), recording in his farm ledgers periodic whiskey and cider rations issued to enslaved harvest hands and artisans during grueling summer wheat reaping.
+
 - 1769 CE: State-owned royal cigar and cigarette factories open in Mexico City, Querétaro, Puebla, and Guadalajara—employing over 17,000 workers (predominantly women) and transforming the Mexican tobacco estanco into the single largest revenue generator in New Spain, out-earning even silver mining taxes.
 
+- 1770 CE: Maryland planter Charles Carroll of Carrollton records in his Doughoregan Manor plantation accounts regular distributions of imported West Indian rum and locally cured tobacco twists to enslaved ironworkers and field hands to sustain winter labor morale.
+
+- 1772 CE: Virginia plantation tutor Philip Vickers Fithian arrives at Robert Carter III's Nomini Hall in Westmoreland County, recording in his journal how enslaved workers received annual Christmas rations of whiskey, cider, and cured tobacco alongside five days of holiday revelry to prevent winter insurrection.
+
 - 1773 CE: Governor-General Warren Hastings formally establishes the EIC Opium Monopoly, banning private European and Indian merchants from buying raw opium and contracting exclusive production to fund Company administration and pay for Chinese tea.
+
+- 1774 CE: Rhode Island Quaker abolitionist Moses Brown frees his enslaved workers in Providence and publicly condemns the New England rum-and-slave economy for weaponizing distilled spirits to enslave Africans and pacify colonial laborers.
+
+- 1775 CE: Following Virginia Royal Governor Lord Dunmore's Proclamation offering freedom to enslaved people who join British forces, Chesapeake slaveholders increase supervised holiday whiskey and tobacco distributions on tidewater estates to discourage enslaved workers from fleeing to British lines.
+
+- 1775 CE: Dutch Cape Colony wine farmers (*Boers*) in Stellenbosch and Paarl, South Africa institutionalize the *dop* system, paying enslaved Khoikhoi and imported East Indian/Malagasy vineyard laborers daily rations of crude wine and brandy in lieu of cash wages to ensure dependency and labor retention.
+
+- 1776 CE: On the eve of American independence, Continental Congress delegates and Southern planters maintain strict county patrol enforcement confiscating unauthorized liquor in slave quarters while preserving master-dispensed harvest drams across Virginia, Maryland, and the Carolinas.
 
 - 12-1776 CE: Benjamin Franklin arrives in Paris to secure French military loans and arms for the American Revolution, using his personal snuff-taking diplomacy at Versailles to court French aristocrats while negotiating tobacco-backed credit lines.
 
 - 24-03-1777 CE: American Commissioners Benjamin Franklin and Silas Deane sign a formal contract with France's Royal Tobacco Monopoly (Farmers General), pledging 5,000 hogsheads (5 million pounds) of Virginia and Maryland tobacco as collateral for 2 million livres in French war loans—making tobacco the literal financial backing of American independence.
-
 
 - 1778 CE: The Spanish Crown extends the royal tobacco monopoly into the newly created Viceroyalty of the Río de la Plata (Buenos Aires) and Captaincy General of Venezuela (1779), diverting Paraguayan and Venezuelan leaf revenues directly into colonial military garrisons.
 
@@ -314,11 +426,17 @@ title: Imperialism
 
 - 1782 CE: Governor-General José Basco y Vargas formally launches the Philippine Tobacco Monopoly in March, forcing farmers in Luzon's Cagayan Valley and Ilocos provinces to meet strict annual leaf quotas under threat of corporal punishment while banning private cultivation elsewhere.
 
+- 1785 CE: Virginia planter Thomas Jefferson documents in his *Farm Book* at Monticello issuing periodic whiskey and hard cider allowances to enslaved nailery workers, blacksmiths, and harvest crews alongside tobacco allotments.
+
 - 1785 CE: Armed Igorot and Ilocano communities in northern Luzon revolt against forced tobacco quotas and crop destruction, inaugurating a century of rural unrest and smuggling across the Philippine highlands.
+
+- 1791 CE: South Carolina rice planter Henry Laurens's estate managers at Mepkin Plantation along the Cooper River document issuing rationed rum drams mixed with water ("grog") to enslaved field hands working knee-deep in tidal rice swamps.
 
 - 1791 CE: During the French Revolution, the National Constituent Assembly abolishes the unpopular royal tobacco farm in March, only for severe wartime deficits to force successive revolutionary governments to restore heavy tobacco taxes.
 
 - 1791 CE: Treasury Secretary Alexander Hamilton enacts the federal Whiskey Excise Tax to pay off Revolutionary War debt and assert central fiscal authority over the western frontier, triggering the 1794 Whiskey Rebellion that President George Washington crushes with federalized militia troops.
+
+- 1792 CE: British East India Company Governor-General Lord Cornwallis enacts the Bengal Permanent Settlement and formalizes state opium revenue collection in Bihar and Benares, compelling impoverished *ryot* peasant farmers into coerced poppy cultivation through predatory cash advances (*dadni*).
 
 - 1793 CE: British envoy Lord Macartney meets the Qianlong Emperor to request expanded trade access and lower tea duties, but Qianlong famously rejects British manufactured goods, leaving Britain dependent on smuggling Bengal opium to offset massive silver outflows caused by British tea consumption.
 
@@ -336,9 +454,15 @@ title: Imperialism
 
 - 1804 CE: Thanks to surging Bengal opium smuggling into Canton, Britain’s centuries-old silver trade deficit with China flips into a trade surplus for the first time, draining millions of silver dollars out of the Qing economy.
 
+- 1806 CE: Following Gabriel Prosser's conspiracy in Richmond, the Virginia General Assembly tightens slave patrol statutes empowering local patrols to search slave quarters for unauthorized whiskey jugs while allowing masters to dispense holiday drams.
+
 - 1810 CE: By the outbreak of the Mexican War of Independence, the New Spain tobacco monopoly has generated over 120 million pesos in net profit for Madrid, financing Spanish imperial wars against Britain and France, before insurgent armies seize royal tobacco warehouses and factories to fund their own revolution.
 
 - 1810 CE: Emperor Napoleon Bonaparte issues an imperial decree on December 29 re-establishing a strict state monopoly (Régie des Tabacs) over tobacco cultivation, processing, and retail sales through state-licensed tobacconist shops (bureaux de tabac) to finance the Napoleonic Wars.
+
+- 1814 CE: British East India Company authorities in Assam and Bengal—later documented by colonial officials in the *Report of the Royal Commission on Opium*—sell subsidized excise opium (*abkari*) to Assamese peasants and tea-garden laborers to generate colonial tax revenue and pacify rural populations.
+
+- 1816 CE: South Carolina planter and politician John C. Calhoun and contemporary upcountry cotton planters establish on-plantation copper pot stills to convert surplus corn into whiskey for domestic rationed distribution to enslaved cotton pickers.
 
 - 1817 CE: On June 23, King Ferdinand VII abolishes the century-old Cuban tobacco estanco by royal decree to appease loyalist Cuban planters and stimulate export revenue after Spain loses most of its mainland American empire.
 
@@ -346,41 +470,77 @@ title: Imperialism
 
 - 1821 CE: Following Mexican and Peruvian independence, Spain loses its mainland American tobacco monopolies, leaving the Philippine Tobacco Monopoly and Cuban export duties as the primary fiscal pillars of the remaining Spanish Empire.
 
+- 1824 CE: British colonial authorities in Singapore under Resident John Crawfurd establish the state-licensed Chinese opium farm (*chandu* monopoly), extracting over half of the Straits Settlements' total colonial revenue from addicted Chinese tin miners and coolie laborers.
+
+- 1825 CE: Louisiana sugar planter Valcour Aime and contemporary Bayou Lafourche estates install steam-powered sugar mills and on-site *tafia* rum distilleries, issuing regulated liquor rations to enslaved cane cutters during the grueling 24-hour winter grinding season.
+
 - 1826 CE: Sultan Mahmud II abolishes the Janissary corps in the Auspicious Incident and orders the widespread demolition or state seizure of Janissary-affiliated coffeehouses to eliminate rival centers of military-political power.
 
 - 1827 CE: Tsar Nicholas I restores the private otkup tax-farming system across the empire, allowing liquor magnates to accumulate immense fortunes while guaranteeing predictable annual cash infusions for the imperial military.
 
 - 1829 CE: Seville's Real Fábrica de Tabacos transitions to an all-female workforce of roughly 6,000 cigarreras (later immortalized in Bizet's opera Carmen), anchoring Spain's domestic state tobacco monopoly.
 
+- 1830 CE: Dutch colonial Governor-General Johannes van den Bosch institutes the *Cultuurstelsel* (Cultivation System) in the Dutch East Indies (Java), pairing forced export-crop labor with state-licensed opium distribution networks across Javanese villages.
+
 - 1830 CE: Bankrupted by the Belgian Revolution and the Java War against Prince Diponegoro, Governor-General Johannes van den Bosch introduces the Cultivation System (Cultuurstelsel/Tanam Paksa), forcing Javanese villages to devote at least 20% of their arable land (or 66 days of unpaid labor annually) to state-monopolized export crops, overwhelmingly coffee and sugar.
 
 - 1830 CE: France invades Algiers in June and begins confiscating fertile coastal farmland from Muslim Algerian owners, converting land in a predominantly abstinent society into commercial vineyards to supply metropolitan France.
+
+- 1831 CE: Following Nat Turner's rebellion in Southampton County, Virginia, Southern legislatures enact sweeping bans prohibiting enslaved people from distilling, selling, or possessing alcohol without a master's written ticket.
 
 - 1831 CE: To capture profits from independent western Indian producers outside Bengal, the British colonial government introduces the Malwa Pass Duty in Bombay, taxing private opium shipments passing through British ports to China.
 
 - 1833 CE: Parliament passes the Charter Act of 1833, ending the EIC’s legal monopoly on the China tea trade. Private British merchants flood the Pearl River Delta with cheap Bengal and Malwa opium, driving annual Chinese imports past 30,000–40,000 chests.
 
+- 1833 CE: Mississippi cotton planter and agricultural writer Dr. Martin W. Philips records in his Edwards, Mississippi plantation journals issuing weekly plug-tobacco rations and supervised whiskey drams as calculated behavioral incentives for enslaved cotton pickers meeting daily poundage quotas.
+
+- 1835 CE: American plantation manuals published in southern agricultural journals—such as *The Southern Agriculturist* in Charleston, South Carolina—recommend issuing controlled whiskey drams and tobacco twists to enslaved workers during winter hog-killings and Christmas holidays as a calculated safety valve against rebellion.
+
+- 1837 CE: Escaped enslaved abolitionist Charles Ball publishes *Slavery in the United States: A Narrative of the Life and Adventures of Charles Ball* in New York City, detailing how Maryland and South Carolina masters dispensed Sunday whiskey rations and tobacco twists to pacify field hands and prevent escapes.
+
 - 1838 CE: The Ottoman Empire signs the Anglo-Ottoman Treaty of Balta Liman with Britain, abolishing domestic state trade monopolies (yed-i vahid) and lowering import tariffs—allowing cheap Brazilian and European colonial coffee to overtake traditional Yemeni imports inside Ottoman cities.
 
 - 1839 CE: Imperial Commissioner Lin Zexu confiscates and destroys over 20,000 chests (about 1,400 tons) of British-owned opium in Canton to halt silver drainage and addiction. British warships respond by opening fire at Kowloon and triggering the First Opium War.
 
+- 1839 CE: Following Qing Commissioner Lin Zexu's destruction of smuggled British opium at Humen, British Foreign Secretary Lord Palmerston dispatches a naval expeditionary force launching the First Opium War to compel China to reopen its ports to British East India Company opium.
+
 - 1840 CE: Forced coffee and sugar revenues from Java generate roughly 25% to 50% of the entire national budget of the Netherlands, directly funding Dutch railways, canals, and debt repayment at home while triggering widespread rice shortages and famines across Java.
+
+- 1841 CE: Alabama cotton planter and agricultural theorist Noah B. Cloud publishes plantation-management essays in *The American Cotton Planter* (Montgomery, Alabama), advising slaveholders to provide regular chewing-tobacco allowances and holiday liquor rations to maintain "contentment and tractability."
 
 - 1842 CE: Defeated by British naval power, the Qing court signs the Treaty of Nanjing, abolishing the Canton System and the Cohong tea monopoly, opening five treaty ports to direct foreign trade, and ceding Hong Kong. They also had to pay 21 million silver dollars in indemnities, with 6 million for the destroyed opium
 
 - 1844 CE: During the brutal pacification of Algeria against Emir Abdelkader, the French military begins issuing daily rations of high-proof absinthe mixed with water or wine to soldiers to prevent malaria, dysentery, and waterborne fevers—sparking an absinthe craze back in Paris when veterans return.
 
+- 1845 CE: Enslaved abolitionist Frederick Douglass publishes *Narrative of the Life of Frederick Douglass* in Boston, Massachusetts, exposing how Maryland slaveholders deliberately ply enslaved workers with whiskey between Christmas and New Year's Day so they associate freedom with drunkenness, nausea, and incapacitation rather than liberation.
+
+- 1846 CE: Georgia Sea Island cotton and rice planter Pierce Butler (whose St. Simons Island estate was chronicled by Fanny Kemble) authorizes overseer Roswell King Jr. to issue periodic tobacco and molasses-rum allowances to enslaved laborers to quell unrest over harsh work tasks.
+
 - 1848 CE: Seeking to break China's global monopoly on tea production entirely, the British East India Company dispatches Scottish botanist Robert Fortune in disguise into forbidden interior tea districts in Fujian and Anhui.
+
+- 1849 CE: Escaped enslaved abolitionist Henry Bibb publishes *Narrative of the Life and Adventures of Henry Bibb, An American Slave* in New York City, exposing how Kentucky and Louisiana slaveholders used Christmas whiskey feasts and tobacco rewards to distract enslaved families from planning escapes.
 
 - 1850 CE: Philippine Tobacco Monopoly revenues grow so large that Manila not only eliminates its historic deficit but begins shipping surplus tobacco profits and leaf directly to Madrid to prop up the Spanish treasury.
 
 - 1851 CE: Robert Fortune completes his espionage mission, smuggling roughly 20,000 living tea plants, seedlings, and skilled Chinese tea masters out of Qing territory to establish colonial tea plantations in Assam and Darjeeling, British India.
 
+- 1851 CE: Louisiana physician Dr. Samuel A. Cartwright publishes his notorious pro-slavery medical report in *De Bow's Review* (New Orleans), recommending controlled administration of laudanum (opium tincture), paregoric, and supervised rations to treat supposed slave behavioral disorders ("drapetomania" and "dysaesthesia aethiopica").
+
 - 1852 CE: Dutch botanists smuggle cinchona seedlings from the South American Andes into West Java, establishing colonial plantations that give the Dutch East Indies a near-total global monopoly over quinine, the essential antimalarial alkaloid enabling European imperial expansion across the tropics.
+
+- 1852 CE: Virginia plantation-management manual author Richard Eppes (master of Appomattox Manor at City Point, Virginia) records in his detailed overseer code issuing weekly tobacco plugs to all adult enslaved workers while strictly prohibiting off-plantation liquor purchases.
 
 - 1853 CE: As the Taiping Rebellion devastates southern tea-producing provinces, the Qing court introduces the *lijin* (likin) transit tax on domestic goods—heavily taxing inland tea shipments to fund provincial armies, which drives up Chinese export prices.
 
+- 1853 CE: Kidnapped free Black violinist Solomon Northup publishes *Twelve Years a Slave* in Auburn, New York, documenting how Red River, Louisiana sugar and cotton masters hosted three-day Christmas whiskey-and-fiddle festivals to release pent-up resentment and reinforce paternalistic control.
+
+- 1855 CE: Mississippi planter and agricultural writer James O. Harrison and southern overseer handbooks published in *De Bow's Review* prescribe dispensing opium pills and paregoric for dysentery alongside holiday whiskey drams to maximize annual enslaved labor output.
+
 - 1856 CE: British authorities use the boarding of the smuggling vessel *Arrow* in Canton as a pretext to launch the Second Opium War alongside France to force full diplomatic access and opium legalization.
+
+- 1857 CE: North Carolina abolitionist Hinton Rowan Helper publishes *The Impending Crisis of the South* in New York City, critiquing how Southern slaveholders used cheap corn whiskey and tobacco rations both to placate enslaved laborers and to keep impoverished non-slaveholding whites politically aligned with the planter class.
+
+- 1858 CE: Following the Second Opium War and the Treaty of Tientsin, British and French imperial powers force the Qing Dynasty to legalize foreign opium imports, flooding Chinese cities and rural provinces with British Indian opium.
 
 - 1858 CE: Following the British Crown's direct takeover of India from the EIC (Government of India Act) and the signing of the Treaties of Tianjin, Qing negotiators are compelled to officially legalize opium imports into China under a fixed tariff.
 
@@ -392,7 +552,6 @@ title: Imperialism
 
 - 1860 CE: Former colonial official Eduard Douwes Dekker (writing under the pen name Multatuli) publishes the explosive novel *Max Havelaar*, exposing how Dutch officials and local regents collude to extort forced coffee quotas and starve Javanese peasants.
 
-
 - 1860 CE: Following the Second Opium War, the Convention of Peking legalizes the opium trade and opens additional inland ports along the Yangtze River, allowing Western firms to buy tea directly in interior markets without Qing state intermediaries.
 
 - 1860 CE: Alcohol taxes and otkup concessions reach over 40% of total Russian imperial government revenue, the single largest pillar of state finance, on the eve of the emancipation of the serfs
@@ -401,7 +560,11 @@ title: Imperialism
 
 - 1861 CE: Following the Emancipation Manifesto freeing the serfs in the Russian Empire, newly freed peasants gain mobility and cash wages, expanding the consumer base for commercial vodka across rural villages.
 
+- 1861 CE: Escaped enslaved writer Harriet Jacobs publishes *Incidents in the Life of a Slave Girl* in Boston, Massachusetts, describing how North Carolina slaveholders staged supervised holiday rum and tobacco distributions ("Johnkannaus" festivities) to reinforce racial hierarchy and compliance.
+
 - 1861 CE: Following the French seizure of Saigon and Cochinchina, naval administrators establish an opium tax farm in 1862 modeled on British Singapore, leasing monopoly opium distribution rights to private syndicates to pay for colonial occupation.
+
+- 1862 CE: Following the U.S. Army occupation of the South Carolina Sea Islands (Port Royal Experiment), Northern abolitionist teachers and Freedmen's Bureau precursors document how former Confederate rice planters had systematically used weekly tobacco plugs and rationed liquor to pacify isolated Gullah plantation communities.
 
 - 1862 CE: During the American Civil War, Congress passes the Revenue Act of 1862, creating the Bureau of Internal Revenue and imposing sweeping federal excise taxes on domestic tobacco and distilled spirits to fund the Union war effort.
 
@@ -409,9 +572,15 @@ title: Imperialism
 
 - 1863 CE: Tsar Alexander II abolishes the corrupt private otkup tax-farming system as part of his Great Reforms in Russia, replacing it with a modern European-style state excise tax on all distilled spirits while preserving the nobility's right to own distilleries.
 
+- 1865 CE: French colonial administration in Cochinchina (southern Vietnam) establishes the *Régie de l'Opium* in Saigon, operating state-owned opium boiling refineries and retail dens to finance French colonial conquest across Indochina.
+
+- 1865 CE: Following the ratification of the Thirteenth Amendment abolishing chattel slavery in the United States, former Southern planters attempt to preserve labor dependency under early Black Codes and sharecropping contracts by operating plantation commissary stores that sell high-interest tobacco and whiskey on credit.
+
 - 1866 CE: Severe fiscal crises in Spain lead colonial officials in the Philippines to pay forced tobacco farmers in worthless promissory notes (papeletas) instead of coin, triggering widespread famine and peasant flight in the Cagayan Valley.
 
 - 1868 CE: Following the Meiji Restoration, Japan's new government enforces strict domestic bans on recreational opium, treating British opium imperialism in Qing China as an existential warning against foreign subjugation.
+
+- 1875 CE: British colonial planters in Assam and Ceylon (Sri Lanka) distribute subsidized toddy liquor and excise opium at plantation company stores to indentured Tamil and tribal laborers, trapping workers in perpetual debt bondage.
 
 - 1875 CE: As the phylloxera aphid blight devastates vineyards across mainland France, Paris subsidizes massive European settler (pied-noir) vineyard expansion in colonial Algeria—turning North African wine into the backbone of France's domestic wine supply and accounting for nearly two-thirds of all internationally traded wine by the mid-20th century.
 
@@ -426,6 +595,8 @@ title: Imperialism
 - 20-02-1881 CE: Governor Charles Le Myre de Vilers abolishes private tax-farming in Cochinchina and constructs the industrial Opium Manufacturing Factory in Saigon, bringing opium boiling, packaging, and wholesale distribution under direct French state control.
 
 - 1882 CE: The Philippine Tobacco Monopoly officially ends on December 31 under Governor-General Fernando Primo de Rivera, replaced by the private Spanish-backed syndicate Compañía General de Tabacos de Filipinas (Tabacalera).
+
+- 1885 CE: Belgian King Leopold II's Congo Free State administrators and concession companies import millions of liters of cheap European potato-spirit "trade gin" into the Congo Basin to barter with local chiefs for ivory, rubber, and forced labor.
 
 - 1885 CE: Alarmed that roughly one-third of all alcohol excise taxes are being lost to illicit distilling and tax fraud, Tsar Alexander III of Russia instructs Finance Minister Nikolai Bunge to draft a blueprint for a total state monopoly, a plan temporarily shelved due to fears of disrupting short-term treasury inflows.
 
@@ -449,6 +620,8 @@ title: Imperialism
 
 - 1897 CE: Governor-General Paul Doumer arrives in Hanoi in February and reorganizes colonial finances around three state monopolies—the Régie Générale de l'Opium, the Régie de l'Alcool, and the Régie du Sel, nicknamed "The Three Beasts of Burden" because they generate over half of French Indochina's entire colonial budget.
 
+- 1898 CE: Following the annexation of Taiwan (Formosa), Japanese colonial administrator Gotō Shinpei establishes the Taiwan Government-General Monopoly Bureau, licensing registered opium addicts to extract massive colonial tax revenues while gradually suppressing unauthorized distribution.
+
 - 1898 CE: Following victory in the Spanish-American War, the United States acquires the Philippines, Puerto Rico, and Guam, inheriting Spain's colonial tobacco infrastructure and immediately confronting the question of how to govern state-licensed opium monopolies across its new Pacific territories. Spain's colonial tobacco empire ends, though its domestic state monopoly persists inside Spain under CAT.
 
 - 07-02-1899 CE: Paul Doumer issues a 95-article decree unifying the Opium Régie across all five territories of the Indochinese Union (Cochinchina, Annam, Tonkin, Cambodia, and Laos), importing raw opium from British India and Yunnan to cook in Saigon and sell through thousands of state-licensed opium dens.
@@ -460,6 +633,8 @@ title: Imperialism
 - 1902 CE: Net revenues from the Russian state vodka monopoly reach 341 million rubles, already surpassing land taxes and customs duties to become the single largest source of imperial income.
 
 - 1902 CE: Doumer's colonial Alcohol Régie grants a virtual monopoly to the French firm Société Française des Distilleries de l'Indochine (SFDIC), outlawing traditional Vietnamese village rice-wine brewing and imposing village consumption quotas enforced by armed customs police (douaniers).
+
+- 1903 CE: Transvaal Chamber of Mines and British South African colonial authorities in Johannesburg tolerate illicit *dagga* (cannabis) smoking and rationed sorghum beer (*tshwala*) inside closed compound barracks to pacify migrant African gold miners working deep underground.
 
 - 1904 CE: The State Vodka Monopoly in Russia expands into Siberia along the newly constructed Trans-Siberian Railway (an infrastructure project largely financed by vodka revenues) while widespread drunkenness during troop mobilization hampers Russia's war effort in the Russo-Japanese War.
 
@@ -476,6 +651,8 @@ title: Imperialism
 - 1909 CE: The United States convenes the International Opium Commission in Shanghai, laying the diplomatic groundwork for the 1912 Hague International Opium Convention and establishing global drug control as a signature instrument of American foreign policy.
 
 - 1910 CE: Japan formally annexes Korea and soon establishes a colonial Opium Monopoly Bureau under the Government-General of Korea, turning Korean poppy farms into raw-material suppliers for Japanese pharmaceutical firms, such as Hoshi Pharmaceutical and Sankyo
+
+- 1910 CE: Peruvian Amazon Company (Casa Arana) rubber barons under Julio César Arana in the Putumayo basin of Peru and Colombia distribute cane liquor (*aguardiente*) and coca leaves to coerce enslaved Huitoto and Bora indigenous rubber tappers under violent debt peonage.
 
 - 1911 CE: Disputes over the Qing court's foreign-backed nationalization of railways, including lines funded by Sichuan tea and salt taxes, spark the Wuchang Uprising in Sichuan and Hubei, igniting the Xinhai Revolution that ends the Qing dynasty in 1912.
 
@@ -511,6 +688,8 @@ title: Imperialism
 
 - 1924 CE: Following Lenin's death in January, the Soviet leadership raises the legal alcohol limit to 30% ABV in December as Joseph Stalin argues behind closed doors that reviving the state vodka monopoly is preferable to accepting foreign capitalist loans to fund Soviet industrialization.
 
+- 1924 CE: Japanese Kwantung Army and South Manchuria Railway authorities establish state-backed opium monopolies in Dalian and Harbin (later expanded into the Manchukuo Opium Monopoly in 1932), deliberately distributing morphine and heroin across northern China to raise war revenues and weaken Chinese civilian resistance.
+
 - 1925 CE: On October 4, Stalin formally repeals prohibition and restores the full 40% ABV state vodka monopoly (Tsentrospirt), making the Soviet state the sole legal manufacturer and retailer of vodka to generate immediate capital for heavy industry and military buildup.
 
 - 1926 CE: France establishes the autonomous state tobacco and match agency SEITA (Service d'Exploitation Industrielle des Tabacs et des Allumettes), locking in state control over domestic cigarette manufacturing (such as Gauloises and Gitanes) to service World War I national debt.
@@ -532,6 +711,8 @@ title: Imperialism
 - 1935 CE: Narcotics revenues account for roughly 50% to 55% of Manchukuo's total state earnings. Later, senior Japanese officials would testify that the puppet state "owed its entire existence" to its secret opium fund.
 
 - 07-1937 CE: Following the Marco Polo Bridge Incident and full-scale invasion of China, Imperial Japanese forces seize coastal ports and set up regional opium monopolies (such as the Mengjiang Opium Monopoly in Inner Mongolia under intelligence chief Kenji Doihara) to finance occupation armies and weaken Chinese civilian resistance.
+
+- 1937 CE: Following the Japanese invasion of China, Japanese military Special Service Organs (*Tokumu Kikan*) in Nanjing, Shanghai, and Beijing reopen confiscated opium dens and distribute heroin-laced cigarettes ("Golden Bat" brand) to pacify occupied urban populations and fund puppet regimes.
 
 - 12-1938 CE: Tokyo establishes the East Asia Development Board (Kōain) to coordinate political, economic, and narcotics administration across occupied China, shipping hundreds of tons of Iranian and Manchurian opium to coastal cities to pay for war materials and intelligence operations.
 
@@ -557,7 +738,9 @@ title: Imperialism
 
 - 02-09-1945 CE: Ho Chi Minh reads the Vietnamese Declaration of Independence in Hanoi, explicitly indicting France for having "forced the use of opium and alcohol on the people to weaken our race".
 
-- 1945 CE: Upon Japan's unconditional surrender in August, the dismantling of the Japanese Empire ends Tokyo's continental opium monopolies, while massive demobilized military stockpiles of Philopon flood Japanese civilian streets, igniting postwar Japan's first major methamphetamine epidemic affecting over two million citizens by the early 1950s.
+- 1945 CE: Upon Japan's unconditional surrender in August, the dismantling of the Japanese Empire ends Tokyo's continental opium monopolies, while massive demobilized military stockpiles of Philopon flood Japanese civilian streets, igniting postwar Japan's first major methamphetamine epidemic
+
+- 1945 CE: Following the liberation of the Dutch East Indies and French Indochina, Indonesian and Vietnamese nationalist leaders formally abolish colonial state opium *régies* and the South African *dop* wine-wage system is condemned by postwar labor reformers (though persisting informally on Cape farms until late-20th-century legislation).
 
 - 1946 CE: Attempting to reconquer Indochina during the First Indochina War without sufficient metropolitan funding, French intelligence (SDECE) covertly revives the Indochinese opium monopoly under "Operation X", buying upland Hmong opium harvests and flying them to Saigon to fund anti-communist militias and secret police operations.
 

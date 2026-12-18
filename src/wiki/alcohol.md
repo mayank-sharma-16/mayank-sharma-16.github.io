@@ -47,3 +47,4 @@ In the context of chemistry, alcohol actually refers to a class of chemicals tha
 - 1793 CE: Scottish physician Thomas Trotter submits his Edinburgh medical thesis *De Ebrietate* 
 
 - 1804 CE: Thomas Trotter's 1793 medical thesis is published in English in 1804 as *An Essay, Medical, Philosophical, and Chemical, on Drunkenness*, explicitly defining habitual drunkenness as a "disease of the mind."
+
