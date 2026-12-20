@@ -9,198 +9,212 @@ The National Cancer Institute defines "disorder":
 
 If you read the entry on [[disease|disease]], the two definitions sound essentially synonymous. Diseases, disorders, and [[disability|disabilities]] all overlap and connect with each other. Generally, diseases involve an observable physiological or psychological source of abnormality, like cell damage from bodily trauma or pathogens like bacteria and viruses. Disorders refer to collections of symptoms that are abnormal, which may or may not be caused by a disease. Disabilities involve some incongruence between one's body and one's environment such that the body is not able to function as other bodies do, and they may be caused by a disease or described by a disorder.
 
-# List
-
-## International Classification of Diseases
-
-### ICD-11 TM2
-- anavasthitacittatvam 
-- Apiniyāca caṉṉi
-- atattvābhiniveśaḥ
-- Āvuru pittam
-- atipralāpaḥ 
-- buddhisaṁmōhaḥ 
-- Caṉṉi nōy
-- Cūtikāvātam 
-- dīnatā
-- ekhtelAt-e zehn
-- Hadhayān
-- Illat Nāfikha
-- Ikhtināq al-Raḥim
-- Ikhtlāṭ al-Dhahn
-- Junūn
-- kaphaja-unmādaḥ
-- khiyAlAt-e bAteleh
-- Kirikai
-- mahāgadaḥ
-- Mālankhūliyā
-- Mālankhūliyā Balghamī
-- Mālankhūliyā Damawī
-- Mālankhūliya Marāqī
-- Mālankhūliyā Ṣafrāwī
-- Mālankhūliyā Sawdāwī
-- Marāqiyya
-- Mārkka pittam
-- Nafkh Marāqī
-- Nisyān
-- Nisyān Bārid Raṭb
-- Nisyān Bārid Yābis
-- Nisyān Ḥārr Yābis
-- Piramai 
-- pralāpakaḥ
-- Sharsūfiya
-- Takhayyulāt
-- Tamanta pittam
-- unmādaḥ 
-- Uṉmāta pittam
-- Uṉmatam 
-- Veṟi 
-- Vikāra pittam
-- Vikāram
-- viṣādaḥ
-- Waswās
-- waswAs-e sowdAwi
+# Lists
 
 ## Diagnostic and Statistical Manual of Mental Disorders (DSM)
 
-### DSM-5-TR
+### DSM-5-TR Mental Disorders
+- Anxiety Disorders
+  - [[agoraphobia|Agoraphobia]]
+  - [[generalized-anxiety-disorder|Generalized anxiety disorder]]
+  - Panic disorder
+  - Specific learning disorder
+  - Selective mutism
+  - Separation anxiety disorder
+  - Specific phobia
+  - Social anxiety disorder (social phobia)
+  - Specific phobia
+- [[bipolar-disorder|Bipolar Disorders]]
+  - Bipolar I disorder
+  - Bipolar II disorder
+  - Cyclothymic disorder
+- Communication Disorders
+  - [[adult-onset-fluency-disorder|Adult-onset fluency disorder]]
+  - [[childhood-onset-fluency-disorder|Childhood-onset fluency disorder (stuttering)]]
+  - Language disorder
+  - Social (pragmatic) communication disorder
+  - Speech sound disorder
+- [[depersonalization|Depersonalization]]/derealization disorder
+- Depressive Disorders
+  - Disruptive mood dysregulation disorder
+  - [[depression|Major depressive disorder]]
+  - Persistent depressive disorder (dysthymia)
+  - Premenstrual dysphoric disorder
+- Disruptive, Impulse-Control, and Conduct Disorders
+  - [[antisocial|Antisocial]] personality disorder
+  - [[conduct-disorder|Conduct disorder]]
+  - Intermittent explosive disorder
+  - Kleptomania
+  - Oppositional defiant disorder
+  - Pyromania
+- Dissociative Disorders
+  - Dissociative amnesia
+  - Dissociative identity disorder
+- Elimination Disorders
+  - Encopresis
+  - Enuresis
+- Feeding and Eating Disorders
+  - [[anorexia-nervosa|Anorexia nervosa]]
+  - [[avoidant-restrictive-food-intake-disorder|Avoidant/restrictive food intake disorder]]
+  - [[bulimia-nervosa|Bulimia nervosa]]
+  - [[binge-eating-disorder|Binge-eating disorder]]
+  - Pica
+  - Rumination disorder
+- [[Gender|gender]] dysphoria
+- Neurocognitive Disorders
+  - Major frontotemporal neurocognitive disorder
+  - Major vascular neurocognitive disorder
+  - Mild neurocognitive disorder
+- Neurodevelopmental Disorders
+  - [[attention-deficit-attention-disorder|Attention-deficit/hyperactivity disorder (ADHD)]]
+  - [[autism-spectrum-disorder|Autism spectrum disorder]]
+  - Global development delay
+  - Intellectual disability
+  - Motor Disorders
+    - Developmental coordination disorder
+    - Persistent (chronic) motor or vocal tic disord
+    - Provisional tic disorder
+    - Stereotypic movement disorder
+    - Tourette's disorder
+- Obsessive-Compulsive Disorders
+  - [[body-dysmorphic-disorder|Body Dysmorphic Disorder]]
+  - [[excoriation-disorder|Excoriation (skin-picking) disorder]]
+  - Hoarding disorder
+  - Obsessive-Compulsive Disorders
+  - Trichotillomania (hair-pulling disorder)
+- Paraphilic Disorders
+  - Exhibitionistic disorder
+  - Fetishistic disorder
+  - Frotteuristic disorder
+  - Pedophilic disorder
+  - Sexual masochism disorder
+  - Sexual sadism disorder
+  - Transvestic disorder
+  - Voyeuristic disorder
+- Personality disorders
+  - Cluster A
+    - Paranoid personality disorder (PPD)
+    - Schizoid personality disorder
+    - Schizotypal personality disorder
+  - Cluster B
+    - [[antisocial|Antisocial]] personality disorder
+    - [[borderline-personality-disorder|Borderline personality disorder]] (BPD)
+    - Histrionic personality disorder
+    - Narcissistic Personality Disorder (NPD)
+  - Cluster C
+    - [[avoidant-personality-disorder|Avoidant personality disorder]]
+    - Dependent personality disorder
+    - Obsessive-compulsive personality disorder (OCPD)
+- Schizophrenia Spectrum and Other Psychotic Disorders
+  - [[delusion|Delusional]] disorder
+  - Psychotic disorder
+  - Schizoaffective disorder
+  - [[Schizophrenia|schizophrenia]]
+  - Schizophreniform disorder
+- Sexual Dysfunctions
+  - Erectile disorder
+  - Female orgasmic disorder
+  - Female sexual interest/arousal disorder
+  - Male hypoactive sexual desire disorder
+  - Genito-pelvic pain/penetration disorder
+  - Premature ejaculation
+- Sleep-Wake Disorders
+  - [[circadian-rhythm-sleep-wake-disorders|Circadian rhythm sleep-wake disorders (CRSWDs)]]
+    - Advanced sleep-wake phase disorder
+    - Delayed sleep-wake phase disorder
+    - Jet lag disorder
+    - Irregular sleep-wake rhythm disorder
+    - Non-24-hour sleep-wake rhythm disorder
+    - Rapid eye movement sleep behavior disorder
+    - Shift work disorder
+  - Hypersomnolence disorder
+  - Insomnia disorder
+  - Narcolepsy
+  - Nightmare disorder
+  - Non-rapid eye movement sleep arousal disorders
+  - Restless legs syndrome
+- Somatic Symptom and Related Disorders
+  - Conversion disorder
+  - Factitious disorder
+  - Illness anxiety disorder
+  - Somatic symptom disorder
+- Substance-Related and Addictive Disorders
+  - [[alcohol-use-disorder|Alcohol use disorder]]
+  - [[amphetamine-use-disorder|Amphetamine use disorder]]
+  - [[brief-psychotic-disorder|Brief psychotic disorder]]
+  - [[cannabis-use-disorder|Cannabis use disorder]]
+  - [[gambling-disorder|Gambling disorder]]
+  - Hallucinogen-Related Disorders
+    - Hallucinogen persisting perception disorder
+    - Phencyclidine use disorder
+  - Inhalant-Related Disorders
+    - Inhalant intoxication
+    - Inhalant Use Disorder
+  - [[cocaine|Cocaine]] use disorder
+  - Opioid-Related Disorders
+    - Opioid intoxication
+    - Opioid use disorder
+  - Sedative, hypnotic, or anxiolytic use disorder
+  - [[stimulant|Stimulant]] use disorder
+  - [[tobacco|Tobacco]] use disorder
+- Trauma- and Stressor- Related Disorders
+  - [[acute-stress-disorder|Acute stress disorder]]: a trauma and stress-based diagnosis for severe reactions that start after a traumatic event and last up to a month. 
+  - [[adjustment-disorder|Adjustment disorder]]
+  - Disinhibited social engagement disorder
+  - Posttraumatic stress disorder (PTSD)
+  - Prolonged grief disorder
+  - Reactive attachment disorder
+
+#### DSM-5-TR Medication-Induced Movement Disorders and Other Adverse Effects of Medication
+  - Antidepressant discontinuation syndrome
+  - Medication-induced acute akathisia
+  - Medication-induced acute dystonia
+  - Medication-induced postural tremor
+  - Neuroleptic malignant syndrome
+  - Neuroleptic-induced parkinsonism
+  - Other adverse effect of medication
+  - Other medication-induced movement disorder
+  - Other medication-induced parkinsonism
+  - Tardive [[akathisia|akathisia]]
+  - Tardive dyskinesia
+  - Tardive dystonia
+
+#### DSM-5-TR V/Z-codes
 - Academic or educational problem
 - Acculturation difficulty
-- Acute stress disorder
-- Adjustment disorder
 - Adult antisocial behavior
 - Adult physical abuse
 - Adult psychological abuse
 - Adult sexual abuse
-- Adult-onset fluency disorder
-- Agoraphobia
-- [[alcohol-use-disorder|Alcohol use disorder]]
-- Amphetamine use disorder
-- Anorexia nervosa
-- Antidepressant discontinuation syndrome
-- Antisocial personality disorder
-- Attention-deficit/hyperactivity disorder (ADHD)
-- Autism spectrum disorder
-- Avoidant personality disorder
-- Avoidant/restrictive food intake disorder
-- Binge-eating disorder
-- Bipolar disorder
-- Body dysmorphic disorder
-- Borderline personality disorder
-- Brief psychotic disorder
-- Bulimia nervosa
-- Caffeine intoxication
-- Caffeine withdrawal
-- Cannabis use disorder
-- Catatonia
-- Central sleep apnea
-- Cheyne-Stokes breathing
 - Child affected by parental relationship distress
 - Child neglect
 - Child or adolescent antisocial behavior
 - Child physical abuse
 - Child psychological abuse
 - Child sexual abuse
-- Childhood-onset fluency disorder (stuttering)
-- Circadian rhythm sleep-wake disorders
-- Cocaine use disorder
-- Comorbid sleep-related hypoventilation
-- Conduct disorder
-- Congenital central alveolar hypoventilation
-- Conversion disorder
 - Conviction in civil or criminal proceedings without imprisonment
 - Current suicidal behavior
-- Cyclothymic disorder
-- Delayed ejaculation
-- Delirium
-- Delusional disorder
-- Dependent personality disorder
-- Depersonalization/derealization disorder
-- Depressive disorder 
-- Developmental coordination disorder
 - Discord with neighbor, lodger, or landlord
 - Discord with social service provider, including probation officer, case manager, or social services worker
-- Disinhibited social engagement disorder
 - Disruption of family by separation or divorce
-- Disruptive mood dysregulation disorder
-- Dissociative amnesia
-- Dissociative identity disorder
-- Encopresis
-- Enuresis
-- Erectile disorder
-- Excoriation (skin-picking) disorder
-- Exhibitionistic disorder
 - Exposure to disaster, war, or other hostilities
 - Extreme poverty
-- Factitious disorder
-- Female orgasmic disorder
-- Female sexual interest/arousal disorder
-- Fetishistic disorder
-- Frotteuristic disorder
-- Gambling disorder
-- Gender dysphoria
-- Generalized anxiety disorder
-- Genito-pelvic pain/penetration disorder
-- Global development delay
-- Hallucinogen persisting perception disorder
 - High expressed emotion level within family
-- Histrionic personality disorder
-- Hoarding disorder
 - Homelessness
-- Hypersomnolence disorder
-- Idiopathic central sleep apnea
-- Idiopathic hypoventilation
-- Illness anxiety disorder
 - Impairing emotional outbursts
 - Imprisonment or other incarceration
 - Inadequate housing
-- Inhalant intoxication
-- Inhalant use disorder
-- Insomnia disorder
 - Insufficient health insurance
 - Insufficient welfare support
-- Intellectual disability
-- Intermittent explosive disorder
-- Kleptomania
 - Lack of adequate food or safe drinking water
-- Language disorder
 - Low income
-- Major depressive disorder
-- Major frontotemporal neurocognitive disorder
-- Major vascular neurocognitive disorder
-- Male hypoactive sexual desire disorder
 - Malingering
-- Medication-induced acute akathisia
-- Medication-induced acute dystonia
-- Medication-induced postural tumor
-- Mild neurocognitive disorder
-- Narcolepsy
-- Neuroleptic malignant syndrome
-- Nightmare disorder
 - Nonadherence to medical treatment
-- Non-rapid eye movement sleep arousal disorders
-- Obsessive-compulsive disorder
-- Obsessive-compulsive personality disorder
-- Obstructive sleep apnea hypopnea
-- Opioid intoxication
-- Opioid use disorder
-- Oppositional defiant disorder
 - Overweight or obesity
-- Panic disorder
-- Paranoid personality disorder
 - Parent-child relational problem
-- Pedophilic disorder
-- Persistent (chronic) motor or vocal tic disord
-- Persistent depressive disorder (dysthymia)
 - Personal history of military deployment
 - Personal history of self-harm
-- Personality change
 - Phase of life problem
-- Phencyclidine use disorder
-- Pica
-- Posttraumatic stress disorder (PTSD)
-- Premature ejaculation
-- Premenstrual dysphoric disorder
 - Problem related to current military deployment status
 - Problem related to lifestyle
 - Problem related to living alone
@@ -209,123 +223,522 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
 - Problems related to other legal circumstances
 - Problems related to release from prison
 - Problems related to unwanted pregnancy
-- Prolonged grief disorder
-- Provisional tic disorder
-- Psychotic disorder
-- Pyromania
-- Rapid eye movement sleep behavior disorder
-- Reactive attachment disorder
 - Relationship distress with spouse or intimate partner
 - Religious or spiritual problem
-- Restless legs syndrome
-- Rumination disorder
-- Schizoaffective disorder
-- Schizoid personality disorder
-- Schizophrenia
-- Schizophreniform disorder
-- Schizotypal personality disorder
-- Sedative, hypnotic, or anxiolytic use dosrder
-- Selective mutism
-- Separation anxiety disorder
 - Sex counseling
-- Sexual masochism disorder
-- Sexual sadism disorder
 - Sibling relational problem
-- Sleep-related hypoventilation
-- Social (pragmatic) communication disorder
-- Social anxiety disorder (social phobia)
 - Social exclusion or rejection
-- Somatic symptom disorder
-- Specific learning disorder
-- Specific phobia
-- Speech sound disorder
 - Spouse or partner abuse
-- Spouse or partner neglect 
-- Stereotypic movement disorder
-- Stimulant intoxication
-- Stimulant use disorder
-- Tardive [[akathisia|akathisia]]
-- Tardive dyskinesia
-- Tardive dystonia
+- Spouse or partner neglect
 - Target of (perceived) adverse discrimination or persecution
-- Tobacco use disorder
-- Tourette's disorder
-- Transvestic disorder
-- Trichotillomania (hair-pulling disorder)
 - Unavailability or inaccessibility of health care facilities
 - Unavailability or inaccessibility of other helping agencies
 - Uncomplicated bereavement
 - Upbringing away from parents
 - Victim of crime
 - Victim of terrorism or torture
-- Voyeuristic disder
 - Wandering associated with a mental disorder
+
+## International Classification of Diseases (ICD)
+
+### ICD-11
+- Disorders due to substance use or addictive behaviours (`6C40`–`6C5Z`)
+  - Disorders due to substance use (`6C40`–`6C4Z`)
+    - [[alcohol-use-disorder|Alcohol]] (`6C40`)
+    - [[cannabis-use-disorder|Cannabis]] (`6C41`)
+    - Synthetic cannabinoids (`6C42`)
+    - Opioids (`6C43`)
+    - Sedatives, hypnotics or anxiolytics (`6C44`)
+    - Cocaine (`6C45`)
+    - [[stimulant|Stimulants including amphetamines, methamphetamine or methcathinone]] (`6C46`)
+    - Synthetic cathinones (`6C47`)
+    - Caffeine (`6C48`)
+    - Hallucinogens (`6C49`)
+    - [[tobacco|Nicotine]] (`6C4A`)
+    - Volatile inhalants (`6C4B`)
+    - MDMA or related drugs, including MDA (`6C4C`)
+    - Dissociative drugs including ketamine and PCP (`6C4D`)
+    - Other specified psychoactive substances, including medications (`6C4E`)
+    - Multiple specified psychoactive substances (`6C4F`)
+    - Unknown or unspecified psychoactive substances (`6C4G`)
+    - Non-psychoactive substances (`6C4H`)
+  - Disorders due to addictive behaviours (`6C50`–`6C5Z`)
+    - [[gambling-disorder|Gambling disorder]] (`6C50`)
+    - Gaming disorder (`6C51`)
+    - Other specified disorders due to addictive behaviours (`6C5Y`)
+    - Disorders due to addictive behaviours, unspecified (`6C5Z`)
+- Impulse control disorders (`6C70`–`6C7Z`)
+  - Pyromania (`6C70`)
+  - Kleptomania (`6C71`)
+  - Compulsive sexual behaviour disorder (`6C72`)
+  - Intermittent explosive disorder (`6C73`)
+  - Other specified impulse control disorders (`6C7Y`)
+  - Impulse control disorders, unspecified (`6C7Z`)
+- Disruptive behaviour or dissocial disorders (`6C90`–`6C9Z`)
+  - Oppositional defiant disorder (`6C90`)
+  - [[conduct-disorder|Conduct-dissocial disorder]] (`6C91`)
+  - Other specified disruptive behaviour or dissocial disorders (`6C9Y`)
+  - Disruptive behaviour or dissocial disorders, unspecified (`6C9Z`)
+- Personality disorders and related traits (`6D10`–`6D11.5`)
+  - Personality disorder (`6D10`, dimensional severity: mild `6D10.0`, moderate `6D10.1`, severe `6D10.2`, unspecified `6D10.Z`)
+  - Prominent personality traits or patterns (`6D11`, replaces A/B/C clusters; covers [[antisocial|dissociality]] `6D11.2`, [[avoidant-personality-disorder|detachment]] `6D11.1`, and [[borderline-personality-disorder|borderline pattern]] `6D11.5`)
+- Paraphilic disorders (`6D30`–`6D3Z`)
+  - Exhibitionistic disorder (`6D30`)
+  - Voyeuristic disorder (`6D31`)
+  - Pedophilic disorder (`6D32`)
+  - Coercive sexual sadism disorder (`6D33`)
+  - Frotteuristic disorder (`6D34`)
+  - Other paraphilic disorder involving non-consenting individuals (`6D35`)
+  - Paraphilic disorder involving solitary behaviour or consenting individuals (`6D36`)
+  - Paraphilic disorders, unspecified (`6D3Z`)
+- Factitious disorders (`6D50`–`6D5Z`)
+  - Factitious disorder imposed on self (`6D50`)
+  - Factitious disorder imposed on another (`6D51`)
+  - Factitious disorders, unspecified (`6D5Z`)
+- Neurocognitive disorders (`6D70`–`6E0Z`)
+  - Delirium (`6D70`)
+  - Mild neurocognitive disorder (`6D71`)
+  - Amnestic disorder (`6D72`)
+  - Dementia (`6D80`–`6D8Z`)
+  - Psychological or behavioural symptoms or signs in dementia (`6E00`–`6E0Z`)
+- Mental or behavioural disorders associated with pregnancy, childbirth or the puerperium (`6E20`–`6E2Z`)
+- Secondary mental or behavioural syndromes associated with disorders or diseases classified elsewhere (`6E60`–`6E6Z`)
+- Sexual dysfunctions (`HA00`–`HA0Z`, Chapter 17)
+  - Hypoactive sexual desire dysfunction (`HA00`)
+    - Lifelong, generalised (`HA00.0`)
+    - Lifelong, situational (`HA00.1`)
+    - Acquired, generalised (`HA00.2`)
+    - Acquired, situational (`HA00.3`)
+    - Unspecified (`HA00.Z`)
+  - Sexual arousal dysfunctions (`HA01`)
+    - Female sexual arousal dysfunction (`HA01.0`, `.00`–`.03`, `.0Z`)
+    - Male erectile dysfunction (`HA01.1`, `.10`–`.13`, `.1Z`)
+    - Other specified sexual arousal dysfunctions (`HA01.Y`)
+    - Sexual arousal dysfunctions, unspecified (`HA01.Z`)
+  - Orgasmic dysfunctions (`HA02`)
+    - Lifelong, generalised (`HA02.0`)
+    - Lifelong, situational (`HA02.1`)
+    - Acquired, generalised (`HA02.2`)
+    - Acquired, situational (`HA02.3`)
+    - Unspecified (`HA02.Z`)
+  - Ejaculatory dysfunctions (`HA03`)
+    - Male early ejaculation (`HA03.0`, `.00`–`.03`, `.0Z`)
+    - Male delayed ejaculation (`HA03.1`, `.10`–`.13`, `.1Z`)
+    - Other specified ejaculatory dysfunctions (`HA03.Y`)
+    - Ejaculatory dysfunctions, unspecified (`HA03.Z`)
+  - Other specified sexual dysfunctions (`HA0Y`)
+  - Sexual dysfunctions, unspecified (`HA0Z`)
+- Sleep-wake disorders (`7A00`–`7B2Z`, Chapter 07)
+  - Insomnia disorders (`7A00`–`7A0Z`)
+    - Chronic insomnia (`7A00`)
+    - Short-term insomnia (`7A01`)
+    - Insomnia disorders, unspecified (`7A0Z`)
+  - Hypersomnolence disorders (`7A20`–`7A2Z`)
+    - Narcolepsy (`7A20`)
+    - Idiopathic hypersomnia (`7A21`)
+    - Kleine-Levin syndrome (`7A22`)
+    - Hypersomnia due to a medical condition (`7A23`)
+    - Hypersomnia due to a medication or substance (`7A24`)
+    - Hypersomnia associated with a mental disorder (`7A25`)
+    - Insufficient sleep syndrome (`7A26`)
+    - Hypersomnolence disorders, unspecified (`7A2Z`)
+  - Sleep-related breathing disorders (`7A40`–`7A4Z`)
+    - Central sleep apnoeas (`7A40`)
+    - Obstructive sleep apnoea (`7A41`)
+    - Sleep-related hypoventilation or hypoxemia disorders (`7A42`)
+  - [[circadian-rhythm-sleep-wake-disorders|Circadian rhythm sleep-wake disorders]] (`7A60`–`7A6Z`)
+    - Delayed sleep-wake phase disorder (`7A60`)
+    - Advanced sleep-wake phase disorder (`7A61`)
+    - Irregular sleep-wake rhythm disorder (`7A62`)
+    - Non-24-hour sleep-wake rhythm disorder (`7A63`)
+    - Shift work disorder (`7A64`)
+    - Jet lag disorder (`7A65`)
+    - Circadian rhythm sleep-wake disorders, unspecified (`7A6Z`)
+  - Sleep-related movement disorders (`7A80`–`7A8Z`)
+  - Parasomnia disorders (`7B00`–`7B0Z`)
+
+
+#### ICD-11 TM2
+- Ayurveda
+  - anavasthitacittatvam
+  - atattvābhiniveśaḥ
+  - atipralāpaḥ
+  - buddhisaṁmōhaḥ
+  - dīnatā
+  - kaphaja-unmādaḥ
+  - mahāgadaḥ
+  - pralāpakaḥ
+  - unmādaḥ
+  - viṣādaḥ
+- Siddha
+  - Apiniyāca caṉṉi
+  - Āvuru pittam
+  - Caṉṉi nōy
+  - Cūtikāvātam
+  - Kirikai
+  - Mārkka pittam
+  - Piramai
+  - Tamanta pittam
+  - Uṉmāta pittam
+  - Uṉmatam
+  - Veṟi
+  - Vikāra pittam
+  - Vikāram
+- Unani
+  - ekhtelAt-e zehn
+  - Hadhayān
+  - Ikhtināq al-Raḥim
+  - Ikhtlāṭ al-Dhahn
+  - Illat Nāfikha
+  - Junūn
+  - khiyAlAt-e bAteleh
+  - Mālankhūliyā
+    - Mālankhūliyā Balghamī
+    - Mālankhūliyā Damawī
+    - Mālankhūliya Marāqī
+    - Mālankhūliyā Ṣafrāwī
+    - Mālankhūliyā Sawdāwī
+  - Marāqiyya
+  - Nafkh Marāqī
+  - Nisyān
+    - Nisyān Bārid Raṭb
+    - Nisyān Bārid Yābis
+    - Nisyān Ḥārr Yābis
+  - Sharsūfiya
+  - Takhayyulāt
+  - Waswās
+  - waswAs-e sowdAwi
 
 ## Psychodynamic Diagnostic Manual
 
-### PDM-2
-
-- Anxious-Avoidant and phobic personalities
-- Borderline personalities
-- Depressive personalities
-- Dependent personalities
-- Hysteric-histrionic personalities
-- Narcissistic personalities
-- Obsessive-compulsive personalities
-- Paranoid personalities
-- Psychopathic personalities
-- Schizoid personalities
-- Somatizing personalities
-- Sadistic personalities
+### PDM-3
+- P Axis: Personality Styles and Disorders (rated across Healthy, Neurotic, Borderline, and Psychotic organization)
+  - Depressive personalities
+    - Introjective subtype
+    - Anaclitic subtype
+    - Hypomanic (converse manifestation)
+  - Masochistic personalities
+  - Dependent personalities
+    - Passive-aggressive subtype
+    - Counterdependent (converse manifestation)
+  - [[avoidant-personality-disorder|Anxious-avoidant]] personalities
+    - Counterphobic (converse manifestation)
+  - Obsessive-compulsive personalities
+  - Schizoid personalities
+  - Somatizing personalities
+  - Hysteric-histrionic personalities
+    - Inhibited subtype
+    - Demonstrative subtype
+  - Narcissistic personalities
+    - Overt subtype
+    - Covert subtype
+    - Malignant subtype
+  - Paranoid personalities
+  - [[antisocial|Psychopathic]] personalities
+    - Passive-parasitic (con-artist) subtype
+    - Aggressive subtype
+  - Sadistic personalities
+  - [[borderline-personality-disorder|Emotionally dysregulated]] personalities
+- M Axis: Profile of Mental Functioning (13 capacities rated 1–5; total score 13–65 across 7 tiers)
+  - Cognitive and affective processes
+    - Capacity for regulation, attention, and learning
+    - Capacity for affective range, communication, and understanding
+    - Capacity for mentalization and reflective functioning
+  - Identity and relationships
+    - Capacity for differentiation and integration (identity)
+    - Capacity for relationships and intimacy
+    - Capacity for self-esteem regulation and quality of internal experience
+  - Defense and coping
+    - Capacity for impulse control and regulation
+    - Capacity for defensive functioning
+    - Capacity for adaptation, resiliency, and strength
+  - Self-awareness and self-direction
+    - Self-observing capacities (psychological mindedness)
+    - Capacity to construct and use internal standards and ideals
+    - Meaning and purpose
+    - Capacity for bodily experience and integration
+- S Axis: Symptom Patterns — The Subjective Experience (rated with affective states, cognitive patterns, somatic states, and relationship patterns)
+  - Predominantly psychotic disorders
+    - [[brief-psychotic-disorder|Brief psychotic disorder]]
+    - [[delusion|Delusional]] disorder
+    - Schizoaffective disorder
+    - [[Schizophrenia|Schizophrenia]]
+    - Schizophreniform disorder
+  - Mood disorders
+    - [[bipolar-disorder|Bipolar]] and related disorders
+    - [[depression|Depressive]] disorders
+    - Persistent depressive disorder (dysthymia)
+  - Disorders related primarily to anxiety
+    - [[agoraphobia|Agoraphobia]]
+    - [[generalized-anxiety-disorder|Generalized anxiety disorder]]
+    - Panic disorder
+    - Selective mutism
+    - Separation anxiety disorder
+    - Social anxiety disorder (social phobia)
+    - Specific phobia
+  - Obsessive-compulsive and related disorders
+    - [[body-dysmorphic-disorder|Body dysmorphic disorder]]
+    - [[excoriation-disorder|Excoriation (skin-picking) disorder]]
+    - Hoarding disorder
+    - Obsessive-compulsive disorder
+    - Trichotillomania (hair-pulling disorder)
+  - Event- and stressor-related disorders
+    - [[acute-stress-disorder|Acute stress disorder]]
+    - [[adjustment-disorder|Adjustment disorder]]
+    - Posttraumatic stress disorder (PTSD)
+    - Prolonged grief disorder
+  - Dissociative disorders
+    - [[depersonalization|Depersonalization]]/derealization disorder
+    - Dissociative amnesia
+    - Dissociative identity disorder
+  - Somatic symptom and related disorders
+    - Factitious disorder
+    - Functional neurological symptom disorder (conversion disorder)
+    - Illness anxiety disorder
+    - Somatic symptom disorder
+  - Feeding and eating disorders
+    - [[anorexia-nervosa|Anorexia nervosa]]
+    - [[avoidant-restrictive-food-intake-disorder|Avoidant/restrictive food intake disorder]]
+    - [[binge-eating-disorder|Binge-eating disorder]]
+    - [[bulimia-nervosa|Bulimia nervosa]]
+    - Pica
+    - Rumination disorder
+  - Sleep-wake disorders
+    - [[circadian-rhythm-sleep-wake-disorders|Circadian rhythm sleep-wake disorders]]
+    - Hypersomnolence disorder
+    - Insomnia disorder
+    - Narcolepsy
+    - Nightmare disorder
+  - Sexual dysfunctions, paraphilic disorders, and gender dysphoria
+    - Erectile disorder
+    - Female orgasmic disorder
+    - Female sexual interest/arousal disorder
+    - Genito-pelvic pain/penetration disorder
+    - Male hypoactive sexual desire disorder
+    - Premature (early) ejaculation
+    - Paraphilic disorders
+    - [[Gender|Gender]] dysphoria
+  - Addiction and substance-related disorders
+    - [[alcohol-use-disorder|Alcohol use disorder]]
+    - [[cannabis-use-disorder|Cannabis use disorder]]
+    - [[gambling-disorder|Gambling disorder]]
+    - Opioid use disorder
+    - Sedative, hypnotic, or anxiolytic use disorder
+    - [[stimulant|Stimulant]] use disorder
+    - [[tobacco|Tobacco]] use disorder
+- Psychological Experiences That May Require Clinical Attention (non-disorder contextual chapter)
+  - Climate and environmental distress
+  - Pandemic and public-health effects
+  - Social and economic inequality
+  - War, displacement, and geopolitical threats
+  - Minoritized, cultural, and identity-related stress
 
 ## SNOMED CT
-- Adverse childhood experience-assocaited health condition
-- Asymptomatic
-- Aware of prognosis
-- Body disability AND/OR failure state
-- Body odor finding
-- Body piercing
-- Brainstream death
-- Collapse
-- Color finding
-- Competence
-- Convalescence
-- Deformity
-- Delayed physical recovery
-- Dependence on enabling machine or device 
-- Dissatisfaction with contraception method
-- Distress
-- Drawing up knees
-- Drug action
-- Drug interaction
-- Edema
-- Effect of exposure to physical force
-- Endemic disease
-- Endocrine finding
-- Enzyme activity finding 
-- Endemic disease
-- Epidemic disease
-- Epstein-Barr virus
-- Equipment finding
-- Erythema
-- Female of child bearing age
-- Fetal finding
-- Fungus finding
-- Hypersensitivity
-- Hypervolemia
-- Illness
-- Impaired tissue integrity
-- Intercurrent disease
-- Jaundice
-- Menopause
-- Postinfectious state
-- Posttraumatic state
-- Pregnancy 
-- Pyknocytosis
-- Surgical scar finding
-- Swelling
-- Tolerance related finding
-- Toxic state [^1]
+- Mental disorder (`74732009`)
+  - Neurodevelopmental disorder
+    - [[attention-deficit-attention-disorder|Attention deficit hyperactivity disorder]]
+    - [[autism-spectrum-disorder|Autism spectrum disorder]]
+    - Communication disorder
+      - [[adult-onset-fluency-disorder|Adult-onset fluency disorder]]
+      - [[childhood-onset-fluency-disorder|Childhood-onset fluency disorder]]
+      - Language disorder
+      - Social pragmatic communication disorder
+      - Speech sound disorder
+    - Developmental coordination disorder
+    - Global developmental delay
+    - Intellectual disability
+    - Specific learning disorder
+    - Stereotypic movement disorder
+    - Tic disorder
+      - Persistent motor or vocal tic disorder
+      - Provisional tic disorder
+      - Tourette's disorder
+  - Psychotic disorder
+    - [[brief-psychotic-disorder|Brief psychotic disorder]]
+    - [[delusion|Delusional disorder]]
+    - Schizoaffective disorder
+    - [[Schizophrenia|Schizophrenia]] (`58214004`)
+    - Schizophreniform disorder
+    - Substance-induced psychotic disorder
+    - Psychotic disorder due to another medical condition
+  - Mood disorder
+    - [[bipolar-disorder|Bipolar disorder]] (`13746004`)
+      - Bipolar I disorder
+      - Bipolar II disorder
+      - Cyclothymic disorder
+    - [[depression|Depressive disorder]]
+      - Chronic depression (`192080009`)
+      - Disruptive mood dysregulation disorder
+      - Dysthymia (`78667006`)
+      - Major depressive disorder
+      - Persistent depressive disorder (`1153575004`)
+      - Premenstrual dysphoric disorder
+  - Anxiety disorder
+    - [[agoraphobia|Agoraphobia]]
+    - [[generalized-anxiety-disorder|Generalized anxiety disorder]]
+    - Panic disorder
+    - Selective mutism
+    - Separation anxiety disorder
+    - Social anxiety disorder
+    - Specific phobia
+  - Obsessive-compulsive disorder and related disorders
+    - [[body-dysmorphic-disorder|Body dysmorphic disorder]]
+    - [[excoriation-disorder|Excoriation disorder]]
+    - Hoarding disorder
+    - Obsessive-compulsive disorder
+    - Trichotillomania
+  - Trauma- and stressor-related disorder
+    - [[acute-stress-disorder|Acute stress disorder]]
+    - [[adjustment-disorder|Adjustment disorder]]
+    - Chronic post-traumatic stress disorder (`313182004`)
+    - Complex posttraumatic stress disorder (`443919007`)
+    - Disinhibited social engagement disorder
+    - Posttraumatic stress disorder
+    - Prolonged grief disorder
+    - Reactive attachment disorder
+  - Dissociative disorder
+    - [[depersonalization|Depersonalization-derealization disorder]]
+    - Dissociative amnesia
+    - Dissociative identity disorder
+  - Somatic symptom and related disorder
+    - Conversion disorder (functional neurological symptom disorder)
+    - Factitious disorder
+    - Illness anxiety disorder
+    - Psychological factors affecting other medical conditions
+    - Somatic symptom disorder
+  - Feeding and eating disorder
+    - [[anorexia-nervosa|Anorexia nervosa]]
+    - [[avoidant-restrictive-food-intake-disorder|Avoidant/restrictive food intake disorder]]
+    - [[binge-eating-disorder|Binge-eating disorder]]
+    - [[bulimia-nervosa|Bulimia nervosa]]
+    - Pica
+    - Rumination disorder
+  - Elimination disorder
+    - Encopresis
+    - Enuresis
+  - Disruptive, impulse-control, and conduct disorder
+    - [[conduct-disorder|Conduct disorder]]
+    - Intermittent explosive disorder
+    - Kleptomania
+    - Oppositional defiant disorder
+    - Pyromania
+    - Neurocognitive disorder
+    - Delirium
+    - Major neurocognitive disorder
+    - Mild neurocognitive disorder
+  - [[Gender|Gender dysphoria]] (`93461009`)
+    - Gender dysphoria in childhood (`12277671000119109`)
+    - Gender dysphoria in adolescence and adulthood (`12277711000119108`)
+    - Gender dysphoria in adulthood (`1396305002`)  
+  - Paraphilic disorder
+    - Exhibitionistic disorder
+    - Fetishistic disorder
+    - Frotteuristic disorder
+    - Pedophilic disorder
+    - Sexual masochism disorder
+    - Sexual sadism disorder
+    - Transvestic disorder
+    - Voyeuristic disorder
+  - Personality disorder (`33449004`)
+    - [[antisocial|Antisocial personality disorder]]
+    - [[avoidant-personality-disorder|Avoidant personality disorder]]
+    - [[borderline-personality-disorder|Borderline personality disorder]] (`20010003`)
+    - Dependent personality disorder
+    - Histrionic personality disorder
+    - Narcissistic personality disorder
+    - Obsessive-compulsive personality disorder
+    - Paranoid personality disorder
+    - Schizoid personality disorder
+    - Schizotypal personality disorder
+  - Sexual dysfunction
+    - Delayed ejaculation
+    - Erectile disorder
+    - Female orgasmic disorder
+    - Female sexual interest/arousal disorder
+    - Genito-pelvic pain/penetration disorder
+    - Male hypoactive sexual desire disorder
+    - Premature ejaculation  
+  - Substance-related and addictive disorder
+    - [[alcohol-use-disorder|Alcohol use disorder]]
+    - [[cannabis-use-disorder|Cannabis use disorder]]
+    - [[gambling-disorder|Gambling disorder]]
+    - Hallucinogen persisting perception disorder
+    - Inhalant use disorder
+    - Opioid use disorder
+    - Phencyclidine use disorder
+    - Sedative, hypnotic, or anxiolytic use disorder
+    - [[stimulant|Stimulant use disorder]]
+      - [[amphetamine-use-disorder|Amphetamine use disorder]]
+      - [[cocaine|Cocaine use disorder]]
+    - [[tobacco|Tobacco use disorder]]
+- Sleep disorder (`39898005`)
+  - Breathing-related sleep disorder
+  - [[circadian-rhythm-sleep-wake-disorders|Circadian rhythm sleep-wake disorder]]
+  - Dyssomnia (`44186003`)
+  - Hypersomnolence disorder
+  - Insomnia disorder
+  - Narcolepsy
+  - Nightmare disorder
+  - Non-rapid eye movement sleep arousal disorder
+  - Rapid eye movement sleep behavior disorder
+  - Restless legs syndrome
+
+
+
+### Clinical Findings
+  - Disease and disorder findings
+    - Adverse childhood experience-associated health condition
+    - Body disability AND/OR failure state
+    - Deformity
+    - Endemic disease
+    - Epidemic disease
+    - Hypersensitivity
+    - Illness
+    - Intercurrent disease
+    - Pyknocytosis
+    - Toxic state
+  - General clinical state, course, and recovery findings
+    - Asymptomatic
+    - Brainstem death
+    - Collapse
+    - Convalescence
+    - Delayed physical recovery
+    - Distress
+    - Postinfectious state
+    - Posttraumatic state
+  - Physical sign, color, and tissue findings
+    - Body odor finding
+    - Body piercing
+    - Color finding
+    - Drawing up knees
+    - Edema
+    - Erythema
+    - Hypervolemia
+    - Impaired tissue integrity
+    - Jaundice
+    - Surgical scar finding
+    - Swelling
+  - Physiological, endocrine, enzyme, and reproductive findings
+    - Dissatisfaction with contraception method
+    - Endocrine finding
+    - Enzyme activity finding
+    - Female of child bearing age
+    - Fetal finding
+    - Menopause
+    - Pregnancy
+  - Medication, exposure, device, and agent findings
+    - Dependence on enabling machine or device
+    - Drug action
+    - Drug interaction
+    - Effect of exposure to physical force
+    - Equipment finding
+    - Fungus finding
+    - Tolerance related finding
+  - Cognitive, awareness, and capacity findings
+    - Aware of prognosis
+    - Competence
+- Organism (non-finding hierarchy in SNOMED CT)
+  - Epstein-Barr virus
 
 
 

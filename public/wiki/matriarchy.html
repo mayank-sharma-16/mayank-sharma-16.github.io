@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Matriarchy</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><link rel="manifest" href="/static/manifest.json"/><meta name="theme-color" content="#284b63"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="og:site_name" content="MankNotes"/><meta property="og:title" content="Matriarchy"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Matriarchy"/><meta name="twitter:description" content="I know patriarchy is obviously the more weighty topic, but I think we never talk about matriarchies which is a fucking shame."/><meta property="og:description" content="I know patriarchy is obviously the more weighty topic, but I think we never talk about matriarchies which is a fucking shame."/><meta property="og:image:alt" content="I know patriarchy is obviously the more weighty topic, but I think we never talk about matriarchies which is a fucking shame."/><meta property="twitter:domain" content="manknotes.com"/><meta property="og:url" content="https://manknotes.com/wiki/matriarchy"/><meta property="twitter:url" content="https://manknotes.com/wiki/matriarchy"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="I know patriarchy is obviously the more weighty topic, but I think we never talk about matriarchies which is a fucking shame."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiQzpcXFVzZXJzXFwybWF5YVxcc2NyYXRjaFxcbWF5YW5rLXNoYXJtYS0xNi5naXRodWIuaW9cXHF1YXJ0elxccXVhcnR6XFxjb21wb25lbnRzXFxzdHlsZXMiLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://manknotes.com/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://manknotes.com/wiki/matriarchy-og-image.webp"/><meta property="og:image:url" content="https://manknotes.com/wiki/matriarchy-og-image.webp"/><meta name="twitter:image" content="https://manknotes.com/wiki/matriarchy-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="wiki/matriarchy"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">MankNotes</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-6602" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-3" class="toc-content overflow"><li class="depth-0"><a href="#historical-context" data-for="historical-context">Historical Context</a></li><li class="depth-1"><a href="#timeline" data-for="timeline">Timeline</a></li><li class="overflow-end"></li></ul></div><div class="explorer desktop-only" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-12159"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-12159" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-5"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><header><span class="header-text">Monthly Unique Visitors: 34.42k</span></header><div class="popover-hint"><h1 class="article-title">Matriarchy</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-19T23:56:01.673Z">Dec 19, 2026</time><span>53 min read</span></p></div></div><article class="popover-hint"><p>I know patriarchy is obviously the more weighty topic, but I think we never talk <a href="../about" class="internal alias" data-slug="about">about</a> matriarchies which is a fucking <a href="../wiki\shame" class="internal alias" data-slug="wiki/shame">shame</a>. Technically, I include matrilineal, matrifocal, and traditions of female-leadership into this - any expression of power based on how a society sees the <a href="../wiki\gender" class="internal alias" data-slug="wiki/gender">gender</a> role or biological assessments of the feminine.</p>
+<h1 id="historical-context">Historical Context<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#historical-context" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h2 id="timeline">Timeline<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#timeline" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>
+<p>24000 BCE: Gravettian hunter-gatherers at Dolní Věstonice in Moravia (Czech Republic) fire the ceramic <em>Venus of Dolní Věstonice</em> figurine inside a hillside kiln, contributing to archaeological debates on Paleolithic female ritual symbolism.</p>
+</li>
+<li>
+<p>23000 BCE: Upper Paleolithic carvers at Willendorf in Lower Austria sculpt the oolitic limestone <em>Venus of Willendorf</em> coated in red ochre, later cited by prehistorians debating early maternal iconography.</p>
+</li>
+<li>
+<p>10000 BCE: Late Epipaleolithic Natufian communities at Hilazon Tachtit cave in the Galilee bury an elderly disabled woman surrounded by tortoise shells, wild boar parts, and a human foot, interpreted by Leore Grosman as a high-status shamanic leader.</p>
+</li>
+<li>
+<p>7400 BCE: Early Neolithic residents at Çatalhöyük East in central Anatolia bury women and men beneath house platforms with comparable grave goods and isotopic diets, interpreted by Ian Hodder as evidence against rigid male dominance.</p>
+</li>
+<li>
+<p>7000 BCE: Neolithic inhabitants at Mehrgarh in Balochistan, Pakistan craft seated terracotta female figurines placed inside domestic spaces and early burials along the Bolan River.</p>
+</li>
+<li>
+<p>6800 BCE: Pre-Pottery Neolithic communities at ‘Ain Ghazal near Amman, Jordan model lime-plaster statues including wide-hipped female figures buried beneath house floors during ritual abandonment.</p>
+</li>
+<li>
+<p>6500 BCE: Neolithic villagers at Hacılar in southwestern Anatolia mold painted clay figurines depicting women holding leopards or infants inside courtyard dwellings.</p>
+</li>
+<li>
+<p>6200 BCE: Early Neolithic potters at Sesklo in Thessaly, Greece shape steatopygous clay female figures kept inside residential hearths and storage rooms.</p>
+</li>
+<li>
+<p>6000 BCE: Neolithic communities along the lower Danube at Lepenski Vir in Serbia carve boulder sculptures combining human and fish features linked by archaeologists to riverine fertility rites.</p>
+</li>
+<li>
+<p>6000 BCE: Early Austronesian ancestral farming groups in southern China and Taiwan develop horticultural village patterns reconstructed by historical linguists as favoring matrilocal residence and maternal descent.</p>
+</li>
+<li>
+<p>5500 BCE: Vinča culture artisans in Serbia and Romania mass-produce incised clay female figurines placed inside household shrines and grain-storage pits.</p>
+</li>
+<li>
+<p>5000 BCE: Cucuteni-Trypillia builders in Moldavia and western Ukraine construct massive concentric timber-and-clay settlements containing abundant painted female figurines and loom weights.</p>
+</li>
+<li>
+<p>4500 BCE: Hamangia culture sculptors in Dobruja, Romania carve the paired terracotta figures known as <em>The Thinker</em> and <em>The Sitting Woman</em>, deposited together inside a cemetery grave at Cernavodă.</p>
+</li>
+<li>
+<p>4000 BCE: Badari and Naqada I communities in Upper Egypt craft ivory and clay female figurines with raised arms placed inside Predynastic graves along the Nile.</p>
+</li>
+<li>
+<p>3600 BCE: Temple builders on Gozo, Malta erect the megalithic Ġgantija complex featuring apsidal stone chambers and monumental limestone corpulent figures debated by archaeologists as gender-neutral or maternal icons.</p>
+</li>
+<li>
+<p>3500 BCE: Proto-Austronesian voyagers expanding across the Luzon Strait carry horticultural terminology reconstructed by Per Hage and Jeff Marck as reflecting matrilineal clan organization.</p>
+</li>
+<li>
+<p>3400 BCE: Late Uruk administrators in southern Mesopotamia seal cylinder impressions depicting the priestess-queen figure <em>En</em> overseeing temple grain stores dedicated to Inanna at Uruk.</p>
+</li>
+<li>
+<p>3300 BCE: Tarxien phase artisans on Malta carve the colossal lower-torso stone statue inside the Tarxien temples alongside spiral-relief altars.</p>
+</li>
+<li>
+<p>3200 BCE: Early Minoan communities on Crete establish collective circular <em>tholos</em> tombs in the Mesara Plain shared across extended kin groups without single-male royal burials.</p>
+</li>
+<li>
+<p>3100 BCE: Early Dynastic Egyptian scribes at Abydos record Queen Merneith on royal necropolis sealings as regent governing Egypt during the minority of King Den.</p>
+</li>
+<li>
+<p>2900 BCE: Early Dynastic Sumerian cities recognize the office of <em>nin-dingir</em> (high priestess), granting royal women independent management over temple estates, orchards, and weaving workshops.</p>
+</li>
+<li>
+<p>2600 BCE: Royal cemetery builders at Ur in southern Mesopotamia inter Lady Puabi inside tomb PG 800 wearing gold leaf headdresses and lapis lazuli beads alongside her own cylinder seal naming her <em>nin</em> without citing a husband.</p>
+</li>
+<li>
+<p>2500 BCE: Indus Valley seal carvers at Mohenjo-daro and Harappa press terracotta female figurines and tree-deity seals into domestic contexts across the Indus basin.</p>
+</li>
+<li>
+<p>2450 BCE: Old Kingdom Egyptian officials in Giza depict Queen Khentkaus I on her monumental step-tomb doorway bearing titles read by Egyptologists as <a href="../wiki\mother-1989-game" class="internal alias" data-slug="wiki/mother-1989-game">mother</a> of two dual kings or female ruler.</p>
+</li>
+<li>
+<p>2400 BCE: Ebla palace archives in northern Syria record Queen Tabur-Damu managing diplomatic gift exchanges, textile rations, and cult offerings alongside King Ishar-Damu.</p>
+</li>
+<li>
+<p>2300 BCE: Akkadian king Sargon appoints his daughter Enheduanna as <em>entu</em>-priestess of the moon god Nanna at Ur, where she composes the <em>Exaltation of Inanna</em> as the earliest named author in world history.</p>
+</li>
+<li>
+<p>2200 BCE: Early Cycladic islanders on Naxos, Paros, and Syros carve folded-arm marble figures deposited in island graves across the central Aegean.</p>
+</li>
+<li>
+<p>2150 BCE: Elamite dynasties at Susa in southwestern Iran practice fraternal and sister’s-son <a href="../wiki\succession" class="internal alias" data-slug="wiki/succession">succession</a> (<em>sukkalmah</em> system precursors), elevating royal sisters (<em>ruhushak</em>) in dynastic legitimacy.</p>
+</li>
+<li>
+<p>2100 BCE: Third Dynasty of Ur administrative tablets record royal women such as Shulgi-simti directing independent livestock and sacrificial redistribution centers at Puzrish-Dagan.</p>
+</li>
+<li>
+<p>2000 BCE: Middle Minoan builders erect the first palaces at Knossos, Phaistos, and Malia on Crete featuring open central courts and fresco programs highlighting prominent female ritual officiants.</p>
+</li>
+<li>
+<p>1900 BCE: Old Assyrian merchant archives at Kaneš (Kültepe) in central Anatolia record Anatolian women retaining independent property rights, divorce protections, and joint contract authority inside marriage tablets.</p>
+</li>
+<li>
+<p>1800 BCE: Twelfth Dynasty ruler Sobekneferu ascends the Egyptian throne as the first attested woman to hold full pharaonic titulary with feminine grammatical endings.</p>
+</li>
+<li>
+<p>1780 BCE: Mari palace letters along the Euphrates document Queen Shibtu governing palace administration, temple divination, and workshop logistics while King Zimri-Lim campaigns abroad.</p>
+</li>
+<li>
+<p>1700 BCE: Elamite <em>sukkalmah</em> rulers in Susa trace dynastic claims through maternal descent from royal sisters, inscribing sister’s-son titles on bronze and stone monuments.</p>
+</li>
+<li>
+<p>1650 BCE: Hittite Old Kingdom court protocol at Hattusa establishes the lifelong title of <em>Tawananna</em> for the reigning queen, who retains independent religious and seal authority even <a href="../wiki\after" class="internal alias" data-slug="wiki/after">after</a> her husband’s death.</p>
+</li>
+<li>
+<p>1600 BCE: Neopalatial artists at Akrotiri on Thera paint the <em>Xeste 3</em> frescoes depicting girls and adult women leading saffron-gathering initiation rites before a seated female deity.</p>
+</li>
+<li>
+<p>1550 BCE: Late Minoan fresco painters at Knossos depict women occupying front-row seats inside the <em>Grandstand Fresco</em> and participating alongside youths in bull-leaping rituals.</p>
+</li>
+<li>
+<p>1479 BCE: Eighteenth Dynasty pharaoh Hatshepsut assumes full royal regalia at Thebes, commissioning her terraced mortuary temple at Deir el-Bahari and dispatching a maritime trade expedition to Punt.</p>
+</li>
+<li>
+<p>1370 BCE: Hittite queen Puduhepa corresponds directly on equal diplomatic terms with Egyptian pharaoh Ramesses II from Hattusa, affixing her personal royal seal to international treaty tablets.</p>
+</li>
+<li>
+<p>1345 BCE: Eighteenth Dynasty royal wife Nefertiti appears on Amarna boundary stelae and temple reliefs executing royal smiting scenes and ritual offerings alongside Akhenaten.</p>
+</li>
+<li>
+<p>1200 BCE: Shang Dynasty oracle-bone inscriptions at Anyang (Yinxu) record royal consort Fu Hao commanding armies of up to thirteen thousand troops and presiding over ancestral state sacrifices.</p>
+</li>
+<li>
+<p>1190 BCE: Nineteenth Dynasty ruler Twosret reigns as sole pharaoh of Egypt at the close of the dynasty, constructing a royal tomb in the Valley of the Kings.</p>
+</li>
+<li>
+<p>1150 BCE: Early Lapita voyagers expanding into Remote Oceania carry Proto-Oceanic <a href="../wiki\kinship" class="internal alias" data-slug="wiki/kinship">kinship</a> terms reconstructed by Per Hage and Jeff Marck as encoding matrilineal descent groups across Melanesia and Micronesia.</p>
+</li>
+<li>
+<p>1100 BCE: Biblical redactors preserving the <em>Song of Deborah</em> in the <em>Book of Judges</em> depict Deborah acting as prophet and judicial arbiter over allied Israelite tribes in the Jezreel Valley.</p>
+</li>
+<li>
+<p>1050 BCE: Early Iron Age burials at Lefkandi on Euboea, Greece inter a richly adorned woman beside a cremated warrior inside a monumental apsidal building with sacrificed horses.</p>
+</li>
+<li>
+<p>1000 BCE: Ancestral Puebloan and Basketmaker communities across the Colorado Plateau begin clustering multi-roomed masonry pueblos associated by archaeologists with emerging matrilocal room-block ownership.</p>
+</li>
+<li>
+<p>950 BCE: Sabaean and South Arabian inscriptions in Yemen document elite women dedicating bronze statues and land endowments in their own names at Almaqah temples.</p>
+</li>
+<li>
+<p>900 BCE: Proto-Akan farming settlements in the forest zone of modern Ghana consolidate dispersed maternal clan hamlets around shared ancestral hearth shrines.</p>
+</li>
+<li>
+<p>850 BCE: Early Etruscan elite burials in Tarquinia and Cerveteri place spindle whorls, banquet vessels, and inscribed personal names recording both maternal and paternal lineage on tomb goods.</p>
+</li>
+<li>
+<p>850 BCE: Ancestral Puebloan builders at Pueblo Bonito in Chaco Canyon, New Mexico bury elite leaders inside Room 33 whose mitochondrial DNA establishes a continuous matrilineal dynasty spanning over three centuries, as analyzed by Douglas J. Kennett and colleagues in <em>Nature Communications</em></p>
+</li>
+<li>
+<p>814 BCE: Phoenician princess Elissa (Dido) departs Tyre according to classical foundation accounts compiled by Timaeus of Tauromenium to establish Carthage on the Tunisian coast.</p>
+</li>
+<li>
+<p>811 BCE: Neo-Assyrian queen Shammuramat (later remembered in Greek legend as Semiramis) exercises royal influence in Nimrud during the early reign of Adad-nirari III, erecting boundary stelae bearing her name.</p>
+</li>
+<li>
+<p>732 BCE: Arab queen Zabibe and subsequently Queen Samsi of Qedar lead northern Arabian tribal confederations negotiating tribute and warfare directly with Neo-Assyrian king Tiglath-pileser III.</p>
+</li>
+<li>
+<p>690 BCE: Arabian queen Te’elhunu serves as both ruler and priestess (<em>apkallatu</em>) of Adumatu in northern Arabia before Assyrian king Sennacherib captures the oasis.</p>
+</li>
+<li>
+<p>660 BCE: Twenty-sixth Dynasty pharaoh Psamtik I installs his daughter Nitocris I as God’s Wife of Amun at Thebes (recorded on the <em>Adoption Stela</em>), transferring vast Upper Egyptian temple estates across successive female adoptees.</p>
+</li>
+<li>
+<p>650 BCE: Sauromatian and early Saka steppe groups north of the Black Sea and Caucasus bury armed women with bows, iron arrowheads, and bronze mirrors, inspiring Greek accounts of Amazons.</p>
+</li>
+<li>
+<p>620 BCE: Lyric poet Sappho leads a circle of young women at Mytilene on Lesbos, composing choral epithalamia and hymns reflecting elite Aeolian women’s cultural autonomy.</p>
+</li>
+<li>
+<p>600 BCE: Etruscan noblewomen in Chiusi and Vulci recline beside men on banquet couches and retain individual praenomina and metronymic inscriptions noted later with surprise by Greek writers.</p>
+</li>
+<li>
+<p>580 BCE: Spartan law and property practice attributed to Lycurgus allows Spartiate women to inherit and manage land independently, eventually controlling roughly two-fifths of Lakonian estates according to Aristotle.</p>
+</li>
+<li>
+<p>560 BCE: Lycian rock-cut tomb inscriptions in southwestern Anatolia record family pedigrees identifying citizens through their mothers’ names and guaranteeing burial rights to daughters’ households.</p>
+</li>
+<li>
+<p>550 BCE: Iron Age Hallstatt chieftain burials at Vix in Burgundy, France inter the Lady of Vix inside a timber chamber beneath a tumulus alongside a massive imported Greek bronze krater and gold torc.</p>
+</li>
+<li>
+<p>530 BCE: Massagetae queen Tomyris leads nomadic forces east of the Caspian Sea against Persian king Cyrus II, defeating the Achaemenid invasion according to Herodotus.</p>
+</li>
+<li>
+<p>480 BCE: Halicarnassian ruler Artemisia I commands five warships in Xerxes I’s fleet at the Battle of Salamis, advising the Persian king on naval strategy.</p>
+</li>
+<li>
+<p>450 BCE: Civic magistrates at Gortyn on Crete inscribe the <em>Gortyn Code</em> in stone, safeguarding women’s independent ownership of inherited property, dowries, and divorce settlements.</p>
+</li>
+<li>
+<p>445 BCE: Greek historian Herodotus notes in <em>Histories</em> that Sauromatian women ride to war, hunt on horseback, and retain independent marital customs east of the Tanais River.</p>
+</li>
+<li>
+<p>440 BCE: Greek historian Herodotus records in <em>Histories</em> in Halicarnassus and Athens that the Lycians of southwestern Anatolia trace descent and family names exclusively through mothers rather than fathers.</p>
+</li>
+<li>
+<p>440 BCE: Greek historian Herodotus records in <em>Histories</em> in Halicarnassus and Athens that the Lycians of southwestern Anatolia trace descent and family names exclusively through mothers rather than fathers.</p>
+</li>
+<li>
+<p>420 BCE: Athenian dramatist Aristophanes stages <em>Lysistrata</em> and later <em>Assemblywomen</em>, satirizing Athenian <a href="../wiki\anxiety" class="internal alias" data-slug="wiki/anxiety">anxiety</a> over hypothetical female control of the treasury and assembly.</p>
+</li>
+<li>
+<p>400 BCE: Carian satrapal siblings Artemisia II and Ada exercise dynastic authority in southwestern Anatolia, with Ada later adopting <a href="../wiki\alexander-the-great" class="internal alias" data-slug="wiki/alexander-the-great">Alexander the Great</a> to reclaim Halicarnassus.</p>
+</li>
+<li>
+<p>396 BCE: Spartan princess Cynisca enters four-horse chariot teams at the Olympic Games in Elis, becoming the first woman recorded as an Olympic victor.</p>
+</li>
+<li>
+<p>390 BCE: Greek philosopher Plato proposes in <em>Republic</em> in Athens that guardian women receive identical physical, musical, and political education to govern alongside men.</p>
+</li>
+<li>
+<p>350 BCE: Scythian and Sarmatian kurgan burials along the Don and Volga rivers inter roughly one-quarter of elite graves with armed women bearing spears, quivers, and battle scars.</p>
+</li>
+<li>
+<p>332 BCE: Meroitic and Nubian traditions in Upper Nile regions consolidate royal mother-sister titles preceding the independent reigns of Hellenistic-era <em>Kandakes</em>.</p>
+</li>
+<li>
+<p>317 BCE: Macedonian royal women Olympias and Adea Eurydice command opposing armies during the Wars of the Diadochi in northern Greece over <a href="../wiki\guardianship" class="internal alias" data-slug="wiki/guardianship">guardianship</a> of the Argead throne.</p>
+</li>
+<li>
+<p>275 BCE: Ptolemaic queen Arsinoe II co-governs Egypt from Alexandria alongside Ptolemy II Philadelphus, receiving independent naval bases, cult honors, and dynastic titles.</p>
+</li>
+<li>
+<p>260 BCE: Mauryan emperor Ashoka records Queen Karuvaki’s independent charitable donations of mango groves and almshouses on the <em>Queen’s Edict</em> pillar at Allahabad.</p>
+</li>
+<li>
+<p>246 BCE: Ptolemaic queen Berenice II rules Cyrenaica in her own right before marrying Ptolemy III Euergetes, appearing on gold coinage minted across Alexandria.</p>
+</li>
+<li>
+<p>220 BCE: Iberian and Celtiberian communities in northern Spain maintain matrilineal property transmission and female agricultural stewardship later recorded by Greek geographer Strabo.</p>
+</li>
+<li>
+<p>215 BCE: Roman matrons stage demonstrations in the Forum during the Second Punic War (later culminating in the repeal of the <em>Lex Oppia</em> in 195 BCE) asserting public control over personal wealth.</p>
+</li>
+<li>
+<p>210 BCE: Early Yayoi farming settlements in northern Kyushu, Japan establish jar-burial cemeteries containing high-status female shamans adorned with bronze mirrors and jade <em>magatama</em> beads.</p>
+</li>
+<li>
+<p>205 BCE: Satavahana dynasty precursors in the Deccan of India develop metronymic royal naming traditions in which kings identify themselves by their mothers’ Vedic gotra lineages.</p>
+</li>
+<li>
+<p>200 BCE: Ancestral Khasi and Garo Austroasiatic-speaking agriculturalists in the hills of northeastern India maintain shifting-cultivation settlements structured around maternal clan lands.</p>
+</li>
+<li>
+<p>200 BCE: Ancestral Minangkabau Austronesian farming communities in central Sumatra practice wet-rice and swidden cultivation tied to maternal longhouse compounds.</p>
+</li>
+<li>
+<p>190 BCE: Satavahana queen Nayanika acts as regent in the western Deccan, commissioning the Naneghat cave inscription recording Vedic sacrifices and land grants in her own name.</p>
+</li>
+<li>
+<p>180 BCE: Han Dowager Empress Lü Zhi governs the Western Han Empire from Chang’an, appointing imperial ministers and issuing edicts across northern China.</p>
+</li>
+<li>
+<p>170 BCE: Nubian rulers of the Kingdom of Kush elevate royal women bearing the title <em>Kandake</em> (Candace) at Meroë in modern Sudan, exercising sovereign dynastic authority alongside or independently of kings.</p>
+</li>
+<li>
+<p>165 BCE: Meroitic queen Shanakdakhete commissions temple reliefs at Naqa in Nubia bearing the earliest dated Meroitic hieroglyphic inscription depicting her crowned as sole monarch.</p>
+</li>
+<li>
+<p>150 BCE: Micronesian navigators settling Chuuk, Pohnpei, and Kosrae establish matrilineal clan estates allocating taro patches and lagoon fishing sectors through maternal lineages.</p>
+</li>
+<li>
+<p>145 BCE: Seleucid queen Cleopatra Thea governs coastal Syria from Ptolemais and Antioch, minting silver tetradrachms depicting her veiled portrait ahead of her sons.</p>
+</li>
+<li>
+<p>130 BCE: Nabataean queens including Huldu and Shaqilath appear jointly with kings on bronze and silver coins struck at Petra, reflecting elevated women’s property rights documented in Nabataean papyri.</p>
+</li>
+<li>
+<p>120 BCE: Cantabrian communities in northern Iberia transmit family estates to daughters, who arrange marriages and provide dowries for their brothers according to Strabo’s <em>Geography</em>.</p>
+</li>
+<li>
+<p>115 BCE: Ptolemaic queen Cleopatra III rules Egypt from Alexandria alongside her sons, assuming priestly titles and directing military expeditions in Coele-Syria.</p>
+</li>
+<li>
+<p>105 BCE: Sarmatian burials across the Kuban steppe inter armed noblewomen with gold jewelry, iron swords, and horse harnesses confirming enduring female military status.</p>
+</li>
+<li>
+<p>100 BCE: Ancestral Hopi and Western Pueblo farming groups on Black Mesa in Arizona organize contiguous household rooms and subterranean storage linked to maternal clan continuity.</p>
+</li>
+<li>
+<p>76 BCE: Hasmonean queen Salome Alexandra ascends the throne in Jerusalem as sole monarch of Judea, presiding over nine years of peace and Pharisaic legal reform.</p>
+</li>
+<li>
+<p>65 BCE: Greek geographer Strabo compiles earlier Hellenistic accounts of Lycian, Cantabrian, and Iberian maternal inheritance customs later preserved in his <em>Geography</em>.</p>
+</li>
+<li>
+<p>51 BCE: Ptolemaic ruler Cleopatra VII ascends the throne in Alexandria, governing Egypt, Cyprus, and Levantine territories through multilingual diplomacy and fleet command.</p>
+</li>
+<li>
+<p>40 BCE: Kushite queen Amanishakheto rules Meroë in Nubia, buried beneath a steep pyramid housing gold armlets and signet rings celebrating sovereign female kingship.</p>
+</li>
+<li>
+<p>35 BCE: Roman historian Diodorus Siculus writes in <em>Bibliotheca Historica</em> describing Libyan warrior women and matrilineal governance traditions across North Africa.</p>
+</li>
+<li>
+<p>30 BCE: Ancestral Haudenosaunee Iroquoian village communities in central New York and southern Ontario expand palisaded multi-family longhouses managed by senior maternal lineages.</p>
+</li>
+<li>
+<p>25 BCE: Kushite ruler <em>Kandake</em> Amanirenas leads Meroitic forces against Roman garrisons in Syene and Elephantine in Upper Egypt, securing favorable diplomatic terms from Emperor Augustus on Samos.</p>
+</li>
+<li>
+<p>20 BCE: Roman poet and geographer sources record Gallaecian and Asturian women in northwestern Iberia leading agricultural production and household inheritance.</p>
+</li>
+<li>
+<p>15 BCE: Pontic queen Pythodorida governs Pontus, Colchis, and Cilicia Tracheia in northern Anatolia as an independent client monarch recognized by Rome.</p>
+</li>
+<li>
+<p>10 BCE: Satavahana royal inscriptions in Maharashtra continue pairing kings’ names with maternal gotra titles honoring royal mothers.</p>
+</li>
+<li>
+<p>1 BCE: Across the ancient Americas, Africa, Eurasia, and Oceania, matrilineal descent, matrilocal residence, and sovereign female offices operate as established social systems documented in DNA, inscriptions, and ethnography.</p>
+</li>
+<li>
+<p>40 CE: Vietnamese sisters Trưng Trắc and Trưng Nhị lead a rebellion against Han Dynasty governor Su Ding in Jiaozhi, establishing an independent court at Mê Linh drawing on bilateral and matrilineal Lac Viet customs.</p>
+</li>
+<li>
+<p>60 CE: Iceni queen Boudica unites allied Brittonic tribes in eastern Britain against Roman rule after Roman procurator Catus Decianus confiscates her late husband Prasutagus’s estate and assaults her daughters.</p>
+</li>
+<li>
+<p>106 CE: Satavahana monarch Gautamiputra Satakarni issues land-grant inscriptions at Nasik in Maharashtra identifying himself by his mother Gautami Balashri’s lineage while she co-signs royal donations.</p>
+</li>
+<li>
+<p>150 CE: Satavahana ruler Vasishthiputra Pulumavi commissions Amaravati and Karle inscriptions pairing royal titles with maternal gotra descent in the Deccan.</p>
+</li>
+<li>
+<p>239 CE: Queen Himiko of Yamatai dispatches envoys from the Japanese archipelago to the Cao Wei court in Luoyang, receiving recognition as ruler over a confederation of roughly thirty communities recorded in <em>Records of the Three Kingdoms</em>.</p>
+</li>
+<li>
+<p>250 CE: Ikshvaku dynasty queens and princesses including Chamtisiri fund the Great Stupa at Nagarjunakonda in Andhra Pradesh through independent land and coin endowments recorded in Prakrit inscriptions.</p>
+</li>
+<li>
+<p>270 CE: Palmyrene queen Zenobia governs Palmyra in Syria and extends authority into Roman Egypt and Anatolia before Emperor Aurelian captures her capital.</p>
+</li>
+<li>
+<p>378 CE: Arab queen Mavia leads Tanukhid confederate forces in the Levant against Eastern Roman Emperor Valens, negotiating religious and military concessions.</p>
+</li>
+<li>
+<p>410 CE: Vakataka queen regent Prabhavatigupta governs the Vakataka realm from Nandivardhana near Nagpur, issuing copper-plate charters in her own name during her sons’ minority.</p>
+</li>
+<li>
+<p>534 CE: Berber leader Dihya (known as al-Kahina in later Arabic chronicles) emerges in the Aurès Mountains of Numidia in modern Algeria, later leading Amazigh resistance against Umayyad armies.</p>
+</li>
+<li>
+<p>690 CE: Wu Zetian assumes the imperial title of the Zhou Dynasty in Luoyang, becoming the sole woman to reign in her own right as emperor in Chinese imperial history.</p>
+</li>
+<li>
+<p>736 CE: Bhauma-Kara dynasty rulers in Odisha establish a royal line at Guhesvarapataka in which six queens—starting with Tribhuvana Mahadevi I—reign in their own right over coastal eastern India.</p>
+</li>
+<li>
+<p>750 CE: Pictish royal succession lists compiled in northern Britain record sister’s-son inheritance patterns analyzed by historians of early medieval Scotland for matrilineal dynastic elements.</p>
+</li>
+<li>
+<p>980 CE: Queen Didda assumes sole control of Kashmir from Srinagar, minting copper coinage and appointing ministers across the valley.</p>
+</li>
+<li>
+<p>1000 CE: Bantu-speaking Makua and Lomwe agricultural communities across northern Mozambique establish <em>nihimo</em> matrilineal clan territories in which maternal uncles and senior women (<em>piamwene</em>) oversee land allocation and ancestral shrines.</p>
+</li>
+<li>
+<p>1076 CE: Arab geographer al-Bakri writes in <em>Book of Highways and of Kingdoms</em> in Córdoba that royal succession in the West African Ghana Empire passes to the reigning king’s sister’s son.</p>
+</li>
+<li>
+<p>1100 CE: Serer kingdoms of Sine and Saloum in Senegal consolidate maternal lineage (<em>tim</em>) transmission, requiring candidates for the royal title of <em>Buur</em> to trace descent through eligible noble mothers (<em>garmi</em>).</p>
+</li>
+<li>
+<p>1120 CE: Chera-era inscriptions in Kerala document temple land endowments and household estates managed through maternal brothers and sisters precursors to <em>marumakkathayam</em>.</p>
+</li>
+<li>
+<p>1142 CE: Haudenosaunee nations (Mohawk, Oneida, Onondaga, Cayuga, and Seneca) form the Great Law of Peace (<em>Kaianerehkowa</em>), vesting clan identity, longhouse stewardship, and the authority to nominate and depose chiefs in Clan Mothers.</p>
+</li>
+<li>
+<p>1200 CE: Chewa farming settlements across central Malawi and eastern Zambia organize village headmanship and garden plots around <em>mbumba</em> matrilineal sorority groups led by senior women and maternal brothers.</p>
+</li>
+<li>
+<p>1200 CE: Tulu-speaking Bunt and Billava agricultural households in Tulunadu (coastal Karnataka) codify <em>Aliyasantana</em> inheritance, transmitting ancestral <em>gutthu</em> manor estates to a sister’s son rather than a son.</p>
+</li>
+<li>
+<p>1250 CE: Minangkabau customary law (<em>adat</em>) consolidates in the highlands of West Sumatra, Indonesia, transmitting ancestral rice land (<em>pusako tinggi</em>) and clan houses (<em>rumah gadang</em>) from mothers to daughters.</p>
+</li>
+<li>
+<p>1262 CE: Kakatiya monarch Rudrama Devi ascends the throne at Warangal in Telangana, adopting masculine royal titles on stone inscriptions and leading military campaigns.</p>
+</li>
+<li>
+<p>1290 CE: Jaintia (<em>Synteng</em>) ruling houses in the Jaintia Hills of Meghalaya transmit the office of <em>syiem</em> (chief) to the reigning chief’s sister’s son while ancestral property stays with daughters.</p>
+</li>
+<li>
+<p>1300 CE: Wolof states of Jolof, Cayor, and Waalo in Senegal preserve royal maternal lineages (<em>kheet</em>), empowering the <em>Lingeer</em> (Queen Mother or senior royal sister) with dedicated tax estates and court seats.</p>
+</li>
+<li>
+<p>1324 CE: Mali Empire court chronicles reflect surviving Mandinka and Soninke sister’s-son succession traditions alongside Islamic patrilineal inheritance practiced in urban Niger River centers.</p>
+</li>
+<li>
+<p>1344 CE: Moroccan traveler Ibn Battuta visits coastal Malabar and notes in <em>Rihla</em> that royal succession among rulers in northern Kerala passes to sisters’ sons rather than biological sons.</p>
+</li>
+<li>
+<p>1352 CE: Moroccan traveler Ibn Battuta visits Walata in the Mali Empire and records in <em>Rihla</em> that Massufa Sanhaja Berbers trace genealogy and inheritance through maternal uncles rather than fathers.</p>
+</li>
+<li>
+<p>1370 CE: Minangkabau king Adityawarman rules at Pagaruyung in West Sumatra alongside matrilineal <em>bundo kanduang</em> (senior clan-mother) household authority that persists after royal rule ends.</p>
+</li>
+<li>
+<p>1400 CE: Ancestral Mosuo (Na) households around Lugu Lake in Yunnan and Sichuan, China organize farming estates around <em>dabu</em> (female household heads) and non-residential <em>tisese</em> visiting unions.</p>
+</li>
+<li>
+<p>1405 CE: Arakkal dynasty establishes the sole Muslim royal house in Kerala at Kannur, transmitting the sovereign title of <em>Ali Raja</em> or <em>Arakkal Beevi</em> to the eldest member of the maternal lineage regardless of gender.</p>
+</li>
+<li>
+<p>1420 CE: Yao trading communities between Lake Malawi and the Indian Ocean coast structure village compounds around matrilocal marriage, requiring grooms to reside in and clear fields for their wives’ maternal hamlets.</p>
+</li>
+<li>
+<p>1450 CE: Mahl-speaking Muslim islanders on Minicoy Island in Lakshadweep organize <em>athiri</em> village wards and <em>gothi</em> houses owned exclusively by women, with husbands moving into wives’ maternal homes.</p>
+</li>
+<li>
+<p>1460 CE: Bemba lineages migrating from the Luba-Lunda heartland into northeastern Zambia establish matrilineal royal clans (<em>Bena Ng’andu</em>, Crocodile Clan), reserving the title <em>Candamukulu</em> for senior royal mothers and sisters.</p>
+</li>
+<li>
+<p>1500 CE: Khasi <em>syiem</em> chiefdoms in the Khasi and Jaintia Hills of Meghalaya, northeastern India institutionalize inheritance of ancestral family property (<em>ka khadduh</em>) through the youngest daughter.</p>
+</li>
+<li>
+<p>1503 CE: Portuguese factor Duarte Barbosa records in <em>The Book of Duarte Barbosa</em> that Nair estates across Calicut and Cochin pass undivided through female lines managed by the eldest maternal uncle (<em>karanavan</em>).</p>
+</li>
+<li>
+<p>1510 CE: Makonde communities across the Mueda Plateau of northern Mozambique and southern Tanzania maintain matrilineal clan membership (<em>litawa</em>) paired with senior women’s authority over initiation rites.</p>
+</li>
+<li>
+<p>1540 CE: Lunda and Ovimbundu borderland polities between southern Congo and Angola transmit royal emblems and court legitimacy through female officeholders bearing titles such as <em>Lueji</em> and <em>Lukokesha</em>.</p>
+</li>
+<li>
+<p>1560 CE: Rani Abbakka Chowta rules Ullal in coastal Karnataka under <em>Aliyasantana</em> matrilineal succession, commanding coastal fleets against Portuguese squadrons from Mangalore.</p>
+</li>
+<li>
+<p>1564 CE: Garo (<em>A·chik</em>) communities in the Garo Hills of Meghalaya codify customary <em>nokma</em> estate stewardship, passing household land title to a chosen heiress daughter (<em>nokna</em>) managed alongside her husband.</p>
+</li>
+<li>
+<p>1580 CE: Swahili-speaking islanders on Pate and Lamu along the Kenyan coast maintain stone-house inheritance (<em>nyumba</em>) frequently passing from mothers to daughters as marital residence property.</p>
+</li>
+<li>
+<p>1615 CE: Baule migrants moving westward from Akan territory into central Côte d’Ivoire retain matrilineal inheritance under leader Aura Poku, passing gold weights, stools, and cocoa-zone ancestral lands through maternal nephews and nieces.</p>
+</li>
+<li>
+<p>1624 CE: Nzinga Mbande assumes rule of Ndongo in modern Angola, navigating matrilineal and bilateral Mbundu kinship ties while leading decades of diplomacy and warfare against Portuguese forces.</p>
+</li>
+<li>
+<p>1640 CE: Mappila Muslim households in northern Malabar (Kannur and Kozhikode) operate <em>marumakkathayam</em> matrilineal <em>tharavad</em> residences combining Islamic marriage contracts with maternal house inheritance.</p>
+</li>
+<li>
+<p>1650 CE: Akan states including Denkyira and later Asante in modern Ghana organize lineages (<em>abusua</em>) through maternal bloodlines, granting the <em>Asantehemaa</em> (Queen Mother) formal authority in selecting the <em>Asantehene</em>.</p>
+</li>
+<li>
+<p>1660 CE: Anyi (<em>Agni</em>) kingdoms of Indénié and Sanwi in eastern Côte d’Ivoire organize royal stools through maternal <em>abusua</em> clans guided by female <em>Bla</em> stool counselors.</p>
+</li>
+<li>
+<p>1677 CE: Umayamma Rani serves as regent of Venad (precursor to Travancore) in southern Kerala, negotiating Dutch East India Company spice agreements at Attingal.</p>
+</li>
+<li>
+<p>1680 CE: Fante coastal confederations around Cape Coast and Anomabo in southern Ghana maintain seven matrilineal <em>ebusua</em> clans governing land tenure alongside patrilineal <em>asafo</em> militia companies.</p>
+</li>
+<li>
+<p>1684 CE: Nair (<em>Nayar</em>) <em>taravad</em> joint households in Malabar (Kerala, India) operate matrilineal estate ownership (<em>marumakkathayam</em>) administered across maternal brothers, sisters, and sisters’ children.</p>
+</li>
+<li>
+<p>1700 CE: Cherokee towns across the southern Appalachians structure seven matrilineal clans in which women own fields and dwellings and Beloved Women (<em>Ghigau</em>) speak in war and peace councils.</p>
+</li>
+<li>
+<p>1701 CE: Asante confederation founders Osei Tutu and Okomfo Anokye codify the dual-stool system in Kumasi, pairing the <em>Asantehene</em>’s Golden Stool with the <em>Asantehemaa</em>’s Silver Stool holding veto and nomination powers.</p>
+</li>
+<li>
+<p>1715 CE: Kaguru and Luguru farming communities in the Uluguru Mountains of east-central Tanzania organize terraced hillside plots strictly under matrilineal <em>lukolo</em> clans administered by senior women.</p>
+</li>
+<li>
+<p>1720 CE: Chuukese and Pohnpeian islanders in Micronesia maintain matrilineal clan land tenure across coral atolls, transmitting breadfruit groves and reef rights through mothers.</p>
+</li>
+<li>
+<p>1724 CE: French Jesuit missionary Joseph-François Lafitau publishes <em>Customs of the American Indians Compared with the Customs of Primitive Times</em> in Paris, documenting Haudenosaunee Clan Mothers’ governance and coining early comparative ethnography of gyneocracy.</p>
+</li>
+<li>
+<p>1729 CE: Marthanda Varma consolidates the Kingdom of Travancore in southern Kerala while preserving <em>marumakkathayam</em> royal succession through the Attingal Ranis’ maternal line.</p>
+</li>
+<li>
+<p>1730 CE: Zaramo and Kwere coastal communities inland from Dar es Salaam, Tanzania practice matrilocal bride-service and maternal clan custody of children.</p>
+</li>
+<li>
+<p>1750 CE: Abron (Gyaman) rulers in Bondoukou in northeastern Côte d’Ivoire maintain Akan-derived matrilineal stool succession balanced by Queen Mother arbitration courts.</p>
+</li>
+<li>
+<p>1750 CE: Mukkuvar and Tiyya communities in parts of coastal Malabar maintain matrilocal residence and maternal-line household property rights distinct from patrilineal Nambudiri customs.</p>
+</li>
+<li>
+<p>1757 CE: Cherokee Beloved Woman Nancy Ward (<em>Nanye’hi</em>) receives council authority at Chota in modern Tennessee, exercising diplomatic influence over prisoner fates and treaty talks.</p>
+</li>
+<li>
+<p>1765 CE: Bijagó islanders on the Bissagos Archipelago off Guinea-Bissau maintain female-led village ritual councils, house ownership, and initiation authority documented by Atlantic mariners.</p>
+</li>
+<li>
+<p>1770 CE: Bijagó islanders on Orango and Bubaque in Guinea-Bissau maintain the <em>okinka</em> female priestess-chief office, exercising final arbitration over village land disputes and sacred shrines.</p>
+</li>
+<li>
+<p>1785 CE: Sena and Nyanja communities along the lower Shire Valley in southern Malawi transmit riverbank garden rights through maternal sisters’ households.</p>
+</li>
+<li>
+<p>1785 CE: Bribri and Cabécar clans in Talamanca, Costa Rica preserve strict matrilineal clan membership determining who may inherit cacao groves and officiate sacred rituals.</p>
+</li>
+<li>
+<p>1790 CE: Sri Lankan Moor communities in Ampara and Batticaloa in eastern Sri Lanka maintain <em>kudi</em> matrilineal clan membership and <em>chintham</em> dowry houses transferred from mothers to daughters.</p>
+</li>
+<li>
+<p>1791 CE: Hopi villages on First, Second, and Third Mesas in northeastern Arizona maintain matrilineal clan houses in which women hold title to dwellings, cisterns, and harvested corn stores.</p>
+</li>
+<li>
+<p>1795 CE: Kel Ahaggar Tuareg confederations in southern Algeria and northern Niger preserve noble <em>tettebolt</em> drum-group succession passing through sisters’ sons rather than biological sons.</p>
+</li>
+<li>
+<p>1810 CE: Gowri Lakshmi Bayi ascends the throne of Travancore as reigning Maharani in Thiruvananthapuram, appointing John Munro as Dewan and initiating judicial and revenue reforms.</p>
+</li>
+<li>
+<p>1812 CE: Lingeer Ndaté Yalla Mbodj is born into the royal maternal lineage of Waalo in northern Senegal, later ascending as <em>Lingeer</em> in 1846 to direct trade tolls and military resistance against French forces.</p>
+</li>
+<li>
+<p>1815 CE: Gowri Parvati Bayi succeeds her sister as regent of Travancore, issuing a royal rescript mandating state-funded primary education for girls and boys across the kingdom.</p>
+</li>
+<li>
+<p>1820 CE: Cham communities in south-central Vietnam and Cambodia maintain matrilineal <em>Bani</em> and <em>Balamon</em> household inheritance, passing family homes and rice fields through daughters.</p>
+</li>
+<li>
+<p>1825 CE: Asantehemaa Ama Sewaa governs royal court affairs in Kumasi alongside Asantehene Osei Yaw Akoto, managing palace treasuries and adjudicating domestic disputes across Asante.</p>
+</li>
+<li>
+<p>1837 CE: Dutch colonial officials conclude the Padri War in West Sumatra, leaving Minangkabau matrilineal <em>pusako tinggi</em> land law intact alongside Islamic family rituals.</p>
+</li>
+<li>
+<p>1840 CE: Makua <em>piamwene</em> female elders in Nampula Province, Mozambique negotiate caravan passage tolls with Swahili and Portuguese traders crossing interior trade corridors.</p>
+</li>
+<li>
+<p>1843 CE: British judges in South Kanara formalize court precedents governing <em>Aliyasantana</em> undivided family estates (<em>kutumba</em>) among Bunt, Billava, and Jain landholders in Mangalore.</p>
+</li>
+<li>
+<p>1854 CE: Welsh Presbyterian missionaries led by Thomas Jones introduce Roman script for the Khasi language in Cherrapunji, recording oral Khasi matrilineal clan rules (<em>kur</em>) in print.</p>
+</li>
+<li>
+<p>1855 CE: French colonial governor Louis Faidherbe campaigns against Waalo in Senegal, displacing Lingeer Ndaté Yalla’s court and weakening maternal royal titles along the Senegal River.</p>
+</li>
+<li>
+<p>1861 CE: Swiss jurist Johann Jakob Bachofen publishes <em>Mother Right</em> (<em>Das Mutterrecht</em>) in Stuttgart, arguing from classical myths that an archaic stage of female rule (<em>Gynaikokratie</em>) preceded patriarchy worldwide.</p>
+</li>
+<li>
+<p>1868 CE: Bemba senior royal women (<em>banamfumu</em>) in Kasama, northern Zambia hold dedicated village estates and participate in installing the paramount <em>Chitimukulu</em>.</p>
+</li>
+<li>
+<p>1871 CE: American lawyer and ethnographer Lewis Henry Morgan publishes <em>Systems of Consanguinity and Affinity of the Human Family</em> in Washington, D.C., mapping Haudenosaunee matrilineal kinship terminology.</p>
+</li>
+<li>
+<p>1872 CE: British ethnographer Edward Tuite Dalton publishes <em>Descriptive Ethnology of Bengal</em> in Calcutta, documenting Garo <em>mahari</em> maternal clans and heiress daughter (<em>nokna</em>) land transfer.</p>
+</li>
+<li>
+<p>1874 CE: Following the British sack of Kumasi, Asantehemaa Afia Kobi plays a central role in deposing Asantehene Kofi Karikari and installing Mensa Bonsu.</p>
+</li>
+<li>
+<p>1877 CE: Lewis Henry Morgan publishes <em>Ancient Society</em> in New York City, placing matrilineal gens organization at the center of nineteenth-century evolutionary anthropology.</p>
+</li>
+<li>
+<p>1882 CE: American Baptist missionaries in Tura compile Garo customary property disputes for colonial deputy commissioners, recognizing maternal lineage title over <em>a·king</em> village forest lands.</p>
+</li>
+<li>
+<p>1884 CE: Asantehemaa Yaa Akyaa directs diplomatic factions in Kumasi securing the Golden Stool for her son Prempeh I before British troops exile both rulers to the Seychelles.</p>
+</li>
+<li>
+<p>1884 CE: German theorist Friedrich Engels publishes <em>The Origin of the Family, Private Property and the State</em> in Hottingen-Zurich, drawing on Morgan to argue that private property triggered the overthrow of mother right.</p>
+</li>
+<li>
+<p>1887 CE: British colonial courts in Madras Presidency formalize judicial interpretations of Malabar <em>marumakkathayam</em> matrilineal joint-family law in southwestern India.</p>
+</li>
+<li>
+<p>1889 CE: German colonial administrators in German East Africa (modern Tanzania) begin registering village headmen exclusively as men, bypassing Luguru and Zaramo female clan elders.</p>
+</li>
+<li>
+<p>1891 CE: Travancore Memorial petition submitted by educated Nair, Ezhava, and Syrian Christian signatories in Thiruvananthapuram challenges <em>karanavan</em> control inside undivided <em>tharavad</em> estates.</p>
+</li>
+<li>
+<p>1893 CE: American suffragist Matilda Joslyn Gage publishes <em>Woman, Church and State</em> in Chicago, citing Haudenosaunee Clan Mothers’ political power as a model for women’s rights.</p>
+</li>
+<li>
+<p>1894 CE: Portuguese colonial authorities in northern Mozambique impose hut taxes payable in cash by male household heads, pressuring matrilocal Makua and Yao husbands toward migrant wage labor.</p>
+</li>
+<li>
+<p>1894 CE: Malabari novelist O. Chandu Menon publishes <em>Indulekha</em> excerpts and serves on the Malabar Marriage Commission examining Nair <em>sambandham</em> unions and maternal inheritance.</p>
+</li>
+<li>
+<p>1896 CE: Malabar Marriage Act takes effect in Madras Presidency, permitting Nair partners in <em>sambandham</em> visiting unions to register legal marriages and transmit <a href="../wiki\self" class="internal alias" data-slug="wiki/self">self</a>-acquired property to children.</p>
+</li>
+<li>
+<p>1898 CE: Austro-Hungarian ethnologist Richard Thurnwald and Pacific fieldworkers document matrilineal clan exchanges on Bougainville and New Britain in Melanesia.</p>
+</li>
+<li>
+<p>1898 CE: British colonial courts in the Gold Coast recognize Akan matrilineal <em>abusua</em> family land as collective property requiring <a href="../wiki\consent" class="internal alias" data-slug="wiki/consent">consent</a> of the head and senior female elders before sale.</p>
+</li>
+<li>
+<p>1898 CE: British colonial administrators in the Laccadive Islands (Lakshadweep) codify distinct rules separating ancestral matrilineal <em>velliyazhcha</em> (“Friday”) property from self-acquired <em>thinkazhcha</em> (“Monday”) property.</p>
+</li>
+<li>
+<p>1899 CE: Sri Lankan Tamil and Moor land registries in Batticaloa record <em>Mukkuvar</em> law recognizing maternal <em>kudi</em> descent for ancestral paddy lands and house compounds.</p>
+</li>
+<li>
+<p>1900 CE: Asantehemaa Yaa Asantewaa of Ejisu leads the War of the Golden Stool against British governor Frederick Hodgson in the Gold Coast after British demands to surrender the sacred stool.</p>
+</li>
+<li>
+<p>1906 CE: French ethnographer Maurice Delafosse documents Baule and Anyi matrilineal inheritance codes across Côte d’Ivoire for colonial native tribunals.</p>
+</li>
+<li>
+<p>1907 CE: Khasi scholar Jeebon Roy Mairom publishes early Khasi prose essays in Shillong defending indigenous <em>Niam Khasi</em> <a href="../wiki\religion" class="internal alias" data-slug="wiki/religion">religion</a> and maternal clan stewardship against colonial assimilation.</p>
+</li>
+<li>
+<p>1909 CE: Ethnographer Edgar Thurston compiles <em>Castes and Tribes of Southern India</em> in Madras, cataloging <em>marumakkathayam</em> and <em>Aliyasantana</em> property rules across dozens of communities.</p>
+</li>
+<li>
+<p>1912 CE: Travancore Legislative Council passes the first <em>Travancore Nair Regulation</em>, granting wives and children partial <a href="../wiki\maintenance" class="internal alias" data-slug="wiki/maintenance">maintenance</a> claims against a husband’s self-acquired earnings.</p>
+</li>
+<li>
+<p>1914 CE: British administrator P. R. T. Gurdon publishes the revised edition of <em>The Khasis</em> in London, detailing youngest-daughter <em>ka khadduh</em> ritual obligations to shelter unmarried or widowed kin.</p>
+</li>
+<li>
+<p>1914 CE: British anthropologist W. H. R. Rivers publishes <em>The History of Melanesian Society</em> in Cambridge, cataloging matrilineal moieties across the Banks Islands and Solomon Islands.</p>
+</li>
+<li>
+<p>1914 CE: British anthropologist Robert Sutherland Rattray begins fieldwork in Asante, later publishing <em>Ashanti</em> in 1923 proving that colonial officers overlooked Queen Mothers’ constitutional authority.</p>
+</li>
+<li>
+<p>1918 CE: Mappila Marumakkathayam Act takes effect in Madras Presidency, allowing matrilineal Muslim households in northern Kerala to claim partition shares from joint <em>tharavad</em> property.</p>
+</li>
+<li>
+<p>1922 CE: Polish-British anthropologist Bronisław Malinowski publishes <em>Argonauts of the Western Pacific</em> in London, documenting Trobriand Islands matrilineal clan descent and maternal-uncle inheritance in Papua New Guinea.</p>
+</li>
+<li>
+<p>1923 CE: Rattray records Asante elders stating that without the Queen Mother there would be no chief, prompting British officials in Kumasi to restore formal recognition to <em>Ohemaa</em> stools.</p>
+</li>
+<li>
+<p>1924 CE: Sethu Lakshmi Bayi begins her regency in Travancore, presiding over the Vaikom Satyagraha temple-entry settlement and signing the <em>Travancore Nair Regulation</em> of 1925 authorizing <em>tharavad</em> partition.</p>
+</li>
+<li>
+<p>1925 CE: Madras Marumakkathayam debates intensify in southern India as younger Nair reformers lobby to partition undivided matrilineal <em>taravad</em> estates into individual shares.</p>
+</li>
+<li>
+<p>1929 CE: Bronisław Malinowski publishes <em>The Sexual Life of <a href="../wiki\savages" class="internal alias" data-slug="wiki/savages">Savages</a> in North-Western Melanesia</em> in London, detailing Trobriand women’s central role in distributing banana-leaf bundles (<em>doba</em>) during mortuary exchanges.</p>
+</li>
+<li>
+<p>1929 CE: Colonial cocoa expansion across southern Ghana and eastern Côte d’Ivoire triggers disputes as fathers attempt to gift individually cleared cocoa farms to biological sons rather than maternal nephews.</p>
+</li>
+<li>
+<p>1933 CE: British anthropologist Audrey Richards conducts fieldwork among the matrilineal Bemba of Northern Rhodesia (Zambia), later publishing <em>Land, Labour and Diet in Northern Rhodesia</em> in 1939.</p>
+</li>
+<li>
+<p>1933 CE: Travancore Ezhava and Nanjanad Vellala statutes extend individual partition rights to additional matrilineal communities across southern Kerala.</p>
+</li>
+<li>
+<p>1933 CE: Madras Marumakkathayam Act authorizes individual partition of Nair matrilineal joint estates in Malabar, accelerating the legal decline of Kerala’s centuries-old matrilineal household system.</p>
+</li>
+<li>
+<p>1935 CE: American anthropologist Margaret Mead publishes <em>Sex and Temperament in Three Primitive Societies</em> in New York City, describing Tchambuli (Chambri) women in Papua New Guinea as primary fishers, traders, and household managers.</p>
+</li>
+<li>
+<p>1935 CE: Tuareg noblewomen across the Air Mountains of Niger retain personal ownership of livestock herds, tents, and wedding gifts protected from husbands’ debts under customary practice.</p>
+</li>
+<li>
+<p>1937 CE: Indian Legislative Assembly enacts the <em>Muslim Personal Law (Shariat) Application Act</em> in New Delhi, prompting legal exemptions for agricultural land held by matrilineal Mappila and Lakshadweep households.</p>
+</li>
+<li>
+<p>1940 CE: Colonial courts in Nyasaland (Malawi) codify Chewa and Yao matrilocal marriage rules (<em>chikamwini</em>), affirming that children belong to the mother’s village upon divorce.</p>
+</li>
+<li>
+<p>1940 CE: Austrian-born anthropologist Umar Rolf von Ehrenfels publishes <em>Mother-Right in India</em> in Hyderabad, comparing Khasi, Garo, and Nair matrilineal institutions across South Asia.</p>
+</li>
+<li>
+<p>1944 CE: Anthropologist J. Clyde Mitchell begins fieldwork among the Yao of southern Nyasaland, documenting how male labor migration to South African mines strains matrilocal village clusters.</p>
+</li>
+<li>
+<p>1945 CE: Tuareg (<em>Kel Tamasheq</em>) confederations across Mali, Niger, and Algeria maintain matrilineal descent, women’s ownership of leather tents and herds, and <em>tifinagh</em> literacy transmitted primarily by mothers.</p>
+</li>
+<li>
+<p>1947 CE: Federation of Khasi States negotiates Instruments of Accession with the Dominion of India in Shillong, seeking constitutional protection for indigenous land and maternal clan law.</p>
+</li>
+<li>
+<p>1947 CE: Portuguese ethnologist Jorge Dias launches field studies among the matrilineal Makonde of northern Mozambique, recording female initiation leaders’ control over village ritual life.</p>
+</li>
+<li>
+<p>1949 CE: Anthropologist <a href="../wiki\mary-douglas" class="internal alias" data-slug="wiki/mary-douglas">Mary Douglas</a> begins fieldwork among the Lele of Kasai in Belgian Congo, comparing Central African matrilineal clans with East and West African systems.</p>
+</li>
+<li>
+<p>1949 CE: Madras State Legislature passes the <em>Madras Aliyasantana Act</em>, allowing branch-wise (<em>kavaru</em>) partition of matrilineal Bunt and Jain estates in coastal Karnataka.</p>
+</li>
+<li>
+<p>1949 CE: French anthropologist Claude Lévi-Strauss publishes <em>The Elementary Structures of Kinship</em> in Paris, arguing that even matrilineal societies circulate alliance ties through men and challenging claims of pure matriarchy.</p>
+</li>
+<li>
+<p>26-01-1950: The <em>Constitution of India</em> enters into force with the Sixth Schedule establishing Autonomous District Councils in the Khasi, Jaintia, and Garo Hills empowered to legislate on maternal land inheritance.</p>
+</li>
+<li>
+<p>1950 CE: Audrey Richards formulates the classic “matrilineal puzzle” in <em>African Systems of Kinship and Marriage</em>, analyzing tension between husbands’ marital authority and maternal brothers’ lineage control among Bemba, Chewa, and Yao households.</p>
+</li>
+<li>
+<p>1952 CE: United Khasi-Jaintia Hills Autonomous District Council convenes in Shillong, exercising statutory authority over customary <em>ka khadduh</em> property rules and clan forests.</p>
+</li>
+<li>
+<p>1956 CE: Indian Parliament enacts the <em>Hindu Succession Act</em> in New Delhi, overriding traditional <em>marumakkathayam</em> inheritance rules for Hindu Nair families in Kerala.</p>
+</li>
+<li>
+<p>1957 CE: Ghana gains independence under Kwame Nkrumah while retaining constitutional recognition of traditional chiefs and Queen Mothers inside regional Houses of Chiefs.</p>
+</li>
+<li>
+<p>1958 CE: Anthropologist Chie Nakane conducts comparative fieldwork in Meghalaya and Kerala, later publishing <em>Garo and Khasi</em> analyzing how residence and authority differ between the two hill groups.</p>
+</li>
+<li>
+<p>1961 CE: Mysore State Legislature amends the <em>Aliyasantana Act</em> in Bengaluru, accelerating the breakup of joint matrilineal estates across Dakshina Kannada and Udupi.</p>
+</li>
+<li>
+<p>1961 CE: Anthropologist Thomas O. Beidelman conducts fieldwork among the matrilineal Kaguru of Tanzania, documenting women’s garden rights and clan rituals inside highland villages.</p>
+</li>
+<li>
+<p>1961 CE: American anthropologists David M. Schneider and Kathleen Gough edit <em>Matrilineal Kinship</em> in Berkeley, California, compiling comparative studies of Navaho, Truk, Trobriand, Ashanti, and Nayar systems and formulating the “matrilineal puzzle.”</p>
+</li>
+<li>
+<p>1963 CE: Kerala High Court rulings in Ernakulam clarify that Mappila <em>marumakkathayam</em> house rights in Kannur remain enforceable for ancestral residential property despite Shariat reforms.</p>
+</li>
+<li>
+<p>1964 CE: Côte d’Ivoire enacts its <em>Civil Code</em> in Abidjan formally abolishing customary matrilineal inheritance in favor of nuclear-family succession, triggering decades of quiet non-compliance in Baule and Anyi villages.</p>
+</li>
+<li>
+<p>1964 CE: Malawi gains independence under Hastings Kamuzu Banda, who elevates Chewa cultural <a href="../wiki\organizations" class="internal alias" data-slug="wiki/organizations">organizations</a> (<em>Mbumba</em>) in public rallies while steering state agricultural credit toward male farmers.</p>
+</li>
+<li>
+<p>1965 CE: Anthropologist Leela Dube conducts fieldwork on Kalpeni Island in Lakshadweep, later publishing <em>Matriliny and Islam</em> showing how Islamic prayer and matrilineal household ownership reinforce each other.</p>
+</li>
+<li>
+<p>1967 CE: Tanzanian President Julius Nyerere launches <em>Ujamaa</em> villagization across coastal and eastern regions, reorganizing dispersed Luguru, Zaramo, and Makonde matrilineal hamlets into grid-planned villages.</p>
+</li>
+<li>
+<p>1968 CE: Indonesian anthropologist Mochtar Naim analyzes <em>merantau</em> (circular out-migration of Minangkabau men) in West Sumatra, showing how male migration reinforces women’s stewardship of village rice lands.</p>
+</li>
+<li>
+<p>1971 CE: Navajo Nation chapters across Arizona, New Mexico, and Utah retain matrilineal clan affiliation (<em>k’é</em>), passing sheep-grazing permits and family camp stewardship through maternal lines.</p>
+</li>
+<li>
+<p>1971 CE: Anthropologist Christine Oppong conducts research in Accra, Ghana, later publishing <em>Marriage Among a Matrilineal Elite</em> showing urban Akan couples balancing nuclear budgets with maternal <em>abusua</em> claims.</p>
+</li>
+<li>
+<p>1971 CE: Indian Parliament passes the <em>North-Eastern Areas (Reorganisation) Act</em> creating the full state of Meghalaya on 21-01-1972 with Shillong as capital, placing Khasi, Jaintia, and Garo matrilineal communities at the center of state governance.</p>
+</li>
+<li>
+<p>1973 CE: American feminist theorist Elizabeth Gould Davis publishes <em>The First Sex</em> in New York City, reviving popular debate over prehistoric goddess-centered matriarchies.</p>
+</li>
+<li>
+<p>1974 CE: Anthropologist Nur Yalman and Sri Lankan fieldworkers document continuing <em>kudi</em> matrilineal house transfers among Muslim and Tamil families in eastern Sri Lanka’s Batticaloa district.</p>
+</li>
+<li>
+<p>1974 CE: Anthropologists Michelle Zimbalist Rosaldo and Louise Lamphere edit <em>Woman, Culture, and Society</em> in Stanford, California, distinguishing matrilineal descent and matrilocal residence from absolute female political monopoly.</p>
+</li>
+<li>
+<p>1974 CE: Anthropologist Karla O. Poewe begins fieldwork in Luapula Province, Zambia, later publishing <em>Matrilineal Ideology</em> documenting women’s autonomous control over cassava fields and fish trading.</p>
+</li>
+<li>
+<p>1975 CE: Following Mozambique’s independence, FRELIMO rural policies promote collective communal villages across Cabo Delgado and Nampula while Makua <em>piamwene</em> female elders retain informal shrine leadership.</p>
+</li>
+<li>
+<p>1975 CE: Anthropologist Robbins Burling publishes updated analyses of Garo <em>nokna</em> heiress adoption in Rengsanggri, showing how mothers select daughters to inherit household compounds.</p>
+</li>
+<li>
+<p>1975 CE: Anthropologist Peggy Reeves Sanday begins long-term ethnographic fieldwork among the Minangkabau of West Sumatra, investigating how matriliny coexists with Islam and male village titles (<em>penghulu</em>).</p>
+</li>
+<li>
+<p>1976 CE: American anthropologist Annette B. Weiner publishes <em>Women of Value, Men of Renown</em> in Austin, Texas, revising Malinowski by proving Trobriand women’s banana-leaf wealth anchors clan immortality and political standing.</p>
+</li>
+<li>
+<p>1976 CE: Kerala State Legislature passes the <em>Kerala Joint Hindu Family System (Abolition) Act</em> in Thiruvananthapuram, formally ending legal recognition of undivided <em>taravad</em> matrilineal estates.</p>
+</li>
+<li>
+<p>1977 CE: Asantehemaa Afia Kobi Serwaa Ampem II ascends the Silver Stool in Kumasi, serving nearly four decades as a prominent constitutional counselor across Ghana.</p>
+</li>
+<li>
+<p>1978 CE: Historian Robin Jeffrey publishes <em>The Decline of Nayar Dominance</em> in Delhi, tracing how colonial schooling, salaried employment, and partition statutes dismantled Kerala’s matrilineal estates.</p>
+</li>
+<li>
+<p>1978 CE: Archaeologist Marija Gimbutas advances Neolithic “Old Europe” matristic interpretations at the University of California, Los Angeles, sparking sustained debate among European prehistorians.</p>
+</li>
+<li>
+<p>1981 CE: Peggy Reeves Sanday publishes <em>Female Power and Male Dominance</em> in Cambridge, linking ecological abundance and complementary gender scripts to female-centered social authority.</p>
+</li>
+<li>
+<p>1982 CE: Khasi Hills Autonomous District Council passes the <em>Khasi Social Custom of Lineage Bill</em> in Shillong to codify how children inherit maternal <em>kur</em> clan surnames.</p>
+</li>
+<li>
+<p>1983 CE: Chinese ethnologists Yan Ruxian and Song Zhaolin publish <em>Yongning Naxi Matriarchal System</em> in Kunming, documenting Mosuo household economics and <em>tisese</em> visiting relationships at Lugu Lake.</p>
+</li>
+<li>
+<p>1984 CE: Anthropologist Pauline E. Peters begins long-term longitudinal fieldwork in southern Malawi’s Shire Highlands, tracking how matrilineal land inheritance persists despite commercial <a href="../wiki\tobacco" class="internal alias" data-slug="wiki/tobacco">tobacco</a> and maize policies.</p>
+</li>
+<li>
+<p>14-06-1985: Ghana’s Provisional National Defence Council promulgates the <em>Intestate Succession Law</em> (PNDCL 111) in Accra, allocating the majority of self-acquired property to surviving spouses and children while leaving ancestral <em>abusua</em> family land under maternal lineage rules.</p>
+</li>
+<li>
+<p>1986 CE: German philosopher Heide Göttner-Abendroth founds the International Academy HAGIA in Winzer, Bavaria to establish Modern Matriarchal Studies around consensus, gift economies, and maternal clans.</p>
+</li>
+<li>
+<p>1986 CE: Anthropologist Tiplut Nongbri publishes essays at Jawaharlal Nehru University in New Delhi distinguishing Khasi matrilineal property custodianship from male-dominated <em>dorbar shnong</em> village councils.</p>
+</li>
+<li>
+<p>1988 CE: Akan communities in Ghana retain Queen Mother (<em>Ohemaa</em>) stools across traditional towns, advising councils on land disputes, family welfare, and chiefly succession.</p>
+</li>
+<li>
+<p>1988 CE: National Association of Queen Mothers organizes regional forums in Ghana campaigning for formal seats inside the National House of Chiefs alongside male paramount chiefs.</p>
+</li>
+<li>
+<p>1990 CE: Syngkhong Rympei Thymmai (“Wedge of the New Hearth”) forms in Shillong led by Keith Pariat, <a href="../wiki\lobbying" class="internal alias" data-slug="wiki/lobbying">lobbying</a> to replace Khasi maternal clan naming and <em>ka khadduh</em> inheritance with patrilineal rules.</p>
+</li>
+<li>
+<p>1990 CE: Umoja village is founded in Samburu County, Kenya by Rebecca Lolosoli and fifteen women survivors of <a href="../wiki\violence" class="internal alias" data-slug="wiki/violence">violence</a> as a women-only pastoralist settlement governed by an elected female council.</p>
+</li>
+<li>
+<p>1991 CE: Anthropologist Signe Arnfred conducts fieldwork in Nampula Province, Mozambique, documenting Makua <em>piamwene</em> women’s ritual authority and women’s initiation associations (<em>tufo</em>).</p>
+</li>
+<li>
+<p>1991 CE: Marija Gimbutas publishes <em>The Civilization of the Goddess</em> in San Francisco, synthesizing Neolithic figurine and burial evidence for woman-centered societies in southeastern Europe.</p>
+</li>
+<li>
+<p>1992 CE: Maitri and women’s collectives in Meghalaya counter Syngkhong Rympei Thymmai rallies by arguing that <em>ka khadduh</em> obligations burden youngest daughters with elder care rather than granting unchecked power.</p>
+</li>
+<li>
+<p>1993 CE: Bijagó islanders on Orango Grande in Guinea-Bissau maintain female-headed clan households where women construct houses, select husbands, and manage palm-oil harvests.</p>
+</li>
+<li>
+<p>1994 CE: Historian G. Arunima begins archival research in Malabar court records examining how nineteenth-century judges reshaped fluid <em>tharavad</em> customs into rigid legal doctrine.</p>
+</li>
+<li>
+<p>1995 CE: Anthropologist Susan Rasmussen publishes <em>Spirit Possession and Personhood Among the Kel Ewey Tuareg</em> in Cambridge, documenting Tuareg women’s tent ownership, divorce autonomy, and poetic performance in Niger.</p>
+</li>
+<li>
+<p>1995 CE: Anthropologist Dennis B. McGilvray documents how eastern Sri Lankan Moor women in Akkaraipattu retain title to family homes built by parents as dowry even during civil war displacement.</p>
+</li>
+<li>
+<p>1995 CE: Anthropologist Maria Lepowsky publishes <em>Fruit of the Motherland</em> in New York City, documenting gender egalitarianism and matrilineal clan authority on Vanatinai (Sudest Island) in Papua New Guinea.</p>
+</li>
+<li>
+<p>1996 CE: Zambia enacts amendments to the <em>Intestate Succession Act</em> in Lusaka seeking to protect widows from property grabbing across both Bemba matrilineal and patrilineal districts.</p>
+</li>
+<li>
+<p>1996 CE: Meghalaya legislative debates over the Khasi Lineage Bill draw protests from Khasi women’s groups in Shillong defending maternal clan identity and <em>ka khadduh</em> custodianship.</p>
+</li>
+<li>
+<p>1996 CE: President of India grants assent to the <em>Khasi Hills Autonomous District (Khasi Social Custom of Lineage) Act</em>, codifying maternal lineage membership in Meghalaya law.</p>
+</li>
+<li>
+<p>1997 CE: Pauline E. Peters publishes comparative East African findings demonstrating that matrilineal land transfer in southern Malawi protects daughters and divorced women from landlessness during economic shocks.</p>
+</li>
+<li>
+<p>1997 CE: Sociologist Patricia Mukhim begins publishing newspaper columns in <em>The Shillong Times</em> examining why Khasi women hold household title while remaining underrepresented in Meghalaya’s legislative assembly.</p>
+</li>
+<li>
+<p>1997 CE: Anthropologist Cai Hua publishes <em>A Society without Fathers or Husbands</em> in Paris (English edition in 2001), analyzing Mosuo non-marital <em>na</em> households around Lugu Lake.</p>
+</li>
+<li>
+<p>1998 CE: Mozambique’s new <em>Land Law</em> enters into force in Maputo, recognizing customary community land rights including Makua and Yao maternal lineage holdings in northern provinces.</p>
+</li>
+<li>
+<p>1998 CE: Lakshadweep island councils in Kavaratti and Minicoy uphold <em>velliyazhcha</em> collective maternal house ownership against resort-development land sales.</p>
+</li>
+<li>
+<p>26-04-1999: Asantehemaa Afia Kobi Serwaa Ampem II nominates her youngest son Barima Kwaku Duah, who is enstooled in Kumasi as Asantehene Otumfuo Osei Tutu II.</p>
+</li>
+<li>
+<p>1999 CE: Tulu heritage scholars in Mangalore and Udupi archive surviving <em>gutthu</em> manor records documenting centuries of <em>Aliyasantana</em> agricultural stewardship.</p>
+</li>
+<li>
+<p>1999 CE: Kihnu Island women in the Gulf of Riga, Estonia sustain female-led parish administration, farming, and folk transmission while men spend extended seasons at sea.</p>
+</li>
+<li>
+<p>2000 CE: Anthropologist Cynthia Eller publishes <em>The Myth of Matriarchal Prehistory</em> in Boston, critiquing claims of a universal prehistoric matriarchy while distinguishing documented matrilineal societies.</p>
+</li>
+<li>
+<p>2001 CE: Anthropologist Eugenia Shanklin and West African researchers publish comparative studies documenting how Queen Mothers in Ghana mediate domestic disputes, foster orphans, and lead community health drives.</p>
+</li>
+<li>
+<p>2002 CE: Peggy Reeves Sanday publishes <em>Women at the Center: Life in a Modern Matriarchy</em> in Ithaca, New York, redefining matriarchy around Minangkabau maternal nurture and consensus rather than female domination.</p>
+</li>
+<li>
+<p>2003 CE: Tanzania implements the <em>Village Land Act</em> through local village land councils requiring spousal consent before mortgaging or selling family plots in Luguru, Kaguru, and Makonde districts.</p>
+</li>
+<li>
+<p>2003 CE: UNESCO inscribes the cultural space of Kihnu Island in Estonia on the Representative List of the Intangible Cultural Heritage of Humanity, recognizing women’s stewardship of island life.</p>
+</li>
+<li>
+<p>2003 CE: First World Congress on Matriarchal Studies convenes in Luxembourg under Heide Göttner-Abendroth, uniting scholars and delegates from Minangkabau, Khasi, Haudenosaunee, and Akan communities.</p>
+</li>
+<li>
+<p>2003 CE: Historian G. Arunima publishes <em>There Comes Papa</em> in New Delhi, demonstrating how colonial courts and male reformers dismantled Nair women’s authority inside Malabar <em>tharavads</em>.</p>
+</li>
+<li>
+<p>2003 CE: Tiplut Nongbri publishes <em>Development, <a href="../wiki\ethnicity" class="internal alias" data-slug="wiki/ethnicity">Ethnicity</a> and Gender</em> in Jaipur, analyzing how land privatization in Meghalaya shifts ancestral maternal plots into male-controlled commercial holdings.</p>
+</li>
+<li>
+<p>2005 CE: Anthropologist Beverly J. Stoeltje documents Asante Queen Mothers’ courts (<em>Ohemaa</em> tribunals) in Kumasi handling marriage, market, and neighborhood cases through restorative arbitration.</p>
+</li>
+<li>
+<p>2005 CE: Indian Parliament enacts the <em>Hindu Succession (Amendment) Act</em> granting daughters equal coparcenary rights nationwide, decades after Kerala abolished its older matrilineal joint-family statutes.</p>
+</li>
+<li>
+<p>2005 CE: Second World Congress on Matriarchal Studies convenes in San Marcos, Texas, highlighting Indigenous matrilineal land governance across the Americas, Asia, and Africa.</p>
+</li>
+<li>
+<p>2006 CE: Malawi Law Commission initiates comprehensive reviews of the <em>Deceased Estates (Wills, Inheritance and Protection)</em> bill to reconcile statutory shares with Chewa and Yao matrilineal land customs.</p>
+</li>
+<li>
+<p>2006 CE: Mosuo Cultural Development Association opens the Mosuo Folk Museum at Lugu Lake in Yunnan, China to preserve matrilineal household records amid rapid heritage tourism.</p>
+</li>
+<li>
+<p>2006 CE: Arakkal Museum opens inside the Arakkal Kettu palace in Kannur, Kerala, preserving royal decrees and maritime letters of the matrilineal Arakkal Beevis.</p>
+</li>
+<li>
+<p>2007 CE: Garo Hills Autonomous District Council in Tura documents <em>a·king</em> village land <a href="../wiki\boundaries" class="internal alias" data-slug="wiki/boundaries">boundaries</a> registered in the name of the female <em>nokma</em> heiress.</p>
+</li>
+<li>
+<p>2007 CE: Geneticists and anthropologists publish Y-chromosome and mitochondrial DNA comparisons across Khasi and Garo groups in Meghalaya confirming sharper female residential stability tied to matrilocality.</p>
+</li>
+<li>
+<p>2008 CE: Ghana passes the <em>Chieftaincy Act</em> (Act 759) in Accra, codifying statutory recognition of Queen Mothers within traditional councils and regional chieftaincy structures.</p>
+</li>
+<li>
+<p>2008 CE: Anthropologist Dennis B. McGilvray publishes <em>Crucible of Conflict</em> in Durham, North Carolina, detailing resilient Tamil and Muslim matrilineal <em>kudi</em> households in eastern Sri Lanka.</p>
+</li>
+<li>
+<p>2009 CE: Development economists Markus Goldstein and Christopher Udry publish land-tenure studies in southern Ghana showing how lineage position inside matrilineal villages shapes fallowing investment and crop yields.</p>
+</li>
+<li>
+<p>2009 CE: Post-war reconstruction agencies in Batticaloa and Ampara, Sri Lanka register rebuilt houses in women’s names to align with local matrilineal dowry norms.</p>
+</li>
+<li>
+<p>2009 CE: Behavioral economists Uri Gneezy, Kenneth L. Leonard, and John A. List publish experimental competition findings in <em>Econometrica</em> comparing matrilineal Khasi women in India with patrilineal Maasai men in Tanzania, showing Khasi women choose competitive tasks as often as Maasai men.</p>
+</li>
+<li>
+<p>2010 CE: Pauline E. Peters publishes multi-decade panel evidence from Zomba, Malawi proving that matrilineal land inheritance remained resilient across twenty-five years of demographic growth and land scarcity.</p>
+</li>
+<li>
+<p>2010 CE: Queen Mothers Platform of Ghana expands nationwide advocacy for dedicated representation in the National House of Chiefs in Kumasi.</p>
+</li>
+<li>
+<p>2010 CE: Historian Manu S. Pillai begins archival research on Travancore’s regent Sethu Lakshmi Bayi and the Attingal Ranis in Thiruvananthapuram and London.</p>
+</li>
+<li>
+<p>2011 CE: Census of India data from Meghalaya and Lakshadweep highlight higher female literacy and lower son-preference ratios compared with patrilineal northern Indian states.</p>
+</li>
+<li>
+<p>2011 CE: Third World Congress on Matriarchal Studies convenes in St. Gallen, Switzerland, examining consensus economics and ecological stewardship in matrilineal communities.</p>
+</li>
+<li>
+<p>2011 CE: Malawi enacts the <em>Deceased Estates (Wills, Inheritance and Protection) Act</em> in Lilongwe, clarifying inheritance rules across matrilineal central and southern districts alongside patrilineal northern districts.</p>
+</li>
+<li>
+<p>2012 CE: Tuareg women’s cooperatives in Agadez, Niger and northern Mali maintain maternal household stewardship and craft income during regional displacement crises.</p>
+</li>
+<li>
+<p>2012 CE: Heide Göttner-Abendroth publishes <em>Matriarchal Societies: Studies on Indigenous Cultures Across the Globe</em> in New York City, cataloging structural traits across Asia, Africa, Oceania, and the Americas.</p>
+</li>
+<li>
+<p>2012 CE: Khasi sacred-grove committees in Mawphlang maintain forest conservation rules overseen by Lyngdoh clan custodians tracing lineage through mothers.</p>
+</li>
+<li>
+<p>2013 CE: Tiplut Nongbri publishes <em>Development, Masculinity and Christianity</em> in Shimla, examining how church institutions and market farming reshape Garo and Khasi gender authority.</p>
+</li>
+<li>
+<p>2013 CE: Côte d’Ivoire amends its family and succession statutes in Abidjan to grant wives equal household authority while Baule and Anyi villages continue balancing state deeds with maternal <em>abusua</em> land claims.</p>
+</li>
+<li>
+<p>2014 CE: Evolutionary demographers publish cross-cultural analyses of Chewa, Yao, and Makua communities linking matrilocal residence with stronger maternal kin support for child nutrition.</p>
+</li>
+<li>
+<p>2014 CE: Demographers studying Meghalaya and Kerala publish household surveys showing that maternal property security correlates with lower child malnutrition and higher girls’ secondary schooling.</p>
+</li>
+<li>
+<p>2014 CE: Evolutionary anthropologists Ruth Mace and Ting Ji at University College London publish kinship-cooperation analyses of Mosuo households in Yunnan demonstrating lower intra-household conflict among maternal relatives.</p>
+</li>
+<li>
+<p>2015 CE: Sociologist Christine Helliwell and Pacific ethnographers publish comparative analyses of matrilocal property security and low domestic violence rates across Southeast Asian and Melanesian island societies.</p>
+</li>
+<li>
+<p>2015 CE: Manu S. Pillai publishes <em>The Ivory Throne</em> in New Delhi, reviving public interest in Travancore’s matrilineal queens and the legal end of <em>marumakkathayam</em>.</p>
+</li>
+<li>
+<p>2015 CE: Bijagó women’s fisheries and shellfish cooperatives in the Bolama-Bijagós Biosphere Reserve of Guinea-Bissau partner with marine conservationists to manage intertidal harvesting zones.</p>
+</li>
+<li>
+<p>2016 CE: Malawi passes the <em>Customary Land Act</em> in Lilongwe establishing customary land committees to register family parcels, prompting advocacy to record Chewa and Yao women as primary titleholders.</p>
+</li>
+<li>
+<p>2016 CE: Minicoy Island <em>baamad</em> women’s associations in Lakshadweep coordinate communal tuna-processing and household finance while men crew merchant vessels overseas.</p>
+</li>
+<li>
+<p>06-02-2017: Nana Konadu Yiadom III is enstooled as Asantehemaa at Manhyia Palace in Kumasi, succeeding her late mother Afia Kobi Serwaa Ampem II as constitutional counterpart to Otumfuo Osei Tutu II.</p>
+</li>
+<li>
+<p>21-02-2017: Archaeologist Douglas J. Kennett and colleagues publish ancient genome findings from Pueblo Bonito in <em>Nature Communications</em>, proving that Chaco Canyon’s elite Room 33 burials belonged to a single matrilineal descent group across multiple generations.</p>
+</li>
+<li>
+<p>2017 CE: Khasi Hills Autonomous District Council in Shillong, India debates amendments to Khasi clan and lineage rules affecting women who marry outside the community.</p>
+</li>
+<li>
+<p>2017 CE: Khasi Hills Autonomous District Council debates amending lineage rules to strip scheduled-tribe status from Khasi women marrying non-Khasi men, drawing criticism from women’s legal advocates.</p>
+</li>
+<li>
+<p>2017 CE: Economists Sara Lowes conducts lab-in-the-field experiments across the “matrilineal belt” of Central and East Africa (published in <em>Econometrica</em> in 2022), finding that matrilineal kinship reduces spousal hiding of income and lowers intimate partner violence.</p>
+</li>
+<li>
+<p>2018 CE: Makua <em>piamwene</em> female elders in Nampula Province, Mozambique participate in community land-delimitation assemblies securing collective village boundaries against mining concessions.</p>
+</li>
+<li>
+<p>2018 CE: Serer and Wolof heritage associations in Senegal commemorate Lingeer Ndaté Yalla and historical maternal lineages in public school curricula and museum exhibitions.</p>
+</li>
+<li>
+<p>2018 CE: Anthropologist Siobhán M. Mattison and colleagues publish demographic studies of Mosuo communities in <em>Proceedings of the Royal Society B</em>, testing how market integration shifts matrilineal household size and inheritance.</p>
+</li>
+<li>
+<p>2018 CE: Legal scholars in Mangaluru review Karnataka High Court rulings resolving residual <em>Aliyasantana</em> partition claims across undivided Bunt family lands.</p>
+</li>
+<li>
+<p>2018 CE: Kannur Mappila families in northern Kerala document surviving <em>tharavad</em> houses still passed through sisters and daughters despite wider patrilineal shifts.</p>
+</li>
+<li>
+<p>2018 CE: Juchitán de Zaragoza in Oaxaca, Mexico maintains Isthmus Zapotec market governance where <em>tehuana</em> women manage municipal commerce, household finances, and <em>vela</em> festivals.</p>
+</li>
+<li>
+<p>2019 CE: Nagovisi communities in South Bougainville, Papua New Guinea maintain matrilineal clan land ownership in which women hold primary rights to garden plots and cocoa groves.</p>
+</li>
+<li>
+<p>2019 CE: Luguru women farmers in Morogoro Region, Tanzania organize seed-saving cooperatives anchored in maternal <em>lukolo</em> hillside plots to adapt vegetable crops to erratic rainfall.</p>
+</li>
+<li>
+<p>2019 CE: Ghana’s Ministry of Chieftaincy and Religious Affairs holds consultations with regional Queen Mothers’ associations on formalizing female seats inside the National House of Chiefs.</p>
+</li>
+<li>
+<p>2019 CE: Garo women’s groups in Tura petition district authorities to require the female <em>nokma</em>’s informed signature before timber or coal leases are approved on <em>a·king</em> land.</p>
+</li>
+<li>
+<p>2019 CE: Sri Lankan legal researchers in Colombo document how eastern-province <em>Mukkuvar</em> and Moor matrilineal house transfers buffer widows from post-conflict displacement.</p>
+</li>
+<li>
+<p>2019 CE: Meghalaya State Women’s Commission holds public hearings in Shillong on protecting youngest daughters who inherit debt-encumbered <em>ka khadduh</em> homes.</p>
+</li>
+<li>
+<p>2020 CE: Evolutionary anthropologists led by Siobhán M. Mattison report in <em>Communications Biology</em> that Mosuo women living in matrilineal households exhibit lower chronic <a href="../wiki\inflammation" class="internal alias" data-slug="wiki/inflammation">inflammation</a> and hypertension markers than Mosuo women in patrilineal households.</p>
+</li>
+<li>
+<p>2020 CE: Minangkabau village councils in West Sumatra coordinate <a href="../wiki\pandemic" class="internal alias" data-slug="wiki/pandemic">pandemic</a> food distribution through <em>lumbung</em> rice barns managed by senior women of each <em>rumah gadang</em>.</p>
+</li>
+<li>
+<p>2020 CE: Umoja village in Samburu County, Kenya marks three decades as a self-governing women’s settlement funding local primary education through beadwork cooperatives.</p>
+</li>
+<li>
+<p>2020 CE: Khasi and Garo village volunteers in Meghalaya coordinate pandemic quarantine kitchens and food rations across maternal <em>kur</em> and <em>mahari</em> kin networks.</p>
+</li>
+<li>
+<p>2020 CE: Queen Mothers across Ashanti, Eastern, and Central regions of Ghana coordinate local handwashing stations, market distancing, and food relief across maternal <em>abusua</em> networks.</p>
+</li>
+<li>
+<p>2020 CE: UNESCO inscribes the Bijagó archipelago’s cultural and ecological traditions in ongoing Biosphere Reserve management plans highlighting women’s central governance roles in Guinea-Bissau.</p>
+</li>
+<li>
+<p>2021 CE: Demographers studying southern Malawi report that daughters inheriting maternal plots under <em>chikamwini</em> show higher agricultural autonomy than wives residing in patrilineal villages.</p>
+</li>
+<li>
+<p>2021 CE: Tuareg women’s associations in Niger document continuing transmission of <em>tifinagh</em> script, tent property, and oral poetry through maternal lines in oasis settlements.</p>
+</li>
+<li>
+<p>2021 CE: Residents of Lakshadweep protest draft land-development regulations issued by administrator Praful Khoda Patel in Kavaratti, citing threats to islanders’ ancestral <em>velliyazhcha</em> matrilineal holdings.</p>
+</li>
+<li>
+<p>2021 CE: Behavioral economists publish follow-up field experiments in Meghalaya confirming that matrilineal socialization narrows gender gaps in risk-taking and public bargaining.</p>
+</li>
+<li>
+<p>2021 CE: Archaeogeneticists publish ancient DNA kinship profiles from Bronze Age and Iron Age European cemeteries identifying localized matrilocal residence patterns alongside patrilocal steppe groups.</p>
+</li>
+<li>
+<p>2022 CE: Khasi women’s advocacy groups in Meghalaya continue public debate over balancing youngest-daughter <em>ka khadduh</em> property custodianship with elder siblings’ housing needs in urban Shillong.</p>
+</li>
+<li>
+<p>2022 CE: Minangkabau legal scholars in Padang document court rulings affirming customary <em>pusako tinggi</em> collective maternal land title against commercial land speculation.</p>
+</li>
+<li>
+<p>2022 CE: Anthropologists studying Mappila <em>marumakkathayam</em> households in Thalassery and Kannur document multigenerational maternal homes adapting to Gulf migration remittances.</p>
+</li>
+<li>
+<p>2022 CE: Tulu cultural trusts in Udupi restore historic <em>gutthu</em> timber manor houses to document <em>Aliyasantana</em> legal charters and oral histories.</p>
+</li>
+<li>
+<p>2022 CE: Sara Lowes publishes experimental kinship findings in <em>Econometrica</em> confirming distinct household bargaining dynamics and lower domestic violence rates across matrilineal belt societies relative to neighboring patrilineal groups.</p>
+</li>
+<li>
+<p>2022 CE: Land-registration teams in Zomba and Mulanje, Malawi pilot joint and maternal-line customary estate certificates under the <em>Customary Land Act</em>.</p>
+</li>
+<li>
+<p>2023 CE: Ghanaian legal scholars publish reviews assessing four decades of PNDCL 111, documenting how families divide urban self-acquired houses among spouses and children while keeping rural stool lands matrilineal.</p>
+</li>
+<li>
+<p>2023 CE: Makua women’s cultural groups in northern Mozambique expand <em>tufo</em> dance and initiation assemblies transmitting maternal clan history to younger generations.</p>
+</li>
+<li>
+<p>2023 CE: Kenyan coastal heritage archives in Lamu digitize historic Arabic and Swahili property deeds documenting women’s ownership and endowment (<em>waqf</em>) of stone houses.</p>
+</li>
+<li>
+<p>2023 CE: Bemba royal councils in Kasama, Zambia mark traditional <em>Ukusefya Pa Ng’wena</em> ceremonies featuring senior royal mothers alongside the <em>Chitimukulu</em>.</p>
+</li>
+<li>
+<p>02-03-2023: Meghalaya Legislative Assembly election results return three women legislators out of sixty seats in Shillong, renewing debate over the gap between matrilineal home ownership and electoral power.</p>
+</li>
+<li>
+<p>2023 CE: Garo <em>nokma</em> representatives in West Garo Hills collaborate with watershed agencies to register spring-shed protection zones under maternal clan deeds.</p>
+</li>
+<li>
+<p>2023 CE: Eastern Sri Lankan women’s land-rights groups in Ampara publish guides helping daughters register <em>chintham</em> maternal houses under national title deeds.</p>
+</li>
+<li>
+<p>2023 CE: Kerala heritage archives in Kozhikode digitize nineteenth-century palm-leaf <em>marumakkathayam</em> partition deeds and Arakkal royal correspondence.</p>
+</li>
+<li>
+<p>2023 CE: Sociologists in Shillong document urban Khasi parents increasingly drafting wills to divide self-acquired plots among all children while keeping ancestral homes with <em>ka khadduh</em>.</p>
+</li>
+<li>
+<p>2023 CE: Haudenosaunee Clan Mothers across New York and Ontario participate in Great Lakes watershed and treaty-rights delegations exercising traditional environmental stewardship.</p>
+</li>
+<li>
+<p>2023 CE: Evolutionary biologists publish cross-cultural phylogenetic studies analyzing ecological transitions between matriliny and patriliny across Austronesian and Bantu language families.</p>
+</li>
+<li>
+<p>2024 CE: Mosuo community cooperatives around Lugu Lake adopt digital booking platforms to retain household revenue inside matrilineal extended families rather than outside hotel chains.</p>
+</li>
+<li>
+<p>2024 CE: Meghalaya autonomous council committees review customary codification proposals balancing maternal clan continuity with equal property rights for sons and elder daughters.</p>
+</li>
+<li>
+<p>2024 CE: Lakshadweep legal advocates continue defending customary <em>velliyazhcha</em> family land protections in Kerala High Court proceedings affecting Kavaratti, Andrott, and Minicoy.</p>
+</li>
+<li>
+<p>2024 CE: Economists studying South Asian kinship systems report persistent advantages in female educational attainment across historically matrilineal districts of Kerala and Meghalaya.</p>
+</li>
+<li>
+<p>2024 CE: Queen Mothers’ associations across Ghana renew legislative petitions seeking constitutional amendments for voting seats inside the National House of Chiefs.</p>
+</li>
+<li>
+<p>2024 CE: Community land-mapping NGOs in northern Mozambique and southern Malawi train female village paralegals to document maternal-line plots in digital cadastres.</p>
+</li>
+<li>
+<p>2024 CE: Development economists publish multi-country Sub-Saharan African household analyses showing lower child stunting and stronger female schooling investment across historic matrilineal belt zones.</p>
+</li>
+<li>
+<p>2025 CE: Bijagó village councils on Orango and Uno maintain female ritual arbitration alongside municipal island administration in Guinea-Bissau.</p>
+</li>
+<li>
+<p>2025 CE: Baule and Anyi customary arbitrators in central and eastern Côte d’Ivoire mediate cocoa-farm succession disputes blending statutory wills with maternal family consultation.</p>
+</li>
+<li>
+<p>2025 CE: Luguru and Kaguru community forestry groups in Tanzania register watershed conservation zones managed jointly by male village chairs and senior female clan elders.</p>
+</li>
+<li>
+<p>15-01-2025: Geneticist Lara M. Cassidy and Trinity College Dublin colleagues publish ancient genomes from Iron Age Durotriges burials in Dorset, England in <em>Nature</em>, revealing a female-centered matrilocal society where unrelated men moved into women’s kin groups.</p>
+</li>
+<li>
+<p>2025 CE: Khasi and Jaintia community museums in Shillong and Jowai expand oral-history collections recording senior women’s roles in clan arbitration and ritual stewardship.</p>
+</li>
+<li>
+<p>2025 CE: Garo village councils across South Garo Hills integrate female <em>nokma</em> land titles into community eco-tourism and forest-corridor agreements.</p>
+</li>
+<li>
+<p>2025 CE: Sri Lankan municipal land registries in Batticaloa maintain bilingual deed templates accommodating maternal-line house transfers alongside statutory inheritance law.</p>
+</li>
+<li>
+<p>2025 CE: Garo <em>nokma</em> village councils in Meghalaya partner with forest-conservation agencies to map community-managed biodiversity reserves held under maternal clan title.</p>
+</li>
+<li>
+<p>2026 CE: Historians and anthropologists of Africa analyze West and East African matriliny as dual-authority systems pairing maternal descent and land tenure with complementary male and female offices.</p>
+</li>
+<li>
+<p>2026 CE: Living matrilineal institutions continue operating across Akan, Baule, Anyi, Bijagó, Tuareg, Chewa, Yao, Bemba, Makua, Makonde, Luguru, and Kaguru communities.</p>
+</li>
+<li>
+<p>2026 CE: African statutory land registries increasingly adopt flexible customary deed templates capable of recording maternal clan title without converting plots into male-only ownership.</p>
+</li>
+<li>
+<p>2026 CE: Contemporary scholarship treats Africa’s matrilineal belt—stretching from Angola and Zambia through Malawi, Mozambique, and Tanzania alongside West African Akan and Bijagó systems as one of the world’s largest enduring regions of maternal kinship.</p>
+</li>
+<li>
+<p>2026 CE: Archaeogenetics and cultural anthropology treat matriarchy and matriliny as distinct analytical dimensions, separating maternal descent, matrilocal residence, property control, and consensus political authority.</p>
+</li>
+<li>
+<p>2026 CE: Scholars of South Asian kinship distinguish historic sovereign queens, matrilineal property systems, and household authority from total female political monopoly across the subcontinent.</p>
+</li>
+<li>
+<p>2026 CE: Living matrilineal institutions continue operating inside Khasi, Jaintia, Garo, Minicoy, Lakshadweep, northern Kerala Mappila, and eastern Sri Lankan Moor and Tamil communities.</p>
+</li>
+<li>
+<p>2026 CE: Historical archives across Kerala and coastal Karnataka preserve <em>marumakkathayam</em> and <em>Aliyasantana</em> charters as primary records of South Asian non-patrilineal law.</p>
+</li>
+<li>
+<p>2026 CE: Urban South Asian families descended from matrilineal lineages blend bilateral wills and shared <a href="../wiki\caregiving" class="internal alias" data-slug="wiki/caregiving">caregiving</a> with maternal surnames and ancestral home ties.</p>
+</li>
+<li>
+<p>2026 CE: Contemporary Minangkabau, Khasi, Garo, Mosuo, Akan, Haudenosaunee, Hopi, Bribri, and Trobriand communities sustain living maternal land and clan institutions inside modern nation-states.</p>
+</li>
+</ul></article><hr/><div class="page-footer"><div id="page-chat-root"><button id="page-chat-toggle" aria-label="Ask this page">Ask Page AI</button><div id="page-chat-panel" hidden><div id="page-chat-header"><strong>Ask About This Page</strong><button id="page-chat-close" aria-label="Close">✕</button></div><div id="page-chat-status">Click &quot;Load Model&quot; to enable local Q&amp;A (~750 MB one-time cache).</div><div id="page-chat-progress-wrap" hidden><progress id="page-chat-progress" value="0" max="100"></progress><span id="page-chat-progress-detail">0 MB</span></div><div id="page-chat-answer"></div><form id="page-chat-form"><input id="page-chat-input" type="text" placeholder="Ask a question about this note..." disabled/><button id="page-chat-submit" type="submit">Load Model</button></form></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-6603" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-0" class="toc-content overflow"><li class="depth-0"><a href="#historical-context" data-for="historical-context">Historical Context</a></li><li class="depth-1"><a href="#timeline" data-for="timeline">Timeline</a></li><li class="overflow-end"></li></ul></div><div class="explorer desktop-only" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-12160"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-12160" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-2"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div></div><div class="right sidebar"></div><footer class><p></p><ul><li><a href="https://forms.gle/Sqf9tc9CoHCufKJNA">Write a Note to Mank</a></li><li><a href="https://www.facebook.com/profile.php?id=61594404141618">Facebook</a></li><li><a href="https://www.instagram.com/mank.notes/">Instagram</a></li><li><a href="https://www.quora.com/profile/Mayank-Sharma-7963">Quora</a></li><li><a href="https://www.threads.com/@mank.notes">Threads</a></li><li><a href="https://www.reddit.com/user/manknotes/">Reddit</a></li><li><a href="https://www.tumblr.com/manknotes">Tumblr</a></li><li><a href="https://bsky.app/profile/manknotes.bsky.social">BlueSky</a></li><li><a href="https://mastodon.social/@manknotes">Mastodon</a></li><li><a href="https://substack.com/@manknotes">Substack</a></li><li><a href="https://medium.com/@manknotes">Medium</a></li><li><a href="https://letterboxd.com/manknotes/">Letterboxd</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">
+        const socket = new WebSocket('ws://localhost:3001')
+        // reload(true) ensures resources like images and scripts are fetched again in firefox
+        socket.addEventListener('message', () => document.location.reload(true))
+      </script><script src="../postscript.js" type="module" data-persist="true"></script></html>

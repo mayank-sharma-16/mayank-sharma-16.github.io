@@ -69,6 +69,8 @@ title: Imperialism
 
 - 1234 CE: Allied Song and Mongol forces destroy the Jurchen Jin dynasty, abruptly bringing the Southern Song into direct conflict with the Mongol Empire, whose supreme cavalry renders traditional Song tea-for-horse procurement strategically insufficient.
 
+- 1249 CE: Muslim communities of North Africa had been driven out of Portugal, though they remained in Spain.
+
 - 1276 CE: Mongol armies under Bayan capture the Southern Song capital of Hangzhou and seize imperial tea monopoly archives, allowing Kublai Khan to absorb the Song tea voucher bureaucracy directly into the Yuan fiscal system
 
 - 1280 CE: Kublai Khan reorganizes the  Southern Song imperial tea administration, introducing the *Tea License System* (*chayin*) that taxes private merchants through state-issued permits while retaining state control over border horse exchanges.
@@ -93,49 +95,167 @@ title: Imperialism
 
 - 1405 CE: The Yongle Emperor launches Zheng He’s first treasure voyage, using high-grade Chinese teas alongside silk and porcelain as prestige diplomatic gifts to cement Ming tributary authority across the Indian Ocean.
 
+- 21-08-1415: Portuguese King John I and Prince Henry the Navigator capture Ceuta on the Moroccan coast, launching overseas European imperialism and initiating Iberian maritime control over North African wine, sugar, and caravan trade networks.
+
+- 1419 CE: Portuguese navigators João Gonçalves Zarco and Tristão Vaz Teixeira claim the uninhabited archipelago of Madeira in the North Atlantic for Prince Henry the Navigator, initiating royal land grants (*sesmarias*) that establish vineyards for sweet Malvasia wine and slave-worked sugarcane plantations.
+
 - 1421 CE: Yongle officially relocates the Ming capital north from Nanjing to Beijing to confront resurgent Mongol confederations directly, dramatically increasing northern cavalry requirements and frontier tea-horse logistics.
+
+- 1427 CE: Portuguese navigator Diogo de Silves sights the Azores archipelago in the mid-Atlantic, prompting Prince Henry the Navigator and King John I to launch settlement and agricultural colonization across Santa Maria and São Miguel.
 
 - 1430 CE: Monk Isidore at Moscow's Chudov Monastery adapts Western European distillation methods to produce Russia's first grain-distilled spirits ("bread wine"), initially restricted to monastic medicine and antiseptic use.
 
+- 1434 CE: Portuguese mariner Gil Eanes rounds Cape Bojador along the Saharan coast of West Africa after fifteen failed royal expeditions, breaking medieval European maritime barriers and opening direct Atlantic sea lanes to Sub-Saharan Africa.
+
 - 1436 CE: Widespread merchant smuggling undermines state-commissioned tea transport, forcing the Ming court to abolish the old salt-voucher tea transport model and reorganize border trade
+
+- 1437 CE: Portuguese expeditionary forces led by Prince Henry the Navigator and Prince Ferdinand besiege Tangier in Morocco in an unsuccessful attempt to expand Portugal's North African coastal bridgehead, resulting in the capture of Prince Ferdinand as a Marinid hostage.
 
 - 1438 CE: Emperor Pachacuti ("Earth-Shaker") of Tawantinsuyu (the Inca Empire) and establishes a state monopoly over coca leaf, restricting it for elites like nobility, priesthood, and state officials
 
-- 1449 CE: Following the catastrophic Tumu Crisis, in which Oirat Mongol leader Esen Taishi captures the Zhengtong Emperor, the Ming court suspends official Gold Medal tea-horse missions and relies heavily on defensive walls and tightly restricted border trade. Tea access is used to pacify the northern frontier without constant warfare.
+- 1441 CE: Portuguese captains Antão Gonçalves and Nuno Tristão seize the first captive Africans along the Rio de Oro coast of Mauritania, inaugurating the Atlantic slave trade in which Iberian wine, brandy, and later tobacco rolls serve as standard barter currency.
 
-- 1460 CE: As the Inca Empire's royal road network (Qhapaq Qhapaq Ñan) expands, the state issues rations to messengers (chasquis), soldiers, and mit'a system rotational workers to boost their endurance at high altitudes
+- 08-08-1444: Portuguese royal chronicler Gomes Eanes de Zurara records in his *Crónica dos Feitos de Guiné* the first large-scale public auction of two hundred and thirty-five enslaved West Africans landed at Lagos in the Algarve by captain Lançarote de Freitas, institutionalizing the maritime slave trade in Portugal.
+
+- 1445 CE: Portuguese navigator Dinis Dias reaches the Cape Verde peninsula (modern Dakar, Senegal) while Prince Henry the Navigator authorizes the construction of the fortified trading post (*feitoria*) on Arguim Island off Mauritania, exchanging Portuguese wine, horses, and cloth with Sanhaja Berber brokers for gold dust and captives.
+
+- 1446 CE: Portuguese explorer Nuno Tristão navigates the Gambia River estuary in Senegambia, initiating direct maritime trade exchanges of Iberian wine and iron bars with Mandinka coastal rulers before being killed in a skirmish with local warriors.
+
+- 1449 CE: Following the catastrophic Tumu Crisis, in which Oirat Mongol leader Esen Taishi captures the Zhengtong Emperor, the Ming court suspends official Gold Medal tea-horse missions and relies heavily on defensive walls and tightly restricted border trade. Tea access is used to pacify the northern frontier without constant warfare.
 
 - 1450 CE: Pachacuti begins institutionaling the mitmaes system, relocating the highland populations into valleys to farm coca plantations. 
 
+- 18-06-1452: Pope Nicholas V issues the papal bull *Dum Diversas* in Rome to King Afonso V of Portugal, granting royal authorization to conquer, subjugate, and place non-Christian populations in West Africa into perpetual slavery.
+
+- 1452 CE: The Turkish Empire conquers Constantinople.
+
+- 08-01-1455: Pope Nicholas V promulgates the papal bull *Romanus Pontifex* in Rome confirming Portugal's exclusive maritime monopoly over all lands, ports, and trade south of Cape Bojador, legally sanctifying Portuguese control over African gold, wine, and slave commerce.
+
+- 1455 CE: Portuguese sugar planters on Madeira, backed by Prince Henry the Navigator and Genoese financiers, establish slave-worked sugarcane estates producing distilled cane spirits and molasses for West African coastal bartering.
+
+- 1456 CE: Venetian navigator Alvise Cadamosto, sailing under Prince Henry the Navigator, explores the Cape Verde Islands and ascends the Gambia River, documenting in his *Navigazioni* how Portuguese ships barter Spanish and Portuguese wine and horses with Wolof and Mandinka chiefs for enslaved captives.
+
+- 1460 CE: Portuguese navigators Pedro de Sintra and Diogo Gomes map the coast of Sierra Leone and initiate settlement of Santiago in the Cape Verde Islands, establishing an Atlantic entrepôt for acclimatizing enslaved Africans and distilling cane spirits.
+
+- 1460 CE: As the Inca Empire's royal road network (Qhapaq Qhapaq Ñan) expands, the state issues rations to messengers (chasquis), soldiers, and mit'a system rotational workers to boost their endurance at high altitudes
+
 - 1462 CE: Coca is used as a diplomatic gift by Pachacuti to reward the obedience of chieftains (kurakas) to the Kingdom of Cusco at the center of the Inca Empire
+
+- 1462 CE: Portuguese Crown grants hereditary captaincies in the Cape Verde archipelago to António da Noli and Diogo Afonso, developing cotton, indigo, and sugarcane estates worked by enslaved laborers brought from the Upper Guinea coast.
 
 - 1463 CE: Pachacuti's son Túpac Inca Yupanqui leads military campaigns toward Cajamarca and Quito, using coca to fuel marching armies and *capacocha* rituals to integrate deities into their pantheon
 
+- 1468 CE: Afanasy Nikitin leaves Russia to travel to the Sultanate of Bahmani in southern India, visiting Cambay, Dabult, and Calicut. 
+
+- 1469 CE: King Afonso V of Portugal grants Lisbon merchant Fernão Gomes a five-year royal monopoly over the Guinea trade in exchange for exploring one hundred leagues of African coastline annually, accelerating Portuguese commercial penetration along the Pepper, Ivory, Gold, and Slave Coasts.
+
 - 1470 CE: Túpac Inca Yupanqui defeats the coastal Kingdom of Chimor (Chimú), bringing the cultivation of a new variety of coca under Inca administration
+
+- 24-08-1471: King Afonso V of Portugal captures the Moroccan Atlantic port city of Asilah (Arzila) and occupies Tangier days later, securing Portuguese maritime dominance over the Strait of Gibraltar and northwestern Moroccan trade.
+
+- 1471 CE: Portuguese captains João de Santarém and Pedro Escobar reach the Gold Coast (Shama and Elmina in modern Ghana) under Fernão Gomes's contract, bartering Portuguese wine, brass manillas, and textiles for alluvial Akan gold.
+
+- 1472 CE: Portuguese navigator Fernão do Pó sights the island of Bioko (Fernando Pó) and the Cameroon estuary in the Bight of Biafra, mapping coastal currents for future Atlantic slave and spirit trading circuits.
+
+- 1474 CE: Crown Prince John (later King John II) assumes royal direction of Portugal's African overseas enterprises in Lisbon, enforcing strict Crown monopolies over malagueta pepper, gold, ivory, wine exports, and captive trafficking.
 
 - 1474 CE: Grand Prince Ivan III establishes the first Kremlin monopoly on the distillation and sale of grain spirits, banning private and monastic commercial production to eliminate economic rivals and funnel alcohol revenue directly to the Moscow treasury.
 
 - 1480 CE: The expansion of Incan military campaigns into Bolivian and Chilean valleys to secure coca-producing ecological zones becomes a primary objective, including massive resettlements through the mitmaes system of workers on coca leaf state plantations. Unauthorized coca leaf cultivation is considered a capital offense
 
+- 06-03-1480: King Ferdinand and Queen Isabella of Castile ratify the Treaty of Alcáçovas (signed on 04-09-1479 with King Afonso V of Portugal), recognizing Portugal's exclusive imperial sovereignty over Madeira, the Azores, Cape Verde, and all Atlantic navigation and trade south of the Canary Islands.
+
+- 1482 CE: Portuguese commander Diogo de Azambuja constructs São Jorge da Mina (Elmina Castle) on the Gold Coast (modern Ghana) under King John II, establishing permanent coastal warehouses exchanging Portuguese wine and spirits with local brokers for gold and captives.
+
+- 1483 CE: Portuguese navigator Diogo Cão reaches the mouth of the Congo River and establishes initial diplomatic contact with ManiKongo Nzinga a Nkuwu, presenting barrels of Portuguese wine alongside textiles to secure trade access into the Kingdom of Kongo.
+
+- 1485 CE: Portuguese navigator Diogo Cão completes his second voyage up the Congo River to the Yellala Falls and erects a stone *padrão* at Cape Cross in modern Namibia, establishing formal diplomatic hostages and wine-and-cloth gift exchanges with the Kingdom of Kongo.
+
+- 1486 CE: Portuguese explorer João Afonso de Aveiro visits the Oba of Benin at Edo (Benin City in modern Nigeria) and establishes a Portuguese *feitoria* at the port of Ughoton (Gwato), initiating trade in Benin pepper, ivory, and captives exchanged for Portuguese wine and European goods.
+
+- 03-02-1488: Portuguese navigator Bartolomeu Dias rounds the Cape of Good Hope at the southern tip of Africa aboard the caravel *São Cristóvão*, proving the existence of an open maritime passage linking the Atlantic Ocean to the Indian Ocean.
+
+- 1489 CE: Portuguese overland spy and diplomat Pêro da Covilhã reaches Calicut and Goa in India and travels across the Arabian Sea to Sofala in Mozambique, sending secret intelligence reports to King John II mapping Indian Ocean spice and opium trade networks.
+
 - 1490 CE: The Hongzhi Emperor initiates a third tea administration reform, allowing licensed merchants to purchase border tea permits (*chayin*) with silver to fund northern garrison provisions while keeping Tibetan horse quotas under state oversight.
+
+- 1492 CE: The Muslim communities of Spain are driven out.
 
 - 1492 CE: Christopher Columbus's scouts observe Taíno people smoking rolled tobacco leaves in Cuba in November, initiating European contact with New World tobacco cultivation.
 
+- 1492 CE: Vasco da Gama had been sent by the King John II of Portugal to seize French ships that attacked Portuguese shipping lines, presumably leading to a good impression for future voyages.
+
+- 1493 CE: During his second transatlantic voyage, Christopher Columbus introduces sugarcane cuttings from the Canary Islands to Hispaniola, initiating New World plantation agriculture paired with Spanish wine and cane-spirit rationing for coerced Taíno laborers.
+
 - 1493 CE: Huayna Capac ascends to the throne of the Inca Empire and begins to use royal coca estate expansions to fund his personal court and ancestral cult.
+
+- 07-06-1494: King John II of Portugal and the Catholic Monarchs of Spain sign the Treaty of Tordesillas in Spain, dividing the non-European world along a meridian 370 leagues west of the Cape Verde Islands and securing Portugal's claim to Brazil and the entire Indian Ocean hemisphere.
+
+- 1494 CE: Portuguese navigator Álvaro Caminha and crown grantees establish large-scale sugar plantations on São Tomé off West Africa, pioneering the tropical slave-plantation model utilizing distilled cane liquor (*aguardente*) to control enslaved African work gangs.
+
+- 08-07-1497 CE: Portuguese explorer Vasco da Gama departs Lisbon with four ships under King Manuel I, rounding the Cape of Good Hope and establishing coastal alliances at Malindi on the Swahili Coast where he recruits an Indian Ocean pilot to cross to Malabar.
+
+- 20-05-1498 CE: Portuguese explorer Vasco da Gama reaches Calicut on India's Malabar Coast
+
+- 22-05-1498 CE: Da Gama's crew first sends a convict to the shores of Calicut, specifically an Arab-speaking Jewish convert, to meet with two Muslim traders from Oran, from the Mediterranean coast of Africa. They are reported to have greeted the convict in Castilian: ‘The devil take you! What has brought you here?’ The convict is reported to have replied, "Christians and spices." Calicut's ruler, the Hindu Zamorin, was away at the time, but agreed to meet upon return.
+
+- 28-05-1498 CE: Portuguese explorer Vasco da Gama steps off his boat and onto the shores of Calicut on India's Malabar Coast. They were taken on a tour through a local noble's house, a Hindu temple that the explorers mistook for a church of Christian saints, and a musical procession to meet the Zamorin. 
+
+- 29-05-1498 CE: Da Gama becomes involved in tense discussions with the Zamorin's ministers after his gifts of washbasins, oil, honey, and cloths are laughed at. He was told that anything less than gold would be seen as unacceptable
+
+- 30-05-1498 CE: Unable to justify his claims of coming from a kingdom of great wealth due to lackluster gifts, da Gama provides a letter to the Zamorin of Calicut written in Arabic, containing words of flattery and appeasement. The Zamorin gave permission for da Gama to try selling their goods at the local market, though tension increases after officials fear that the Portuguese may leave without paying port dues (related to their prior show of low-value gifts) and the Portuguese fear being held hostage.
+
+- 13-07-1498 CE: Vasco da Gama sent presents to the Zamorin while announcing a sudden planned departure back to Portugal without paying mandatory port dues (about 1/40th of their trade), claiming he was a diplomatic envoy who was exempt from normal merchant activity. The Zamorin placed guards on the Portuguese men ashore and prohibited further trading. Da Gama took 18 merchants hostage, and a tentative deal is reached to exchange hostages, merchandise, and send a note from the Zamorin to the king of Portugal for opening trade agreementst. 
+
+- 29-07-1498 CE: Da Gama breaks the agreement reached with the Zamorin of Calicut and leaves, still holding six Indian hostages and abandoning merchandise on shore.
+
+- 30-07-1498 CE: The Zamorin's fleet from Calicut attempts to attack the Portuguese fleet under da Gama, though cannons and storms allow Da Gama's men to escape
+
+- 10-07-1499: Nicolau Coelho's caravel *Bérrio* returns to Lisbon ahead of Vasco da Gama's flagship *São Gabriel*, announcing Portugal's successful maritime opening of the Indian Ocean spice, opium, and Asian trade empire.
+
+- 03-1500 CE: Portuguese fleet commander Pedro Álvares Cabral leaves for India with 13 armed ships
+
+- 22-04-1500 CE: Pedro Álvares Cabral lands at Porto Seguro in Bahia, Brazil (chronicled by Pero Vaz de Caminha in his *Carta a El-Rei D. Manuel*), offering Portuguese wine to coastal Tupiniquim inhabitants during first-contact rituals. Three ships were blow off course, leaving 10 of the original 13 intact.
+
+- 1503 CE: Queen Isabella I of Castile issues royal letters patent formalizing the *encomienda* forced-labor system in Hispaniola under Governor Nicolás de Ovando, authorizing Spanish *encomenderos* to dispense wine and cassava rations to coerced Taíno miners.
 
 - 1503 CE: The Spanish Crown establishes the Casa de Contratación in Seville, granting the port a legal monopoly over all incoming American trade, including early shipments of Caribbean and mainland tobacco.
 
+- 1505 CE: Portuguese commander Francisco de Almeida sacks Kilwa and Mombasa along the Swahili Coast and constructs Fort São Caetano at Sofala in Mozambique, seizing control of East African coastal ports importing Indian opium and Arabian spirits.
+
+- 1506 CE: Kongo King Afonso I (Mvemba a Nzinga) consolidates his throne at Mbanza Kongo with Portuguese military assistance, initiating correspondence with Lisbon complaining that Portuguese *lançado* traders flood his kingdom with wine and brandy to bypass royal authority and purchase captives.
+
+- 1510 CE: Portuguese Viceroy Afonso de Albuquerque conquers Goa on the western coast of India, imposing Portuguese naval *cartaz* licensing taxes on Asian merchant vessels transporting Indian opium to Malacca and China.
+
+- 1511 CE: Afonso de Albuquerque captures the Sultanate of Malacca on the Malay Peninsula, seizing control of the primary Southeast Asian entrepôt distributing Bengal and Cambay opium alongside Portuguese wine and spirits.
+
+- 1515 CE: Portuguese Viceroy Afonso de Albuquerque captures the strategic island fortress of Hormuz at the mouth of the Persian Gulf, taxing maritime trade routes carrying Persian and Malwa opium alongside Shiraz wine across the Arabian Sea.
+
 - 1517 CE: Sultan Selim I conquers the Mamluk Sultanate in Egypt and the Hejaz, giving the Ottoman Empire direct control over Red Sea shipping lanes and the trade routes moving Yemeni coffee north to Cairo and Syria.
+
+- 1519 CE: Spanish conquistador Hernán Cortés lands at Veracruz in Mexico and advances on Tenochtitlan, encountering Aztec imperial controls over *octli* (*pulque*, fermented agave sap) and *picietl* (tobacco) that Spanish conquerors soon dismantle to profit from commercial pulque taxation.
+
+- 1521 CE: Following the fall of Tenochtitlan, Spanish colonial authorities in New Spain deregulate pre-Hispanic Aztec age-and-status restrictions on *pulque* consumption, turning commercial *pulquerías* into a major source of colonial tax revenue and urban indigenous pacification.
+
+- 06-07-1526: Kongo King Afonso I writes a famous diplomatic protest letter (*Carta ao Rei D. João III*) to King John III of Portugal denouncing Portuguese merchants who use imported wine and European goods to corrupt Kongo nobles and illegally enslave free subjects.
 
 - 1527 CE: Huayna Capac dies of smallpox alongside his designated heir, and his final divinations, done with coca leaves, predict grim omens for the empire
 
 - 1528 CE: A civil war erupts in the Inca Empire between Huáscar of Cusco and Atahualpa of Quito, with both sides raiding state plantations to reward generals, bribe chieftains (kurakas), and supply armies. Civilian populations begin harvesting from state plantations for themselves
 
+- 1529 CE: Spanish conquistador Francisco Pizarro receives royal capitulations in Toledo authorizing the conquest of Peru, where Spanish invaders soon discover Inca royal monopolies over sacred *Erythroxylum coca* plantations.
+
 - 11-1532 CE: Francisco Pizarro captures Atahualpa, while Inca elites keep suppling him with royal coca to continue diplomatic protocols and religious offerings.
+
+- 1532 CE: Portuguese noble Martim Afonso de Sousa founds São Vicente in Brazil and establishes the first commercial Brazilian sugar *engenho*, launching the production of distilled sugarcane *cachaça* used to barter for captives in Angola and pacify enslaved workers.
 
 - 1533 CE: Grand Prince Vasili III begins leasing regional spirit-production rights to private tavern keepers under sworn oaths on the Cross, creating an early tax-farming prototype plagued by widespread corruption.
 
-- 11-1533 CE: Inca bureaucracy collapses following the execution of Atahualpa and Pizarro's takeover of Cusco, so enforcement of coca growing restrictions collapses as well
+- 1533 CE: Following the execution of Inca Emperor Atahualpa at Cajamarca, Spanish conquistadors seize Inca state *coca* estates in the eastern Andes, rapidly converting the sacred ritual leaf into a mass-market commercial stimulant to drive indigenous forced labor.
+
+- 11-1533 CE: Inca bureaucracy collapses following the execution of Atahualpa and Pizarro's takeover of Cusco, so enforcement of coca growing restrictions collapses as well.
+
+- 1534 CE: King John III of Portugal partitions coastal Brazil into hereditary captaincies (*capitanias hereditárias*), authorizing grantees such as Duarte Coelho in Pernambuco to establish sugar *engenhos* whose distilled cane spirits (*aguardente*) become central to Indigenous and African labor coercion.
 
 - 1536 CE: After debating banning coca as a symbol of Inca religion, Spanish conquistadors decide to tax its production instead while dividing up the plantations into encomiendas
 
@@ -147,7 +267,15 @@ title: Imperialism
 
 - 1545 CE: Spanish authorities use coca leaves to placate conscripted indigenous laborers mining for silver deposits discovered at Potosi, directing the mit'a system, built on sacred reciprocal obligation, into a means for raw resource extraction
 
+- 1545 CE: Spanish prospectors and indigenous informant Diego Gualpa uncover massive silver deposits at Cerro Rico in Potosí (Upper Peru, modern Bolivia), triggering an explosive colonial boom in forced coca-leaf rations to sustain indigenous miners underground.
+
+- 1548 CE: Portuguese royal decrees regulate sugar and *aguardente* exports from São Tomé and Madeira, cementing triangular Atlantic circuits in which distilled spirits and wine are traded along the Guinea and Kongo coasts for enslaved captives.
+
+- 1549 CE: First Governor-General of Brazil Tomé de Sousa arrives in Salvador da Bahia with Jesuit missionaries, establishing royal sugar-and-*cachaça* export infrastructure alongside enslaved Indigenous and African plantation labor.
+
 - 1550 CE: Mongol leader Altan Khan breaches the Great Wall and besieges the suburbs of Beijing after the Ming court repeatedly rejects his demands for open frontier trade markets.
+
+- 1551 CE: First Provincial Council of Lima convened by Archbishop Jerónimo de Loayza debates the morality of Spanish *encomenderos* forcing indigenous converts to cultivate and consume coca leaves in silver mines, ultimately bowing to royal treasury demands.
 
 - 1552 CE: Following the conquest of the Tatar Khanate of Kazan, Tsar Ivan IV (Ivan the Terrible) adopts the Tatar state-tavern institution (kabak) and opens the first imperial kabak in Moscow's Balchug district exclusively for his elite oprichniki guards.
 
@@ -157,7 +285,15 @@ title: Imperialism
 
 - 1555 CE: Ivan IV grants loyal members of his administrative elite (oprichnina) hereditary or leased concessions to manage regional kabaks in exchange for strict annual revenue quotas paid to the tsar's treasury.
 
+- 1557 CE: Portuguese authorities secure a permanent trading settlement at Macao in southern China under Ming Dynasty acquiescence, establishing a maritime hub connecting Brazilian tobacco, Portuguese wine, and Indian opium with East Asian markets.
+
+- 1560 CE: Portuguese Jesuit missionaries and *sertanistas* in Bahia and Espírito Santo document coastal planters dispensing *cachaça* and twisted tobacco leaf to coerce enslaved Tupinambá laborers into clearing Atlantic forest for sugar plantations.
+
+- 1565 CE: Spanish conquistador Miguel López de Legazpi establishes the first permanent Spanish colony in the Philippines at Cebu (relocating to Manila in 1571), launching the Manila Galleon trade that spreads American tobacco across Asia.
+
 - 1569 CE: Spanish Viceroy Francisco de Toledo arrives in Lima, Peru and reorganizes the Andean *mita* forced-labor system at the Potosí silver mines, institutionalizing state-taxed rations of *Erythroxylum coca* leaves to suppress miners' hunger, altitude sickness, and fatigue during grueling underground shifts.
+
+- 1571 CE: Portuguese captain Francisco Barreto leads a military expedition up the Zambezi River into the Mutapa Empire in Mozambique, establishing fortified trading fairs at Sena and Tete where imported Portuguese wine and Indian opium are bartered for gold and ivory.
 
 - 1571 CE: Under the Longqing Peace Accord, the Ming court grants Altan Khan the title "Prince of Shunyi" and opens official horse-and-tea border markets along the Great Wall (including Datong and Xuanfu), weaponizing controlled access to tea, silk, and grain to pacify the northern Mongol frontier for decades.
 
@@ -165,17 +301,29 @@ title: Imperialism
 
 - 1573 CE: King Philip II of Spain issues royal ordinances in Madrid formally sanctioning commercial coca-leaf plantations in the Yungas valleys of Peru and Upper Peru after colonial treasury officials warn that Potosí silver extraction would collapse without daily coca rations for indigenous laborers.
 
+- 1575 CE: Portuguese conquistador Paulo Dias de Novais founds Luanda on the coast of Angola, institutionalizing direct transatlantic slave-trade exchanges in which Brazilian *cachaça* (*gerebita*) and twisted Bahian tobacco rolls become the primary currency for acquiring Mbundu and Kongolese captives.
+
 - 1578 CE: Altan Khan meets Tibetan Buddhist leader Sonam Gyatso and bestows the title Dalai Lama, accelerating the spread of Tibetan Buddhism across Mongolia and deepening Mongol nomadic reliance on Chinese brick tea.
 
+- 1580 CE: Following the Iberian Union uniting the crowns of Spain and Portugal under King Philip II, Portuguese and Spanish colonial merchants integrate Atlantic *aguardente*/tobacco slave-bartering networks with Andean silver and Asian opium monopolies.
+
 - 1582 CE: During the imperial circumcision festival of Sultan Murad III, the Istanbul guild of coffee sellers parades a mobile coffee cart before the palace, securing imperial patronage and protection against conservative religious critics.
+
+- 1592 CE: Portuguese authorities in Bahia and Pernambuco expand commercial cultivation of *Nicotiana tabacum* specifically cured in molasses ("socos" or rolled Bahian tobacco) tailored to West African coastal consumer demand for slave-trade bartering.
+
+- 1595 CE: Dutch navigator Cornelis de Houtman commands the first Dutch East Indies expedition to Bantam in Java, initiating Dutch maritime competition against Portuguese monopolies over Asian opium, arrack liquor, and spice-producing labor.
 
 - 1598 CE: Tsar Boris Godunov tightens central administrative oversight over provincial kabaks and criminalizes unauthorized home-brewing during severe famines to protect state grain reserves and liquor revenues.
 
 - 1599 CE: Dutch ships first reach the Banda Islands in Maluku—the world's sole source of nutmeg and mace—establishing an initial trading post and signing early trade agreements with local Bandanese village leaders (Orang Kaya).
 
+- 1600 CE: Queen Elizabeth I charters the English East India Company in London on the final day of the century, positioning English merchants to enter Indian Ocean opium, arrack, and colonial tobacco-plantation trade networks.
+
 - 20-03-1602 CE: The States-General of the Netherlands charters the Dutch East India Company (VOC), granting it a sovereign monopoly over Dutch Asian trade along with powers to wage war, build fortresses, execute prisoners, and seize territory.
 
 - 1605 CE: VOC forces capture the Portuguese fort on Ambon in the Moluccas, renaming it Fort Victoria and securing their first territorial foothold to monopolize clove production.
+
+- 1605 CE: Portuguese colonial officials in Goa and Diu formalize customs farming (*rendas*) on raw Malwa and Cambay opium exported aboard Portuguese vessels to Malacca, Macao, and Nagasaki.
 
 - 1606 CE: King James I instructs ships chartered by the newly formed English East India Company (EIC) to purchase fine Indian opium in Surat and transport it back to England for medicinal trade.
 
@@ -187,11 +335,15 @@ title: Imperialism
 
 - 1616 CE: Dutch East India Company merchant Pieter van den Broecke visits Mocha and successfully smuggles live coffee plants out of Ottoman-controlled Yemen back to Amsterdam, beginning the slow erosion of the Ottoman agricultural monopoly.
 
+- 1617 CE: Portuguese governor Manuel Cerveira Pereira founds Benguela on the southern Angolan coast, opening a secondary maritime slave port reliant on Brazilian *geribita* (*cachaça*) and Bahian tobacco rolls to acquire Ovimbundu captives from the interior.
+
 - 1619 CE: Governor-General Jan Pieterszoon Coen razes the Javanese port of Jayakarta and constructs Batavia (modern Jakarta) as the heavily fortified administrative headquarters of the VOC's Asian commodity empire.
 
 - 1620 CE: Spain consolidates scattered Seville workshops into Europe's first state-supervised tobacco factory near the Church of San Pedro to process American leaf into snuff (polvo) under royal oversight.
 
 - 1621 CE: Leading an expedition of over 1,600 European soldiers and Japanese mercenaries, Jan Pieterszoon Coen invades the Banda Islands, executes 44 Orang Kaya leaders outside Fort Nassau, and massacres, enslaves, or deports roughly 14,000 of the 15,000 native Bandanese, dividing the depopulated islands into 68 nutmeg plantation lots (perken) worked by enslaved laborers under Dutch planters (perkeniers).
+
+- 1622 CE: Ndongo Queen Nzinga Mbande negotiates diplomatic treaties with Portuguese Governor João Correia de Sousa in Luanda, confronting Portuguese *pombeiro* caravan traders who penetrate inland *feiras* (slave markets) carrying casks of Brazilian cane brandy and tobacco.
 
 - 1623 CE: VOC officials in Ambon torture and execute ten English East India Company traders alongside Japanese mercenaries in the Amboyna Massacre, permanently driving English rivals out of the Maluku spice monopoly.
 
@@ -210,7 +362,6 @@ title: Imperialism
 - 1639 CE: Maryland proprietary governor Leonard Calvert and the General Assembly in St. Mary's City pass early colonial statutes regulating ordinary keepers and shipmasters who exchange imported spirits and tobacco rolls with bound servants and enslaved Africans.
 
 - 1640 CE: Following the Barbados sugar revolution initiated by James Drax and Thomas Modyford with Dutch technical aid, Barbadian estate owners begin distilling waste molasses into raw cane spirit ("kill-devil" rum), issuing daily drams to enslaved Africans to endure grueling cane-holing and boiling-house shifts.
-
 
 - 1640 CE: Dutch West India Company (WIC) plantation masters in Pernambuco (Dutch Brazil) distribute distilled sugarcane *cachaça* (*aguardente*) to enslaved African field workers on sugar *engenhos* to dull physical exhaustion and suppress revolt.
 
@@ -232,7 +383,11 @@ title: Imperialism
 
 - 10-03-1648: Dutch West India Company Director-General Peter Stuyvesant issues a strict placard in New Amsterdam prohibiting tavern keepers from tapping beer, wine, or brandy for enslaved Africans or Indigenous residents on Sundays and after curfew, consolidating official oversight of intoxicants.
 
+- 1648 CE: Luso-Brazilian expeditionary commander Salvador Correia de Sá e Benevides recaptures Luanda from the Dutch West India Company with a fleet funded by Rio de Janeiro sugar and *cachaça* planters, permanently binding Angolan slave extraction to Brazilian distillery output.
+
 - 1648 CE: The Salt Riot erupts in Moscow and spreads to provincial towns after soaring indirect taxes on staple goods and predatory kabak credit practices leave roughly one-third of Russia's adult male working population deeply indebted to state taverns.
+
+- 1649 CE: Portuguese Crown issues royal *alvarás* restricting the sale of Brazilian *geribita* in Angola to protect Metropolitan Portuguese wine exports, sparking fierce resistance from Rio de Janeiro distillers and Angolan slave governors who rely on cheap cane liquor to acquire captives.
 
 - 1649 CE: Chief religious authority Bahai Efendi issues a ruling lifting strict prohibitions on coffee and tobacco, allowing coffeehouses to reopen permanently across Istanbul and serve as heavily taxed centers of urban life and Janissary guild politics.
 
@@ -254,6 +409,8 @@ title: Imperialism
 
 - 1662 CE: Virginia House of Burgesses in Jamestown enacts colonial statutes prohibiting unauthorized trade in "strong waters" with enslaved laborers and servants unless explicitly dispensed by their masters, establishing legal planter monopoly over intoxicants.
 
+- 1665 CE: Following the Portuguese victory over Kongo King António I at the Battle of Mbwila, Portuguese *sertanejos* and *pombeiros* expand inland slave markets across Kongo and Ndongo using *geribita* casks and Bahian tobacco as indispensable diplomatic and commercial currency.
+
 - 1669 CE: Ottoman ambassador Süleyman Ağa arrives at the court of King Louis XIV in Paris, staging lavish Ottoman coffee ceremonies that spark a French aristocratic craze and accelerate European demand for Ottoman-brokered Yemeni beans.
 
 - 1672 CE: Royal African Company factors chartered by King Charles II in London standardize barrels of West Indian rum and twisted Virginia tobacco rolls as primary trade goods exchanged with coastal West African brokers for enslaved captives.
@@ -263,6 +420,8 @@ title: Imperialism
 - 1676 CE: Following Bacon's Rebellion in Virginia (where armed enslaved Africans and indentured servants united across racial lines), Tidewater planters led by William Byrd I restructure estate discipline around paternalistic holiday distributions of hard apple cider and tobacco twists to pacify enslaved quarters.
 
 - 1677 CE: In exchange for military intervention in the Mataram Sultanate's civil war on Java, the VOC extracts treaty monopolies over all opium and textile imports into central Java, turning Bengal opium distribution into a primary revenue stream.
+
+- 1679 CE: Portuguese Crown establishes the *Junta do Tabaco* in Lisbon to enforce royal monopoly taxation over Brazilian tobacco cultivation in Bahia's Recôncavo, reserving third-grade molasses-soaked leaf (*tabaco de refugo*) exclusively for the West African slave trade at Ouidah (Whydah) and Elmina.
 
 - 1682 CE: Succession crises following the death of Tsar Feodor III temporarily weaken central enforcement of the liquor monopoly, allowing noble landowners and provincial officials to expand illegal private distilling.
 
@@ -277,6 +436,8 @@ title: Imperialism
 - 1689 CE: The Treaty of Nerchinsk establishes formal diplomatic and overland trade relations between the Qing Empire and Tsarist Russia, opening northern caravan routes that carry compressed Chinese brick tea across Siberia.
 
 - 1691 CE: Maryland General Assembly in St. Mary's City passes colonial ordinances penalizing ship captains and ordinary keepers who barter rum or brandy to enslaved laborers, codifying planter monopoly over intoxicants as labor incentives.
+
+- 1695 CE: Following the discovery of alluvial gold in Minas Gerais, Brazil by Paulista *bandeirantes*, Portuguese colonial authorities tax booming gold-field *cachaça* distilleries and tobacco rations used to drive enslaved African miners in subterranean shafts.
 
 - 1696 CE: Tsar Peter the Great introduces a mandatory daily state vodka ration (charka) for soldiers and sailors in the expanding imperial army and navy, while using unpaid state tavern debts to compel indebted peasants into lifetime military conscription.
 
@@ -293,6 +454,8 @@ title: Imperialism
 - 1704 CE: New York colonial merchants and slaveholders in Manhattan and Albany institutionalize "Pinkster" (Pentecost) holiday festivals, dispensing supervised rations of rum and cider to enslaved Africans as a controlled release valve for plantation tensions.
 
 - 1705 CE: Virginia General Assembly passes the Virginia Slave Codes ("An Act Concerning Servants and Slaves") in Williamsburg, criminalizing the sale or gift of rum, brandy, or cider to enslaved people without written permission from their owners.
+
+- 1710 CE: Portuguese *prazeiro* estate holders along the Zambezi Valley in Mozambique institutionalize feudal land grants (*prazos da coroa*), dispensing imported *aguardente* and Indian opium to command private armies of enslaved *Chikunda* warrior-hunters.
 
 - 1711 CE: North Carolina colonial assembly enacts early slave control statutes modeled on South Carolina law, banning unauthorized liquor sales to enslaved laborers while allowing masters to issue drams during winter hog-butchering and harvest festivals.
 
@@ -313,6 +476,8 @@ title: Imperialism
 - 1720 CE: Virginia planter William Byrd II of Westover Plantation records in his secret diaries administering regular doses of liquid laudanum (opium tincture) and warm rum punch to sick or exhausted enslaved servants to keep them working in the fields.
 
 - 1720 CE: Following a Qing military expedition to Lhasa, the Kangxi Emperor establishes a formal protectorate over Tibet under the *Lifan Yuan* (Court of Colonial Affairs), using regulated Sichuan brick tea shipments to subsidize Tibetan Buddhist monasteries and bind religious elites to Beijing.
+
+- 1721 CE: Portuguese Viceroy Vasco Fernandes César de Meneses authorizes the construction of the fortress of São João Baptista de Ajudá at Ouidah on the Bight of Benin (Dahomey), establishing a permanent coastal factory exchanging Bahian tobacco rolls and *geribita* with Dahomean monarchs for enslaved captives.
 
 - 1723 CE: The New York Colonial Assembly passes "An Act for Preventing, Suppressing and Punishing the Conspiracy and Insurrection of Negroes and Other Slaves," banning tavern keepers from serving liquor to enslaved Africans while preserving masters' domestic distribution rights.
 
@@ -364,6 +529,8 @@ title: Imperialism
 
 - 1754 CE: Empress Elizabeth issues an imperial decree granting the Russian landed nobility (dvoryanstvo) exclusive rights to distill vodka on their rural estates, gradually stripping merchant classes of distilling privileges.
 
+- 10-09-1756: Portuguese Chief Minister Sebastião José de Carvalho e Melo (Marquês de Pombal) charters the *Companhia Geral da Agricultura das Vinhas do Alto Douro* in Lisbon, creating a state-backed wine monopoly regulating Douro wine and brandy exports across Portugal's Atlantic empire.
+
 - 1757 CE: The Qianlong Emperor decrees the Canton System, confining all Western maritime trade to the single southern port of Guangzhou (Canton) to contain foreign influence and centralize customs revenue.
 
 - 1757 CE: Robert Clive defeats the Nawab of Bengal at the Battle of Plassey, giving the EIC de facto political control over Bihar and Bengal, the heartland of Mughal poppy cultivation.
@@ -373,6 +540,8 @@ title: Imperialism
 - 1758 CE: Seville's monumental Real Fábrica de Tabacos begins full industrial production, employing over 1,000 men, 200 horses, and 170 grinding mills to supply state-monopolized retail shops (estancos) across Europe.
 
 - 1760 CE: Qianlong formally charters the Cohong (a state-sanctioned guild of Chinese merchant firms) granting them a legal monopoly over all tea and silk exports to European traders in exchange for silver bullion and direct payments to the Imperial Household Department.
+
+- 1760 CE: Portuguese colonial governor Francisco Inocêncio de Sousa Coutinho in Luanda reorganizes Angolan interior slave fairs (*feiras*) at Cassange and Ambaca, mandating official quality inspections on casks of Rio de Janeiro and Pernambuco *geribita* bartered for Lunda and Imbangala captives.
 
 - 1762 CE: British forces capture Havana during the Seven Years' War and temporarily abolish the Spanish tobacco monopoly during a ten-month occupation, exposing Cuban growers to free-market prices
 
@@ -428,6 +597,8 @@ title: Imperialism
 
 - 1785 CE: Virginia planter Thomas Jefferson documents in his *Farm Book* at Monticello issuing periodic whiskey and hard cider allowances to enslaved nailery workers, blacksmiths, and harvest crews alongside tobacco allotments.
 
+- 1785 CE: Portuguese merchants in Goa and Daman. bypassing British East India Company monopolies in Bengal, partner with Gujarati and Parsi shippers to export Malwa opium through Portuguese Daman to Macao for smuggling into Qing China.
+
 - 1785 CE: Armed Igorot and Ilocano communities in northern Luzon revolt against forced tobacco quotas and crop destruction, inaugurating a century of rural unrest and smuggling across the Philippine highlands.
 
 - 1791 CE: South Carolina rice planter Henry Laurens's estate managers at Mepkin Plantation along the Cooper River document issuing rationed rum drams mixed with water ("grog") to enslaved field hands working knee-deep in tidal rice swamps.
@@ -458,6 +629,8 @@ title: Imperialism
 
 - 1810 CE: By the outbreak of the Mexican War of Independence, the New Spain tobacco monopoly has generated over 120 million pesos in net profit for Madrid, financing Spanish imperial wars against Britain and France, before insurgent armies seize royal tobacco warehouses and factories to fund their own revolution.
 
+- 1810 CE: Following the transfer of the Portuguese royal court to Rio de Janeiro, Prince Regent Dom João signs commercial treaties in Brazil expanding direct Luso-Brazilian slave-trade shipping between Bahia, Luanda, and Mozambique fueled by *cachaça* and tobacco exports.
+
 - 1810 CE: Emperor Napoleon Bonaparte issues an imperial decree on December 29 re-establishing a strict state monopoly (Régie des Tabacs) over tobacco cultivation, processing, and retail sales through state-licensed tobacconist shops (bureaux de tabac) to finance the Napoleonic Wars.
 
 - 1814 CE: British East India Company authorities in Assam and Bengal—later documented by colonial officials in the *Report of the Royal Commission on Opium*—sell subsidized excise opium (*abkari*) to Assamese peasants and tea-garden laborers to generate colonial tax revenue and pacify rural populations.
@@ -469,6 +642,8 @@ title: Imperialism
 - 1819 CE: Tsar Alexander I briefly abolishes private tax-farming in Great Russian provinces in favor of a direct state retail monopoly to curb corruption, only for rampant bureaucratic embezzlement to force its abandonment.
 
 - 1821 CE: Following Mexican and Peruvian independence, Spain loses its mainland American tobacco monopolies, leaving the Philippine Tobacco Monopoly and Cuban export duties as the primary fiscal pillars of the remaining Spanish Empire.
+
+- 1822 CE: Following Brazilian independence from Portugal, Portuguese colonial administrators in Angola and Mozambique attempt to maintain coastal slave-and-ivory extraction using Metropolitan wine and Asian opium before British naval suppression treaties dismantle the transatlantic trade.
 
 - 1824 CE: British colonial authorities in Singapore under Resident John Crawfurd establish the state-licensed Chinese opium farm (*chandu* monopoly), extracting over half of the Straits Settlements' total colonial revenue from addicted Chinese tin miners and coolie laborers.
 
@@ -618,7 +793,7 @@ title: Imperialism
 
 - 21-01-1897 CE: The colonial government issues the Taiwan Opium Edict, establishing the Taiwan Monopoly Bureau to manufacture and sell taxed opium paste exclusively to licensed Taiwanese addicts while making it punishable by death to supply opium to Japanese citizens.
 
-- 1897 CE: Governor-General Paul Doumer arrives in Hanoi in February and reorganizes colonial finances around three state monopolies—the Régie Générale de l'Opium, the Régie de l'Alcool, and the Régie du Sel, nicknamed "The Three Beasts of Burden" because they generate over half of French Indochina's entire colonial budget.
+- 1897 CE: Governor-General Paul Doumer arrives in Hanoi in February and reorganizes colonial finances around three state monopolies: the Régie Générale de l'Opium, the Régie de l'Alcool, and the Régie du Sel, nicknamed "The Three Beasts of Burden" because they generate over half of French Indochina's entire colonial budget.
 
 - 1898 CE: Following the annexation of Taiwan (Formosa), Japanese colonial administrator Gotō Shinpei establishes the Taiwan Government-General Monopoly Bureau, licensing registered opium addicts to extract massive colonial tax revenues while gradually suppressing unauthorized distribution.
 
@@ -804,7 +979,7 @@ title: Imperialism
 
 - 1989 CE: *Sistema e Ideologia en Psicologia (System and Ideology in Psychology)* by Ignacio Martin-Baro critiques dominant North American psychological models for disguising imperialist and class interests behind claims of scientific neutrality
 
-- 1989 CE: President George H.W. Bush launches Operation Just Cause—deploying 27,000 U.S. troops to invade Panama and capture former CIA asset General Manuel Noriega on federal drug-trafficking indictments, transforming extraterritorial narcotics enforcement into a direct justification for military intervention.
+- 1989 CE: President George H.W. Bush launches Operation Just Cause, deploying 27,000 U.S. troops to invade Panama and capture former CIA asset General Manuel Noriega on federal drug-trafficking indictments, transforming extraterritorial narcotics enforcement into a direct justification for military intervention.
 
 - 1990 CE: *Psychology and the Third World* by Wade E. Pickren and early cross-cultural critiques examine how postwar U.S. modernization theory exported individualistic psychological constructs as instruments of Cold War cultural hegemony
 

@@ -1,0 +1,88 @@
+---
+title: Sleep
+---
+
+# Historical Context
+
+## Timeline
+- 1500 BCE: Egyptian scribes record dream-interpretation entries on the *Chester Beatty Papyrus III*, treating nocturnal visions as omens linked to bodily states.
+- 350 BCE: Greek philosopher Aristotle writes *On Sleep and Sleeplessness* in Athens, attributing sleep to warm vapors rising from digested food and cooling inside the brain.
+- 170 CE: Greco-Roman physician Galen of Pergamon locates sensory withdrawal during sleep inside the cerebral ventricles and nerves in Rome.
+- 1834 CE: Scottish physician Robert MacNish publishes *The Philosophy of Sleep* in Glasgow, classifying sleep, nightmare, somnambulism, and waking trance as distinct nervous states.
+- 1845 CE: German physiologist Ernst Heinrich Weber and Eduard Weber discover vagal slowing of the heart in Leipzig, establishing autonomic tracking later applied to nocturnal pulse studies.
+- 1862 CE: German physiologist Ewald Kohlschütter publishes the first auditory-threshold sleep-depth curve in Leipzig, measuring loudness needed to wake sleepers across the night.
+- 1875 CE: British physiologist Richard Caton records spontaneous electrical currents from exposed rabbit and monkey cerebral hemispheres in Liverpool, laying the foundation for sleep electroencephalography.
+- 1877 CE: German neurologist Carl Friedrich Otto Westphal describes sudden waking muscle paralysis paired with daytime sleep attacks in Berlin, an early clinical portrait of narcolepsy.
+- 1880 CE: French physician Jean-Baptiste-Édouard Gélineau coins *narcolepsie* in Paris for irresistible daytime sleep episodes accompanied by emotion-triggered muscle collapse (*astasie*).
+- 1894 CE: Scottish physician Sir James Sawyer delivers clinical lectures in Birmingham distinguishing toxic, psychic, and senile forms of insomnia.
+- 1896 CE: University of Iowa psychologists George T. W. Patrick and J. Allen Gilbert keep three volunteers awake for ninety hours in Iowa City, documenting slowed reaction times, microsleeps, and visual illusions.
+- 1903 CE: German chemist Emil Fischer and Joseph von Mering synthesize barbital (*Veronal*) in Berlin, introducing barbiturate hypnotics for severe insomnia.
+- 1912 CE: German chemist Emil Fischer and Adolf von Baeyer derivatives enter hospital use as phenobarbital (*Luminal*), extending overnight sedation alongside morning hangover effects.
+- 1913 CE: French physiologist Henri Piéron publishes *Le problème physiologique du sommeil* in Paris, reporting that cerebrospinal fluid from sleep-deprived dogs induces sleepiness in rested dogs.
+- 1917 CE: Viennese neurologist Constantin von Economo maps lesions in *encephalitis lethargica* patients in Vienna, linking posterior hypothalamic injury to prolonged somnolence and anterior hypothalamic injury to severe insomnia.
+- 06-07-1924: German psychiatrist Hans Berger records the first human electroencephalogram in Jena, later naming alpha and beta brain rhythms that anchor sleep staging.
+- 1929 CE: Swiss physiologist Walter Rudolf Hess induces reversible physiological sleep in conscious cats in Zurich via low-frequency electrical stimulation of the diencephalon.
+- 1937 CE: Alfred Lee Loomis, E. Newton Harvey, and Garret A. Hobart classify five human sleep stages (A through E) using overnight EEG tracings at Tuxedo Park, New York.
+- 1939 CE: University of Chicago physiologist Nathaniel Kleitman publishes *Sleep and Wakefulness*, compiling experimental human sleep physiology into the field's foundational monograph.
+- 1945 CE: Swedish neurologist Karl-Axel Ekbom publishes *Restless Legs* in Stockholm, defining paresthesias and irresistible leg urges worsening at rest and at night.
+- 1949 CE: Neurophysiologists Giuseppe Moruzzi and Horace Winchell Magoun demonstrate in Evanston, Illinois that stimulating the brainstem reticular formation switches sleeping cats to waking cortical EEG patterns.
+- 1951 CE: Eugene Aserinsky begins recording overnight eye movements beneath closed eyelids in Nathaniel Kleitman's laboratory at the University of Chicago.
+- 1952 CE: Within *DSM-I* published in Washington, D.C., the American Psychiatric Association omits standalone sleep diagnoses and groups insomnia under psychophysiologic nervous system reactions.
+- 04-09-1953: Eugene Aserinsky and Nathaniel Kleitman publish *Regularly Occurring Periods of Eye Motility, and Concomitant Phenomena, During Sleep* in *Science*, identifying rapid eye movement (REM) sleep and linking it to vivid dreaming.
+- 1957 CE: William C. Dement and Nathaniel Kleitman map recurring ninety-minute NREM-to-REM sleep cycles across the night in *Electroencephalography and Clinical Neurophysiology*.
+- 1958 CE: French neuroscientist Michel Jouvet discovers muscle atonia during REM sleep in Lyon, naming it *paradoxical sleep* because cortical EEG resembles waking while skeletal muscles stay paralyzed.
+- 1960 CE: William C. Dement publishes *The Effect of Dream Deprivation* in *Science*, waking volunteers at each REM onset and observing selective REM rebound on recovery nights.
+- 1961 CE: Hoffmann-La Roche introduces nitrazepam (*Mogadon*) in Europe, shifting hypnotic prescribing away from lethal barbiturate overdoses.
+- 1963 CE: Yutaka Honda and Japanese clinicians document cataplexy and sleep-onset REM periods in Tokyo narcolepsy cohorts.
+- 1965 CE: French neurologists Henri Gastaut, Carlo Alberto Tassinari, and Bernard Duron in Marseille and German clinicians R. Jung and W. Kuhlo independently identify repetitive upper-airway collapse during sleep in Pickwickian patients.
+- 1965 CE: Roger J. Broughton and Henri Gastaut record slow-wave sleep arousals in Montreal and Marseille, linking sleepwalking and night terrors to incomplete awakening from deep Stage N3 sleep.
+- 1968 CE: Allan Rechtschaffen and Anthony Kales publish *A Manual of Standardized Terminology, Techniques and Scoring System for Sleep Stages of Human Subjects* in Los Angeles, establishing the R&K rules (Stages 1–4 and REM).
+- 1970 CE: Hoffmann-La Roche markets flurazepam (*Dalmane*) in the United States as the first widely prescribed benzodiazepine hypnotic.
+- 1970 CE: William C. Dement opens the first comprehensive clinical sleep disorders center at Stanford University in Palo Alto, California.
+- 1973 CE: Christian Guilleminault, Frederic L. Eldridge, and William C. Dement coin *sleep apnea syndrome* at Stanford University after documenting obstructive pauses in non-obese adults and children.
+- 1974 CE: Anthony Kales, Martin B. Scharf, and Joyce D. Kales at Pennsylvania State University describe *rebound insomnia* in *Science* after abrupt withdrawal of short-acting benzodiazepine hypnotics.
+- 1975 CE: Mary A. Carskadon and William C. Dement develop the Multiple Sleep Latency Test (MSLT) at Stanford University to measure daytime sleep propensity across five scheduled naps.
+- 1976 CE: Psychiatrist Peter Hauri publishes *The Sleep Disorders* in Kalamazoo, Michigan, codifying *sleep hygiene* behavioral rules for chronic insomnia.
+- 1977 CE: World Health Organization introduces code 307.4 for *Specific disorders of sleep of nonorganic origin* inside *ICD-9* in Geneva.
+- 1978 CE: Psychologist Richard R. Bootzin publishes stimulus-control therapy instructions in *Behavioral Self-Control*, pairing bed and bedroom strictly with sleep and intimacy.
+- 1979 CE: U.S. Institute of Medicine publishes *Sleeping Pills, Insomnia, and Medical Practice* in Washington, D.C., warning against indefinite hypnotic refills in chronic insomnia.
+- 18-04-1981: Australian physician Colin E. Sullivan, Faiq G. Issa, Michael Berthon-Jones, and L. Eves publish the first successful treatment of obstructive sleep apnea using nasal continuous positive airway pressure (CPAP) in *The Lancet*.
+- 1982 CE: Upjohn markets triazolam (*Halcion*) in the United States, sparking pharmacovigilance inquiries over anterograde amnesia and early-morning rebound anxiety.
+- 1982 CE: Swiss pharmacologist Alexander A. Borbély publishes the two-process model of sleep regulation in *Human Neurobiology*, separating homeostatic sleep pressure (Process S) from circadian timing (Process C).
+- 1983 CE: National Institute of Mental Health Consensus Development Conference on Drugs and Insomnia convenes in Bethesda, Maryland, recommending lowest effective doses for brief durations.
+- 1984 CE: Psychologist Charles M. Morin initiates controlled trials at Virginia Commonwealth University adapting cognitive restructuring and stimulus control specifically for late-life insomnia.
+- 1983 CE: Takeo Juji, K. Satake, Y. Honda, and Y. Doi report in *Tissue Antigens* in Tokyo that nearly all Japanese narcolepsy patients carry the HLA-DR2 (later mapped to HLA-DQB1*06:02) immune haplotype.
+- 1986 CE: Psychologist Carlos H. Schenck, Scott R. Bundlie, Milton G. Ettinger, and Mark W. Mahowald define *REM sleep behavior disorder* (RBD) in *Sleep* in Minneapolis after documenting patients acting out violent dreams without muscle atonia.
+- 1987 CE: Arthur J. Spielman, Paul Saskin, and Michael J. Thorpy publish sleep restriction therapy in *Sleep*, consolidating fragmented insomnia by limiting time in bed to match estimated sleep time.
+- 1988 CE: Daniel J. Buysse, Charles F. Reynolds III, Timothy H. Monk, Susan R. Berman, and David J. Kupfer publish the *Pittsburgh Sleep Quality Index* (PSQI) in *Psychiatry Research*.
+- 1991 CE: Australian physician Murray W. Johns publishes the eight-item *Epworth Sleepiness Scale* (ESS) in *Sleep* at Epworth Hospital in Melbourne.
+- 16-12-1992: U.S. Food and Drug Administration approves zolpidem (*Ambien*, a selective alpha-1 GABA-A receptor modulator) in Washington, D.C. for short-term insomnia treatment.
+- 1993 CE: Terry Young, Mari Palta, Jerome Dempsey, James Skatrud, Steven Weber, and Safwan Badr report from the Wisconsin Sleep Cohort Study in the *New England Journal of Medicine* that undiagnosed sleep-disordered breathing affects nine percent of women and twenty-four percent of men aged thirty to sixty.
+- 1993 CE: Charles M. Morin publishes *Insomnia: Psychological Assessment and Management* in New York City, introducing the seven-item *Insomnia Severity Index* (ISI).
+- 1995 CE: Arthur S. Walters and the International Restless Legs Syndrome Study Group publish four consensus diagnostic criteria for restless legs syndrome in *Movement Disorders*.
+- 1997 CE: Chi-Jui Lin and Emmanuel Mignot at Stanford University begin positional cloning of the canine narcolepsy mutation in Doberman pinschers.
+- 20-02-1998: Takeshi Sakurai, Akira Amemiya, Makoto Ishii, Ichiyo Matsuzaki, Richard M. Chemelli, Hirokazu Tanaka, S. Clay Williams, James A. Richardson, Gerald P. Kozlowski, Shelagh Wilson, Jonathan R. S. Arch, Robert E. Buckingham, Andrea C. Haynes, Steven A. Carr, Roland S. Annan, Dean E. McNulty, Wu-Schyong Liu, Jonathan A. Terrett, Nabil A. Elshourbagy, Derk J. Bergsma, and Masashi Yanagisawa identify orexin-A and orexin-B (independently named hypocretins by Luis de Lecea and J. Gregor Sutcliffe) in *Cell*.
+- 06-08-1999: Ling Lin, Juliette Faraco, Robin Li, Hiroshi Kadotani, William Rogers, Xiaoyan Lin, Xiaohong Qiu, Pieter J. de Jong, Seiji Nishino, and Emmanuel Mignot identify mutations in the hypocretin receptor 2 gene (*Hcrtr2*) causing canine narcolepsy in *Cell*.
+- 1999 CE: Sleep Heart Health Study investigators led by F. Javier Nieto and Stuart F. Quan report cross-sectional links between obstructive sleep apnea and systemic hypertension across U.S. community cohorts.
+- 2000 CE: Thomas C. Thannickal, Robert Y. Moore, Robert Nienhuis, Lalini Ramanathan, Seiji Gulyani, Meredith Aldrich, Marsha Cornford, and Jerome M. Siegel report an eighty-five to ninety-five percent loss of hypothalamic hypocretin neurons in human narcolepsy type 1 brains in *Neuron*.
+- 2003 CE: Hans P. A. Van Dongen, Greg Maislin, Janet M. Mullington, and David F. Dinges demonstrate in *Sleep* that restricting sleep to six hours nightly for fourteen days produces cognitive lapses matching two nights of total sleep deprivation.
+- 2005 CE: U.S. Food and Drug Administration approves pramipexole (*Mirapex*) and ropinirole (*Requip*) in Washington, D.C. for moderate-to-severe primary restless legs syndrome before later guidelines flag dopaminergic augmentation.
+- 2007 CE: Hreinn Stefansson, David B. Rye, Andrew Hicks, and deCODE Genetics investigators publish *MEIS1*, *BTBD9*, and *MAP2K5/SKOR1* risk variants for restless legs syndrome in the *New England Journal of Medicine*.
+- 2007 CE: American Academy of Sleep Medicine publishes *The AASM Manual for the Scoring of Sleep and Associated Events* authored by Conrad Iber, Sonia Ancoli-Israel, Andrew L. Chesson Jr., and Stuart F. Quan, replacing R&K Stages 3 and 4 with unified Stage N3.
+- 2009 CE: Psychologist Charles M. Morin, Annie Vallières, Bernard Guay, Hans Ivers, Josée Savard, Chantal Mérette, Célyne Bastien, and Lucie Baillargeon publish a randomized trial in *JAMA* establishing Cognitive Behavioral Therapy for Insomnia (CBT-I) as durable first-line care with or without acute zolpidem.
+- 2010 CE: Clifford B. Saper, Patrick M. Fuller, Nigel P. Pedersen, Jun Lu, and Thomas E. Scammell formalize the hypothalamic flip-flop switch model of sleep-wake and REM transitions in *Neuron*.
+- 2012 CE: German neurologist Birgit Högl and International Restless Legs Syndrome Study Group researchers document rising rates of treatment-induced symptom augmentation during long-term dopamine-agonist therapy.
+- 2013 CE: Ronald B. Postuma, Jean-François Gagnon, and Jacques Montplaisir report in Montreal that over eighty percent of adults with idiopathic REM sleep behavior disorder eventually convert to Parkinson's disease, dementia with Lewy bodies, or multiple system atrophy.
+- 18-05-2013: Within *DSM-5* released in San Francisco, California, the American Psychiatric Association replaces *Primary Insomnia* with standalone *Insomnia Disorder* (code 780.52 / G47.00) coded alongside co-occurring psychiatric or medical illness.
+- 18-10-2013: Lulu Xie, Hongyi Kang, Qiwu Xu, Michael J. Chen, Yonghong Liao, Meenakshisundaram Thiyagarajan, John O'Donnell, Daniel J. Christensen, Charles Nicholson, Jeffrey J. Iliff, Takahiro Takano, Rashid Deane, and Maiken Nedergaard demonstrate in *Science* that sleep expands cortical interstitial space by sixty percent and accelerates glymphatic amyloid-beta clearance.
+- 09-01-2014: Patrick J. Strollo Jr., Ryan J. Soose, Joachim T. Maurer, Nico de Vries, Jason Cornelius, Oleg Froymovich, Ronald D. Hanson, Tapan A. Padhya, David L. Steward, M. Boyd Gillespie, B. Tucker Woodson, Paul H. Van de Heyning, Mark G. Goetting, Oliver M. Vanderveken, Neil Feldman, Lennart Knaack, and Kingman P. Strohl publish the STAR trial in the *New England Journal of Medicine*, leading to FDA approval of Inspire upper-airway hypoglossal nerve stimulation on 30-04-2014.
+- 13-08-2014: U.S. Food and Drug Administration approves suvorexant (*Belsomra*, Merck) in Washington, D.C. as the first dual orexin OX1R/OX2R receptor antagonist for insomnia disorder.
+- 03-05-2016: American College of Physicians publishes clinical guidelines in *Annals of Internal Medicine* recommending Cognitive Behavioral Therapy for Insomnia (CBT-I) as initial treatment for all adults with chronic insomnia before pharmacotherapy.
+- 18-06-2018: Within *ICD-11* released in Geneva, Switzerland, the World Health Organization moves sleep disorders out of mental and behavioral chapters into dedicated Chapter 07 (*Sleep-wake disorders*, codes 7A00–7B2Z).
+- 14-08-2019: U.S. Food and Drug Administration approves pitolisant (*Wakix*, a selective histamine H3 receptor inverse agonist) in Washington, D.C. for excessive daytime sleepiness in adult narcolepsy.
+- 20-12-2019: U.S. Food and Drug Administration approves lemborexant (*Dayvigo*, Eisai) in Washington, D.C., followed by daridorexant (*Quviviq*, Idorsia) on 07-01-2022, expanding dual orexin receptor antagonists.
+- 25-03-2020: U.S. Food and Drug Administration authorizes *Somryst* (developed by Pear Therapeutics on Lee M. Ritterband's SHUTi platform) as the first prescription digital therapeutic delivering CBT-I for chronic insomnia.
+- 2021 CE: U.S. Food and Drug Administration approves lower-sodium oxybate (*Xywav*, Jazz Pharmaceuticals) in Washington, D.C. on 12-08-2021 for idiopathic hypersomnia, marking the first FDA-approved treatment for that disorder.
+- 21-06-2024: Atul Malhotra, Ronald R. Grunstein, Ingo Fietze, Terri E. Weaver, Susan Redline, Ali Azarbarzin, Scott A. Sands, Richard J. Schwab, Julia P. Dunn, Sujatro Chakravarty, Mathura C. Bunck, and Josef Bednarik publish the SURMOUNT-OSA Phase 3 trials in the *New England Journal of Medicine*, showing tirzepatide cuts the apnea-hypopnea index by up to 62.8 percent in obesity-associated obstructive sleep apnea.
+- 20-12-2024: U.S. Food and Drug Administration approves tirzepatide (*Zepbound*, Eli Lilly) in Washington, D.C. as the first prescription drug specifically indicated for moderate-to-severe obstructive sleep apnea in adults with obesity.
+- 2024 CE: Takeda investigators led by Yves Dauvilliers report Phase 2b trial data in the *New England Journal of Medicine* showing the oral orexin receptor 2 agonist oveporexton (TAK-861) normalizes daytime wakefulness and suppresses cataplexy in narcolepsy type 1.

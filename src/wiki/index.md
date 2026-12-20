@@ -3,7 +3,8 @@ title: Wiki
 ---
 
 ## Pages
-  - [[disorder|Disorder]]
+  - [[disorder|Disorders]]
+  - [[drug|Drugs]]
   - [[events|Events]]
   - [[literature|Literature]]
   - [[news|News]]

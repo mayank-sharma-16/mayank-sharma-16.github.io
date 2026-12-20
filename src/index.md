@@ -6,7 +6,11 @@ title: MankNotes
 
 - [[about|About]]
 - [Games](/games)
+  - [2048](/games/2048)
+  - [akari](/games/akari)
 - [Tools](/tools)
+  - [Timeline](/tools/timeline)
+  - [Worksheet Studio](/tools/studio)
 - [Wiki](/wiki)
   - [[disorder|Disorder]]
   - [[events|Events]]

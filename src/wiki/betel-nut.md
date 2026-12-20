@@ -15,3 +15,5 @@ The World Health Organization (WHO) categorizes betel nuts, through the alkaloid
 - 6000 BCE: Human skeletal remains from a second prehistoric foraging site in Sulawesi display identical hollowed dental wear patterns and arecoline residues, confirming the persistence of habitual betel nut consumption across thousands of years in Island Southeast Asia prior to agriculture.
 
 - 2700 BCE: A human skeleton excavated at Duyong Cave on Palawan Island in the Philippines displays the distinctive reddish-black dental staining caused by masticating betel nut together with slaked lime and Piper betle leaves, marking the earliest direct evidence of modern betel quid chewing.
+
+- 28-05-1498 CE: Portuguese explorer Vasco da Gama steps off his boat to meet the Zamorin, the Hindu ruler of Calicut. He was observed with a gold spittoon in his left hand while being served beetle nuts from gold basins
