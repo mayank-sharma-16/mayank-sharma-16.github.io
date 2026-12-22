@@ -859,15 +859,22 @@ addiction", with similar "feelings of reward when using drugs or other similar s
 
 - 25-03-2026 CE: A Los Angeles County Superior Court jury returns the first product-liability verdict in a social media addiction trial (K.G.M.), holding Meta and YouTube liable for engineering addictive features and awarding $6 million to the plaintiff. They ruled that deliberate design choices like infinite scroll and variable validation loops engineered childhood addiction and psychiatric harm
 
-- 09-07-2026 CE: An umbrella review synthesizing nine international meta-analyses published in *Brain Sciences* reports a global median Internet Gaming Disorder prevalence estimate of 6.20%, roughly equating to 1 in 16 surveyed individuals across global gaming cohorts
+- 05-2026 CE: Neocities is assessed to have 1,763,200 million hosted websites 
 
 - 10-06-2026 CE: European Union regulators rule that Instagram and Facebook's addictive interface designs violate the Digital Services Act (DSA).
 
+
+- 09-07-2026 CE: An umbrella review synthesizing nine international meta-analyses published in *Brain Sciences* reports a global median Internet Gaming Disorder prevalence estimate of 6.20%, roughly equating to 1 in 16 surveyed individuals across global gaming cohorts
+
+
 - 06-08-2026 CE: A New Mexico court enters a $567 million public nuisance judgment against Meta alongside mandatory teen safety restrictions.
+
 
 - 23-09-2026 CE: The FDA grants Breakthrough Device Designation to NET Recovery's NET Device, a transcutaneous alternating current stimulator (tACS) designed to reduce cocaine and methamphetamine use
 
 - 25-09-2026 CE: Alabama becomes the first state to settle its enforcement lawsuit against TikTok for between $100 million and $300 million plus mandatory teen default limits.
+
+- 09-2026 CE: Forbes reports that of the 1,470,435,351 websites around the world, only 15% are active
 
 - 08-10-2026 CE: The FDA accepts the NET Device into its Total Product Life Cycle Advisory Program (TAP) pilot to accelerate pivotal trials for cocaine and methamphetamine use disorders, while commercial addiction clinics deploy computer-vision pupilometry smartphone apps to verify opioid agonist adherence and detect acute intoxication remotely.
 

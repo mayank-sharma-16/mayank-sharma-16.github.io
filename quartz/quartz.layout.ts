@@ -3,7 +3,18 @@ import * as Component from "./quartz/components"
 import PageChat from "./quartz/components/PageChat"
 import Game2048 from "./quartz/components/Game2048"
 import CoachStudio from "./quartz/components/CoachStudio"
+
 import AkariGame from "./quartz/components/AkariGame"
+import ArkanoidGame from "./quartz/components/ArkanoidGame"
+import AsteroidsGame from "./quartz/components/AsteroidsGame"
+import BackgammonGame from "./quartz/components/BackgammonGame"
+import BattleshipGame from "./quartz/components/BattleshipGame"
+import BlockStackerGame from "./quartz/components/BlockStackerGame"
+
+import GameOfLifeSim from "./quartz/components/GameOfLifeSim"
+import BoidsSim from "./quartz/components/BoidsSim"
+
+import SchellingSegregationSim from "./quartz/components/SchellingSegregationSim"
 import { h } from "preact"
 
 // components shared across all pages
@@ -28,7 +39,7 @@ export const sharedPageComponents: SharedLayout = {
     }),
     Component.ConditionalRender({
       component: Game2048(),
-      condition: (page) => page.fileData.slug === "tools/2048",
+      condition: (page) => page.fileData.slug === "games/2048",
     }),
     Component.ConditionalRender({
       component: Component.GlobalTimeline(),
@@ -36,8 +47,45 @@ export const sharedPageComponents: SharedLayout = {
     }),
     Component.ConditionalRender({
       component: AkariGame(),
-      condition: (page) => page.fileData.slug === "tools/akari",
+      condition: (page) => page.fileData.slug === "games/akari",
     }),
+    Component.ConditionalRender({
+      component: ArkanoidGame(),
+      condition: (page) => page.fileData.slug === "games/arkanoid",
+    }),
+    Component.ConditionalRender({
+      component: AsteroidsGame(),
+      condition: (page) => page.fileData.slug === "games/asteroids",
+    }),
+    Component.ConditionalRender({
+      component: BackgammonGame(),
+      condition: (page) => page.fileData.slug === "games/backgammon",
+    }),
+    Component.ConditionalRender({
+      component: BattleshipGame(),
+      condition: (page) => page.fileData.slug === "games/battleship",
+    }),
+    Component.ConditionalRender({
+      component: Component.RssFeedBox(),
+      condition: (page) => page.fileData.slug === "index",
+    }),
+    Component.ConditionalRender({
+      component: BlockStackerGame(),
+      condition: (page) => page.fileData.slug === "games/block-stacker",
+    }),
+    Component.ConditionalRender({
+      component: SchellingSegregationSim(),
+      condition: (page) => page.fileData.slug === "models/schelling-segregation",
+    }),
+    Component.ConditionalRender({
+      component: GameOfLifeSim(),
+      condition: (page) => page.fileData.slug === "simulations/conways-game-of-life",
+    }),
+    Component.ConditionalRender({
+      component: BoidsSim(),
+      condition: (page) => page.fileData.slug === "simulations/boids",
+    }),
+    
     Component.ConditionalRender({
       component: Component.Graph({
         localGraph: {

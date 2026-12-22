@@ -327,56 +327,99 @@ title: Education
 - 23-04-1635: Boston town meeting votes to appoint Philemon Pormont as schoolmaster, establishing *Boston Latin School* as the oldest surviving public school in British North America.
 - 26-03-1636: Provincial Estates of Utrecht inaugurate *Utrecht University* in the central Dutch Republic under inaugural rector Bernardus Schotanus.
 - 28-10-1636: Great and General Court of the Massachusetts Bay Colony votes four hundred pounds to establish a college at Newetowne (Cambridge), later named *Harvard College*.
+- 1636 CE: Massachusetts Bay magistrates appoint a twelve-member board of overseers including John Winthrop and John Cotton to locate the colony's new college at Newetowne beside the Charles River.
+- 1637 CE: College overseers purchase a timber dwelling house and one-acre fenced cowyard in Newetowne from Goodman Peyntree to serve as the first classroom and lodging hall.
+- 02-05-1638: Massachusetts Bay General Court renames Newetowne as Cambridge in honor of the English university town where dozens of Puritan magistrates had studied.
 - 1638 CE: John Amos Comenius completes the Latin draft of *Didactica Magna* (*The Great Didactic*), outlining universal schooling for boys and girls across infancy, childhood, adolescence, and youth.
+- 1638 CE: Nathaniel Eaton holds an enslaved Black man known in surviving records only as *the Moor* at Harvard College in Cambridge, marking the earliest documented presence of an enslaved person working on a North American campus.
 - 1638 CE: Puritan elders in New Haven and Massachusetts Bay place captive Pequot children into English households as indentured servants tasked with learning catechism and English labor after the Pequot War.
 - 1639 CE: Ursuline nun Marie de l'Incarnation opens a girls' school in Quebec City, teaching French, catechism, and needlework to French settler and Wendat and Algonquin girls.
+- 1639 CE: Harvard steward records document *the Moor* hauling firewood, cleaning chambers, and tending kitchen chores for teenage Puritan students inside Eaton's household.
+- 1640 CE: New England magistrates distribute surviving Pequot women and children captured during the Mystic massacre into elite households tied to Harvard overseers in Boston and Cambridge.
 - 1640 CE: Governor-General Per Brahe inaugurates the *Royal Academy of Turku* (*Åbo*) as the first university in Finland under Swedish rule.
 - 1641 CE: English Parliamentarian Samuel Hartlib publishes *A Description of the Famous Kingdome of Macaria* in London, lobbying for state-funded scientific colleges and school reform.
 - 14-06-1642: Massachusetts Bay General Court enacts the *Massachusetts School Law of 1642*, ordering town selectmen to verify that parents and masters teach children to read English and understand colony laws.
+- 1642 CE: Harvard overseers authorize land grants in Billerica and Shawshine taken from Pawtucket and Massachusett territories to generate rental income for college fellows.
 - 1642 CE: Duke Ernest I (*the Pious*) of Saxe-Gotha promulgates the *Schulmethodus* drafted by Andreas Reyher, instituting compulsory elementary attendance for boys and girls aged five to twelve in Gotha.
+- 1644 CE: Commissioners of the United Colonies of New England coordinate college fundraising with diplomatic demands requiring tributary Algonquian sachems to send sons to English grammar masters.
 - 1644 CE: English poet John Milton publishes the pamphlet *Of Education* in London for Samuel Hartlib, proposing residential academies teaching agriculture, fortification, anatomy, and classical languages.
+- 1645 CE: English promoter Henry Whitfeld and Puritan ministers circulate London fundraising letters framing Harvard's mission as subduing Indigenous languages and pagan customs across New England.
+- 1646 CE: Massachusetts Bay General Court passes statutes punishing Indigenous worship and powwow ceremonies with fines while subsidizing missionary schooling feeding Harvard's yard.
 - 11-11-1647: Massachusetts Bay General Court passes the *Old Deluder Satan Act*, requiring towns of fifty households to hire a reading-and-writing teacher and towns of one hundred households to maintain a Latin grammar school.
+- 1647 CE: Puritan ministers recruit Nipmuc and Massachusett boys away from kinship villages to board with grammar master Elijah Corlet in Cambridge ahead of college entry.
 - 1648 CE: Dutch West India Company and New Amsterdam councilors hire schoolmasters in Manhattan to instruct settler children in reading, writing, and Reformed catechism.
 - 1648 CE: Dutch Estates of Gelderland open the *University of Harderwijk* in the eastern Dutch Republic.
+- 27-07-1649: English Parliament charters the *Society for the Propagation of the Gospel in New England* in London, channeling charitable collections directly into Harvard yard buildings and bilingual print propaganda.
+- 1650 CE: Harvard Corporation receives authority under its colonial charter to hold tax-exempt estates across towns carved out of Massachusett and Nipmuc hunting grounds.
 - 1650 CE: Connecticut Colony adopts its first statutory code copying Massachusetts household literacy and town grammar-school mandates.
 - 1650 CE: Harvard College trustees erect the *Indian College* brick building in Cambridge, Massachusetts under the Society for the Propagation of the Gospel to train Indigenous converts as Christian preachers.
+- 1651 CE: John Eliot establishes the Praying Town of Natick under strict English legal codes banning traditional dress, hair length, and divorce while selecting boys for Latin preparation tied to Harvard.
+- 1652 CE: Massachusetts Bay General Court awards Harvard trustees eight hundred acres of land in Billerica on unceded Pawtucket territory to supplement tutor stipends.
 - 1652 CE: Qing dynasty court conducts its first Banner-quota metropolitan examinations in Beijing, testing Manchu and Mongol candidates alongside Chinese classical essayists.
+- 1653 CE: Harvard stewards pay English grammar tutors out of London missionary funds dedicated to converting Algonquian youths into English-speaking colonial intermediaries.
+- 1654 CE: Commissioners of the United Colonies inspect Indigenous boys boarding in Cambridge, ordering strict isolation from visiting parents to prevent reversion to native speech.
 - 1654 CE: English mathematician William Oughtred and London instrument makers circulate printed slide-rule manuals teaching apprentices logarithmic multiplication without tables.
+- 1655 CE: Harvard overseers record student social precedence (*placing*) strictly by fathers' magistrate wealth and colonial office, relegating scholarship and Indigenous pupils to the bottom of table seating.
+- 1656 CE: Nipmuc and Massachusett pupils inside Harvard's brick yard suffer high rates of tuberculosis and respiratory illness inside damp unheated rooms built by English masons.
+- 1657 CE: Massachusetts Bay General Court grants Harvard trustees two thousand acres of land in Merrimack valley territory claimed from Pennacook bands.
 - 1657 CE: John Amos Comenius publishes the complete Latin edition of *Opera Didactica Omnia* in Amsterdam, collecting his graded classroom manuals under municipal patronage.
+- 1658 CE: Commissioners of the United Colonies audit clothing and diet bills for six Indigenous boys kept in Cambridge preparatory houses under English curfew rules.
 - 1658 CE: John Amos Comenius publishes *Orbis Sensualium Pictus* (*The Visible World in Pictures*) in Nuremberg, pairing numbered woodcut illustrations with parallel Latin and German vocabulary columns.
+- 1660 CE: Harvard's yard press operates under colonial licensing laws giving college overseers and magistrates veto power over every printed sheet issued in Massachusetts Bay.
 - 1660 CE: English schoolmaster Charles Hoole publishes *A New Discovery of the Old Art of Teaching Schoole* in London, detailing daily timetables across six petty and grammar forms.
 - 1661 CE: Cardinal Jules Mazarin's bequest establishes the *Collège des Quatre-Nations* in Paris to educate sixty noble youths from newly annexed border provinces.
+- 1662 CE: Massachusetts Bay General Court appoints official licensers over the Cambridge press inside Harvard's yard to suppress Quaker pamphlets and dissenting colonial tracts.
 - 1662 CE: King Charles II charters the *Royal Society of London*, creating experimental demonstrations and *Philosophical Transactions* reports read inside university natural-philosophy circles.
+- 1664 CE: Harvard fellows lease out college-owned acreage in Billerica and Cambridge to tenant farmers, converting expropriated Indigenous lands into perpetual institutional rent.
 - 05-10-1665: Duke Christian Albert of Holstein-Gottorp inaugurates *Kiel University* (*Christiana Albertina*) in northern Germany.
 - 19-12-1666: Swedish regency government charters *Lund University* in Scania to integrate newly acquired southern provinces into Swedish church and civil administration.
+- 1666 CE: Surviving Indigenous pupil Eleazar enters Harvard's preparatory cohort under English Latin masters before dying of illness prior to completing his degree.
 - 1667 CE: Qing Kangxi Emperor restores eight-legged essay grading after the Oboi regency briefly replaced it with policy dissertations inside provincial examination halls.
+- 1668 CE: Harvard treasurer Thomas Danforth accounts for London missionary funds diverted toward repairs of English students' dining and lodging chambers after Indigenous enrollment drops.
 - 15-10-1669: Emperor Leopold I elevates the Jesuit academy in Innsbruck into the *University of Innsbruck* in Tyrol.
 - 1670 CE: French educator Claude Lancelot and Antoine Arnauld issue updated printings of the *Port-Royal Grammar* (*Grammaire générale et raisonnée*) in Paris, teaching universal logical categories across languages.
+- 1670 CE: Massachusetts Bay magistrates confirm title to Harvard's Merrimack tract despite ongoing Pennacook seasonal fishing and planting along the river.
+- 1671 CE: Barbados sugar planters ship sons north to Cambridge accompanied by enslaved attendants housed around Harvard's yard during undergraduate terms.
 - 1672 CE: German educator Erhard Weigel opens an experimental *Kunst- und Tugendschule* in Jena using pendulums, globes, and arithmetic games to teach young children.
 - 1673 CE: Bathsua Makin publishes *An Essay to Revive the Antient Education of Gentlewomen* in London, advertising her Tottenham High Cross school offering Latin, Greek, Hebrew, astronomy, and geography to girls.
+- 1674 CE: Daniel Gookin records in *Historical Collections of the Indians in New England* that English suspicion and disease emptied Harvard's Indigenous quarters down to a single scholar.
 - 1675 CE: German Lutheran theologian Philipp Jakob Spener publishes *Pia Desideria* in Frankfurt am Main, launching Pietist reform of university theology around Bible study and pastoral practice.
+- 1675 CE: Colonial militia seize Nipmuc printer James Printer from Cambridge's press room and intern Christian Algonquian families on barren Deer Island without adequate food or shelter during King Philip's War.
+- 1676 CE: Following King Philip's War, Massachusetts authorities sell captured Wampanoag, Narragansett, and Nipmuc men and boys into Caribbean sugar slavery, enriching Boston merchant donors linked to Harvard.
+- 1678 CE: Boston merchant donors trading salt cod, timber, and livestock to Barbados and Jamaica sugar plantations expand cash subscriptions supporting Harvard's brick hall construction.
 - 1678 CE: Venetian noblewoman Elena Lucrezia Cornaro Piscopia receives a doctorate in philosophy at the *University of Padua*, becoming the first woman awarded a university doctoral degree in Europe.
 - 1679 CE: French priest Jean-Baptiste de La Salle opens free neighborhood boys' schools in Reims, replacing individual recitation with simultaneous grouped reading classes.
+- 1680 CE: Virginia House of Burgesses enforces slave codes barring enslaved Africans from carrying weapons or leaving plantations without passes while planning a planter college at Middle Plantation.
 - 1680 CE: Jean-Baptiste de La Salle gathers lay schoolmasters in Reims into the *Institute of the Brothers of the Christian Schools*, training dedicated elementary teachers outside monastic vows.
 - 1681 CE: French bishop Jacques-Bénigne Bossuet publishes *Discourse on Universal History* in Paris, written originally as a history textbook for the Dauphin of France.
 - 1682 CE: William Penn's *Frame of Government of Pennsylvania* directs the governor and provincial council to erect public schools teaching youth useful trades and literacy.
+- 1683 CE: Harvard fellows permit English undergraduates to board outside the yard in private Cambridge households where enslaved domestics prepare meals and launder student linens.
+- 1684 CE: Antigua and Barbados planter families remit bills of exchange drawn on sugar exports to settle Harvard tuition, chamber rent, and commencement feast charges.
 - 1684 CE: Jean-Baptiste de La Salle opens a teacher-training seminar (*séminaire de maîtres d'école*) in Reims to prepare rural parish schoolmasters.
 - 1685 CE: Slavic Greek Latin Academy opens at Zaikonospassky Monastery in Moscow under brothers Ioannikios and Sophronios Leichoudes, marking the first higher-education institution in Muscovite Russia.
 - 1686 CE: Madame de Maintenon and King Louis XIV establish the *Maison royale de Saint-Louis* at Saint-Cyr near Versailles to educate two hundred and fifty impoverished noble girls.
+- 1686 CE: Royal officials in Virginia earmark export duties of one penny per pound on enslaved-grown tobacco shipped from Virginia and Maryland to fund the planned College of William & Mary.
 - 1687 CE: French archbishop François Fénelon publishes *Traité de l'éducation des filles* in Paris, advising gentle story-based reading, arithmetic, and household law for girls.
+- 1688 CE: Harvard treasurer ledgers document investments in colonial shipping voyages carrying provisions to West Indian slave plantations.
 - 1689 CE: Quaker settlers charter the *Friends Public School* (later *William Penn Charter School*) in Philadelphia, admitting boys and girls across religious denominations.
 - 1690 CE: Printer Benjamin Harris issues the earliest documented Boston printing of *The New England Primer*, pairing rhymed alphabetical woodcuts with the Westminster Shorter Catechism.
 - 1690 CE: Tokugawa shogun Tsunayoshi relocates Hayashi Razan's Confucian academy to Yushima in Edo, erecting the *Yushima Seido* temple and official shogunal college.
 - 1690 CE: Trustees of Harvard College accept Caribbean sugar-plantation bequests and enslaved labor gifts from patrons including William Stoughton and later Isaac Royall Jr. to fund chairs and buildings in Cambridge.
+- 1691 CE: Virginia commissary James Blair lobbies London officials to divert profits from scientist Robert Boyle's estate into a mandatory Indian conversion school at William & Mary.
+- 1692 CE: Increase Mather and Harvard overseers back Massachusetts witchcraft courts in Salem Village where college alumni serve as presiding magistrates condemning twenty residents to death.
 - 1692 CE: Mughal Emperor Aurangzeb grants the confiscated mansion of a European merchant at Farangi Mahal in Lucknow to the family of Mulla Qutb al-Din Sihalawi, where his son Mulla Nizamuddin develops the *Dars-i Nizami* madrasa syllabus.
 - 08-02-1693: King William III and Queen Mary II grant the royal charter establishing the *College of William & Mary* in Williamsburg, Virginia.
 - 1693 CE: English philosopher John Locke publishes *Some Thoughts Concerning Education* in London, advocating habit formation, physical hardening, plain English prose, and practical trades over corporal punishment.
 - 1693 CE: Royal charter instructions for the *College of William & Mary* in Williamsburg, Virginia establish the Brafferton school housing tributary Powhatan, Pamunkey, and Nottoway boys as diplomatic hostages and converts.
+- 1693 CE: Crown patent grants the College of William & Mary twenty thousand acres of land in Pamunkey Neck and south of the Blackwater River, encroaching directly on Pamunkey, Mattaponi, and Nottoway territory.
+- 1694 CE: William & Mary bursars begin collecting the statutory penny-per-pound tobacco export tax produced on Tidewater plantations worked by enslaved Africans.
 - 1694 CE: Mary Astell publishes *A Serious Proposal to the Ladies* in London, proposing a residential women's college devoted to philosophy and theology.
 - 12-07-1694: Elector Frederick III of Brandenburg inaugurates the *University of Halle* in Saxony-Anhalt, turning German lectures from Latin to vernacular under Christian Thomasius.
 - 1694 CE: Ottoman grand vizier reforms update Istanbul madrasa inspection ledgers tying professorial stipends to verified student attendance registers.
 - 1695 CE: Pietist educator August Hermann Francke opens a poor school and orphanage in Glaucha outside Halle, expanding into graded Latin, vernacular, and teacher-training schools.
+- 1695 CE: William & Mary trustees claim surveyor-general licensing fees across Virginia, extracting income from every colonial land patent carved out of Indigenous frontier territory.
 - 1695 CE: Jean-Baptiste de La Salle drafts early manuscript rules for *The Conduct of the Christian Schools*, mandating silence signals, graded reading benches, and French literacy before Latin.
+- 1696 CE: Pamunkey and Chickahominy leaders protest English encroachment into Pamunkey Neck lands patented to the College of William & Mary.
 - 1696 CE: Scottish Parliament passes the *Education Act 1696* in Edinburgh, requiring heritors in every parish to build a schoolhouse and pay a fixed annual salary to a parish schoolmaster.
 - 1696 CE: Spanish colonial authorities in Bogotá reorganize lecture halls at the *Colegio Mayor de Nuestra Señora del Rosario* covering Thomistic philosophy, canon law, and medicine.
 - 1696 CE: Qing dynasty editors complete updated imperial editions of the *Thousand Character Classic* and *Three Character Classic* distributed to Banner and provincial elementary schools.
@@ -386,9 +429,11 @@ title: Education
 - 1697 CE: Dutch East India Company schools in Batavia (Jakarta) and Ambon print Malay-language catechism and reading primers in Roman script for parish classrooms.
 - 1697 CE: Royal Mathematical School trustees at Christ's Hospital in London update navigation exam sheets testing spherical trigonometry and logbook reckoning for apprentice naval officers.
 - 08-03-1698: Thomas Bray and four Anglican laymen found the *Society for Promoting Christian Knowledge* (SPCK) in London, financing hundreds of parish charity schools teaching reading, writing, and arithmetic to poor children.
+- 1698 CE: Harvard overseers approve conversion of the empty *Indian College* structure into print-shop storage and lodging for English students before tearing it down.
 - 1698 CE: August Hermann Francke opens the *Pädagogium* in Halle, adding botany walks, glass-blowing workshops, and astronomical instruments to secondary instruction.
 - 1698 CE: Tsar Peter I of Russia returns from his Grand Embassy to Western Europe and orders noble youths sent abroad to study shipbuilding, navigation, and artillery engineering.
 - 1698 CE: Jesuit astronomers in Beijing tutor the Kangxi Emperor inside the Forbidden City in Euclid's geometry, surveying triangles, and logarithmic sine tables.
+- 1699 CE: Virginia Governor Francis Nicholson stages student orations at William & Mary praising royal dominion over tributary tribes and transatlantic trade.
 - 1699 CE: Jean-Baptiste de La Salle opens a Sunday technical drawing and geometry academy at Saint-Sulpice in Paris for working apprentices under age twenty.
 - 1699 CE: Farangi Mahal teachers in Lucknow circulate Arabic logic and jurisprudence commentaries forming the core text list of the *Dars-i Nizami* curriculum across South Asia.
 - 1699 CE: New England town selectmen in Boston, Salem, and Hartford enforce statutory reading checks on indentured apprentices placed with blacksmiths and weavers.
@@ -396,6 +441,7 @@ title: Education
 - 1699 CE: Joseon *seowon* academies across Gyeongsang Province expand woodblock printing of Neo-Confucian lecture dialogues for provincial *gwageo* candidates.
 - 1699 CE: University of Leiden medical faculty under Govert Bidloo and Herman Boerhaave precursors prepares bedside clinical teaching rounds at Caecilia Hospital.
 - 11-07-1700: Elector Frederick III of Brandenburg charters the *Electoral Brandenburg Society of Sciences* (later *Prussian Academy of Sciences*) in Berlin on plans drafted by Gottfried Wilhelm Leibniz.
+- 1700 CE: Massachusetts judge and Harvard alumnus Samuel Sewall publishes *The Selling of Joseph* in Boston opposing slavery, drawing pushback from fellow Harvard-trained magistrates and merchant donors.
 - 1700 CE: Samuel Sewall and Massachusetts magistrates support Boston charity instruction for enslaved and free Black residents alongside Cotton Mather's evening reading classes.
 - 1700 CE: Francke Foundations in Halle operate an apothecary, bookshop, and printing press funding tuition-free schooling for orphans and indigent scholars.
 - 1700 CE: De La Salle's Christian Brothers run elementary French-language classrooms across Reims, Paris, Rouen, and Chartres using uniform wall charts and hand clappers.
@@ -407,25 +453,80 @@ title: Education
 - 1700 CE: Dutch Reformed parish schools in Ceylon (Sri Lanka) and the Moluccas register baptized children for compulsory reading and catechism checks.
 - 14-01-1701: Tsar Peter I establishes the *Moscow School of Mathematics and Navigation* inside the Sukharev Tower under Scottish teacher Henry Farquharson to train naval officers and surveyors.
 - 09-10-1701: Connecticut General Assembly grants a charter creating the *Collegiate School* in Saybrook (later relocated to New Haven and named *Yale College*).
+- 1701 CE: Connecticut Congregationalist ministers founding the Collegiate School draw endowments from colony land grants laid out across Mohegan, Pequot, and Quinnipiac homelands.
 - 1702 CE: Pietist educator August Hermann Francke opens the *Gynaeceum* in Halle, offering noble girls French, arithmetic, geography, and domestic management.
+- 1702 CE: William & Mary bursars establish outlying agricultural quarters along the Nottoway River worked by enslaved laborers to supply grain, pork, and firewood to Williamsburg students.
 - 1704 CE: French Huguenot catechist Elias Neau opens an evening school in New York City teaching enslaved and Indigenous residents reading and Anglican doctrine under Society for the Propagation of the Gospel sponsorship.
+- 1704 CE: Enslaved workers at William & Mary's Nottoway plantation are bought, sold, and listed as capital livestock assets inside college account books.
+- 1705 CE: Virginia General Assembly enacts the *Virginia Slave Codes of 1705*, classifying enslaved people at William & Mary and across the colony as real estate while tightening penalties on runaways.
+- 1706 CE: Harvard stewards bill South Carolina rice-planter families for lodging sons alongside enslaved servants brought north to wait on them in Cambridge.
 - 1706 CE: Lutheran missionaries Bartholomäus Ziegenbalg and Heinrich Plütschau open Tamil-language charity schools in Danish Tranquebar on the Coromandel Coast of India, printing Tamil reading primers.
 - 1707 CE: Pietist pastor Johann Julius Hecker's precursor Johann Christoph Semler opens a short-lived *Mathematical and Mechanical Realschule* in Halle using physical models of plows, looms, and mills.
+- 1708 CE: Harvard president John Leverett keeps enslaved workers inside Wadsworth's precursor presidential household in Cambridge to cook, garden, and tend horses.
+- 1710 CE: Governor Alexander Spotswood directs William & Mary officials to enforce treaty clauses demanding tributary tribes surrender chiefs' sons as residential pupils and diplomatic hostages in Williamsburg.
 - 1711 CE: Spanish Dominican friars in Havana begin petitioning the Crown to elevate the *Convento de San Juan de Letrán* into a degree-granting Cuban university.
+- 1711 CE: Virginia interpreters escort young boys from Nottoway, Meherrin, Nansemond, and Saponi towns to Williamsburg, cutting their hair and dressing them in English wool coats.
+- 1713 CE: Spotswood's treaties with Tuscarora and Saponi leaders stipulate annual delivery of boys to William & Mary's Indian school as proof of political submission to the British Crown.
+- 1714 CE: William & Mary faculty complain in correspondence to London bishops that tributary parents resist sending young sons to Williamsburg out of fear they will be sold into slavery or die of fever.
 - 1714 CE: Dutch physician Herman Boerhaave takes charge of bedside clinical instruction at St Caecilia Hospital in Leiden, training medical students from across Europe on twelve ward beds.
 - 1715 CE: Tsar Peter I transfers senior navigation classes from Moscow to Saint Petersburg to open the *Naval Academy* training imperial midshipmen in astronomy and cartography.
+- 1715 CE: During the Yamasee War in South Carolina, Virginia officials tighten surveillance over Indigenous boys housed at William & Mary to prevent flight back to southern nations.
+- 1716 CE: Connecticut General Assembly grants land parcels in newly surveyed western townships to finance relocation of the Collegiate School to New Haven.
 - 1716 CE: Qing dynasty editors complete the *Kangxi Dictionary* in Beijing under Zhang Yushu and Chen Tingjing, indexing over forty-seven thousand characters for school and examination reference.
 - 28-09-1717: King Frederick William I of Prussia issues a royal edict ordering parents in parishes with existing schools to send children aged five to twelve daily in winter and once or twice weekly in summer.
+- 1717 CE: Enslaved artisans haul timber and lay brick footings for Yale's first New Haven college hall funded partly by West Indian rum-and-sugar duties voted by Connecticut legislators.
+- 1718 CE: William & Mary's Nottoway plantation registers births of enslaved children directly into the college's permanent property inventory.
 - 1718 CE: Elihu Yale donates East India trade goods and books to Saybrook's *Collegiate School*, prompting trustees to rename the New Haven institution *Yale College*.
+- 1719 CE: Harvard treasurer ledgers invest college endowment cash in mortgages secured by New England farms and Boston wharves serving the West Indian slave trade.
 - 1720 CE: Jean-Baptiste de La Salle's *The Conduct of the Christian Schools* is printed posthumously in Avignon, codifying simultaneous classroom instruction, graded benches, and French literacy before Latin.
+- 1719 CE: Harvard treasurer ledgers invest college endowment cash in mortgages secured by New England farms and Boston wharves serving the West Indian slave trade.
+- 1720 CE: Enslaved workers at William & Mary maintain kitchens, laundries, and stables in Williamsburg while Anglican divinity students study sermons justifying hierarchy and obedience.
+- 1721 CE: Barbados and Antigua sugar estates remit annual ground rents to Harvard College supporting scholarships for white male divinity candidates.
 - 11-08-1721: King Philip V of Spain elevates Caracas's *Seminario de Santa Rosa de Lima* into the *Royal and Pontifical University of Caracas* in Venezuela.
 - 1722 CE: Tokugawa shogun Yoshimune rewards Edo *terakoya* writing master Sugeno Matabei for printing ethical primers, encouraging commoner literacy schools across Japan.
+- 1722 CE: Yale trustees impose strict Calvinist doctrinal oaths dismissing Anglican tutors, enforcing religious conformity across faculty appointments in New Haven.
+- 1723 CE: William & Mary transfers Indigenous boys into the brick Brafferton house under master John Fox, banning native languages during meals, prayers, and lessons.
 - 28-01-1724: Tsar Peter I decrees the founding of the *Saint Petersburg Academy of Sciences* paired with an attached academic gymnasium and university to train Russian scholars.
+- 1724 CE: Virginia clergy report to the Bishop of London that surviving graduates of William & Mary's Indian school frequently die young of consumption or face estrangement upon returning to tribal towns.
+- 1725 CE: Harvard president Benjamin Wadsworth purchases an enslaved man named Titus to labor inside Wadsworth House on the edge of Harvard Yard.
+- 1725 CE: Benjamin Wadsworth records keeping enslaved women Venus and Juba inside the Harvard president's household in Cambridge to perform domestic labor for visiting fellows and guests.
+- 1725 CE: Yale rector Elisha Williams endorses Connecticut statutes restricting travel and night gatherings by enslaved Black and Indigenous residents in New Haven.
+- 1725 CE: William & Mary bursars lease out surplus enslaved laborers from the Nottoway quarter to neighboring Tidewater planters for annual cash hire fees.
+- 1726 CE: Harvard Corporation approves construction of Wadsworth House in Cambridge using timber and masonry work supported by enslaved laborers serving the president's estate.
+- 1727 CE: William & Mary's corporate *Transfer* vests legal title to the Nottoway plantation and its enslaved workforce directly in the college's colonial president and masters.
+- 1728 CE: Harvard professor Isaac Greenwood delivers public Boston lectures financed by merchant subscribers profiting from rum distilling and triangular Atlantic voyages.
 - 05-01-1728: Pope Benedict XIII and King Philip V authorize the *Royal and Pontifical University of San Gerónimo de La Habana* in Cuba.
 - 1729 CE: University of Edinburgh medical faculty establishes a permanent teaching infirmary modeled on Herman Boerhaave's Leiden bedside rounds.
+- 1729 CE: Anglican philosopher George Berkeley purchases enslaved Africans named Philip, Anthony, and Agnes in Newport, Rhode Island to labor on his Whitehall farm prior to deeding the estate to Yale.
+- 1729 CE: Enslaved bricklayers and carpenters complete William & Mary's President's House in Williamsburg, housing enslaved domestic staff in cellar and yard outbuildings.
+- 1730 CE: George Berkeley baptizes enslaved laborers at Trinity Church in Newport while publishing sermons arguing that Christian baptism does not free enslaved people from legal bondage.
+- 1730 CE: Harvard stewards enforce fines against undergraduates caught trading liquor or clothing with enslaved townspeople in Cambridge.
+- 1730 CE: William & Mary bursars audit penny-per-pound tobacco duties collected across Virginia ports, confirming slave-grown leaf remains the college's single largest revenue stream.
+- 1730 CE: Connecticut General Assembly grants Yale College proceeds from land sales in newly auctioned Litchfield County townships laid out on Schaghticoke and Mahican territory.
+- 1730 CE: Harvard overseers preserve family-rank student ordering in printed class lists, placing sons of royal governors and slave-trading merchants ahead of yeomen's sons.
+- 1731 CE: George Berkeley executes the deed transferring his ninety-six-acre Whitehall farm in Middletown, Rhode Island—developed with enslaved labor—to Yale College to fund classical scholarships.
+- 1731 CE: Yale trustees lease Whitehall farm to tenant operators, converting wealth generated by Berkeley's slave-worked estate into perpetual graduate stipends in New Haven.
 - 1731 CE: Benjamin Franklin and fellow tradesmen draw up articles for the *Library Company of Philadelphia*, creating a subscription lending library supporting self-educated artisans.
+- 1732 CE: William & Mary masters bury college presidents inside chapel crypt vaults maintained by enslaved sextons and yard laborers in Williamsburg.
+- 1732 CE: Harvard receives scientific instruments funded by London merchants invested in Royal African Company and West Indian sugar commerce.
+- 1733 CE: Connecticut legislators assign Yale College additional auction receipts from western frontier lands carved out of Housatonic and Paugussett territory.
+- 1733 CE: William & Mary's Indian school enrollment dwindles to a handful of Nottoway and Pamunkey boys as southern nations resist sending children into Williamsburg epidemics.
 - 1733 CE: Qing Yongzheng Emperor orders provincial governors in China to convert selected private academies into state-subsidized *shuyuan* preparing examination candidates.
+- 1734 CE: Harvard bursars record tuition payments cleared through Barbados and Jamaica sugar factors shipping molasses to Medford rum distilleries.
+- 1734 CE: Enslaved workers at William & Mary's Nottoway quarter clear additional woodland acreage to expand tobacco and corn output for Williamsburg faculty salaries.
+- 1734 CE: Yale rector Elisha Williams owns enslaved laborers inside New Haven while presiding over senior ethics disputations on natural law and obedience.
+- 1734 CE: Harvard Corporation records confirm rental income from Billerica and Merrimack lands originally appropriated from Pawtucket and Pennacook territories.
 - 1734 CE: Ottoman grand vizier Hekimoğlu Ali Pasha opens the *Hendesehane* (*School of Geometry*) in Üsküdar, Istanbul under Claude Alexandre de Bonneval to train artillery officers in European ballistics.
+- 1735 CE: Benjamin Wadsworth continues holding Titus, Venus, and Juba in bondage at Harvard's Wadsworth House while governing undergraduate discipline and chapel attendance.
+- 1735 CE: William & Mary bursars balance annual faculty stipends against enslaved-labor output at Nottoway, penny-per-pound tobacco duties, and surveyor fees on frontier land patents.
+- 1735 CE: Yale trustees collect annual rents from George Berkeley's Newport farm and frontier township grants to underwrite Greek and Latin fellowship awards.
+- 1735 CE: South Carolina and West Indian planter families maintain standing credit accounts with Cambridge merchants to pay Harvard board for sons and accompanying enslaved attendants.
+- 1736 CE: *The Virginia Gazette* in Williamsburg prints runaway notices and estate sales for Tidewater plantations tied financially to William & Mary visitors and bursars.
+- 1736 CE: Closing its opening century, Harvard College relies on expropriated Algonquian land rents, Atlantic slave-trade merchant gifts, and enslaved labor inside the president's house.
+- 1736 CE: Closing its opening half-century, the College of William & Mary operates as a crown-chartered planter corporation funded by enslaved tobacco labor, Nottoway plantation bondage, and tributary Indian school charters.
+- 1736 CE: Closing its fourth decade, Yale College draws core endowments from Elihu Yale's Madras East India Company fortune, George Berkeley's Newport farm, and western Connecticut land auctions.
+- 1736 CE: Across Cambridge, Williamsburg, and New Haven, admission remains restricted exclusively to white male students, excluding women and Black scholars from degrees aside from sporadic missionary conversion pupils
+- 1736 CE: Printed commencement broadsides from Harvard and Yale validate colonial hierarchy by ranking every graduating class in descending order of family wealth, office, and social rank.
 - 17-09-1737: Elector George Augustus of Hanover (King George II of Great Britain) formally inaugurates the *University of Göttingen* (*Georgia Augusta*), elevating seminar research and academic freedom above confessional tests.
 - 1738 CE: Spanish Crown charters the *Royal University of San Felipe* in Santiago, Chile to teach canon law, civil law, theology, philosophy, and mathematics.
 - 1740 CE: South Carolina Commons House of Assembly enacts the *Negro Act of 1740* in Charleston following the Stono Rebellion, fining anyone who teaches enslaved people to write.
@@ -521,6 +622,7 @@ title: Education
 - 15-10-1810: *University of Berlin* (later *Humboldt University of Berlin*) opens inaugural lectures under Wilhelm von Humboldt's design with Johann Gottlieb Fichte and Friedrich Schleiermacher on faculty.
 - 1813 CE: British Parliament passes the *East India Company Act 1813* (*Charter Act*) in London, directing at least one lakh rupees annually toward literature and scientific instruction in British India.
 - 01-01-1816: Robert Owen opens the *Institute for the Formation of Character* at New Lanark, Scotland, enrolling mill workers' toddlers in an infant school built around singing, dancing, and nature walks.
+- 21-12-1816: Princeton professor Robert Finley and allied college trustees organize the *American Colonization Society* in Washington, D.C., launching the settler colony of Liberia on West African Dei and Bassa lands.
 - 20-01-1817: Rammohun Roy, David Hare, and Calcutta notables open *Hindu College* (later *Presidency University*) in Calcutta, teaching English literature, Western history, and experimental science.
 - 15-04-1817: Thomas Hopkins Gallaudet and Laurent Clerc open the *Connecticut Asylum for the Education and Instruction of Deaf and Dumb Persons* (later *American School for the Deaf*) in Hartford, fusing French Sign Language with local home signs into American Sign Language.
 - 1818 CE: August Wilhelm Schlegel takes the first German chair of Indology at the *University of Bonn*, linking Sanskrit philology to European racial theories of Indo-European hierarchy.
@@ -538,16 +640,19 @@ title: Education
 - 02-02-1835: Thomas Babington Macaulay submits his *Minute on Indian Education* in Calcutta, persuading Governor-General William Bentinck to channel public funds into English-medium schooling.
 - 1835 CE: White townspeople in Canaan, New Hampshire hitch ninety-five oxen to *Noyes Academy* and drag the integrated abolitionist boarding school off its foundation into a swamp.
 - 1836 CE: William Holmes McGuffey publishes the first *McGuffey Eclectic Reader* in Cincinnati, Ohio, shaping graded reading and moral recitation across American one-room schoolhouses.
+- 1838 CE: U.S. Exploring Expedition departs Hampton Roads carrying university-trained naturalists including James Dwight Dana of Yale to chart Pacific reefs, harbors, and coaling stations for U.S. and British trade.
 - 1839 CE: University of Pennsylvania anatomist Samuel George Morton publishes *Crania Americana* in Philadelphia, measuring looted Indigenous and African skulls to rank colonized populations by cranial volume.
 - 03-07-1839: Massachusetts Board of Education secretary Horace Mann opens the first state-funded public normal school in the United States at Lexington, Massachusetts under Cyrus Peirce.
 - 28-06-1840: German educator Friedrich Fröbel opens the *General German Kindergarten* in Bad Blankenburg, Thuringia, introducing wooden geometric *Gifts*, paper folding, and circle songs for young children.
 - 1842 CE: Swedish Riksdag enacts the *Elementary School Statute* (*Folkskolestadgan*), ordering every parish in Sweden to establish a public elementary school within five years.
+- 1842 CE: Yale geologist James Dwight Dana catalogs Pacific island geology and coral anchorages from the Exploring Expedition, supplying navigational charts used by American and European naval squadrons.
 - 1844 CE: Danish bishop and educator N. F. S. Grundtvig inspires the opening of the first *folk high school* at Rødding in Schleswig, teaching adult farmers Nordic history and civic debate without exams.
 - 1845 CE: Queen's Colleges are chartered at Belfast, Cork, and Galway in Ireland as non-denominational university colleges.
 - 1847 CE: Savitribai Phule and Jyotirao Phule open a school for girls from marginalized castes at Bhide Wada in Pune, western India, pioneering women's and anti-caste schooling in South Asia.
 - 1847 CE: U.S. Office of Indian Affairs endorses Commissioner William Medill's manual-labor boarding school plan separating Native children from parents to break communal land tenure.
 - 15-03-1850: French National Assembly enacts the *Falloux Law*, authorizing Catholic religious orders to open secondary schools alongside state *lycées* and mandating girls' schools in larger communes.
 - 01-10-1850: *University of Sydney* is incorporated by act of the New South Wales Legislative Council as the first university in Australia.
+- 1850 CE: Harvard zoologist Louis Agassiz solicits colonial officials and ship captains across Brazil and West Africa to ship preserved specimens and racial photographs to Cambridge.
 - 12-04-1852: Massachusetts General Court enacts the first statewide compulsory school-attendance law in the United States, requiring children aged eight to fourteen to attend twelve weeks per year.
 - 19-07-1854: Sir Charles Wood sends *Wood's Despatch* from London to Governor-General Lord Dalhousie, mapping graded vernacular primary schools, English high schools, and affiliating universities in India.
 - 1854 CE: Kansas-Nebraska Act territorial charters pair federal treaty annuities with sectarian missionary boarding schools across Osage, Potawatomi, and Kickapoo lands.
@@ -562,8 +667,10 @@ title: Education
 - 08-04-1864: U.S. President Abraham Lincoln signs legislation authorizing the *Columbia Institution for the Instruction of the Deaf and Dumb and the Blind* (later *Gallaudet University*) in Washington, D.C. to confer college degrees.
 - 1864 CE: Russian Tsar Alexander II issues the *Zemstvo Statute*, empowering elected rural district assemblies to build peasant primary schools and hire lay teachers across European Russia.
 - 1865 CE: Southern state legislatures pass *Black Codes* restricting public school tax revenue to white children while binding orphaned Black youths into unpaid plantation apprenticeships.
+- 1865 CE: Louis Agassiz leads the Thayer Expedition up the Amazon River funded by Boston financier Nathaniel Thayer, staging anthropometric nude photographs of Indigenous and Afro-Brazilian residents in Manaus.
 - 1866 CE: American Protestant missionaries led by Daniel Bliss open the *Syrian Protestant College* (later *American University of Beirut*) in Beirut under a New York state charter.
 - 1868 CE: Hampton Normal and Agricultural Institute opens in Hampton, Virginia under Samuel Chapman Armstrong to train formerly enslaved Black teachers in industrial and academic subjects.
+- 1868 CE: U.S. Army Medical Museum curators collaborate with American medical-school anatomists to request Indigenous and colonized skulls gathered by British, French, and American officers overseas.
 - 01-09-1869: Ottoman Empire promulgates the *Regulation of Public Education* (*Maarif-i Umumiye Nizamnamesi*) in Istanbul, designing a tiered state network from neighborhood *sıbyan* schools to *Darülfünun* university classes.
 - 09-08-1870: British Parliament enacts the *Elementary Education Act 1870* (*Forster's Act*) in London, creating elected local school boards to fill gaps across England and Wales.
 - 1870 CE: U.S. Congress appropriates $100,000 in federal Indian civilization funds to expand reservation and contract boarding schools run by Protestant and Catholic denominations.
@@ -585,6 +692,7 @@ title: Education
 - 28-03-1882: Second *Jules Ferry Law* makes French primary schooling compulsory for children aged six to thirteen and replaces religious instruction with civic morality.
 - 1883 CE: Francis Galton coins *eugenics* while working with University College London biometricians, linking colonial population statistics to hereditary hierarchy claims.
 - 1883 CE: Psychologist G. Stanley Hall publishes *The Contents of Children's Minds* in Boston, launching the American Child Study Movement using teacher questionnaires.
+- 1884 CE: Johns Hopkins University historian Herbert Baxter Adams teaches the *Teutonic germ theory* in Baltimore seminars, tracing Anglo-Saxon self-rule to justify British and American overseas expansion.
 - 1884 CE: Swedish sloyd teacher Otto Salomon hosts international educators at Nääs outside Gothenburg, spreading woodworking manual training (*slöjd*) into British and American classrooms.
 - 1884 CE: U.S. Secretary of the Interior Henry M. Teller approves *Indian Office Regulations* authorizing agents to withhold family rations and jail parents who refuse to surrender children to boarding schools.
 - 1885 CE: Belgian King Leopold II recruits University of Liège and Ghent geologists to assay Katanga copper and rubber concessions across the Congo Free State.
@@ -597,10 +705,12 @@ title: Education
 - 1889 CE: Meiji government establishes Tokyo Fine Arts School and Tokyo Music School, embedding Western staff notation alongside Japanese repertoire in teacher training.
 - 30-08-1890: U.S. President Benjamin Harrison signs the *Second Morrill Act*, withholding federal land-grant funds from states refusing admission to Black students unless separate land-grant colleges are funded.
 - 30-10-1890: Emperor Meiji issues the *Imperial Rescript on Education* in Tokyo, distributed with imperial portraits to every Japanese school for ceremonial recitation.
+- 1890 CE: Naval War College president Alfred Thayer Mahan publishes *The Influence of Sea Power upon History* in Boston, supplying strategic doctrine adopted by U.S., British, and German admiralties.
 - 1890 CE: Commissioner of Indian Affairs Thomas Jefferson Morgan orders all federal Indian schools to enforce English-only instruction, military uniforms, haircuts, and observance of U.S. patriotic holidays.
 - 1891 CE: U.S. Congress authorizes the Commissioner of Indian Affairs to enforce compulsory attendance of Native children at federal boarding schools through withholding treaty annuities and food.
 - 1892 CE: National Education Association appoints the *Committee of Ten* chaired by Harvard president Charles W. Eliot to standardize American high-school subjects and college entrance units.
 - 1893 CE: Committee of Ten submits its final report recommending four uniform high-school tracks emphasizing academic preparation for all enrolled teenagers.
+- 1893 CE: Columbia University political scientist John W. Burgess publishes *Political Science and Comparative Constitutional Law*, arguing that Teutonic nations hold a duty to govern non-white populations abroad.
 - 1894 CE: Arya Samaj educators and Swami Dayananda followers expand *Dayanand Anglo-Vedic* (*DAV*) colleges across Lahore and northern India, combining Sanskrit learning with English science.
 - 1895 CE: Sidney and Beatrice Webb, Graham Wallas, and George Bernard Shaw found the *London School of Economics and Political Science* in London using Henry Hutchinson's bequest.
 - 13-01-1896: John Dewey opens the *University of Chicago Laboratory School* with sixteen pupils and two teachers, testing inquiry-based learning tied to cooking, weaving, and carpentry.
@@ -610,9 +720,11 @@ title: Education
 - 1896 CE: Republic of Hawaiʻi legislature enacts Act 57 banning Hawaiian (*ʻŌlelo Hawaiʻi*) as a medium of instruction across public and private schools following the overthrow of Queen Liliʻuokalani.
 - 1896 CE: Psychologist Lightner Witmer opens the first psychological clinic at the University of Pennsylvania in Philadelphia to diagnose schoolchildren with reading and spelling difficulties.
 - 1897 CE: John Dewey publishes *My Pedagogic Creed* in New York City, defining school as active community life rather than preparation for distant adulthood.
+- 1897 CE: University of Michigan zoologist Dean C. Worcester lobbies Washington officials using Philippine field collections gathered under Spanish colonial permits to advocate U.S. annexation.
 - 1897 CE: National Congress of Mothers (precursor of the *Parent-Teacher Association*) convenes in Washington, D.C. under Alice McLellan Birney and Phoebe Apperson Hearst.
 - 1897 CE: British colonial government in Lagos opens early secondary grammar programs feeding West African civil-service clerkships alongside Fourah Bay College.
 - 03-07-1898: Qing Guangxu Emperor approves the charter establishing the *Imperial University of Peking* (later *Peking University*) during the Hundred Days' Reform in Beijing.
+- 1898 CE: Dean C. Worcester publishes *The Philippine Islands and Their People* from Ann Arbor, portraying Filipinos as unfit for self-government ahead of the Treaty of Paris cession.
 - 1898 CE: Liverpool shipowner Alfred Lewis Jones endows the *Liverpool School of Tropical Medicine*, pairing commercial West African shipping interests with colonial parasitology expeditions.
 - 1898 CE: Empress Dowager Cixi cancels most Hundred Days' Reform edicts in Beijing while sparing the *Imperial University of Peking* as China's sole surviving modern state university.
 - 1898 CE: Tsuda Umeko returns from Bryn Mawr College planning *Joshi Eigaku Juku* (later *Tsuda University*) in Tokyo to train Japanese women as English teachers.
@@ -621,6 +733,7 @@ title: Education
 - 1898 CE: Edward L. Thorndike defends his doctoral dissertation *Animal Intelligence* at Columbia University, launching trial-and-error reinforcement models applied to classroom drills.
 - 1898 CE: French psychologist Alfred Binet begins school-commission studies in Paris investigating attention and memory differences among elementary pupils.
 - 1899 CE: John Dewey publishes *The School and Society* in Chicago from parent lectures at the Laboratory School, contrasting fixed bolted desks with workshop tables.
+- 20-01-1899: Cornell University president Jacob Gould Schurman chairs the First Philippine Commission appointed by President William McKinley to establish U.S. colonial sovereignty in Manila.
 - 09-08-1899: British Parliament enacts the *Board of Education Act 1899* in London, uniting the Education Department and Science and Art Department under one central authority.
 - 02-10-1899: Patrick Manson opens the *London School of Tropical Medicine* at the Albert Dock Seamen's Hospital under Colonial Secretary Joseph Chamberlain to protect British officials in Africa and Asia.
 - 18-12-1899: U.S. Supreme Court rules unanimously in *Cumming v. Richmond County Board of Education* that Augusta, Georgia may close its sole Black public high school while continuing to fund white high schools.
@@ -645,6 +758,8 @@ title: Education
 - 1900 CE: W. E. B. Du Bois curates the *Exhibit of American Negroes* at the Paris Exposition, displaying photographs and graduation statistics from Atlanta, Fisk, and Howard universities.
 - 1900 CE: French *écoles primaires supérieures* and *lycées* enroll nationwide cohorts under Jules Ferry's free, secular, compulsory attendance statutes.
 - 1900 CE: Japanese elementary school attendance exceeds eighty percent nationwide following abolition of elementary tuition fees under the revised *Elementary School Order*.
+- 1900 CE: University of Michigan professor Dean C. Worcester takes office as Secretary of the Interior of the Insular Government of the Philippines, directing upland tribal classification and mining concessions.
+- 1901 CE: Yale graduates and faculty organize the *Yale-in-China* mission (*Yali*) in New Haven, opening Western medical and preparatory schools in Changsha, Hunan under foreign treaty-port privileges.
 - 21-08-1901: Over five hundred American teachers (*Thomasites*) disembark from the army transport *USAT Thomas* in Manila to staff colonial public schools across the occupied Philippine archipelago.
 - 1901 CE: Superintendent J. Stanley Brown and University of Chicago president William Rainey Harper open *Joliet Junior College* in Joliet, Illinois as the oldest surviving public two-year college in the United States.
 - 1902 CE: Cecil Rhodes's will establishes *Rhodes Scholarships* at the *University of Oxford* funded by De Beers diamond profits from southern Africa to bind imperial elites across white settler dominions.
@@ -653,6 +768,7 @@ title: Education
 - 1904 CE: University College London establishes the Eugenics Record Office under Francis Galton and Karl Pearson, publishing biometric tables used in immigration and colonial policy.
 - 1904 CE: Qing imperial court promulgates the *Presented Scholar Regulations* (*Zouding Xuetang Zhangcheng*) in Beijing, establishing a graded modern school ladder modeled on Japanese curricula.
 - 1904 CE: David Prescott Barrows, Director of Education in the Philippines, redirects colonial school curricula toward industrial basketry, carpentry, and farming rather than university governance.
+- 1904 CE: University of Chicago anthropologist Frederick Starr brings Ainu, Igorot, and Patagonian subjects to the Louisiana Purchase Exposition in St. Louis for colonial ethnological display.
 - 1905 CE: French psychologist Alfred Binet and physician Théodore Simon publish the thirty-task *Binet-Simon Scale* in *L'Année psychologique* in Paris to identify elementary pupils needing special instruction.
 - 02-09-1905: Qing Empress Dowager Cixi approves the memorial abolishing China's thirteen-hundred-year-old imperial civil-service examinations in Beijing.
 - 1906 CE: U.S. federal *Nelson Amendment* and territorial school boards channel segregated funding into white academies while leaving rural Black and Indigenous schools without secondary grades.
@@ -660,9 +776,12 @@ title: Education
 - 1908 CE: University of Manila charter creates the *University of the Philippines* under U.S. colonial governor James Francis Smith with American deans directing English-medium legal and agricultural training.
 - 1908 CE: American psychologist Henry Herbert Goddard translates the Binet-Simon scale into English at the Vineland Training School in New Jersey.
 - 1908 CE: Kentucky General Assembly enforces the *Day Law* upheld by the U.S. Supreme Court in *Berea College v. Kentucky*, forcing integrated *Berea College* to expel its Black students.
+- 1909 CE: Harvard University president A. Lawrence Lowell and faculty serve on colonial-administration panels comparing British crown-colony governance in India and Egypt with U.S. rule in Manila.
 - 1909 CE: Maria Montessori publishes *Il Metodo della Pedagogia Scientifica* in Città di Castello, detailing observation-based classrooms across Europe and North America.
 - 1910 CE: Abraham Flexner submits *Medical Education in the United States and Canada* (*Bulletin Number Four*) to the Carnegie Foundation in New York City, forcing closure or merger of dozens of proprietary medical schools.
+- 24-07-1911: Yale University historian Hiram Bingham reaches Machu Picchu with Peruvian guides and ships thousands of Inca ceramic, bronze, and skeletal artifacts back to Yale's Peabody Museum.
 - 1912 CE: Julius Rosenwald and Booker T. Washington launch the *Rosenwald School* building program in Alabama, funding nearly five thousand rural schoolhouses for Black children across the American South.
+- 1913 CE: Columbia University economist Edwin R. A. Seligman advises U.S. and European customs receiverships collecting sovereign debts across Caribbean and Central American ports.
 - 1913 CE: U.S. Bureau of Indian Affairs operates over three hundred day and boarding schools enforcing the outing system placing Native teenagers as low-wage domestic servants and farmhands in white homes.
 - 1913 CE: Rabindranath Tagore expands his open-air ashram school *Brahmacharya Ashrama* at Santiniketan in Bengal, holding classes beneath trees in Bengali, music, painting, and crafts.
 - 1915 CE: U.S. Bureau of Education launches the *America First* campaign distributing factory and night-school civics readers instructing European and Mexican immigrants to abandon heritage languages.
@@ -670,74 +789,101 @@ title: Education
 - 1916 CE: John Dewey publishes *Democracy and Education* in New York City, framing public schooling as shared social inquiry sustaining democratic life.
 - 1916 CE: Stanford psychologist Lewis M. Terman publishes the *Stanford-Binet Intelligence Scale* in Boston, introducing William Stern's intelligence quotient ratio into U.S. school placement.
 - 23-02-1917: U.S. President Woodrow Wilson signs the *Smith-Hughes National Vocational Education Act* in Washington, D.C., providing federal matching grants for high-school agriculture, trades, and home economics.
+- 1917 CE: President Woodrow Wilson commissions *The Inquiry*, recruiting roughly one hundred and fifty American university historians and geographers under Isaiah Bowman to redraw Ottoman, African, and European borders for Allied mandates.
 - 1917 CE: Texas Governor James E. Ferguson signs legislation criminalizing teaching in any language other than English in Texas public schools, targeting German and Spanish-speaking communities.
 - 1918 CE: William Heard Kilpatrick publishes *The Project Method* in *Teachers College Record* in New York City, organizing elementary units around purposeful student-chosen tasks.
 - 1918 CE: University of Córdoba students in Argentina issue the *Manifiesto Liminar*, sparking the Latin American University Reform movement demanding student co-governance and autonomy.
 - 1918 CE: Nebraska, Iowa, and South Dakota enact wartime statutes banning foreign-language elementary instruction before the U.S. Supreme Court strikes down Nebraska's ban in *Meyer v. Nebraska*.
 - 07-09-1919: Rudolf Steiner opens the first *Waldorf School* in Stuttgart for children of Waldorf-Astoria cigarette factory workers, delaying formal reading instruction behind storytelling, painting, and eurythmy.
+- 1919 CE: University of Chicago Egyptologist James Henry Breasted founds the *Oriental Institute* with John D. Rockefeller Jr. funding, launching excavations across British-mandated Iraq, Palestine, and Egypt under colonial partage laws.
 - 1919 CE: Helen Parkhurst launches the *Dalton Plan* in Dalton, Massachusetts, replacing synchronized bell periods with monthly student learning contracts and subject laboratories.
 - 1920 CE: Belgian colonial minister Louis Franck opens the *Colonial University of Belgium* in Antwerp to train territorial officers for the Belgian Congo and Ruanda-Urundi.
 - 1921 CE: Scottish educator A. S. Neill co-founds *Summerhill School* (later settled at Leiston, Suffolk), granting pupils equal votes with staff in weekly school meetings and optional class attendance.
 - 1921 CE: Mexican President Álvaro Obregón creates the *Secretaría de Educación Pública* under José Vasconcelos in Mexico City, dispatching rural cultural missions and printing classic readers for villages.
 - 1921 CE: University of Texas and California school districts establish segregated *Mexican schools* equipped with cast-off textbooks and shortened agricultural harvest calendars.
 - 1923 CE: Princeton psychologist Carl Brigham publishes *A Study of American Intelligence*, using flawed English-language U.S. Army Alpha test scores to rank Nordic immigrants above Black, Jewish, Italian, and Slavic test-takers.
+- 1923 CE: Princeton University economist Edwin Walter Kemmerer leads the first of his Andean financial missions in Bogotá, drafting central-bank and gold-standard statutes favoring U.S. and British creditors.
 - 1924 CE: U.S. Congress enacts the *Indian Citizenship Act* while federal boarding schools continue seizing Native children without tribal court jurisdiction.
+- 1925 CE: Edwin Walter Kemmerer advises Chile's government in Santiago on central-bank restructuring tied to foreign nitrate and copper bondholders.
 - 1926 CE: Lord Frederick Lugard chairs the founding of the *International Institute of African Languages and Cultures* in London with university anthropologists supplying ethnography for indirect rule.
+- 1926 CE: Harvard University medical expedition led by Richard Pearson Strong surveys Liberia's interior alongside Firestone Tire and Rubber Company agents clearing rainforest for ninety-nine-year plantation leases.
 - 23-06-1926: College Entrance Examination Board administers the first *Scholastic Aptitude Test* (*SAT*) adapted by Carl Brigham from U.S. Army Alpha tests to over eight thousand high-school applicants.
 - 1927 CE: Achimota College opens near Accra in the Gold Coast under Alexander Fraser and James Emman Kwegyir Aggrey, offering coeducational secondary schooling combining African music and British academics.
+- 1927 CE: Edwin Walter Kemmerer completes monetary missions in Quito and La Paz, aligning Ecuadorian and Bolivian fiscal policy with New York banking syndicates.
 - 21-11-1927: U.S. Supreme Court rules unanimously in *Gong Lum v. Rice* that Mississippi may exclude Chinese American student Martha Lum from white public schools and assign her to segregated Black schools.
+- 1928 CE: Harvard political scientist Raymond Leslie Buell publishes *The Native Problem in Africa* in New York, documenting forced labor across French, Belgian, British, and Liberian concessions for Western policy boards.
 - 1928 CE: Brookings Institution investigator Lewis Meriam submits *The Problem of Indian Administration* (*Meriam Report*) to the Secretary of the Interior, documenting starvation diets, trachoma, beatings, and forced child labor across federal boarding schools.
 - 01-11-1928: Grand National Assembly of Turkey enacts the *Law on the Adoption and Implementation of the Turkish Alphabet* championed by Mustafa Kemal Atatürk, replacing Arabic script with Latin letters in schools nationwide.
 - 1929 CE: Swiss psychologist Jean Piaget publishes *The Child's Conception of the World* in London translation, mapping stage-linked reasoning errors in children's explanations.
 - 1930 CE: Soviet decree introduces universal compulsory four-year primary schooling across the USSR alongside adult *likbez* literacy brigades.
+- 1930 CE: University of Chicago archaeologist Henri Frankfort directs Oriental Institute excavations in British-mandated Iraq at Tell Asmar, exporting half of uncovered Sumerian sculptures under mandate division rules.
 - 1930 CE: Puerto Rican teachers' associations strike and petition Congress against U.S.-appointed Commissioner José Padín's English-only secondary examinations driving high rural dropout rates.
+- 1931 CE: Edwin Walter Kemmerer advises Peru's central bank reorganization in Lima while Peruvian scholars demand return of Yale's Machu Picchu collections.
 - 1931 CE: U.S. federal court in San Diego orders the Lemon Grove School District in *Alvarez v. Lemon Grove School District* to readmit Mexican American children barred from the neighborhood grammar school.
 - 1932 CE: Columbia University professor George S. Counts delivers *Dare the School Build a New Social Order?* in Baltimore, urging teachers to address economic inequality directly inside curricula.
 - 1934 CE: Soviet psychologist Lev Vygotsky completes *Thought and Language* in Moscow shortly before his death, formulating the *zone of proximal development* for guided instruction.
 - 1934 CE: Commissioner of Indian Affairs John Collier issues Circular 2970 halting bans on Native languages and ceremonies inside federal schools while preserving federal administrative control over tribal education.
+- 1934 CE: University of California, Berkeley geographer Carl O. Sauer and American field teams map northern Mexican agricultural basins alongside U.S. agribusiness surveys.
+- 1936 CE: Harvard anthropologist Earnest Hooton publishes racial-typology studies using cranial series shipped from British and French colonial territories in Africa and Oceania.
 - 1937 CE: Mahatma Gandhi convenes the Wardha National Education Conference proposing *Nai Talim* (*Basic Education*), anchoring Indian village schooling in spinning, weaving, and vernacular crafts.
+- 1938 CE: Columbia University and Council on Foreign Relations study groups draft postwar raw-material access plans covering British Malaya tin and Dutch East Indies rubber.
 - 1938 CE: British Colonial Office commissions Lord Hailey's *An African Survey* with Oxford and LSE scholars, standardizing colonial taxation, labor, and native-court administration.
 - 1938 CE: British psychologist John C. Raven publishes *Raven's Progressive Matrices* in Dumfries, introducing geometric pattern puzzles designed to test reasoning without verbal reading.
 - 1940 CE: Educational Testing Service precursor teams begin shifting College Board essay examinations toward machine-scored multiple-choice bubble sheets.
+- 1940 CE: Johns Hopkins University geographer Isaiah Bowman directs Council on Foreign Relations *War and Peace Studies* territorial committees mapping postwar U.S. and British base networks.
 - 1941 CE: U.S. Office of Strategic Services recruits historians, anthropologists, and geographers from Harvard, Yale, Columbia, and Princeton into its Research and Analysis Branch to map occupied territories.
+- 1942 CE: Yale University anthropologist George Peter Murdock compiles the *Cross-Cultural Survey* (later *Human Relations Area Files*) in New Haven, supplying U.S. Navy officers with village intelligence handbooks for occupied Pacific islands.
 - 1942 CE: War Relocation Authority opens barbed-wire camp schools across Manzanar, Tule Lake, Heart Mountain, and seven other detention centers for incarcerated Japanese American children using stripped-down barracks and short supplies.
 - 22-06-1944: U.S. President Franklin D. Roosevelt signs the *Servicemen's Readjustment Act of 1944* (*GI Bill*) in Washington, D.C., financing college tuition and vocational training for millions of returning veterans.
 - 03-08-1944: British Parliament enacts the *Education Act 1944* (*Butler Act*) in London, establishing free secondary schooling sorted by the eleven-plus exam into grammar, technical, and secondary modern schools.
 - 16-11-1945: Delegates in London sign the constitution establishing *UNESCO* to coordinate postwar literacy campaigns and textbook exchanges across member states.
 - 1945 CE: U.S. Navy military government establishes English-medium elementary schools across occupied Micronesia (Trust Territory of the Pacific Islands) replacing Japanese colonial curricula with U.S. administrative primers.
+- 1946 CE: U.S. Navy contracts American university anthropologists under the *Coordinated Investigation of Micronesian Anthropology* to survey Palau, Chuuk, Pohnpei, and Yap for Trust Territory administration.
 - 14-04-1947: U.S. Court of Appeals for the Ninth Circuit affirms *Mendez v. Westminster*, striking down segregated Mexican American elementary schools across Orange County, California.
 - 31-03-1947: Occupied Japan enacts the *Fundamental Law of Education* and *School Education Law* in Tokyo, replacing prewar tracks with a coeducational six-three-three-four school ladder.
+- 1947 CE: University of Hawaiʻi faculty staff administrative training schools in Honolulu preparing U.S. civil officers governing former Japanese League of Nations mandates across Micronesia.
 - 1947 CE: Princeton University establishes the Program in Near Eastern Studies with oil-company and State Department backing to train analysts covering Persian Gulf concessions.
 - 1947 CE: U.S. Central Intelligence Agency and Department of State begin recruiting university area-studies departments at Columbia, Harvard, and Yale to supply regional intelligence analysts.
 - 1948 CE: Inter-University Council for Higher Education in the Colonies in London pairs British universities with *Makerere College* in Uganda and *University College of the Gold Coast* to retain British syllabi.
+- 1948 CE: Columbia University Russian Institute and allied U.S. university centers exchange intelligence digests with British Foreign Office research desks covering Middle East oil nationalizations.
 - 1948 CE: University of Ibadan opens in Nigeria as an external college of the University of London, expanding degree instruction in West Africa.
 - 1948 CE: Puerto Rico's first elected governor Luis Muñoz Marín appoints Mariano Villaronga, ending five decades of federally imposed English-only classroom instruction on the island.
 - 1949 CE: Ralph W. Tyler publishes *Basic Principles of Curriculum and Instruction* in Chicago, framing syllabus design around measurable objectives, learning experiences, and evaluation.
 - 1950 CE: U.S. Bureau of Indian Affairs launches the *Special Navajo Five-Year Program* relocating thousands of Navajo teenagers into distant off-reservation boarding schools to train them for urban wage jobs.
+- 1950 CE: Harvard Law School's International Program in Taxation trains finance officials from British, French, and U.S.-aligned territories to draft foreign-investor tax exemptions.
 - 1951 CE: Massachusetts Institute of Technology opens the *Center for International Studies* under Max Millikan with covert Central Intelligence Agency seed funding to study Soviet and postcolonial states.
+- 1951 CE: Rockefeller Foundation and American university agronomists expand the *Mexican Agricultural Program* in Chapingo, promoting patented hybrid seed and chemical fertilizer inputs across Latin America and South Asia.
 - 1951 CE: Chinese Ministry of Education promulgates the *Decision on Reforming the School System*, integrating worker-peasant short courses into national primary and secondary tiers.
+- 1952 CE: Northwestern University anthropologist Melville J. Herskovits builds African Studies training seminars hosting British and Belgian colonial officers alongside U.S. State Department fellows.
 - 1952 CE: U.S. Congress pairs tribal termination resolutions with Bureau of Indian Affairs relocation offices funneling boarding-school graduates into low-wage factory districts in Chicago, Los Angeles, and Denver.
 - 1952 CE: Chinese Ministry of Education reorganizes universities on the Soviet polytechnic model, splitting engineering institutes such as Tsinghua away from comprehensive humanities campuses.
+- 1953 CE: Princeton University Near Eastern scholars brief U.S. and British diplomats in Washington and London ahead of the overthrow of Iranian Prime Minister Mohammad Mosaddegh.
 - 1953 CE: University of California, Berkeley economists and Ford Foundation advisers launch the *Indonesia Project* training Indonesian technocrats tied to U.S. Cold War alignment in Southeast Asia.
 - 1953 CE: South African Parliament enacts the *Bantu Education Act*, followed by university segregation plans stripping Black enrollment from the *University of the Witwatersrand* and *University of Cape Town*.
 - 17-05-1954: U.S. Supreme Court rules unanimously in *Brown v. Board of Education of Topeka* that racially segregated public schools violate the Fourteenth Amendment's Equal Protection Clause.
 - 1954 CE: French ethnologist Jacques Soustelle leaves academic posts at the *Musée de l'Homme* in Paris to serve as Governor-General of Algeria directing pacification bureaus.
 - 1954 CE: Michigan State University signs a covertly CIA-linked technical-assistance contract establishing the *Vietnam Advisory Group* in Saigon to train Ngo Dinh Diem's police and civil bureaucracy.
+- 1955 CE: Cornell University sociologists and nutritionists run rural village surveys in Luzon and northern Thailand coordinated with U.S. aid missions backing anti-communist regimes.
 - 1955 CE: University of Chicago Economics Department signs an International Cooperation Administration contract training Chilean economists (*Chicago Boys*) at Pontifical Catholic University of Chile.
 - 1956 CE: University of California, Berkeley opens the Center for South Asia Studies alongside Ford Foundation grants steering postcolonial Indian research toward modernization theory.
+- 1956 CE: University of California, Los Angeles African Studies Center collaborates with British colonial education officers preparing transition curricula across East and Central Africa.
 - 1956 CE: Benjamin Bloom, Max Engelhart, Edward Furst, Walker Hill, and David Krathwohl publish *Taxonomy of Educational Objectives* in New York City, ranking cognitive tasks from knowledge to evaluation.
 - 04-09-1957: Nine Black teenagers (*Little Rock Nine*) attempt entry to Little Rock Central High School in Arkansas, prompting President Dwight D. Eisenhower to deploy the 101st Airborne Division to enforce desegregation.
 - 1957 CE: Harvard University establishes the Center for International Affairs under Robert Bowie and Henry Kissinger, linking faculty policy papers directly to U.S. Cold War interventions.
 - 02-09-1958: U.S. President Dwight D. Eisenhower signs the *National Defense Education Act* in Washington, D.C. following *Sputnik 1*, funding public-school science labs, foreign languages, and student loans.
 - 1958 CE: Federal *National Defense Education Act* Title VI funds university foreign-language and area-studies centers aligned directly with U.S. Cold War strategic regions.
+- 1959 CE: American university engineering consortia at MIT and Caltech advise U.S. and European aid agencies financing hydroelectric dams in Ghana, Pakistan, and Rhodesia.
 - 1959 CE: South African Parliament enacts the *Extension of University Education Act*, barring Black, Coloured, and Indian students from open universities without ministerial permits and creating separate ethnic colleges.
 - 1959 CE: Prince Edward County Board of Supervisors in Virginia shuts down its entire public school system for five years rather than integrate, channeling state tuition grants to the segregated white *Prince Edward Academy*.
 - 1959 CE: Psychologist Jerome Bruner chairs the Woods Hole Conference in Massachusetts, summarizing spiral-curriculum discovery learning in *The Process of Education*.
 - 1959 CE: Cornell University expands its Southeast Asia Program in Ithaca with Rockefeller and Ford grants training diplomats and field researchers active across Thailand, Indonesia, and the Philippines.
+- 1960 CE: Ford and Rockefeller foundations join U.S. land-grant agronomists to establish the *International Rice Research Institute* in Los Baños, Philippines, tying Asian grain yields to Western agrochemical suppliers.
 - 1960 CE: University of Illinois engineers led by Donald Bitzer launch *PLATO*, building networked plasma-display terminals for interactive computer-assisted coursework.
 - 1960 CE: MIT economist Walt Whitman Rostow publishes *The Stages of Economic Growth: A Non-Communist Manifesto*, supplying U.S. foreign-aid agencies with modernization doctrine applied across Asia and Latin America.
+- 1961 CE: American University's Foreign Area Studies division publishes *U.S. Army Area Handbooks* on Angola, Mozambique, and Congo while Portugal and Belgium fight anticolonial movements.
 - 1961 CE: Indian Parliament enacts the *Institutes of Technology Act* declaring Indian Institutes of Technology at Kharagpur, Bombay, Madras, Kanpur, and Delhi institutions of national importance.
 - 1961 CE: University of Wisconsin–Madison opens the *Land Tenure Center* funded by the U.S. Agency for International Development to design agrarian reforms countering peasant revolutions in Latin America.
+- 1962 CE: Harvard and MIT urban planners join the *Joint Center for Urban Studies* advising Venezuela's government on industrial resource enclaves in Ciudad Guayana for U.S. steel exporters.
 - 1962 CE: David Weikart launches the *HighScope Perry Preschool Project* in Ypsilanti, Michigan, assigning low-income preschoolers to plan-do-review classrooms tracked into adulthood.
 - 1963 CE: Stanford University establishes the *Stanford Research Institute* Southeast Asia field offices conducting counterinsurgency communications and village-security studies for the Pentagon.
 - 1963 CE: Brazilian educator Paulo Freire leads adult literacy circles in Angicos, Rio Grande do Norte, teaching three hundred sugarcane workers to read and write using generative everyday words.
@@ -745,69 +891,88 @@ title: Education
 - 1964 CE: U.S. Army Special Operations Research Office launches *Project Camelot* through American University in Washington, D.C., recruiting social scientists to model counterinsurgency against Latin American leftist movements.
 - 11-04-1965: U.S. President Lyndon B. Johnson signs the *Elementary and Secondary Education Act* in Johnson City, Texas, creating Title I federal grants for high-poverty public school districts.
 - 18-05-1965: Office of Economic Opportunity launches *Project Head Start* across the United States as an eight-week summer preschool program combining meals, health checks, and school readiness.
+- 1965 CE: University of Pittsburgh and Syracuse University public-administration faculties staff technical missions drafting police and tax codes in U.S.-backed authoritarian states across Latin America and Asia.
 - 1965 CE: Harvard Development Advisory Service places resident university economists inside finance ministries in Pakistan, Colombia, Ghana, and Liberia to draft export-oriented budgets.
 - 1965 CE: National Student Association officers accept covert Central Intelligence Agency subsidies routed through dummy foundations to steer international student congresses away from Soviet alignment.
 - 1966 CE: Sociologist James S. Coleman submits *Equality of Educational Opportunity* (*Coleman Report*) to the U.S. Congress, finding family socioeconomic background outweighed building budgets in test-score variance.
+- 1966 CE: Columbia University and Johns Hopkins faculty sign public letters backing U.S. military intervention in Vietnam alongside British advisory missions in Malaysia.
 - 1966 CE: French Ministry of Cooperation replaces colonial officer academies with technical-assistance university missions staffing law and economics chairs across Francophone Africa.
 - 1966 CE: Ramparts magazine exposes Michigan State University's covert CIA cover roles inside its South Vietnam police-training project, triggering faculty protests across U.S. campuses.
 - 1966 CE: Chinese Red Guards halt national *gaokao* university entrance examinations at the start of the Cultural Revolution, closing regular university admissions across China.
 - 1967 CE: University of Pennsylvania trustees face faculty protests over *Project Summit* and *Project Spicerack*, classified chemical and biological warfare contracts linked to Vietnam defoliation.
 - 1967 CE: U.S. Department of Defense funds *Project Agile* university anthropological fieldwork in northern Thailand mapping Hmong and upland villages for counterinsurgency operations.
 - 1968 CE: Paulo Freire publishes *Pedagogy of the Oppressed* in Portuguese manuscript (followed by English translation in New York City), contrasting problem-posing dialogue against the *banking model* of schooling.
+- 1968 CE: University of Chicago and Cornell economists consult for World Bank missions structuring export-crop loans across newly independent Kenya, Tanzania, and Ivory Coast.
 - 1968 CE: Columbia University students occupy Low Library and Hamilton Hall protesting the university's affiliation with the Pentagon-backed *Institute for Defense Analyses*.
 - 23-04-1969: Queen Elizabeth II grants the royal charter establishing *The Open University* in Milton Keynes, United Kingdom, delivering degree courses by mail, BBC broadcasts, and summer schools.
 - 10-11-1969: National Educational Television premieres *Sesame Street* produced by Joan Ganz Cooney and Lloyd Morrisett in New York City, pairing curriculum research with televised letter and number segments.
+- 1969 CE: African Studies Association annual meeting in Montreal erupts into protest led by Black scholars challenging white U.S. academics' ties to CIA, State Department, and European colonial archives.
 - 1969 CE: U.S. Senate Special Subcommittee on Indian Education chaired by Edward M. Kennedy releases *Indian Education: A National Tragedy—A National Challenge*, documenting severe dropout and suicide rates inside federal boarding schools.
 - 1969 CE: Stanford University students occupy the Applied Electronics Laboratory, forcing trustees to sever formal ownership of *Stanford Research Institute* over classified Vietnam War contracts.
 - 1970 CE: Committee of Concerned Asian Scholars publishes critiques exposing U.S. Defense Department and Ford Foundation funding shaping East and Southeast Asian studies curricula.
 - 1970 CE: University of California and Stanford student strikes force disclosure of classified Department of Defense weapons and counterinsurgency laboratories operating on university campuses.
+- 1971 CE: University of Texas and Stanford geology departments share offshore seismic surveys with U.S. and European oil consortia prospecting off Portuguese-ruled Angola and Indonesia.
 - 1971 CE: Austrian philosopher Ivan Illich publishes *Deschooling Society* in New York City, proposing peer skill-matching webs instead of compulsory credentialed schools.
 - 1971 CE: Loris Malaguzzi consolidates municipal infant-toddler centers and preschools in Reggio Emilia, Italy around project documentation and studio ateliers.
 - 23-06-1972: U.S. President Richard Nixon signs *Title IX of the Education Amendments of 1972* in Washington, D.C., prohibiting sex discrimination across federally funded schools and university athletics.
 - 1972 CE: U.S. Congress enacts the *Indian Education Act* after decades of tribal parent protests demanding Native advisory boards over federal funds spent on Indigenous pupils.
 - 1973 CE: Anthropologist Talal Asad edits *Anthropology & the Colonial Encounter* in London, documenting how British university ethnography served indirect rule across Africa and the Middle East.
+- 1973 CE: U.S. business-school consortia run executive-training seminars in São Paulo and Buenos Aires serving military-regime industrial ministries aligned with Western banks.
 - 21-01-1974: U.S. Supreme Court rules unanimously in *Lau v. Nichols* that San Francisco Unified School District violated civil-rights law by failing to provide language support to non-English-speaking Chinese students.
 - 1974 CE: White antibusing mobs stone school buses carrying Black students to South Boston High School in Massachusetts following Judge W. Arthur Garrity's desegregation order.
 - 29-11-1975: U.S. President Gerald Ford signs the *Education for All Handicapped Children Act* (Public Law 94-142, later *IDEA*), guaranteeing a free appropriate public education in the least restrictive environment.
+- 1975 CE: Georgetown University's Center for Strategic and International Studies hosts policy panels backing South African and Western covert intervention in Angola.
 - 1977 CE: Deng Xiaoping restores China's national *gaokao* university entrance examinations, drawing nearly six million applicants for fewer than three hundred thousand seats.
 - 1977 CE: Hampshire College trustees vote to divest shares in companies operating in apartheid South Africa after student sit-ins, initiating the U.S. campus divestment wave.
 - 1978 CE: Columbia University professor Edward W. Said publishes *Orientalism* in New York City, demonstrating how European and American university philology produced knowledge enabling imperial rule over the Middle East.
 - 1978 CE: U.S. Congress passes the *Tribally Controlled Community College Assistance Act* after Navajo and Lakota educators build tribal colleges countering assimilationist federal curricula.
+- 1978 CE: Columbia University and Harvard Sovietologists advise U.S. and British intelligence desks funding mujahideen factions against Soviet forces in Afghanistan.
 - 1979 CE: U.S. President Jimmy Carter signs legislation separating the *U.S. Department of Education* from the Department of Health, Education, and Welfare in Washington, D.C.
+- 1980 CE: University of Nebraska at Omaha receives U.S. Agency for International Development contracts to print primary textbooks in Peshawar embedding militant jihadist arithmetic problems for Afghan refugee children.
 - 1981 CE: Chilean military government decentralizes public schools to municipalities and introduces universal per-pupil tuition vouchers redeemable at private subsidized schools.
 - 1981 CE: World Bank releases the *Berg Report* authored by University of Michigan economist Elliot Berg, prescribing privatization and university user fees across indebted African states.
 - 1981 CE: U.S. Senator S. I. Hayakawa introduces the first federal *English Language Amendment*, catalyzing state ballot drives restricting bilingual public-school instruction.
+- 1981 CE: Hoover Institution fellows at Stanford University supply Reagan administration position papers backing Jonas Savimbi's UNITA movement in Angola and Contra forces in Nicaragua.
 - 1982 CE: Indian historians led by Ranajit Guha launch the *Subaltern Studies* collective from Australian National University and Oxford, challenging colonialist university historiography of South Asia.
 - 1982 CE: Indira Gandhi National Open University precursor distance programs expand across India while China's Central Radio and Television University broadcasts degree lectures nationwide.
+- 1983 CE: Johns Hopkins School of Advanced International Studies convenes Caribbean Basin policy panels supporting the U.S. invasion of Grenada alongside Eastern Caribbean forces.
 - 1983 CE: Psychologist Howard Gardner publishes *Frames of Mind* in New York City, proposing multiple intelligences spanning linguistic, musical, spatial, bodily-kinesthetic, and interpersonal domains.
 - 26-04-1983: National Commission on Excellence in Education delivers *A Nation at Risk* to President Ronald Reagan in Washington, D.C., warning of declining standardized scores and sparking state testing mandates.
 - 1984 CE: British and Australian classrooms deploy BBC Micro and Apple II desktop computers for Logo turtle-geometry programming developed by Seymour Papert.
 - 1985 CE: Columbia University students blockade Hamilton Hall for three weeks demanding divestment from corporations operating in apartheid South Africa, preceding trustee divestment votes later that year.
+- 1985 CE: Harvard Business School and MIT economists advise Brady Plan and IMF debt negotiators enforcing tariff cuts and state-asset sales across indebted Latin American republics.
 - 1985 CE: Indian Prime Minister Rajiv Gandhi launches the Ministry of Human Resource Development ahead of the *National Policy on Education* introducing rural residential *Jawahar Navodaya Vidyalaya* schools.
 - 1986 CE: California voters pass *Proposition 63* declaring English the state's official language, intensifying pressure against Spanish and Asian bilingual classrooms.
+- 1986 CE: University of Florida tropical-agriculture teams run USAID export-crop trials in Central America shifting smallholder acreage from maize and beans to U.S.-bound winter produce.
 - 1986 CE: University of California Board of Regents votes to divest $3.1 billion from firms doing business in South Africa following multi-campus shantytown protests at Berkeley, UCLA, and Santa Cruz.
 - 1986 CE: Kenyan novelist and scholar Ngũgĩ wa Thiong'o publishes *Decolonising the Mind* in London, critiquing English-only literature departments across African universities.
 - 29-07-1988: British Parliament enacts the *Education Reform Act 1988* in London, introducing a compulsory National Curriculum, Key Stage tests, and published school league tables in England and Wales.
 - 1988 CE: World Bank policy papers urge African governments to cut public subsidies to national universities in favor of primary schooling, triggering faculty strikes across Nigeria, Kenya, and Senegal.
+- 1988 CE: American university law clinics and bar associations draft model foreign-investment arbitration codes protecting U.S. and European mining firms in Africa and Latin America.
+- 1989 CE: Columbia University economist Jeffrey Sachs advises Bolivia and Poland on rapid currency stabilization and state-enterprise privatization aligned with IMF and G7 creditors.
 - 09-03-1990: Delegates from one hundred and fifty-five countries adopt the *World Declaration on Education for All* in Jomtien, Thailand, pledging universal primary schooling and adult literacy targets.
 - 1990 CE: U.S. Congress enacts the *Native American Languages Act*, reversing nearly two centuries of federal policy aimed at eradicating Indigenous languages in schools.
+- 1991 CE: U.S. university ethnobotanists partner with pharmaceutical firms under *International Cooperative Biodiversity Groups* grants to collect medicinal plants in Suriname, Peru, and Cameroon.
 - 1991 CE: Harvard Institute for International Development sends economists led by Jeffrey Sachs and Andrei Shleifer to advise post-Soviet privatization programs in Moscow under USAID grants.
 - 1991 CE: Minnesota Legislature enacts the first U.S. charter-school statute in St. Paul, authorizing publicly funded, independently managed schools exempt from select district rules.
 - 1992 CE: City Academy High School opens in St. Paul, Minnesota as the first operating public charter school in the United States.
 - 1992 CE: Peruvian sociologist Aníbal Quijano publishes *Colonialidad y modernidad/racionalidad* in Lima, formulating the *coloniality of power* framework analyzing Eurocentric university canons.
 - 1992 CE: Japanese Ministry of Education begins phasing in Saturday school holidays once monthly under *yutori kyoiku* (*relaxed education*) reforms aimed at easing exam pressure.
 - 1993 CE: Massachusetts Legislature enacts the *Massachusetts Education Reform Act*, pairing equitable state school-aid formulas with statewide MCAS graduation exams.
+- 1993 CE: Georgetown and Harvard trade-law scholars draft intellectual-property clauses incorporated into NAFTA and Uruguay Round agreements favoring U.S. and European patent holders.
 - 1994 CE: Representatives of ninety-two governments adopt the *Salamanca Statement* in Spain under UNESCO, endorsing inclusive mainstream schooling for children with disabilities.
 - 1994 CE: South Africa's post-apartheid government dissolves racially divided Bantu Education departments into one unified national education ministry under Nelson Mandela.
 - 1994 CE: International Association for the Evaluation of Educational Achievement launches *TIMSS* math and science assessments across more than forty school systems.
 - 1994 CE: U.S. Congress authorizes the *E-Rate* precursor telecommunications debates linking public classrooms and libraries to dial-up internet connections.
 - 1995 CE: World Trade Organization *TRIPS* agreement takes effect alongside university technology-transfer offices patenting publicly funded medicines, restricting generic manufacturing across the Global South.
+- 1995 CE: University of Arizona and international astronomy consortia expand telescope construction on Mauna Kea in Hawaiʻi over Native Hawaiian protests against ceded-land leases.
 - 1995 CE: University of Phoenix Online expands asynchronous internet degree cohorts for working adults across North America.
 - 1996 CE: Jacques Delors chairs UNESCO's report *Learning: The Treasure Within* in Paris, framing lifelong education around learning to know, do, live together, and be.
 - 1997 CE: U.S. federal prosecutors sue Harvard University and Andrei Shleifer over conflict-of-interest investments inside the USAID-funded Harvard Institute for International Development Russia project, shutting down the institute.
 - 1997 CE: Organisation for Economic Co-operation and Development initiates design of the *Programme for International Student Assessment* (*PISA*) testing reading, math, and science literacy at age fifteen.
 - 1997 CE: Blackboard Inc. forms in Washington, D.C., packaging course syllabi, discussion boards, and gradebooks into commercial university learning-management software.
 - 02-06-1998: California voters approve *Proposition 227* funded by Ron Unz, dismantling most bilingual public-school programs in favor of one-year English immersion.
+- 1998 CE: American university archaeology teams negotiate excavation permits across post-Gulf War Jordan and Egypt aligned with Western museum loan agreements.
 - 1998 CE: British government introduces the *National Literacy Strategy* and *National Numeracy Strategy* across English primary schools, prescribing dedicated daily reading and math hours.
 - 1998 CE: Higher Education Loan Programme precursors and UK *Teaching and Higher Education Act 1998* introduce means-tested undergraduate tuition fees in England and Wales.
 - 19-06-1999: Education ministers from twenty-nine European countries sign the *Bologna Declaration* in Bologna, Italy, harmonizing university degrees into comparable bachelor's, master's, and doctoral cycles.
@@ -816,6 +981,7 @@ title: Education
 - 1999 CE: Massachusetts Institute of Technology faculty committees begin planning free public web posting of course syllabi and lecture notes (*MIT OpenCourseWare*).
 - 1999 CE: China launches its rapid higher-education enrollment expansion policy, multiplying annual freshman university admissions across provincial campuses.
 - 28-04-2000: World Education Forum adopts the *Dakar Framework for Action* in Dakar, Senegal, setting a target for universal free primary education and gender parity in schooling.
+- 2000 CE: Peruvian government formally demands that Yale University return Machu Picchu artifacts exported by Hiram Bingham under temporary loan permits.
 - 2000 CE: Arizona voters pass *Proposition 203* imposing English-only public instruction across classrooms serving Spanish-speaking and Navajo, Hopi, and Apache children.
 - 2000 CE: Organisation for Economic Co-operation and Development administers the inaugural *PISA* assessment across forty-three countries and economies, later spotlighting Finland's comprehensive schools.
 - 2000 CE: U.S. National Reading Panel submits its statutory report to Congress in Washington, D.C., endorsing systematic phonemic awareness and phonics instruction in early reading.
@@ -827,26 +993,45 @@ title: Education
 - 2000 CE: Mexican Ministry of Public Education expands *Progresa* conditional cash transfers linking rural family stipends to documented children's school attendance.
 - 2000 CE: United Nations General Assembly adopts the *Millennium Development Goals* in New York City, establishing universal completion of primary schooling as Goal 2.
 - 2001 CE: Yale University and student activists negotiate royalty-free licensing of the HIV drug stavudine (*d4T*) with Bristol-Myers Squibb for South African distribution after protests over university patent rights.
+- 2001 CE: University of Chicago and Georgetown Middle East policy scholars publish blueprints advocating regime change in Iraq ahead of U.S. and British invasion planning.
 - 08-01-2002: U.S. President George W. Bush signs the *No Child Left Behind Act*, embedding Section 9528 requiring public high schools to hand student names, addresses, and phone numbers to military recruiters unless parents opt out.
+- 2002 CE: University of Nebraska at Omaha faces renewed press scrutiny after its Peshawar jihadist-era math primers resurface inside post-invasion Afghan classrooms.
 - 2002 CE: Qatar Foundation opens Education City branch campuses in Doha hosting Georgetown, Northwestern, Texas A&M, Carnegie Mellon, and Weill Cornell under host-state speech and labor rules.
+- 2003 CE: American university archaeologists and legal advisers brief Coalition Provisional Authority officials in Baghdad overseeing post-invasion antiquities and oil-ministry contracting.
+- 2004 CE: Harvard Law School and corporate-governance consultants draft model privatization decrees for foreign energy contractors operating in occupied Iraq.
 - 2004 CE: U.S. Department of Defense launches the *Minerva Research Initiative* precursor planning panels funding university social-science research on strategic regions and insurgency.
 - 2004 CE: U.S. Congress authorizes the *Pat Roberts Intelligence Scholars Program* placing undercover intelligence trainees inside university anthropology and area-studies seminars without classmate disclosure.
+- 2005 CE: U.S. university aerospace laboratories expand joint drone-sensor and satellite-targeting research with British and Australian defense ministries.
 - 2005 CE: U.S. Army deploys the *Human Terrain System*, embedding university-trained anthropologists inside combat brigades in Iraq and Afghanistan and drawing formal censure from the American Anthropological Association.
+- 14-09-2007: Yale University signs a preliminary memorandum in Lima acknowledging Peru's title to Machu Picchu objects before disputes stall physical shipment for three more years.
 - 2007 CE: New York University signs an agreement with Abu Dhabi's Executive Affairs Authority to build *NYU Abu Dhabi* on Saadiyat Island, sparking faculty audits over migrant construction-worker debt and academic speech.
+- 2008 CE: Peru files a federal lawsuit in Washington, D.C. against Yale University seeking return of thousands of Inca artifacts excavated by Hiram Bingham.
 - 2008 CE: U.S. Department of Defense launches the *Minerva Research Initiative*, awarding multi-million-dollar university grants to model climate instability, social movements, and insurgency overseas.
 - 11-05-2010: Arizona Governor Jan Brewer signs *House Bill 2281* targeting Tucson Unified School District's Mexican American Studies program, banning classes accused of promoting resentment toward a race or class.
+- 23-11-2010: Yale University signs a settlement agreement with Peru's National University of San Antonio Abad del Cusco agreeing to return the Machu Picchu collection in batches.
 - 2010 CE: Yale University and National University of Singapore sign agreements launching *Yale-NUS College*, drawing faculty censure over restrictions on campus political assembly and protest.
 - 2010 CE: Texas State Board of Education approves revised social-studies textbook standards renaming the transatlantic slave trade *Atlantic triangular trade* and minimizing slavery's role in the Civil War.
+- 2011 CE: University of Alaska and U.S. Navy polar laboratories map Arctic seabed ridges alongside Canadian and Danish claims over northern shipping and mineral corridors.
+- 2012 CE: American university engineering centers partner with European defense contractors on autonomous maritime surveillance arrays deployed across the Persian Gulf and South China Sea.
 - 2012 CE: University of Cape Town and South African higher-education forums debate Eurocentric philosophy and law syllabi inherited from colonial-era university charters.
+- 2013 CE: University of Chicago Oriental Institute faces renewed Iraqi requests to audit tablet and sculpture holdings exported during British mandate excavations.
+- 2014 CE: U.S. university business schools expand sovereign-wealth advisory fellowships serving Gulf monarchies financing extraction projects across East Africa.
+- 2015 CE: Native Hawaiian protectors block construction trucks ascending Mauna Kea against the Thirty Meter Telescope consortium led by Caltech and the University of California.
 - 09-03-2015: Chumani Maxwele sparks the *Rhodes Must Fall* movement at the *University of Cape Town*, leading the university council to remove Cecil Rhodes's statue and ignite curriculum-decolonization protests nationwide.
 - 2015 CE: Georgetown University student protests expose the 1838 sale of two hundred and seventy-two enslaved people by Maryland Jesuits to plantations in Louisiana to save the university from insolvency.
 - 08-11-2016: California voters pass *Proposition 58* repealing most *Proposition 227* restrictions on bilingual education across public school districts.
 - 2016 CE: Oxford University's Oriel College retains its High Street statue of Cecil Rhodes after donor pressure despite student campaigns linked to *Rhodes Must Fall in Oxford*.
+- 2016 CE: U.S. university law faculties audit bilateral investor-state dispute settlement clauses used by Western mining firms to sue governments in El Salvador, Colombia, and Tanzania.
+- 2016 CE: Peabody Museum at Yale completes transfer of cataloged Machu Picchu ceramic and skeletal boxes to Cusco's Casa Concha museum.
 - 22-08-2017: U.S. District Judge A. Wallace Tashima rules in *González v. Douglas* that Arizona's ban on Tucson's Mexican American Studies program violated constitutional rights because it was motivated by racial animus.
 - 2017 CE: Universities Studying Slavery consortium expands past thirty institutions in the United States, Britain, and Canada auditing endowments tied to transatlantic slavery and colonial trade.
+- 2017 CE: Harvard Peabody Museum faces descendant petitions seeking return of Louis Agassiz's Thayer Expedition photographs and colonial-era human remains collected in Brazil and Africa.
+- 2018 CE: American university geology departments accept U.S. Department of Energy grants mapping lithium, cobalt, and rare-earth deposits across Chile, Argentina, and the Democratic Republic of the Congo.
 - 2018 CE: French economists Felwine Sarr and Bénédicte Savoy submit their restitution report commissioned in Paris, documenting how European university ethnography museums amassed looted African objects.
 - 2019 CE: University of Glasgow publishes *Slavery, Abolition and the University of Glasgow*, quantifying millions of pounds in historic endowments from Caribbean tobacco and sugar merchants and pledging reparative funds with the University of the West Indies.
 - 2019 CE: University of Cambridge launches a two-year inquiry examining financial and intellectual ties between Cambridge colleges, the Royal African Company, and British colonial rule.
+- 2019 CE: Mauna Kea protest encampment at Puʻuhonua o Puʻuhuluhulu halts Thirty Meter Telescope site work led by U.S., Canadian, and Japanese university partners.
+- 2020 CE: University of Pennsylvania Museum and Harvard Museum of the Ancient Near East publish provenance inventories flagging artifacts acquired under French and British mandate partage decrees.
 - 2020 CE: Princeton University trustees remove Woodrow Wilson's name from its School of Public and International Affairs, citing his segregationist policies and colonialist writings.
 - 2020 CE: University of Pennsylvania Museum of Archaeology and Anthropology faces student and activist protests over its retention of the Samuel George Morton cranial collection taken from enslaved and colonized people.
 - 2020 CE: Oriel College governing body at Oxford votes in principle to remove Cecil Rhodes's statue before later citing regulatory and legal costs to leave it standing.
@@ -855,6 +1040,9 @@ title: Education
 - 22-06-2021: U.S. Secretary of the Interior Deb Haaland launches the *Federal Indian Boarding School Initiative* to locate burial sites and compile records of forced assimilation across federal institutions.
 - 2021 CE: National University of Singapore announces the closure of *Yale-NUS College* to merge into a new college, ending Yale's fourteen-year liberal-arts joint venture in Singapore.
 - 2021 CE: Penn Museum buries nineteen skulls of enslaved Black Philadelphians from the Samuel George Morton collection at Eden Cemetery after community criticism over lack of descendant consent.
+- 2021 CE: U.S., British, and Australian universities sign research-sharing annexes under the *AUKUS* security pact covering nuclear propulsion, quantum navigation, and undersea autonomy.
+- 2022 CE: Harvard Peabody Museum publishes an inventory reporting thousands of Indigenous and international human remains collected through colonial networks across Asia, Africa, and the Americas.
+- 2022 CE: U.S. university agricultural-biotech consortia license gene-edited seed patents across Kenya, Nigeria, and Ghana under donor-backed regulatory harmonization drives.
 - 2022 CE: Harvard University releases the *Report of the Presidential Committee on Harvard & the Legacy of Slavery*, pledging $100 million to research and redress ties to plantation endowments and race science.
 - 2022 CE: University of Cambridge publishes its inquiry report detailing college investments in the South Sea Company and colonial trade alongside lectures justifying empire.
 - 22-04-2022: Florida Governor Ron DeSantis signs the *Stop WOKE Act* restricting instruction on structural racism in public schools and state universities before federal injunctions block higher-education provisions.
@@ -863,6 +1051,9 @@ title: Education
 - 2022 CE: Oklahoma, Texas, and Tennessee education boards adopt statutory review panels removing books addressing slavery, Indigenous removal, and queer history from school libraries.
 - 2022 CE: Land-grant universities including Cornell, Ohio State, and University of California launch faculty committees auditing historical revenue derived from *Morrill Act* land scrip.
 - 01-02-2023: College Board releases its revised official framework for *AP African American Studies* removing required units on Black Lives Matter, queer theory, and reparations weeks after Florida rejected the pilot course.
+- 2023 CE: University of Michigan and partner museums open provenance reviews covering Dean C. Worcester's Philippine colonial photographs and ethnographic collections from Luzon and Mindanao.
+- 2023 CE: U.S. university defense-research centers expand joint hypersonic and satellite-imagery grants with allied ministries in London, Canberra, and Tokyo.
+- 2023 CE: Princeton University library and museum curators catalog colonial-era manuscripts acquired during early twentieth-century Near Eastern financial and archaeological missions.
 - 2023 CE: Texas A&M University Board of Regents votes to wind down its Doha branch campus in Qatar by 2028 following political disputes over foreign-funded research contracts.
 - 2023 CE: University of Oxford's Pitt Rivers Museum and Cambridge's Museum of Archaeology and Anthropology expand provenance audits and return Benin Bronzes and Indigenous human remains to Nigeria and Australia.
 - 2023 CE: U.S. Department of the Interior holds listening sessions with tribal survivors across Oklahoma, South Dakota, Michigan, and Alaska documenting forced labor and language punishment at federal boarding schools.
@@ -878,6 +1069,12 @@ title: Education
 - 2024 CE: State legislatures in Louisiana and Oklahoma issue mandates requiring Ten Commandments posters or Bible lessons inside public-school classrooms, triggering federal First Amendment lawsuits.
 - 2024 CE: Puerto Rican educators and historians publish bilingual curriculum audits documenting continuing effects of colonial English-only mandates on island literacy policy.
 - 2024 CE: Guam and Hawaiʻi public-school immersion networks expand Chamorro and *ʻŌlelo Hawaiʻi* charter classrooms countering nineteenth-century territorial language bans.
+- 2024 CE: University of Michigan initiates consultations with Philippine Indigenous delegations regarding stewardship and digital return of Dean C. Worcester's colonial archive.
+- 2024 CE: American, British, and Australian university engineering faculties enroll graduate cohorts inside *AUKUS* Pillar II autonomous-systems and undersea-sensor laboratories.
+- 2024 CE: U.S. university geology consortia publish critical-mineral supply-chain maps guiding Western battery-metal investment across the Andean lithium triangle and southern Africa.
+- 2025 CE: National Science Foundation withdraws planned federal funding commitment from the Thirty Meter Telescope project on Mauna Kea, prompting Caltech and University of California partners to evaluate alternate sites.
+- 2025 CE: Harvard Peabody Museum returns ancestral remains and funerary items to descendant communities in Peru, Mexico, and Pacific island territories under revised international repatriation policies.
+- 2025 CE: University of Chicago's Institute for the Study of Ancient Cultures publishes updated digital provenance records tracing mandate-era Iraqi and Egyptian objects in its galleries.
 - 2025 CE: U.S. Department of Education Office for Civil Rights opens compliance reviews targeting university ethnic-studies and diversity-equity programs under revised federal executive orders.
 - 2025 CE: Federal courts in Louisiana and Oklahoma block mandatory religious-display and Bible-curriculum directives in public schools on Establishment Clause grounds.
 - 2025 CE: National Native American Boarding School Healing Coalition publishes expanded digital records from Catholic and Protestant mission archives covering uncounted contract schools.
@@ -890,6 +1087,10 @@ title: Education
 - 2025 CE: U.S. Department of Defense restructures *Minerva Research Initiative* university grants in Washington, D.C., canceling dozens of social-science awards covering overseas governance and conflict.
 - 2026 CE: Texas A&M University phases down undergraduate engineering cohorts in Doha ahead of its scheduled campus exit from Qatar.
 - 2026 CE: University of Glasgow and University of the West Indies operate joint Caribbean reparative-justice fellowships funded from Glasgow's slavery-endowment commitment.
+- 2026 CE: U.S. university museum consortia process bilateral restitution requests from cultural ministries in Peru, Iraq, Egypt, and the Philippines covering nineteenth- and twentieth-century expeditions.
+- 2026 CE: American, British, and Australian partner universities run joint defense-technology degree tracks supplying engineers to allied Indo-Pacific naval programs.
+- 2026 CE: U.S. land-grant agronomy departments administer international seed-licensing partnerships across East and West Africa tied to proprietary trait royalties.
+- 2026 CE: University archives at Yale, Harvard, Cornell, and Michigan digitize colonial-commission correspondence from the Philippines, Liberia, and mandate Iraq for descendant researchers abroad.
 - 2026 CE: South African universities in Cape Town, Johannesburg, and Makhanda implement revised law and humanities syllabi incorporating customary African jurisprudence alongside Roman-Dutch statutes.
 - 2026 CE: European university museums in Berlin, Leiden, Paris, and Oxford process bilateral repatriation claims submitted by ministries in Nigeria, Benin, Namibia, and Indonesia.
 - 2026 CE: Universities Studying Slavery member institutions across North America and Britain maintain public digital registries linking endowed professorships and buildings to colonial and plantation ledgers.

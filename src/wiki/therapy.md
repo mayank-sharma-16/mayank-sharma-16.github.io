@@ -1,0 +1,367 @@
+---
+title: Therapy
+---
+
+# Historical Context
+
+## Timeline
+- 1800 BCE: Babylonian *asipu* exorcist-healers in southern Mesopotamia copy cuneiform *Maqlu* and *Shurpu* incantation tablets treating dread, insomnia, and grief through confession, hearth fire, and washed-hands rites.
+- 1550 BCE: Egyptian scribes compile the *Ebers Papyrus* in Thebes, pairing herbal draughts with spoken spells inside its *Book of Hearts* section for heavy sorrow and trembling.
+- 1200 BCE: New Kingdom Egyptian shrine attendants at Deir el-Medina operate dream-incubation shelters beside Hathor chapels where distressed visitors sleep to receive restorative visions.
+- 1000 BCE: Israelite court musicians perform lyre playing before King Saul in Gibeah, recorded in *1 Samuel* as soothing tormenting spirits and agitation.
+- 700 BCE: Neo-Assyrian royal physicians at Nineveh combine *asu* herbal poultices with *asipu* spoken laments to treat recurring nightmares and loss of appetite.
+- 600 BCE: Ayurvedic compilers preserve *bhutavidya* and *sattvavajaya* (*withdrawal of the mind from unwholesome objects*) inside early teachings later collected in the *Charaka Samhita* in northern India.
+- 530 BCE: Pythagorean disciples in Croton, southern Italy practice evening memory review, dietary moderation, and Dorian lyre modes to calm anger before sleep.
+- 500 BCE: Greek priests at the Sanctuary of Asclepius in Epidaurus construct *abaton* incubation dormitories where suppliants purify in spring water and recount healing dreams to temple interpreters.
+- 460 BCE: Sophist Antiphon of Rhamnus opens a booth beside the agora in Corinth advertising spoken consolation (*techne alupias*) to relieve grief and distress through questioning.
+- 450 BCE: Hippocratic writers in Cos compose *On the Sacred Disease*, rejecting divine seizure claims and prescribing diet, bathing, exercise, and calm speech for melancholia.
+- 400 BCE: Greek philosopher Socrates practices *elenchus* dialogue in Athens, framing examined self-knowledge as care of the soul (*epimeleia heautou*).
+- 320 BCE: Chinese medical compilers assemble the *Huangdi Neijing* (*Yellow Emperor's Inner Canon*), pairing five emotions—anger, joy, pensiveness, grief, and fear—with organ-balancing breath and counter-emotion persuasion.
+- 306 BCE: Epicurus opens the *Garden* outside Athens, treating philosophy as spoken medicine (*tetrapharmakos*) relieving fear of gods, death, and unmet desire.
+- 300 BCE: Zeno of Citium lectures at the *Stoa Poikile* in Athens, teaching cognitive assent checks separating raw impressions (*phantasiai*) from distressing value judgments.
+- 100 BCE: Ayurvedic redactors organize *sattvavajaya* counseling in the *Charaka Samhita* in Taxila and the Gangetic plain, instructing physicians to replace grief with reassurance, wonder, or shock.
+- 45 BCE: Roman orator Cicero writes *Tusculan Disputations* at Tusculum following his daughter Tullia's death, cataloging Stoic and Peripatetic exercises for mourning and dread.
+- 30 CE: Roman encyclopedist Aulus Cornelius Celsus writes *De Medicina* in Rome, prescribing lighted rooms, music, reading aloud, and rocking hammocks for *phrenitis* and *melancholia*.
+- 62 CE: Roman Stoic Seneca writes *Moral Letters to Lucilius* in Campania, advising nightly self-examination and premeditation of adversity to steady anger and panic.
+- 100 CE: Greek physician Soranus of Ephesus recommends theater performances, gentle conversation, and warm olive-oil massage for agitated patients while condemning chains and dark cells.
+- 125 CE: Former slave Epictetus teaches students at Nicopolis in Epirus to sort every distress into matters inside or outside personal volition.
+- 375 CE: Desert monastic writer Evagrius Ponticus catalogs eight recurring distressing thoughts (*logismoi*) at Kellia in Lower Egypt, prescribing short memorized verses (*antirhetikos*) to interrupt rumination.
+- 524 CE: Roman senator Boethius writes *The Consolation of Philosophy* in prison at Pavia, framing dialogue with Lady Philosophy as a step-by-step remedy moving from lament to rational perspective.
+- 707 CE: Umayyad caliph al-Walid ibn Abd al-Malik establishes early hospital wards in Damascus sheltering distressed and leprous residents alongside physicians.
+- 850 CE: Persian scholar Ali ibn Sahl Rabban al-Tabari writes *Firdaws al-Hikma* (*Paradise of Wisdom*) in Samarra, treating melancholic delusion through gentle persuasion and pleasant scenery.
+- 872 CE: Abbasid governor Ahmad ibn Tulun opens the *Tulunid Hospital* in Fustat (Cairo) with dedicated wards, bathing pools, and attendants for agitated patients.
+- 900 CE: Physician Abu Bakr Muhammad al-Razi directs Baghdad's *Mu'tadidi Hospital*, introducing bedside conversational reassurance and occupational tasks for melancholia.
+- 930 CE: Geographer and physician Abu Zayd al-Balkhi writes *Masalih al-Abdan wa-al-Anfus* (*Sustenance for Body and Soul*) in Balkh, separating reactive sadness (*huzn*) from endogenous melancholy and prescribing inner self-talk against panic.
+- 1065 CE: Andalusian polymath Ibn Hazm writes *Al-Akhlaq wa-al-Siyar* in Córdoba, analyzing anxiety (*hamm*) as a universal human drive managed through ethical reflection.
+- 1150 CE: Seljuk rulers endow *darüşşifa* healing houses in Anatolia employing oud and ney flute ensembles alongside running fountain acoustics to soothe ward patients.
+- 1190 CE: Jewish physician and philosopher Moses Maimonides writes *Treatise on Asthma* and ethical counsels in Fustat, prescribing poetry, garden walks, and cheerful companions for despondency.
+- 1200 CE: Townsfolk in Geel, Brabant organize family foster boarding around the shrine of Saint Dymphna, placing mentally distressed pilgrims inside ordinary farm households rather than locked cells.
+- 1206 CE: Zengid ruler Nur al-Din's *Bimaristan* model in Damascus expands to Kayseri's *Gevher Nesibe* medical complex, pairing stone acoustic domes with water channels for ward patients.
+- 1284 CE: Mamluk sultan al-Mansur Qalawun inaugurates the *Mansuri Hospital* in Cairo with separate courtyards, musicians, and storytellers assigned to sleepless and melancholic patients.
+- 1377 CE: London priest Simon Bredon and founder Robert Denton open the hospice at Barking near the Tower of London to shelter distraught priests in quiet rooms.
+- 1409 CE: Mercedarian friar Joan Gilabert Jofré opens the *Hospital de Ignocents, Folls i Orats* in Valencia, Spain, replacing street mocking with indoor nursing care.
+- 1425 CE: Crown of Aragon charters a dedicated asylum hospice in Zaragoza emphasizing agricultural gardening and weaving work as daily calming routines.
+- 1484 CE: Ottoman sultan Bayezid II begins building the *Bayezid II Külliyesi* health complex in Edirne, designing a domed music-therapy hall where ten musicians play specific *makam* modes beside a central fountain.
+- 1489 CE: Florentine physician Marsilio Ficino publishes *Three Books on Life* in Florence, prescribing lute playing, fragrant herbs, and sunlit walks for scholarly melancholy.
+- 1500 CE: West African Yoruba *babalawo* diviners in Ifẹ and Oyo recite *Odu Ifa* poetic verses pairing herbal baths with communal dispute resolution for restless grief.
+- 1515 CE: Safavid physicians in Tabriz and Herat prescribe rosewater baths, chess games, and metered poetry recitation inside court infirmaries.
+- 1538 CE: Spanish humanist Juan Luis Vives publishes *De Anima et Vita* in Basel, advising calm conversation, kindness, and removal of terrifying objects when caring for distressed minds.
+- 1542 CE: Zaragoza's *Hospital Real y General de Nuestra Señora de Gracia* assigns farm labor, vineyard tending, and kitchen tasks to recovering patients as structured daily therapy.
+- 1548 CE: Ignatius of Loyola prints *Spiritual Exercises* in Rome, codifying four weeks of timed imaginative contemplation, mood logging, and daily discernment of consolation versus desolation.
+- 1563 CE: Dutch physician Johann Weyer publishes *De Praestigiis Daemonum* in Basel, arguing that accused witches suffer melancholic distress requiring gentle medical care rather than torture.
+- 1586 CE: English physician Timothy Bright publishes *A Treatise of Melancholie* in London, separating bodily black bile from spiritual guilt requiring pastoral comfort.
+- 1621 CE: Oxford scholar Robert Burton publishes *The Anatomy of Melancholy* in Oxford, prescribing music, travel, honest friends, and confession of hidden worries.
+- 1650 CE: Edo-period Japanese physicians influenced by Manase Dosan's school apply *ishin* (*intent-shifting*) dialogue, staging surprise scenes or calm listening to break obsessive fixation.
+- 1656 CE: Ottoman traveler Evliya Çelebi records musicians at Edirne's Bayezid II hospital performing *Rast*, *Rehavi*, and *Isfahan* modes three times weekly for agitated patients.
+- 1677 CE: Dutch philosopher Baruch Spinoza's *Ethics* appears posthumously in Amsterdam, teaching that understanding the causal chain of a passive emotion transforms it into clear thought.
+- 1691 CE: English clergyman Richard Baxter publishes pastoral casuistry counsels in London advising scrupulous melancholics to shorten solitary brooding and keep steady company.
+- 1711 CE: Dutch physician Herman Boerhaave lectures in Leiden on *melancholia*, recommending sudden cold-water immersion alongside travel and brisk conversation.
+- 1733 CE: Scottish physician George Cheyne publishes *The English Malady* in London, prescribing milk-and-vegetable diets, horseback riding, and Bath spa waters for low spirits.
+- 1758 CE: English physician William Battie publishes *A Treatise on Madness* in London, arguing at St Luke's Hospital that quiet management and separation from family quarrels aid recovery more than bleeding.
+- 1765 CE: Scottish physician Robert Whytt publishes *Observations on the Nature, Causes, and Cure of Those Disorders Which Have Been Commonly Called Nervous* in Edinburgh, linking digestive distress and low mood to sympathetic nerves.
+- 1774 CE: Grand Duke Peter Leopold of Tuscany appoints Vincenzo Chiarugi at Bonifazio Hospital in Florence to draft humane ward rules banning beatings and iron fetters.
+- 1775 CE: German physician Franz Anton Mesmer confronts exorcist Johann Joseph Gassner in Munich, replacing demon expulsion with magnetized iron rods and hand passes (*animal magnetism*).
+- 1778 CE: Franz Anton Mesmer opens group salon sessions around the oak *baquet* tub in Paris, where dimmed lighting, glass harmonica music, and collective swoons precede modern group suggestion.
+- 1784 CE: Marquis de Puységur induces calm, conversational *artificial somnambulism* in farmworker Victor Race at Buzancy near Soissons, listening to Race narrate his own complaints in trance.
+- 11-08-1784: French royal commission including Benjamin Franklin and Antoine Lavoisier submits its report in Paris concluding that Mesmer's cures stem from imagination rather than magnetic fluid.
+- 1788 CE: Vincenzo Chiarugi enforces the *Regolamento dei Regi Spedali di Santa Maria Nuova e di Bonifazio* in Florence, ordering gentle speech, occupational weaving, and clean straw beds.
+- 1792 CE: French superintendent Jean-Baptiste Pussin begins replacing iron chains with linen strait-waistcoats and conversational calm on the wards of Bicêtre Hospital in Paris.
+- 1793 CE: Physician Philippe Pinel joins Jean-Baptiste Pussin at Bicêtre Hospital in Paris, adopting *traitement moral* built on firm kindness, work routines, and patient interviews.
+- 11-05-1796: Quaker tea merchant William Tuke opens *The Retreat* near York, England, replacing whips and chains with tea visits, gardening, rabbits, and respectful conversation.
+- 1801 CE: Philippe Pinel publishes *Traité médico-philosophique sur l'aliénation mentale* in Paris, codifying moral treatment interviews as structured clinical care.
+- 1803 CE: German physician Johann Christian Reil publishes *Rhapsodien über die Anwendung der psychischen Curmethode* in Halle, coining the German noun *Psychotherapie* (*psychic cure method*) for theater, music, and dialogue treatments.
+- 1813 CE: Samuel Tuke publishes *Description of the Retreat* in York, spreading Quaker moral-treatment architecture and family-style dining across Britain and North America.
+- 1817 CE: Philadelphia Quakers open *Friends Asylum* in Frankford, Pennsylvania as the first private hospital in the United States dedicated exclusively to moral treatment.
+- 1818 CE: Massachusetts General Hospital opens the *Asylum for the Insane* (later *McLean Hospital*) in Charlestown under Rufus Wyman, scheduling bowling, carriage rides, and library reading.
+- 1819 CE: Portuguese-Goan priest Abbé Faria publishes *De la cause du sommeil lucide* in Paris, attributing trance relief to the subject's own expectancy rather than an operator's fluid.
+- 1824 CE: Hartford physicians led by Eli Todd open the *Hartford Retreat* in Connecticut, limiting patient numbers so doctors converse daily with each resident.
+- 1833 CE: Samuel Woodward opens the *Worcester State Lunatic Hospital* in Massachusetts, adapting moral treatment into a public state institution with farm fields and workshops.
+- 1838 CE: British surgeon Robert Gardiner Hill abolishes mechanical restraints entirely at the Lincoln Lunatic Asylum in England, substituting trained attendant staffing.
+- 1839 CE: John Conolly eliminates leg-irons and straitjackets across more than eight hundred beds at Hanwell Asylum in Middlesex, proving non-restraint workable in large public wards.
+- 1841 CE: Scottish surgeon James Braid attends Charles Lafontaine's stage magnetism demonstration in Manchester and reframes eye-fixation trance as physiological sleep of the nerves.
+- 1842 CE: Thomas Story Kirkbride takes charge of the *Pennsylvania Hospital for the Insane* in Philadelphia, installing magic-lantern slide lectures, concerts, and landscaped walking paths.
+- 1843 CE: James Braid publishes *Neurypnology* in London, introducing the term *hypnotism* and using verbal suggestion to relieve pain, insomnia, and nervous spasms.
+- 1844 CE: Thirteen asylum superintendents meet in Philadelphia to form the *Association of Medical Superintendents of American Institutions for the Insane*, standardizing moral-treatment ward guidelines.
+- 1853 CE: British physician Walter Cooper Dendy publishes *Ψυχοθεραπεία, or the Remedial Influence of Mind* in London, introducing the English word *psychotherapeia* for soothing mental influence.
+- 1854 CE: Thomas Story Kirkbride publishes *On the Construction, Organization, and General Arrangements of Hospitals for the Insane* in Philadelphia, pairing sunlit cross-ventilated wings with small conversational wards.
+- 1859 CE: French physician Pierre Briquet publishes *Traité clinique et thérapeutique de l'hystérie* in Paris, documenting over four hundred cases treated with calm reassurance and relief from domestic abuse.
+- 1860 CE: French country physician Ambroise-Auguste Liébeault opens a free clinic in Nancy, France treating peasant patients with gentle verbal suggestion during light sleep instead of leeches or drugs.
+- 1862 CE: American watchmaker Phineas Parkhurst Quimby opens a consultation office in Portland, Maine, arguing that nervous ailments dissolve when patients correct false mental beliefs through dialogue.
+- 1866 CE: Ambroise-Auguste Liébeault publishes *Du sommeil et des états analogues* in Paris, proposing that focused attention lets spoken reassurance calm bodily distress.
+- 1869 CE: American neurologist George Miller Beard introduces *neurasthenia* in the *Boston Medical and Surgical Journal*, treating urban exhaustion with mild galvanic currents, diet, and rest.
+- 1870 CE: Jean-Martin Charcot assumes direction of the chronic women's division at the Salpêtrière Hospital in Paris, cataloging convulsive and paralytic symptoms before testing hypnotic suggestion.
+- 1870 CE: German neurologist Wilhelm Winternitz opens a hydrotherapy teaching clinic at Kaltenleutgeben near Vienna, prescribing timed wet packs and spinal douches for nervous exhaustion.
+- 1871 CE: American physician George Miller Beard publishes *Stimulants and Narcotics* in New York City, advocating mild electrical applications over bromide sedatives for anxious clerks.
+- 1871 CE: French physician Charles Lasègue publishes clinical interviews on *anorexie hystérique* in Paris, documenting family mealtime negotiation as part of inpatient recovery.
+- 1872 CE: English physician Daniel Hack Tuke publishes *Illustrations of the Influence of the Mind upon the Body* in London, compiling cases of fear, hope, and verbal reassurance altering pulse and pain.
+- 1872 CE: German psychiatrist Richard von Krafft-Ebing assumes the psychiatry chair at the University of Strasbourg, pairing structured biographical case histories with asylum rest.
+- 1873 CE: British physician William Gull presents *Anorexia Nervosa* before the Clinical Society of London, prescribing scheduled small feedings delivered by trained nurses away from relatives.
+- 1873 CE: French neurologist Désiré-Magloire Bourneville begins compiling clinical transcripts of convulsive and trance episodes at the Salpêtrière Hospital in Paris.
+- 1873 CE: Philadelphia neurologist Silas Weir Mitchell begins prescribing his *Rest Cure* for exhausted women and Civil War veterans, combining bed rest, isolation, milk feeding, massage, and electricity.
+- 1874 CE: Silas Weir Mitchell publishes *Fat and Blood* in Philadelphia, turning the structured rest-and-isolation regimen into the standard Anglo-American prescription for nervous breakdown.
+- 1874 CE: French neurologist Hippolyte Bernheim visits Ambroise-Auguste Liébeault's Nancy clinic after Liébeault relieves a patient's chronic sciatica through spoken suggestion.
+- 1874 CE: Swiss psychiatrist Auguste Forel begins studying hypnotic suggestion in Munich and Zurich as a clinical tool for pain, alcoholism, and sleep loss.
+- 1874 CE: German neurologist Carl Westphal treats obsessive fears in Berlin through calm repeated questioning and graduated street walks.
+- 1875 CE: Austrian physician Moritz Benedikt publishes *Nervenpathologie und Elektrotherapie* in Vienna, detailing franklinization sparks paired with verbal reassurance for limb tremors.
+- 1875 CE: Dutch physician Frederik van Eeden precursor Albert Willem van Renterghem begins rural general practice in Goes, Netherlands, preparing clinic rooms for suggestive medicine.
+- 1875 CE: American neurologist William A. Hammond publishes *Spiritualism and Allied Causes and Conditions of Nervous Derangement* in New York City, attributing mediumistic trances to expectant attention.
+- 1875 CE: Mary Baker Eddy publishes *Science and Health* in Boston, launching Christian Science practitioner visits centered on silent and spoken correction of fearful thought.
+- 1876 CE: British asylum superintendent Henry Maudsley publishes *The Physiology and Pathology of Mind* in London, pairing organic brain theory with calm habit discipline in asylum care.
+- 1876 CE: French physician Victor Burq demonstrates copper and gold disc applications (*metallotherapy*) before Jean-Martin Charcot's commission at the Salpêtrière in Paris, shifting hysterical numbness from one limb to the other.
+- 1877 CE: Swiss pastor and lay healer Samuel Zeller directs residential prayer-and-confession counseling at Männedorf on Lake Zurich for pilgrims reporting melancholia and convulsions.
+- 1877 CE: Silas Weir Mitchell treats diarist Alice James and later author Charlotte Perkins Gilman precursors under strict bed-rest regimens barring writing and reading.
+- 1878 CE: Jean-Martin Charcot begins public Salpêtrière demonstrations in Paris comparing hypnotic paralysis with post-traumatic limb weakness in railway-accident workers.
+- 1878 CE: Hippolyte Bernheim incorporates waking verbal suggestion (*suggestive therapeutics*) into routine hospital rounds at the University of Nancy medical clinic.
+- 1878 CE: German spa physicians at Baden-Baden and Wiesbaden pair mineral-bath schedules with daily physician talks, forest walks, and strict newspaper bans for overworked clerks.
+- 1878 CE: German physiologist Rudolf Heidenhain induces unilateral catalepsy in his brother at Breslau using ticking watches, proposing cortical inhibition as the mechanism of hypnotic calm.
+- 1879 CE: French alienist Jules Cotard presents cases of nihilistic delusion at the Société Médico-Psychologique in Paris, testing gentle daily conversation against refusal to eat.
+- 1879 CE: French physician Jules Bernard Luys conducts hypnotic and auditory-calm experiments at the Charité Hospital in Paris using rotating mirrors and gentle voice pacing.
+- 1879 CE: British general practitioners adopt Daniel Hack Tuke's term *psycho-therapeutics* in London medical journals to denote deliberate verbal encouragement during bedside visits.
+- 1879 CE: Shaker and Quaker communal retreats in New England continue running quiet agricultural guest houses offering distressed visitors work routines without medication.
+- 1879 CE: On the eve of Josef Breuer's cathartic talking sessions with Bertha Pappenheim in Vienna, healing practices across Asia, Africa, the Middle East, Europe, and North America already span incubation, consolation dialogue, music wards, moral treatment, rest cures, and hypnotic suggestion.
+- 11-12-1880: Viennese physician Josef Breuer begins regular evening visits to Bertha Pappenheim (*Anna O.*) in Vienna, listening to her recount daytime reveries (*chimney sweeping*) to clear transient speech loss and limb contractures.
+- 1881 CE: George Miller Beard publishes *American Nervousness* in New York City, prescribing sea voyages, telegraph abstinence, and galvanic baths for urban professionals.
+- 1881 CE: French philosopher Théodule-Armand Ribot publishes *Les Maladies de la mémoire* in Paris, describing emotional memory recovery during calm verbal prompting.
+- 20-02-1882: Henry Sidgwick, Frederic W. H. Myers, and Edmund Gurney found the *Society for Psychical Research* in London, collecting case transcripts of automatic writing and hypnotic analgesia.
+- 07-06-1882: Josef Breuer concludes his cathartic talking sessions with Bertha Pappenheim in Vienna before referring her to Robert Binswanger's Bellevue Sanatorium in Kreuzlingen, Switzerland.
+- 1882 CE: Jean-Martin Charcot delivers *Sur les divers états nerveux déterminés par l'hypnotisation chez les hystériques* before the Académie des Sciences in Paris, dividing trance into lethargy, catalepsy, and somnambulism.
+- 1883 CE: French neurologist Hippolyte Bernheim publishes *De la suggestion dans l'état hypnotique et dans l'état de veille* in Paris, arguing that verbal suggestion works through normal waking credulity rather than pathology.
+- 1884 CE: Austrian neurologist Sigmund Freud translates Hippolyte Bernheim's Nancy lectures into German while preparing private neurology consulting rooms in Vienna.
+- 1885 CE: French philosopher Pierre Janet begins testing hypnotic recall and automatic writing with patient Léonie Leboulanger in Le Havre, uncovering split subconscious memory streams.
+- 13-10-1885: Sigmund Freud arrives in Paris on a travel grant to attend Jean-Martin Charcot's Tuesday ward rounds at the Salpêtrière Hospital.
+- 1885 CE: British physician Charles Lloyd Tuckey visits Ambroise-Auguste Liébeault's clinic in Nancy, carrying verbal-suggestion techniques back to private practice in London.
+- 25-04-1886: Sigmund Freud opens his private nervous-disease consulting office at Rathausstraße 7 in Vienna, initially relying on Erb electrotherapy, warm baths, and massage.
+- 1886 CE: Hippolyte Bernheim publishes *De la suggestion et de ses applications à la thérapeutique* in Paris, cataloging clinical pain, insomnia, and paralysis relief via waking talk.
+- 1886 CE: Frederic W. H. Myers introduces the term *subliminal consciousness* in *Proceedings of the Society for Psychical Research* in London to explain automatic writing outside waking awareness.
+- 1886 CE: Russian psychiatrist Vladimir Bekhterev opens an experimental clinic in Kazan applying verbal suggestion during light drowsiness to treat alcohol craving and tics.
+- 1886 CE: German neurologist Paul Julius Möbius publishes *Über den Begriff der Hysterie* in Leipzig, defining hysterical symptoms as physical disturbances produced by ideas.
+- 15-08-1887: Dutch physicians Albert Willem van Renterghem and Frederik van Eeden open the *Clinique de Psycho-thérapeutique Suggestive* in Amsterdam, adopting the term *psychotherapy* on their clinic signboard.
+- 1887 CE: Philadelphia neurologist Silas Weir Mitchell treats writer Charlotte Perkins Gilman with strict domestic rest and a ban on touching pen or brush, prompting her later critique of the regimen.
+- 1887 CE: Sigmund Freud drops electrotherapy in Vienna after concluding its relief stems from suggestion and begins inducing light hypnotic trance to question patients.
+- 1888 CE: Swiss psychiatrist Auguste Forel opens hypnotic treatment sessions at the Burghölzli asylum in Zurich, training hospital attendants in calm suggestion to quiet nighttime wards.
+- 1888 CE: Swedish physician Otto Wetterstrand opens a quiet group-hypnosis clinic in Stockholm where dozens of patients nap on sofas listening to hushed individual reassurance.
+- 1889 CE: Pierre Janet publishes *L'Automatisme psychologique* in Paris, introducing *désagrégation* (*dissociation*) and *subconscious fixed ideas* uncovered through guided questioning.
+- 01-05-1889: Sigmund Freud begins treating Fanny Moser (*Frau Emmy von N.*) in Vienna, abandoning direct hypnotic commands when she tells him to stop interrupting and let her say what she has to say.
+- 1889 CE: Auguste Forel publishes *Der Hypnotismus, seine Bedeutung und seine Handhabung* in Stuttgart, establishing a standard German manual for clinical suggestion.
+- 1889 CE: British physician Charles Lloyd Tuckey publishes *Psycho-Therapeutics; or, Treatment by Hypnotism and Suggestion* in London, introducing Nancy methods to English physicians.
+- 12-08-1889: First International Congress of Experimental and Therapeutic Hypnotism convenes at the Hôtel-Dieu in Paris, pitting Bernheim's Nancy school directly against Charcot's Salpêtrière school.
+- 1890 CE: Pierre Janet earns a medical degree in Paris and takes charge of a psychological laboratory opened for him by Jean-Martin Charcot at the Salpêtrière Hospital.
+- 1890 CE: American psychologist William James publishes *The Principles of Psychology* in New York City, devoting a chapter to hypnotism, habit formation, and secondary selves.
+- 1891 CE: Hippolyte Bernheim publishes *Hypnotisme, suggestion, psychothérapie* in Paris, formally adopting *psychothérapie* in the title of his clinical casebook.
+- 1891 CE: German neurologist Albert Moll publishes *Der Hypnotismus* in Berlin, documenting non-hypnotic waking persuasion for phobias and compulsions.
+- 1891 CE: Scottish physician John Milne Bramwell begins practicing medical hypnotism in Goole, Yorkshire, timing post-hypnotic arithmetic suggestions to test subconscious calculation.
+- 1892 CE: Sigmund Freud treats Elisabeth von R. (*Ilona Weiss*) in Vienna without hypnosis, pressing his hand against her forehead and instructing her to report whatever image or thought surfaces (*pressure technique*).
+- 1892 CE: German physician Leopold Löwenfeld opens an outpatient nervous clinic in Munich combining waking explanation, scheduled rest, and mild suggestion.
+- 1892 CE: French neurologist Jules Dejerine begins isolating neurasthenic patients behind bed curtains at the Bicêtre Hospital in Paris, pairing milk feeding with daily reassuring doctor visits.
+- 1892 CE: British Medical Association committee chaired by T. Outterson Wood submits a report in London endorsing medical hypnotism for pain, insomnia, and functional nervous complaints.
+- 1892 CE: American physician Hamilton Osgood publishes clinical reports in the *Boston Medical and Surgical Journal* describing Nancy-style suggestive therapy in Boston outpatients.
+- 01-01-1893: Josef Breuer and Sigmund Freud publish *Über den psychischen Mechanismus hysterischer Phänomene: Vorläufige Mittheilung* in the *Neurologisches Centralblatt* in Leipzig, stating that hysterics suffer mainly from reminiscences.
+- 1893 CE: Pierre Janet publishes *État mental des hystériques* in Paris, describing *liquidating* traumatic fixed ideas by reframing recalled scenes under guidance.
+- 1893 CE: American physician Morton Prince begins treating Christine Beauchamp (*Clara Norton Fowler*) in Boston using hypnotic interviews to map alternating personality states.
+- 1894 CE: Sigmund Freud publishes *Die Abwehr-Neuropsychosen* in Leipzig, introducing *defense* and conversion to explain how unacceptable ideas shift into somatic symptoms.
+- 1894 CE: Swiss neurologist Paul Dubois begins practicing *rational persuasion* in Bern, lecturing anxious patients in plain logic without hypnosis, drugs, or bath regimens.
+- 1894 CE: American physician Boris Sidis enters Harvard University's psychological laboratory under William James, testing *hypnoidal* twilight states for retrieving forgotten distress.
+- 1895 CE: Jules Dejerine moves to the Salpêtrière Hospital in Paris, replacing Charcot's theatrical hypnosis demonstrations with quiet curtain isolation and empathetic doctor-patient talks.
+- 01-05-1895: Franz Deuticke publishes Josef Breuer and Sigmund Freud's *Studien über Hysterie* in Leipzig and Vienna, pairing five clinical case histories with chapters on cathartic psychotherapy.
+- 1895 CE: Austrian neurologist Richard von Krafft-Ebing accepts Sigmund Freud's lecture on hysteria at the Vienna Society for Psychiatry and Neurology while remarking that it sounds like a scientific fairy tale.
+- 1895 CE: German physician Oskar Vogt establishes the Neurologische Zentralstation in Berlin, developing *fractionated hypnosis* through brief repeated relaxation intervals.
+- 30-03-1896: Sigmund Freud publishes *L'hérédité et l'étiologie des névroses* in the *Revue neurologique* in Paris, introducing the French term *psychoanalyse* for his talking method.
+- 21-04-1896: Sigmund Freud delivers *Zur Ätiologie der Hysterie* before the Society for Psychiatry and Neurology in Vienna, tracing adult symptoms to early childhood sexual assault.
+- 15-05-1896: Sigmund Freud uses the German spelling *Psychoanalyse* in print inside *Weitere Bemerkungen über die Abwehr-Neuropsychosen* in the *Neurologisches Centralblatt* in Leipzig.
+- 1896 CE: American psychologist Lightner Witmer treats a fourteen-year-old boy with chronic spelling difficulties at the University of Pennsylvania, coining *clinical psychology* for individualized remedial sessions.
+- 1896 CE: French physician Valentin Magnan and Paul Garnier expand non-restraint conversational admission interviews at Sainte-Anne Asylum in Paris.
+- 1897 CE: Russian neurologist Vladimir Bekhterev treats stuttering and compulsive habits in Saint Petersburg using waking verbal suggestion paired with slow breathing counts.
+- 1897 CE: American psychiatrist Adolf Meyer introduces detailed longitudinal *life-chart* interviews at Worcester Lunatic Hospital in Massachusetts linking mood episodes to household events.
+- 21-09-1897: Sigmund Freud writes to Wilhelm Fliess in Berlin stating that he no longer believes his *neurotica* theory of universal paternal seduction, pivoting clinical listening toward unconscious fantasy.
+- 1897 CE: German neurologist Albert Moll publishes *Untersuchungen über die Libido sexualis* in Berlin, proposing association therapy to redirect distressing sexual impulses.
+- 1897 CE: Swiss psychiatrist Eugen Bleuler takes direction of the Rheinau asylum before moving to Burghölzli, training ward doctors to converse daily with chronic psychotic patients.
+- 1898 CE: Pierre Janet publishes *Névroses et idées fixes* in Paris, cataloging clinical dialogues that resolve phobias and tics by naming forgotten shocks.
+- 1898 CE: Boris Sidis publishes *The Psychology of Suggestion* in New York City, detailing relaxed *hypnoidal* listening protocols later used at New York's Pathological Institute.
+- 1898 CE: Sigmund Freud settles on the reclining sofa posture in Vienna—sitting behind patients out of direct eye contact—to encourage uninterrupted free association.
+- 1898 CE: British physician Henry Head maps cutaneous tenderness zones at the London Hospital while questioning patients about emotional grief amplifying visceral pain.
+- 1898 CE: German psychiatrist Emil Kraepelin documents conversational rapport techniques inside his Heidelberg clinic interviews separating dementia praecox from manic-depressive episodes.
+- 1898 CE: American psychologist G. Stanley Hall surveys Worcester teachers and clergy on adolescent fear and religious conversion distress to inform pastoral counseling.
+- 1898 CE: French physician Pierre Janet and Fulgence Raymond open joint outpatient neurosis consultations at the Salpêtrière Hospital in Paris.
+- 1898 CE: Dutch psychiatrist Gerbrandus Jelgersma introduces outpatient verbal reassurance rounds at the University of Leiden psychiatric clinic.
+- 1898 CE: Viennese physician Wilhelm Stekel begins attending clinical consultations with Sigmund Freud before joining early psychoanalytic discussion evenings.
+- 1898 CE: Italian psychiatrist Enrico Morselli publishes clinical observations on suggestive psychotherapy in Genoa evaluating Nancy and Salpêtrière methods side by side.
+- 1899 CE: Sigmund Freud replaces the forehead *pressure technique* with open-ended *free association*, instructing analysands to report every passing thought without censoring embarrassment or irrelevance.
+- 1899 CE: Swiss physician Paul Dubois publishes case reports in Bern demonstrating recovery from severe insomnia and digestive spasm through structured logical argument alone.
+- 1899 CE: German neurologist Oskar Vogt trains Berlin clinic patients in self-directed heaviness and warmth concentration exercises that later evolve into Johannes Heinrich Schultz's autogenic training.
+- 1899 CE: British physician John Milne Bramwell presents post-hypnotic compulsion-relief case series before the Society for Psychical Research in London.
+- 1899 CE: American physician Morton Prince reports preliminary clinical findings on Christine Beauchamp's alternating personalities before Boston medical societies.
+- 1899 CE: French neurologist Joseph Babinski introduces the term *pithiatism* (*curable by persuasion*) at La Pitié Hospital in Paris to separate functional paralysis from organic nerve lesions.
+- 1899 CE: Japanese psychiatrist Shoma Morita graduates from Tokyo Imperial University Medical College and begins inpatient ward observation under Shuzo Kure at Sugamo Hospital.
+- 1899 CE: Viennese ophthalmologist and neurologist Leopold Königstein refers nervous outpatients directly to Sigmund Freud's Berggasse 19 consulting room.
+- 04-11-1899: Franz Deuticke releases Sigmund Freud's *Die Traumdeutung* (*The Interpretation of Dreams*, dated 1900 on its title page) in Leipzig and Vienna, using dream associations as the core analytic method.
+- 1899 CE: American neurologist James Jackson Putnam begins testing conversational suggestion and Janetian recall at Massachusetts General Hospital in Boston.
+- 1900 CE: Swiss psychiatrist Eugen Bleuler appoints Carl Gustav Jung as assistant physician at the Burghölzli psychiatric hospital in Zurich, where Jung listens closely to word associations in psychotic patients.
+- 1900 CE: French neurologist Jules Dejerine expands curtain-isolated *moral persuasion* beds at the Salpêtrière Hospital in Paris, requiring daily one-on-one physician talks without sedatives.
+- 1900 CE: German neurologist Paul Julius Möbius publishes *Über die Anlage zur Mathematik* alongside essays urging physicians to treat mild nervous complaints through calm conversation.
+- 1900 CE: British physician Charles Lloyd Tuckey issues the expanded fourth edition of *Treatment by Hypnotism and Suggestion* in London, adding waking persuasion case notes.
+- 1900 CE: American physician Boris Sidis opens private consultative sessions in Brookline, Massachusetts treating phobias and traumatic amnesia with relaxed hypnoidal recall.
+- 14-10-1900: Eighteen-year-old Ida Bauer (*Dora*) begins eleven weeks of daily psychoanalytic sessions with Sigmund Freud at Berggasse 19 in Vienna.
+- 1900 CE: Sigmund Freud drafts *Über den Traum*, condensing his dream-association technique into a short pamphlet for general physicians.
+- 1900 CE: Russian psychiatrist Vladimir Bekhterev demonstrates collective hypnotic suggestion sessions for alcohol-dependent outpatients in Saint Petersburg.
+- 1900 CE: Austrian physician Alfred Adler operates a general medical practice near the Prater amusement park in Vienna, interviewing circus performers and tailors about bodily weakness and compensation.
+- 31-12-1900: Ida Bauer (*Dora*) terminates her analysis with Sigmund Freud in Vienna, prompting Freud to write up the case around transference reactions directed onto the analyst.
+- 1901 CE: Sigmund Freud publishes *Zur Psychopathologie des Alltagslebens* in Berlin, analyzing slips of the tongue, forgotten names, and bungled actions as clinical material during analytic sessions.
+- 1901 CE: Japanese psychiatrist Shuzo Kure assumes direction of Tokyo Prefectural Sugamo Hospital, removing metal fetters and isolation cages from wards in favor of calm nursing dialogue.
+- 1901 CE: Swiss psychiatrist Eugen Bleuler introduces structured word-association timing drills at the Burghölzli psychiatric hospital in Zurich to uncover emotionally charged topics in patients.
+- 1901 CE: French physician Jules Dejerine introduces daily written symptom diaries for neurasthenic ward patients at the Salpêtrière Hospital in Paris to track responses to bedside persuasion.
+- 1902 CE: French philosopher and physician Pierre Janet succeeds Théodule-Armand Ribot in the chair of experimental and comparative psychology at the *Collège de France* in Paris.
+- 1902 CE: American physician Boris Sidis publishes *Psychopathological Researches: Studies in Mental Dissociation* in New York City, detailing hypnoidal state retrieval at the Pathological Institute.
+- 1902 CE: German psychiatrist Emil Kraepelin begins establishing the Royal Psychiatric Clinic in Munich with dedicated outpatient interview rooms for mild nervous disorders.
+- 1902 CE: British physician John Milne Bramwell relocates his medical-hypnotism practice from Goole to Wimpole Street in London, treating phobias and insomnia through timed verbal suggestion.
+- 10-10-1902: Sigmund Freud mails postcards inviting Alfred Adler, Wilhelm Stekel, Max Kahane, and Rudolf Reitler to Berggasse 19 in Vienna, launching the weekly *Wednesday Psychological Society*.
+- 1902 CE: Swiss neurologist Paul Dubois expands outpatient persuasion consultations in Bern, instructing anxious patients to refute catastrophic thoughts between visits.
+- 1903 CE: Pierre Janet publishes *Les Obsessions et la psychasthénie* in Paris, introducing *psychological tension* levels to calibrate how much emotional confrontation a patient can tolerate.
+- 1903 CE: John Milne Bramwell publishes *Hypnotism: Its History, Practice and Theory* in London, presenting clinical case tables of headache, neuralgia, and habit relief.
+- 1903 CE: Swiss physician Paul Dubois publishes *Les Psychonévroses et leur traitement moral* in Paris, standardizing logical re-education interviews across European nervous clinics.
+- 1903 CE: American psychiatrist Adolf Meyer takes charge of the Pathological Institute on Ward's Island in New York City, training state-hospital doctors in biographical habit-adjustment interviews.
+- 1904 CE: Sigmund Freud publishes *Die Freudsche psychoanalytische Methode* in Leopold Löwenfeld's handbook in Wiesbaden, formally specifying non-directive listening without hypnosis.
+- 1904 CE: Carl Gustav Jung and Franz Riklin publish *Diagnostische Assoziationsstudien* in the *Journal für Psychologie und Neurologie* in Leipzig, measuring galvanometer spikes and reaction delays to detect complexes.
+- 1904 CE: Boston neurologist James Jackson Putnam begins testing waking persuasion and Janetian recall with neurasthenic outpatients at Massachusetts General Hospital.
+- 1904 CE: Austrian psychiatrist Otto Gross opens analytic consultations in Graz and Munich, applying associative listening to acute psychotic speech.
+- 1904 CE: German neurologist Leopold Löwenfeld publishes *Die psychischen Zwangserscheinungen* in Wiesbaden, combining graduated exposure walks with calm logical explanation for obsessions.
+- 1904 CE: Russian neurologist Vladimir Bekhterev opens outpatient suggestive-therapy wards in Saint Petersburg pairing metronome pacing with verbal reassurance for tics.
+- 1905 CE: Sigmund Freud publishes *Drei Abhandlungen zur Sexualtheorie* in Leipzig and Vienna, linking adult symptom formation during analytic sessions to infantile psychosexual development.
+- 1905 CE: Sigmund Freud publishes *Bruchstück einer Hysterie-Analyse* in the *Monatsschrift für Psychiatrie und Neurologie* in Berlin, detailing transference shifts observed during Ida Bauer's analysis.
+- 1905 CE: Boston internist Joseph Hersey Pratt gathers tuberculosis outpatients at Massachusetts General Hospital into weekly *thought-control* classes, creating the first structured medical group therapy.
+- 1905 CE: American physician Morton Prince publishes *The Dissociation of a Personality* in New York City, documenting hypnotic reintegration of Clara Norton Fowler's alternating states.
+- 1906 CE: Morton Prince founds *The Journal of Abnormal Psychology* in Boston, establishing the first English-language periodical devoted to clinical psychotherapy and dissociation cases.
+- 1906 CE: Carl Gustav Jung mails a copy of *Diagnostische Assoziationsstudien* from Zurich to Sigmund Freud in Vienna, initiating clinical correspondence between the Burghölzli and Berggasse 19.
+- 1906 CE: Episcopal rector Elwood Worcester, Samuel McComb, and neurologist Isador Coriat launch the *Emmanuel Movement* clinic at Emmanuel Church in Boston, pairing medical screening with moral suggestion.
+- 1906 CE: Swiss psychiatrist Ludwig Binswanger begins psychiatric residency under Eugen Bleuler and Carl Gustav Jung at the Burghölzli hospital in Zurich.
+- 1906 CE: German neurologist Johannes Heinrich Schultz begins investigating self-induced muscle heaviness and thermal imagery under Oskar Vogt in Berlin.
+- 1906 CE: French neurologist Jules Dejerine opens dedicated bed-curtain persuasion cubicles on the Pinel ward at the Salpêtrière Hospital in Paris.
+- 03-03-1907: Carl Gustav Jung and Ludwig Binswanger travel from Zurich to Berggasse 19 in Vienna, conversing with Sigmund Freud for thirteen straight hours on clinical case technique.
+- 1907 CE: Viennese physician Alfred Adler publishes *Studie über Minderwertigkeit von Organen* in Berlin and Vienna, framing neurotic symptoms as psychological overcompensation for perceived bodily deficits.
+- 1907 CE: French physician Pierre Janet delivers lectures at Harvard Medical School published as *The Major Symptoms of Hysteria* in New York City, presenting subconscious fixed-idea therapy to American doctors.
+- 01-10-1907: Viennese lawyer Ernst Lanzer (*Rat Man*) begins daily psychoanalytic sessions with Sigmund Freud at Berggasse 19, leading Freud to map obsessional undoing and isolation defenses.
+- 1907 CE: British neurologist Ernest Jones attends Carl Gustav Jung's Zurich clinic and begins practicing psychoanalytic sessions after returning to London.
+- 1907 CE: German physician Karl Abraham leaves the Burghölzli hospital in Zurich to open the first dedicated psychoanalytic consulting room in Berlin.
+- 02-02-1908: Hungarian physician Sándor Ferenczi visits Sigmund Freud at Berggasse 19 in Vienna, launching active therapeutic experimentation with posture, timing, and emotional warmth.
+- 15-04-1908: Sigmund Freud reconstitutes the *Wednesday Psychological Society* as the *Vienna Psychoanalytic Society* with twenty-two founding members.
+- 27-04-1908: Forty-two clinicians convene at the Hotel Bristol in Salzburg for the first *International Psychoanalytic Congress*, where Sigmund Freud presents Ernst Lanzer's obsessional case.
+- 1908 CE: Clifford Whittingham Beers publishes *A Mind That Found Itself* in New York City, exposing asylum restraints and sparking hospital reforms toward conversational outpatient clinics.
+- 19-02-1909: Clifford Whittingham Beers, Adolf Meyer, and William James found the *National Committee for Mental Hygiene* in New York City, promoting early outpatient talk clinics outside locked asylums.
+- 1909 CE: Sigmund Freud publishes *Analyse der Phobie eines fünfjährigen Knaben* (*Little Hans*) in the *Jahrbuch für psychoanalytische und psychopathologische Forschungen*, supervising parent-delivered child therapy by letter.
+- 1909 CE: Carl Gustav Jung leaves his staff post at the Burghölzli hospital in Zurich to open a private analytic practice beside Lake Zurich in Küsnacht.
+- 1909 CE: American physician Abraham Arden Brill publishes the first English translation of Sigmund Freud's *Selected Papers on Hysteria and Other Psychoneuroses* in New York City.
+- 1909 CE: Psychiatrist Adolf Meyer leaves Ward's Island to direct the planned Henry Phipps Psychiatric Clinic at Johns Hopkins Hospital in Baltimore, organizing habit-retraining interviews.
+- 06-09-1909: Sigmund Freud delivers the first of five German-language lectures on psychoanalytic therapy at Clark University in Worcester, Massachusetts at G. Stanley Hall's invitation.
+- 1909 CE: Sigmund Freud publishes *Bemerkungen über einen Fall von Zwangsneurose* detailing Ernst Lanzer's analytic treatment in Vienna.
+- 1909 CE: Swiss pastor Oskar Pfister begins practicing lay pastoral psychoanalysis with troubled adolescents in Zurich with Sigmund Freud's encouragement.
+- 1909 CE: American neurologist James Jackson Putnam publishes *Personal Impressions of Sigmund Freud and His Work* in Boston, introducing psychoanalytic sessions to New England neurologists.
+- 1909 CE: Italian psychiatrist Roberto Assagioli completes his medical thesis on psychoanalysis in Florence, preparing exercises that later form *psychosynthesis*.
+- 1910 CE: Russian aristocrat Sergei Pankejeff (*Wolf Man*) enters daily psychoanalytic sessions with Sigmund Freud at Berggasse 19 in Vienna, where Freud later introduces a fixed termination date.
+- 30-03-1910: Clinicians found the *International Psychoanalytical Association* at the Nuremberg Congress in Bavaria, electing Carl Gustav Jung as inaugural president.
+- 1910 CE: Sigmund Freud publishes *Die zukünftigen Chancen der psychoanalytischen Therapie* in Nuremberg, introducing *countertransference* as the analyst's emotional reaction requiring self-scrutiny.
+- 1910 CE: Sigmund Freud publishes *Über "wilde" Psychoanalyse* in the *Zentralblatt für Psychoanalyse* in Wiesbaden, warning doctors against blunt premature interpretations before rapport forms.
+- 1910 CE: German psychiatrist Karl Abraham founds the *Berlin Psychoanalytic Society*, training outpatient analysts in structured case conferences.
+- 1910 CE: American neurologist James Jackson Putnam founds the *American Psychoanalytic Association* in Baltimore to oversee medical practice of talking therapy in the United States.
+- 1910 CE: Abraham Arden Brill founds the *New York Psychoanalytic Society* in Manhattan, restricting early membership to licensed physicians.
+- 1910 CE: Swiss psychiatrist Ludwig Binswanger takes over direction of Bellevue Sanatorium in Kreuzlingen, combining inpatient rest with psychoanalytic conversations.
+- 1910 CE: French neurologist Jules Dejerine and Ernest Gauckler publish *Les Manifestations fonctionnelles des psychonévroses* in Paris, codifying sympathetic persuasion without hypnosis.
+- 1910 CE: Japanese psychiatrist Shoma Morita begins testing inpatient bed-rest and gradual diary-guided work stages at Jikei University Hospital in Tokyo, forming early *Morita therapy*.
+- 1911 CE: Alfred Adler resigns from the *Vienna Psychoanalytic Society* alongside nine colleagues to found the *Society for Free Psychoanalytic Research* (renamed *Society for Individual Psychology*), centering therapy on social interest and inferiority feelings.
+- 1911 CE: Sigmund Freud publishes *Die Handhabung der Traumdeutung in der Psychoanalyse* in the *Zentralblatt für Psychoanalyse* in Wiesbaden, advising clinicians not to stall ongoing free association to exhaust a single dream.
+- 1911 CE: Swiss psychiatrist Eugen Bleuler resigns from the Zurich psychoanalytic group while keeping associative interviewing inside Burghölzli ward rounds.
+- 1911 CE: Austrian analyst Wilhelm Stekel launches the *Zentralblatt für Psychoanalyse* in Wiesbaden, publishing short-term active dream interpretations.
+- 1911 CE: American physician Trigant Burrow opens psychoanalytic consultations in Baltimore, later shifting from individual couch work toward group analysis.
+- 1911 CE: Russian physician Nikolai Osipov opens private psychoanalytic sessions in Moscow and edits the Russian journal *Psikhoterapiya*.
+- 1911 CE: Italian psychiatrist Marco Levi Bianchini begins translating psychoanalytic technique papers into Italian at the Nocera Inferiore asylum near Salerno.
+- 1911 CE: British physician David Eder opens the first dedicated psychoanalytic consulting room in London ahead of Ernest Jones's permanent return from Toronto.
+- 1911 CE: American neurologist Smith Ely Jelliffe begins treating psychosomatic asthma and migraine patients in New York City using associative interviews.
+- 1911 CE: German neurologist Johannes Heinrich Schultz publishes clinical reports in Breslau testing self-induced limb heaviness for insomnia and tension headaches.
+- 1912 CE: Sigmund Freud publishes *Zur Dynamik der Übertragung* in the *Zentralblatt für Psychoanalyse* in Wiesbaden, separating positive rapport from negative resistance inside analytic sessions.
+- 1912 CE: Sigmund Freud publishes *Ratschläge für den Arzt bei der psychoanalytischen Behandlung* in Wiesbaden, instructing analysts to maintain *evenly suspended attention* and avoid taking verbatim notes during hours.
+- 1912 CE: Alfred Adler publishes *Über den nervösen Charakter* in Wiesbaden, detailing goal-directed questioning to uncover a patient's guiding fiction and lifestyle plan.
+- 1912 CE: Hungarian analyst Sándor Ferenczi publishes *Über die Rolle der Homosexualität in der Pathogenese der Paranoia* alongside technical notes on transient bodily sensations appearing on the couch in Budapest.
+- 1912 CE: Swiss psychiatrist Alphonse Maeder publishes papers in Zurich treating dreams as prospective rehearsals of future problem solving rather than solely disguised past wishes.
+- 1912 CE: Austrian psychoanalyst Hanns Sachs and Otto Rank launch the journal *Imago* in Leipzig and Vienna, applying interpretive listening to literature and myth.
+- 1912 CE: German analyst Karl Abraham publishes clinical observations in Berlin linking chronic depression to oral ambivalence encountered during analytic sessions.
+- 1912 CE: American psychologist Lightner Witmer expands speech and behavioral tutoring rooms inside the University of Pennsylvania Psychological Clinic in Philadelphia.
+- 1912 CE: French physician Henri Claude introduces associative psychotherapy consultations alongside neurology rounds at Saint-Antoine Hospital in Paris.
+- 1912 CE: Indian physician Girindrasekhar Bose begins practicing free-association therapy privately in Calcutta while corresponding with colleagues in Europe.
+- 1913 CE: Sigmund Freud publishes *Zur Einleitung der Behandlung* in the *Internationale Zeitschrift für ärztliche Psychoanalyse* in Leipzig and Vienna, establishing trial weeks, fixed hour leasing, and the basic rule of candor.
+- 16-04-1913: Adolf Meyer opens the Henry Phipps Psychiatric Clinic at Johns Hopkins Hospital in Baltimore, organizing inpatient care around biographical life-chart interviews and occupational workshops.
+- 1913 CE: Carl Gustav Jung resigns as editor of the *Jahrbuch für psychoanalytische und psychopathologische Forschungen* in Zurich and initiates *active imagination* dialogues with inner figures in his notebooks.
+- 30-10-1913: Ernest Jones founds the *London Psycho-Analytical Society* with fifteen members to regulate analytic training in Britain.
+- 1913 CE: Viennese educator Hermine Hug-Hellmuth publishes *Aus dem Seelenleben des Kindes* in Leipzig, pioneering home-visit observation and play conversations with young children.
+- 1913 CE: American psychologist John B. Watson delivers *Psychology as the Behaviorist Views It* at Columbia University in New York City, laying the experimental learning principles later applied to fear conditioning.
+- 1913 CE: French pharmacist Émile Coué opens free daily group autosuggestion sessions at his home clinic in Nancy, instructing visitors to repeat calm phrasing twenty times morning and night.
+- 1913 CE: Austrian psychiatrist Paul Schilder publishes clinical studies in Leipzig examining distorted body-image perception during psychiatric interviews.
+- 1913 CE: American physician William Alanson White expands conversational ward rounds and hydrotherapy alternatives at St. Elizabeths Hospital in Washington, D.C.
+- 1913 CE: Swiss pastor Oskar Pfister publishes *Die psychanalytische Methode* in Leipzig, adapting free association for teachers and youth counselors.
+- 20-04-1914: Carl Gustav Jung resigns as president of the *International Psychoanalytical Association* in Zurich, establishing *analytical psychology* around dream amplification and individuation.
+- 1914 CE: Sigmund Freud publishes *Erinnern, Wiederholen und Durcharbeiten* in Leipzig and Vienna, introducing *repetition compulsion* and *working-through* as core clinical processes.
+- 1914 CE: British psychologist Charles Samuel Myers travels to Boulogne, France to examine trembling, mute British soldiers, coining *shell shock* and advocating prompt forward reassurance near the front.
+- 1914 CE: French neurologist Joseph Babinski opens neurological centers in Paris separating organic spinal injuries from functional war paralyses treated with firm waking persuasion.
+- 1914 CE: German neurologist Max Nonne treats mute and shaking German infantrymen in Hamburg using rapid hypnotic suggestion sessions.
+- 1914 CE: Hungarian physician Sándor Ferenczi serves as medical officer at Pápa garrison hospital in Hungary, interviewing war-traumatized cavalrymen about sudden tremor attacks.
+- 1914 CE: Scottish psychiatrist William Halse Rivers joins military medical work in Britain, preparing humane dream-discussion protocols for terrified officers.
+- 1914 CE: American physician Beatrice Hinkle opens analytical psychology consultations in New York City after studying with Carl Gustav Jung in Zurich.
+- 1914 CE: Dutch psychiatrist Johan van Ophuijsen begins practicing analytic therapy in The Hague, later co-founding the Dutch training institute.
+- 1914 CE: Japanese psychiatrist Shoma Morita records structured recovery diaries from inpatient neurosis beds at Jikei University Hospital in Tokyo.
+- 1915 CE: Sigmund Freud publishes *Bemerkungen über die Übertragungsliebe* in Leipzig and Vienna, instructing analysts neither to reciprocate nor scold romantic attachment emerging in sessions.
+- 1915 CE: British physician Richard G. Rows opens Moss Side Military Hospital at Maghull near Liverpool, training medical officers including William Halse Rivers and Grafton Elliot Smith in conversational dream analysis for war neuroses.
+- 1915 CE: French neurologist Clovis Vincent introduces painful galvanic *torpillage* shocks at Tours to force functional war-tremor soldiers back to duty, sparking courtroom resistance by soldier Baptiste Deschamps.
+- 1915 CE: German psychiatrist Fritz Kaufmann introduces *Kaufmannization* in Ludwigshafen, combining intense sinusoidal electric shocks with shouted military drill commands until patients publicly protest.
+- 1915 CE: American psychiatrist Edward Kempf begins intensive daily analytic talks with catatonic and paranoid patients on wards at St. Elizabeths Hospital in Washington, D.C.
+- 1915 CE: Swiss psychiatrist Carl Gustav Jung founds the *Psychological Club* in Zurich to host group case discussions and symbolic dream seminars.
+- 1915 CE: Austrian psychoanalyst Theodor Reik opens analytic practice in Vienna, focusing on listening for vocal tone, pauses, and unspoken cues.
+- 1915 CE: British physician Hugh Crichton-Miller begins treating war-shocked officers at Bowden House in Harrow on the Hill using gentle explanation and rest.
+- 1915 CE: Russian psychiatrist Moshe Wulff conducts analytic consultations in Odessa before later relocating to Berlin and Tel Aviv.
+- 1915 CE: American psychologist Florence Mateer conducts conditioned-reflex trials with children at Clark University in Worcester, Massachusetts.
+- 1916 CE: William Halse Rivers begins treating shell-shocked British officers at Craiglockhart War Hospital near Edinburgh, replacing repression advice with calm discussion of battle nightmares.
+- 1916 CE: Carl Gustav Jung drafts *Die transzendente Funktion* in Küsnacht, detailing how patients paint, sculpt, or write dialogues with dream images between analytic hours.
+- 1916 CE: American psychiatrist Thomas W. Salmon tours British and French casualty stations and codifies *proximity, immediacy, and expectancy* crisis care for combat stress.
+- 1916 CE: German neurologist Ernst Simmel opens a military neurosis ward in Posen, treating battle mutism with cathartic hypnotic interviews and punching dummies.
+- 1916 CE: British physician William Brown treats acutely stunned soldiers behind the Somme lines using immediate emotional recall of the shell burst.
+- 1916 CE: French physician Arthur-Joseph-Émile Roussy establishes forward neuropsychiatric centers behind Verdun emphasizing quick rest, hot meals, and firm reassurance.
+- 1916 CE: Austrian analyst Viktor Tausk treats war-psychosis patients while serving as an Austro-Hungarian military psychiatrist in Lublin and Belgrade.
+- 1916 CE: American psychologist Lightner Witmer publishes case reports of individualized orthographic and attention coaching in *The Psychological Clinic* in Philadelphia.
+- 1916 CE: Italian psychiatrist Edoardo Weiss begins practicing psychoanalytic therapy in Trieste after training in Vienna.
+- 1916 CE: Swiss psychiatrist Hermann Rorschach begins drafting inkblot cards at the Krombach asylum in Herisau to observe patient perceptual responses during interviews.
+- 23-07-1917: Poet and officer Siegfried Sassoon arrives at Craiglockhart War Hospital near Edinburgh, beginning regular therapeutic walks and talks with William Halse Rivers.
+- 1917 CE: Sigmund Freud publishes *Trauer und Melancholie* in the *Internationale Zeitschrift für ärztliche Psychoanalyse*, distinguishing ordinary bereavement from self-reproachful depression encountered in treatment.
+- 1917 CE: Sigmund Freud delivers *Introductory Lectures on Psycho-Analysis* in Vienna, later printed as a standard clinical primer for trainees.
+- 1917 CE: Hungarian analyst Sándor Ferenczi begins testing *active technique* in Budapest, asking phobic patients to confront avoided streets or curb repetitive habits during analysis.
+- 1917 CE: Swiss psychiatrist Alphonse Maeder opens private psychotherapeutic consultations in Zurich combining dream interpretation with ethical life-goal coaching.
+- 1917 CE: British neurologist Lewis Yealland applies strong faradic currents inside locked rooms at the National Hospital, Queen Square in London to force speech in mute soldiers.
+- 1917 CE: American psychiatrist Trigant Burrow publishes *Notes with Reference to Freud, Jung and Adler* in Baltimore, describing mutual group candor among peers.
+- 1917 CE: German physician Georg Groddeck opens his Baden-Baden sanatorium combining deep abdominal massage with free-association talks on somatic illness.
+- 1917 CE: Dutch analysts found the *Dutch Society for Psychoanalysis* in Leiden to coordinate outpatient clinical seminars.
+- 1917 CE: Japanese psychiatrist Shoma Morita opens a residential cottage ward in Tokyo guiding nervous patients from isolated bed rest to gardening and diary notes.
+- 28-09-1918: Fifth *International Psychoanalytic Congress* convenes at the Hungarian Academy of Sciences in Budapest, where Sigmund Freud delivers *Lines of Advance in Psycho-Analytic Therapy* calling for free public clinics for poor patients.
+- 1918 CE: Sigmund Freud publishes *Aus der Geschichte einer infantilen Neurose* in Leipzig and Vienna, detailing Sergei Pankejeff's dream analysis and fixed termination deadline.
+- 1918 CE: German neurologist Ernst Simmel publishes *Kriegsneurosen und "Psychisches Trauma"* in Munich, documenting cathartic war-trauma sessions.
+- 1918 CE: British physician William Halse Rivers delivers *The Repression of War Experience* before the Royal Society of Medicine in London, warning that urging soldiers to forget trauma worsens nightmares.
+- 1918 CE: Hungarian analyst Sándor Ferenczi receives appointment as the first university professor of psychoanalysis at the University of Budapest.
+- 1918 CE: Austrian analyst Otto Rank and Hanns Sachs establish the *Internationaler Psychoanalytischer Verlag* publishing house in Vienna to issue clinical technique volumes.
+- 1918 CE: American social worker Mary Jarrett organizes psychiatric social-work training at Smith College in Northampton, Massachusetts to interview returning veterans' families.
+- 1918 CE: German psychiatrist Kurt Goldstein opens a brain-injury rehabilitation institute in Frankfurt am Main pairing speech retraining with psychological support for wounded soldiers.
+- 1918 CE: French psychiatrist Henri Claude expands outpatient psychotherapy consultations at Sainte-Anne Hospital in Paris.
+- 1918 CE: Swiss pastor Oskar Pfister publishes *Was bietet die Psychoanalyse dem Erzieher?* in Leipzig, outlining classroom counseling for anxious pupils.
+- 20-02-1919: Ernest Jones dissolves the Jung-leaning London group and founds the *British Psycho-Analytical Society* in London to standardize clinical training.
+- 1919 CE: Japanese psychiatrist Shoma Morita establishes his home-based residential *Morita therapy* unit in Komagome, Tokyo, housing patients alongside his family through four progressive activity stages.
+- 1919 CE: Hungarian analyst Melanie Klein begins observing and interpreting her young son Erich's stories and play drawings in Budapest under Sándor Ferenczi's encouragement.
+- 1919 CE: Sándor Ferenczi publishes *Technische Schwierigkeiten einer Hysterieanalyse* in Budapest, reporting cases where setting behavioral tasks broke stalled analyses.
+- 1919 CE: Austrian educator Hermine Hug-Hellmuth presents child play-therapy observations in Vienna using toys and drawings to communicate with distressed children.
+- 1919 CE: American physician William Alanson White publishes *Thoughts of a Psychiatrist on the War and After* in New York City, advocating humane talking care inside public hospitals.
+- 1919 CE: Swiss psychiatrist Eugen Bleuler publishes *Das autistisch-undisziplinierte Denken in der Medizin* in Berlin, warning clinicians against unverified cure claims.
+- 1919 CE: German neurologist Johannes Heinrich Schultz opens a private psychotherapy practice in Dresden refining self-relaxation exercises.
+- 1919 CE: American psychiatrist Edward Kempf publishes *The Autonomic Functions and the Personality* in New York City, linking emotional conflict to visceral tension.
+- 1919 CE: French pharmacist Émile Coué draws international visitors to Nancy for daily group autosuggestion recitals using knotted counting strings.
+- 14-02-1920: Max Eitingon and Karl Abraham open the *Berlin Psychoanalytic Poliklinik* on Potsdamer Straße in Berlin, offering free or sliding-scale analysis alongside the first tripartite training program of personal analysis, seminars, and supervised cases.
+- 1920 CE: John B. Watson and Rosalie Rayner publish *Conditioned Emotional Reactions* in the *Journal of Experimental Psychology* from Johns Hopkins Hospital in Baltimore, demonstrating conditioned fear of a white rat in infant Douglas Merritte (*Little Albert*).
+- 27-09-1920: British physician Hugh Crichton-Miller opens the *Tavistock Clinic* at Tavistock Square in London, offering free outpatient psychotherapy to working-class adults and children.
+- 1920 CE: Alfred Adler establishes the first municipal child-guidance clinics inside Vienna public schools, interviewing parents, teachers, and children together before the class.
+- 1920 CE: Sigmund Freud publishes *Jenseits des Lustprinzips* in Leipzig, Vienna, and Zurich, revising clinical understanding of repetitive trauma dreams observed in war veterans.
+- 1920 CE: William Halse Rivers publishes *Instinct and the Unconscious* in Cambridge, summarizing Craiglockhart dream-discussion methods for British physicians.
+- 1920 CE: Japanese psychiatrist Shoma Morita publishes *Shinkeishitsu no hontai oyobi ryoho* in Tokyo, codifying acceptance of anxious sensations alongside purposeful daily action.
+- 1920 CE: Sándor Ferenczi delivers *Weiterer Ausbau der "aktiven Technik" in der Psychoanalyse* at the Sixth International Psychoanalytic Congress in The Hague.
+- 1920 CE: American psychiatrist Adolf Meyer standardizes daily occupational-therapy craft rooms alongside conversational ward interviews at Johns Hopkins Hospital in Baltimore.
+- 1920 CE: Swiss psychiatrist Carl Gustav Jung publishes *Psychologische Typen* manuscripts in Zurich introducing extraversion, introversion, thinking, feeling, sensation, and intuition to guide analyst-patient matching.

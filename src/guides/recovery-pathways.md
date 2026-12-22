@@ -2,7 +2,6 @@
 title: Recovery Pathways
 ---
 
-
 # What does rehab mean?
 
 When people talk about "rehab", they usually mean some part of this recommended progression:

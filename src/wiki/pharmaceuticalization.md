@@ -1,3 +1,106 @@
 ---
 title: Pharmaceuticalization
 ---
+
+# Historical Context
+## Timeline
+- 1804 CE: German apothecary Friedrich Sertürner isolates morphine from raw opium in Paderborn, turning variable plant resin into a standardized alkaloid dose.
+- 1820 CE: French chemists Pierre Joseph Pelletier and Joseph Bienaimé Caventou isolate quinine from cinchona bark in Paris, enabling commercial factory extraction of antimalarial alkaloids.
+- 1827 CE: Heinrich Emanuel Merck converts his family pharmacy in Darmstadt into a wholesale alkaloid factory selling pure morphine, codeine, and cocaine to physicians across Europe.
+- 10-08-1897: Chemist Felix Hoffmann acetylates salicylic acid at Friedrich Bayer & Co. in Elberfeld, yielding acetylsalicylic acid marketed under the trademark *Aspirin* for everyday aches and fevers.
+- 1898 CE: Friedrich Bayer & Co. launches diacetylmorphine under the trademark *Heroin* in Elberfeld as a non-habit-forming cough suppressant sold over the counter in bottles and pastilles.
+- 30-06-1906: U.S. President Theodore Roosevelt signs the *Pure Food and Drug Act* in Washington, D.C., requiring patent-medicine makers to list alcohol, opiates, and cocaine on bottle labels.
+- 1910 CE: Paul Ehrlich and Sahachiro Hata introduce arsphenamine (*Salvarsan*) through Hoechst in Frankfurt am Main, launching targeted synthetic chemotherapy for syphilis.
+- 17-12-1914: U.S. President Woodrow Wilson signs the *Harrison Narcotics Tax Act* in Washington, D.C., routing opiates and cocaine exclusively through registered physicians and pharmacists.
+- 1923 CE: Eli Lilly and Company scales commercial animal-pancreas insulin extraction in Indianapolis under license from Frederick Banting, Charles Best, James Collip, and John Macleod.
+- 1935 CE: German pathologist Gerhard Domagk reports antibacterial efficacy of sulfamidochrysoidine (*Prontosil*) at IG Farben, opening mass-market sulfa-drug prescribing for routine infections.
+- 25-06-1938: U.S. President Franklin D. Roosevelt signs the *Federal Food, Drug, and Cosmetic Act* in Washington, D.C., leading FDA regulators to create the legend restricting potent drugs to physician prescription.
+- 1941 CE: Merck & Co., Pfizer, and Squibb partner with the U.S. Office of Scientific Research and Development to scale deep-tank penicillin fermentation, turning pharmaceutical firms into wartime industrial contractors.
+- 1942 CE: Ayerst Laboratories launches conjugated estrogens (*Premarin*) extracted from pregnant mares' urine in Montreal, marketing hormone replacement for menopausal hot flashes.
+- 1949 CE: Arthur Sackler joins the William Douglas McAdams medical advertising agency in New York City, pioneering journal-spread campaigns and physician-targeted detail men for prescription drugs.
+- 09-10-1951: U.S. President Harry S. Truman signs the *Durham-Humphrey Amendment* in Washington, D.C., codifying the statutory split between prescription-only drugs and over-the-counter products.
+- 1952 CE: Arthur Sackler launches the biweekly physician newspaper *Medical Tribune* in New York City, bundling clinical news with full-page pharmaceutical advertisements.
+- 1956 CE: Merck Sharp & Dohme synthesizes chlorothiazide (*Diuril*), introducing oral thiazide diuretics prescribed daily to asymptomatic patients with elevated blood pressure.
+- 1957 CE: Chemie Grünenthal markets thalidomide (*Contergan*) in West Germany as a mild sedative and morning-sickness pill before reports of severe phocomelia limb defects force market withdrawal.
+- 1958 CE: U.S. Senate Antitrust and Monopoly Subcommittee chaired by Estes Kefauver opens hearings in Washington, D.C. investigating pharmaceutical markups, brand-name patenting, and drug-company promotion.
+- 1959 CE: Syntex and G. D. Searle complete clinical trials of oral norethynodrel-mestranol (*Enovid*), testing daily hormonal pills in healthy women solely to prevent pregnancy.
+- 23-06-1960: U.S. Food and Drug Administration approves G. D. Searle's *Enovid* in Washington, D.C. for contraceptive use, establishing lifelong daily dosing in healthy non-diseased adults.
+- 10-10-1962: U.S. President John F. Kennedy signs the *Kefauver-Harris Drug Amendments* in Washington, D.C., requiring substantial evidence of efficacy from controlled trials before drug approval.
+- 1964 CE: Imperial Chemical Industries markets propranolol (*Inderal*), developed by James Black in Alderley Park, initiating chronic beta-blocker prescribing for hypertension, angina, and stage fright.
+- 1966 CE: Gynecologist Robert A. Wilson publishes *Feminine Forever* in New York City with funding from Wyeth-Ayerst, framing menopause as an estrogen-deficiency disease requiring indefinite *Premarin* therapy.
+- 1967 CE: Veterans Administration Cooperative Study Group led by Edward D. Freis publishes trial results in *JAMA* proving antihypertensive drugs cut strokes in asymptomatic men, expanding preventive pill-taking.
+- 1970 CE: Sociologist Irving Kenneth Zola delivers lectures later published in *The Sociological Review* introducing *medicalization* to describe everyday bodily states entering medical jurisdiction.
+- 1973 CE: Japanese biochemist Akira Endo isolates mevastatin (*compactin*) from *Penicillium citrinum* at Sankyo in Tokyo, discovering HMG-CoA reductase inhibition of cholesterol synthesis.
+- 1976 CE: Smith Kline & French launches cimetidine (*Tagamet*) in the United Kingdom, creating the first billion-dollar blockbuster drug prescribed widely for heartburn and dyspepsia.
+- 1977 CE: World Health Organization publishes its inaugural *Model List of Essential Medicines* in Geneva, defining a core global formulary against expanding commercial brand catalogs.
+- 1979 CE: Sociologist Peter Conrad publishes *Types of Medical Social Control* in *Sociology of Health & Illness*, mapping how drugs manage school behavior and workplace deviance.
+- 1981 CE: Boots launches ibuprofen (*Rufen*) by prescription in the United States before over-the-counter approval shifts minor muscle aches into branded retail pill consumption.
+- 1983 CE: Riker Laboratories prints one of the earliest U.S. print advertisements pitching a prescription drug (*Rufen*) directly to consumers in newspapers.
+- 31-08-1987: U.S. Food and Drug Administration approves Merck's lovastatin (*Mevacor*) in Washington, D.C. as the first commercial statin lowering blood cholesterol in asymptomatic adults.
+- 29-12-1987: U.S. Food and Drug Administration approves Eli Lilly's fluoxetine (*Prozac*) in Washington, D.C., catalyzing broad outpatient prescribing for mild-to-moderate distress and shyness.
+- 18-08-1988: U.S. Food and Drug Administration approves Upjohn's topical minoxidil (*Rogaine*) in Washington, D.C., converting male pattern baldness into a renewable prescription condition.
+- 1990 CE: U.S. Congress enacts the *Omnibus Budget Reconciliation Act of 1990* creating mandatory Medicaid drug rebates and pharmacy benefit manager formulary leverage.
+- 29-10-1992: U.S. President George H. W. Bush signs the *Prescription Drug User Fee Act* in Washington, D.C., funding faster FDA drug reviews directly through pharmaceutical industry filing fees.
+- 1993 CE: Psychiatrist Peter D. Kramer publishes *Listening to Prozac* in New York City, coining *cosmetic psychopharmacology* for pills altering personality traits in people without severe depression.
+- 1994 CE: Scandinavian Simvastatin Survival Study Group reports in *The Lancet* that Merck's simvastatin (*Zocor*) reduces mortality in coronary patients, accelerating population-wide statin thresholds.
+- 22-12-1997: U.S. Food and Drug Administration approves Merck's oral finasteride (*Propecia*, 1 mg) in Washington, D.C. for cosmetic hair retention in healthy men.
+- 08-08-1997: U.S. Food and Drug Administration issues draft guidance permitting broadcast television direct-to-consumer drug advertisements without reading the entire risk insert aloud, leaving only the United States and New Zealand allowing such ads.
+- 27-03-1998: U.S. Food and Drug Administration approves Pfizer's sildenafil (*Viagra*) in Washington, D.C., turning erectile performance into a mass-marketed consumer pill.
+- 1999 CE: Pfizer launches television commercials featuring Bob Dole discussing erectile dysfunction alongside *Viagra* branding, normalizing intimate lifestyle conditions on network television.
+- 2000 CE: Anthropologist Joseph Dumit begins publishing fieldwork on *pharmaceutical grammar* and *drugs for life*, analyzing how risk-factor calculators turn healthy adults into chronic patients.
+- 2001 CE: AstraZeneca launches esomeprazole (*Nexium*) as Eli Lilly's *Prilosec* patent expires, marketing the single-enantiomer "purple pill" through heavy television ad spend.
+- 2002 CE: Medical journalist Ray Moynihan, Iona Heath, and David Henry publish *Selling Sickness: The Pharmaceutical Industry and Disease Mongering* in *The BMJ*, cataloging industry-funded awareness campaigns expanding diagnostic borders.
+- 09-07-2002: Women's Health Initiative investigators halt the estrogen-plus-progestin arm in *JAMA* after finding elevated breast-cancer and stroke risks, sharply curtailing decades of preventive hormone prescribing.
+- 08-12-2003: U.S. President George W. Bush signs the *Medicare Prescription Drug, Improvement, and Modernization Act* in Washington, D.C., launching Medicare Part D while barring federal price negotiation.
+- 30-09-2004: Merck voluntarily withdraws rofecoxib (*Vioxx*) worldwide after trial data confirm elevated heart-attack and stroke risk following heavy consumer advertising for arthritis pain.
+- 2004 CE: Sociologist Simon J. Williams, Jonathan Gabe, and Peter Davis organize *Sociology of Health & Illness* symposia formally defining *pharmaceuticalization* as the translation of human conditions into pharmaceutical interventions.
+- 2005 CE: Peter Conrad publishes *The Shifting Engines of Medicalization* in the *Journal of Health and Social Behavior*, identifying biotechnology firms, consumers, and managed care as primary drivers ahead of physicians.
+- 2006 CE: Anthropologist Adriana Petryna, Andrew Lakoff, and Arthur Kleinman edit *Global Pharmaceuticals: Ethics, Markets, Practices* in Durham, North Carolina, tracing clinical-trial offshoring and pill markets across Latin America and Asia.
+- 2007 CE: Peter Conrad publishes *The Medicalization of Society* in Baltimore, documenting adult ADHD, short stature, and sleepiness entering prescription markets.
+- 2008 CE: Anthropologist João Biehl publishes *Will to Live* analysis in *Public Culture*, documenting Brazil's universal antiretroviral rollout as state-mediated pharmaceutical citizenship.
+- 15-01-2009: Eli Lilly agrees to pay $1.415 billion in Washington, D.C. to resolve federal criminal and civil charges over off-label marketing of olanzapine (*Zyprexa*) for elderly dementia agitation.
+- 02-09-2009: Pfizer agrees to pay $2.3 billion in Washington, D.C. to settle federal allegations of illegal off-label promotion of valdecoxib (*Bextra*), ziprasidone, and pregabalin.
+- 23-03-2010: U.S. President Barack Obama signs the *Affordable Care Act* in Washington, D.C., enacting the Sunshine Act requiring public disclosure of drug-company payments to physicians.
+- 2011 CE: Simon J. Williams, Paul Martin, and Jonathan Gabe publish *The Pharmaceuticalisation of Society? A Framework for Analysis* in *Sociology of Health & Illness*, separating pharmaceuticalization from broader medicalization.
+- 02-07-2012: GlaxoSmithKline agrees to pay $3 billion in Washington, D.C. to settle federal charges covering off-label promotion of *Paxil* and *Wellbutrin* alongside withheld *Avandia* safety data.
+- 16-07-2012: U.S. Food and Drug Administration approves Gilead Sciences's emtricitabine-tenofovir (*Truvada*) in Washington, D.C. for HIV pre-exposure prophylaxis (PrEP), expanding daily antiviral prevention in HIV-negative adults.
+- 12-11-2013: American College of Cardiology and American Heart Association issue pooled-cohort cardiovascular risk calculators lowering thresholds for primary-prevention statin prescribing in asymptomatic adults.
+- 06-12-2013: U.S. Food and Drug Administration approves Gilead Sciences's sofosbuvir (*Sovaldi*) in Washington, D.C. at $84,000 per twelve-week hepatitis C course, resetting specialty drug pricing benchmarks.
+- 30-09-2014: Centers for Medicare & Medicaid Services launches the public *Open Payments* database in Baltimore, publishing consulting fees, meals, and speaker payments from drugmakers to U.S. doctors.
+- 18-08-2015: U.S. Food and Drug Administration approves Sprout Pharmaceuticals's flibanserin (*Addyi*) in Washington, D.C. for hypoactive sexual desire disorder in premenopausal women after advocacy campaigns funded by the sponsor.
+- 2015 CE: Turing Pharmaceuticals raises the U.S. list price of pyrimethamine (*Daraprim*) from $13.50 to $750 per tablet overnight, triggering congressional hearings on off-patent monopoly pricing.
+- 2016 CE: Mylan faces U.S. Senate hearings after raising list prices for epinephrine auto-injectors (*EpiPen*) past $600 per two-pack.
+- 2017 CE: Pharmacy benefit managers CVS Caremark, Express Scripts, and OptumRx consolidate over seventy percent of U.S. prescription claims processing, tying formulary placement to manufacturer rebates.
+- 2018 CE: Direct-to-consumer telehealth platforms Hims & Hers and Ro scale online asynchronous questionnaires shipping generic sildenafil and finasteride directly by mail.
+- 2019 CE: Purdue Pharma files for Chapter 11 bankruptcy in White Plains, New York amid thousands of municipal and state lawsuits alleging deceptive promotion of extended-release oxycodone (*OxyContin*) for routine non-cancer pain.
+- 2019 CE: U.S. Food and Drug Administration approves ViiV Healthcare's cabotegravir development path ahead of long-acting injectable HIV prevention replacing daily pills.
+- 2020 CE: U.S. Drug Enforcement Administration waives the Ryan Haight Act in-person exam requirement during the COVID-19 emergency, enabling app-based clinics to prescribe controlled stimulants by video.
+- 04-06-2021: U.S. Food and Drug Administration approves Novo Nordisk's high-dose semaglutide (*Wegovy*) in Washington, D.C. for chronic weight management, initiating mass pharmaceutical treatment of body weight.
+- 07-06-2021: U.S. Food and Drug Administration grants accelerated approval to Biogen's aducanumab (*Aduhelm*) in Washington, D.C. for early Alzheimer's disease despite advisory-committee opposition, prompting three panel resignations.
+- 2022 CE: Compounding pharmacies across the United States manufacture lower-cost copies of semaglutide and tirzepatide under FDA drug-shortage exemptions, selling injections through subscription wellness apps.
+- 16-08-2022: U.S. President Joe Biden signs the *Inflation Reduction Act* in Washington, D.C., authorizing Medicare for the first time to negotiate prices on selected top-spend prescription drugs.
+- 06-07-2023: U.S. Food and Drug Administration grants traditional approval to Eisai and Biogen's lecanemab (*Leqembi*) in Washington, D.C. for mild cognitive impairment and mild Alzheimer's dementia, expanding biomarker-driven infusion clinics.
+- 08-11-2023: U.S. Food and Drug Administration approves Eli Lilly's tirzepatide (*Zepbound*) in Washington, D.C. for chronic weight management alongside *Mounjaro* for type 2 diabetes.
+- 2023 CE: Eli Lilly launches its direct-to-consumer portal *LillyDirect* bypassing traditional retail pharmacies and pharmacy benefit managers to sell cash-pay vials directly to patients.
+- 2023 CE: Novo Nordisk's market capitalization surpasses Denmark's annual gross domestic product on global demand for *Ozempic* and *Wegovy*.
+- 2023 CE: Federal Trade Commission launches investigations into rebate walls and formulary exclusions operated by major U.S. pharmacy benefit managers.
+- 15-08-2024: Centers for Medicare & Medicaid Services announces negotiated maximum fair prices for the first ten Medicare Part D drugs including *Eliquis*, *Jardiance*, *Xarelto*, and *Januvia*.
+- 27-08-2024: Eli Lilly releases single-dose cash-pay vials of *Zepbound* through *LillyDirect*, expanding manufacturer-operated direct-to-patient sales.
+- 20-09-2024: Federal Trade Commission files an administrative complaint against Caremark Rx, Express Scripts, and OptumRx alleging artificial inflation of insulin list prices via rebate contracts.
+- 02-10-2024: U.S. Food and Drug Administration removes Eli Lilly's tirzepatide from its drug shortage list, triggering federal litigation by compounding pharmacies selling lower-priced copies.
+- 21-02-2025: U.S. Food and Drug Administration declares Novo Nordisk's semaglutide shortage resolved in Washington, D.C., phasing out routine mass compounding of copycat injections.
+- 05-03-2025: Novo Nordisk launches its own cash-pay direct-to-patient pharmacy portal *NovoCare Pharmacy* shipping *Wegovy* directly to uninsured and excluded patients.
+- 18-06-2025: U.S. Food and Drug Administration approves Gilead Sciences's twice-yearly injectable lenacapavir (*Yeztugo*) in Washington, D.C. for HIV pre-exposure prophylaxis, turning prevention into a biannual injection.
+- 09-09-2025: White House and FDA issue enforcement letters warning telehealth companies and drugmakers over deceptive direct-to-consumer social-media advertisements omitting side-effect disclosures.
+- 25-11-2025: Centers for Medicare & Medicaid Services publishes negotiated prices for fifteen additional Medicare Part D drugs including semaglutide (*Ozempic*, *Rybelsus*, and *Wegovy*).
+- 22-12-2025: U.S. Food and Drug Administration approves Novo Nordisk's oral semaglutide tablet for chronic weight management, shifting incretin therapy from weekly pens to daily pills.
+- 01-01-2026: First round of Medicare-negotiated maximum fair prices takes statutory effect across U.S. Part D prescription plans for ten high-expenditure drugs.
+- 2026 CE: Novo Nordisk launches daily oral *Wegovy* tablets across U.S. retail pharmacies and *NovoCare Pharmacy* cash channels.
+- 2026 CE: Eli Lilly submits global regulatory dossiers for oral non-peptide GLP-1 agonist orforglipron targeting daily pill-based weight and glycemic management without cold-chain refrigeration.
+- 2026 CE: Centers for Medicare & Medicaid Services selects the third annual cycle of high-spend Part D and Part B drugs for federal price negotiation.
+- 2026 CE: Drug Enforcement Administration implements updated telemedicine prescribing rules governing remote controlled-substance renewals for stimulants and buprenorphine.
+- 2026 CE: U.S. state Medicaid programs tighten prior-authorization criteria for anti-obesity incretin drugs to contain rising outpatient pharmacy budgets.
+- 2026 CE: Direct-to-consumer telehealth platforms Hims & Hers, Ro, and WeightWatchers Clinic integrate manufacturer cash-pay APIs following restrictions on compounded GLP-1 copies.
+- 2026 CE: European Medicines Agency and national health-technology assessors in Germany and Britain restrict public reimbursement of anti-amyloid Alzheimer's infusions to biomarker-confirmed early-stage registries.
+- 2026 CE: U.S. employer benefit consultants shift commercial pharmacy contracts toward transparent pass-through pricing models separating administrative fees from manufacturer rebates.
+- 2026 CE: Academic medical-sociology groups track global per-capita daily pill consumption across cardiometabolic, psychiatric, and preventive categories using WHO Anatomical Therapeutic Chemical defined daily dose datasets.

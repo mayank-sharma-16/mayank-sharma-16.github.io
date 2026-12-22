@@ -91,7 +91,6 @@ title: Organizations
 - Shanghai Benemae Pharmaceutical
 - Takeda Pharmaceutical
 
-
 ## Education and Research
 - Association for Multidisciplinary Education and Research in Substance use and Addiction (AMERSA)
 - Association of Recovery in Higher Education (ARHE)

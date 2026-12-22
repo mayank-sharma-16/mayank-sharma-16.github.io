@@ -569,6 +569,8 @@ title: Imperialism
 
 - 1768 CE: Virginia planter George Washington operates commercial whiskey and apple-brandy distilleries at Mount Vernon (expanded into one of America's largest distilleries in the 1790s), recording in his farm ledgers periodic whiskey and cider rations issued to enslaved harvest hands and artisans during grueling summer wheat reaping.
 
+- 1768 CE: Scottish planter John Quier inoculates hundreds of enslaved Africans on Worthy Park estate in Jamaica with live smallpox matter to test variolation mortality and timing without their legal consent.
+
 - 1769 CE: State-owned royal cigar and cigarette factories open in Mexico City, Querétaro, Puebla, and Guadalajara—employing over 17,000 workers (predominantly women) and transforming the Mexican tobacco estanco into the single largest revenue generator in New Spain, out-earning even silver mining taxes.
 
 - 1770 CE: Maryland planter Charles Carroll of Carrollton records in his Doughoregan Manor plantation accounts regular distributions of imported West Indian rum and locally cured tobacco twists to enslaved ironworkers and field hands to sustain winter labor morale.
@@ -622,6 +624,8 @@ title: Imperialism
 - 31-12-1799 CE: Bankrupted by endemic corruption, smuggling, and naval losses in the Fourth Anglo-Dutch War, the VOC is formally dissolved, and its territorial possessions and commodity monopolies are nationalized by the Dutch state as the Dutch East Indies.
 
 - 01-01-1800 CE: The Batavian Republic (Netherlands) assumes direct colonial rule over the Dutch East Indies, inheriting the Preanger forced coffee quotas and state opium tax farms (opiumpacht).
+
+- 1802 CE: French colonial physicians in Saint-Domingue and Guadeloupe test experimental yellow-fever bleedings and mercury purges on enslaved laborers and conscripted Black troops.
 
 - 1804 CE: Thanks to surging Bengal opium smuggling into Canton, Britain’s centuries-old silver trade deficit with China flips into a trade surplus for the first time, draining millions of silver dollars out of the Qing economy.
 
@@ -686,6 +690,8 @@ title: Imperialism
 - 1842 CE: Defeated by British naval power, the Qing court signs the Treaty of Nanjing, abolishing the Canton System and the Cohong tea monopoly, opening five treaty ports to direct foreign trade, and ceding Hong Kong. They also had to pay 21 million silver dollars in indemnities, with 6 million for the destroyed opium
 
 - 1844 CE: During the brutal pacification of Algeria against Emir Abdelkader, the French military begins issuing daily rations of high-proof absinthe mixed with water or wine to soldiers to prevent malaria, dysentery, and waterborne fevers—sparking an absinthe craze back in Paris when veterans return.
+
+- 1845 CE: Surgeon J. Marion Sims performs repeated experimental vesicovaginal fistula surgeries without anesthesia on enslaved women including Anarcha, Betsey, and Lucy in Montgomery, Alabama.
 
 - 1845 CE: Enslaved abolitionist Frederick Douglass publishes *Narrative of the Life of Frederick Douglass* in Boston, Massachusetts, exposing how Maryland slaveholders deliberately ply enslaved workers with whiskey between Christmas and New Year's Day so they associate freedom with drunkenness, nausea, and incapacitation rather than liberation.
 
@@ -771,6 +777,8 @@ title: Imperialism
 
 - 1882 CE: The Philippine Tobacco Monopoly officially ends on December 31 under Governor-General Fernando Primo de Rivera, replaced by the private Spanish-backed syndicate Compañía General de Tabacos de Filipinas (Tabacalera).
 
+- 1882 CE: British colonial medical officers in Bengal administer experimental cholera inoculations to indentured plantation workers and prisoners in Calcutta before safety standards exist.
+
 - 1885 CE: Belgian King Leopold II's Congo Free State administrators and concession companies import millions of liters of cheap European potato-spirit "trade gin" into the Congo Basin to barter with local chiefs for ivory, rubber, and forced labor.
 
 - 1885 CE: Alarmed that roughly one-third of all alcohol excise taxes are being lost to illicit distilling and tax fraud, Tsar Alexander III of Russia instructs Finance Minister Nikolai Bunge to draft a blueprint for a total state monopoly, a plan temporarily shelved due to fears of disrupting short-term treasury inflows.
@@ -782,6 +790,8 @@ title: Imperialism
 - 1893 CE: Japanese chemist Nagai Nagayoshi first synthesizes methamphetamine from ephedrine at Tokyo Imperial University, creating the synthetic compound that Imperial Japan will later weaponize during World War II.
 
 - 1893 CE: Russian Finance Minister Sergei Witte presents a sweeping proposal to the State Council on May 5 to replace the excise system with a comprehensive state liquor monopoly, arguing publicly that state control will standardize purity and curb binge drinking while privately securing an unbreakable revenue stream for industrialization.
+
+- 1894 CE: Waldemar Haffkine conducts mass experimental cholera vaccine trials among tea-estate laborers and slum residents in British-ruled Calcutta under colonial health authorization.
 
 - 1894 CE: Tsar Alexander III approves Witte's law establishing the State Vodka Monopoly (vinnaia monopoliia), making the Russian imperial government the sole legal purchaser, rectifier, bottler, and retailer of spirits across Russia and commissioning chemist Dmitri Mendeleev to standardize 40% ABV vodka quality.
 
@@ -805,11 +815,15 @@ title: Imperialism
 
 - 1901 CE: The state vodka monopoly completes its phased rollout across all of European Russia, employing tens of thousands of state clerks and turning the Ministry of Finance into the world's largest alcohol conglomerate.
 
+- 1901 CE: Walter Reed and the U.S. Army Yellow Fever Board conduct mosquito-bite transmission trials in occupied Havana, Cuba using paid Spanish immigrant laborers and enlisted soldiers.
+
 - 1902 CE: Net revenues from the Russian state vodka monopoly reach 341 million rubles, already surpassing land taxes and customs duties to become the single largest source of imperial income.
 
 - 1902 CE: Doumer's colonial Alcohol Régie grants a virtual monopoly to the French firm Société Française des Distilleries de l'Indochine (SFDIC), outlawing traditional Vietnamese village rice-wine brewing and imposing village consumption quotas enforced by armed customs police (douaniers).
 
 - 1903 CE: Transvaal Chamber of Mines and British South African colonial authorities in Johannesburg tolerate illicit *dagga* (cannabis) smoking and rationed sorghum beer (*tshwala*) inside closed compound barracks to pacify migrant African gold miners working deep underground.
+
+- 1903 CE: German colonial physician Robert Koch administers high-dose arsenical atoxyl injections to sleeping-sickness patients in internment camps across German East Africa and Uganda, blinding dozens of African subjects.
 
 - 1904 CE: The State Vodka Monopoly in Russia expands into Siberia along the newly constructed Trans-Siberian Railway (an infrastructure project largely financed by vodka revenues) while widespread drunkenness during troop mobilization hampers Russia's war effort in the Russo-Japanese War.
 
@@ -820,6 +834,10 @@ title: Imperialism
 - 1906 CE: Under growing moral pressure from British anti-opium reformers, the U.S., and Qing anti-drug campaigns, the British Parliament passes a resolution declaring the Indo-Chinese opium trade "morally indefensible."
 
 - 1906 CE: After prohibiting opium sales to Filipinos while maintaining a temporary colonial opium registration system, the U.S. government launches an international campaign against the Asian opium trade, proposing the first multinational narcotics conference to boost American diplomatic influence in Qing China.
+
+- 1906 CE: U.S. colonial physician Richard Pearson Strong injects twenty-four Filipino inmates at Bilibid Prison in Manila with cholera cultures contaminated by plague bacillus, killing thirteen prisoners.
+
+- 1907 CE: German colonial authorities intern Herero and Nama survivors on Shark Island near Lüderitz in German South West Africa, where physicians Eugen Fischer and Bofinger perform racial skull measurements and infectious-disease experiments.
 
 - 1907 CE: Britain and Qing China sign the Ten-Year Opium Agreement, committing Britain to reduce Indian opium exports to China by 10% annually provided China eradicates its own domestic poppy crops.
 
@@ -832,6 +850,8 @@ title: Imperialism
 - 1911 CE: Disputes over the Qing court's foreign-backed nationalization of railways, including lines funded by Sichuan tea and salt taxes, spark the Wuchang Uprising in Sichuan and Hubei, igniting the Xinhai Revolution that ends the Qing dynasty in 1912.
 
 - 1911 CE: Net state revenues from the vodka monopoly in Russia climb to 594 million rubles as state shops sell hundreds of millions of liters annually, prompting fierce debates in the State Duma where opposition deputies condemn the "drunken budget".
+
+- 1913 CE: Richard Pearson Strong conducts experimental beriberi diet-deprivation trials on prisoners at Bilibid Prison in Manila under U.S. insular government authority.
 
 - 1913 CE: Gross state vodka monopoly revenues in Russia hit an all-time peak of roughly 900 million rubles (accounting for 28% to 33% of the entire Russian Empire's operating budget and exceeding total state railway earnings), while illicit moonshine operations proliferate to an estimated one bootleg still for every ten households.
 
@@ -853,6 +873,8 @@ title: Imperialism
 
 - 1918 CE: During the Russian Civil War, the Council of People's Commissars issues decrees imposing harsh prison sentences and property confiscation for manufacturing or selling moonshine (samogon) to stop peasants from diverting scarce grain away from Red Army food requisitions.
 
+- 1919 CE: French colonial medical officers in French Equatorial Africa deploy mass prophylactic pentamidine and arsenical sleeping-sickness campaigns under Eugène Jamot using armed mobile squads.
+
 - 1919 CE: Japanese chemist Akira Ogata synthesizes crystalline methamphetamine hydrochloride, streamlining the compound into a water-soluble crystal form suitable for mass industrial production
 
 - 1919 CE: Ratification of the 18th Amendment inaugurates National Prohibition in the United States, while Washington pressures neighboring countries and maritime shipping powers through extraterritorial Coast Guard seizures and liquor treaties to enforce American temperance norms abroad.
@@ -863,6 +885,8 @@ title: Imperialism
 
 - 1924 CE: Following Lenin's death in January, the Soviet leadership raises the legal alcohol limit to 30% ABV in December as Joseph Stalin argues behind closed doors that reviving the state vodka monopoly is preferable to accepting foreign capitalist loans to fund Soviet industrialization.
 
+- 1924 CE: British colonial medical officers in Kenya and Tanganyika test experimental hookworm vermifuges including carbon tetrachloride on African railway laborers and prison inmates.
+
 - 1924 CE: Japanese Kwantung Army and South Manchuria Railway authorities establish state-backed opium monopolies in Dalian and Harbin (later expanded into the Manchukuo Opium Monopoly in 1932), deliberately distributing morphine and heroin across northern China to raise war revenues and weaken Chinese civilian resistance.
 
 - 1925 CE: On October 4, Stalin formally repeals prohibition and restores the full 40% ABV state vodka monopoly (Tsentrospirt), making the Soviet state the sole legal manufacturer and retailer of vodka to generate immediate capital for heavy industry and military buildup.
@@ -871,21 +895,33 @@ title: Imperialism
 
 - 1928 CE: Launching the First Five-Year Plan, Stalin instructs Soviet economic planners to systematically expand state vodka output rather than rely on Western credit, turning alcohol excise taxes into a primary funding engine for Soviet factories, dams, and armaments.
 
+- 1928 CE: Belgian colonial health authorities in the Belgian Congo require villagers in Kwango and Kasai to submit to experimental trypanosomiasis drug regimens enforced by territorial administrators.
+
 - 1929 CE: Following League of Nations scrutiny over Japanese narcotics smuggling in Asia, Tokyo reorganizes Taiwan's opium licensing system, claiming gradual suppression while quietly diverting surplus state-manufactured morphine and heroin into mainland China.
 
 - 1930 CE: Stalin sends explicit directives to Molotov urging the maximization of vodka production in Russia to finance military expansion, pushing state vodka revenues to roughly 12% to 20% of the total Soviet state budget during forced collectivization.
 
 - 09-1931 CE: The Japanese Kwantung Army stages the Mukden Incident and invades Manchuria, relying on Japanese continental adventurers ("tairiku ronin"), underworld traffickers, and narcotics networks to gather intelligence and finance covert operations.
 
+- 1931 CE: Rockefeller Institute physician Cornelius P. Rhoads writes a letter in San Juan, Puerto Rico boasting of transplanting cancer cells into Puerto Rican patients and killing eight, prompting an insular inquiry that clears him.
+
 - 03-1932 CE: Japan establishes the puppet state of Manchukuo and formally creates the Manchukuo Opium Monopoly Bureau in November, centralizing poppy cultivation, opium processing, and retail distribution to bankroll the puppet regime and Kwantung Army slush funds.
 
+- 1932 CE: U.S. Public Health Service opens the *Tuskegee Study of Untreated Syphilis in the Negro Male* in Macon County, Alabama, withholding curative treatment from roughly four hundred Black sharecroppers.
+
 - 1933 CE: Japanese forces seize Jehol (Rehe) Province (China's most productive region for opium) and incorporate its massive poppy harvests directly into the Manchukuo monopoly
+
+- 1933 CE: Canadian Department of Indian Affairs physician R. G. Ferguson administers experimental BCG tuberculosis vaccine to Indigenous infants on the Qu'Appelle reserves in Saskatchewan.
 
 - 1933 CE: U.S. consular reports note that Japanese-run drug houses in Shanghai surge from fewer than 5 to roughly 600 within months.
 
 - 1935 CE: Narcotics revenues account for roughly 50% to 55% of Manchukuo's total state earnings. Later, senior Japanese officials would testify that the puppet state "owed its entire existence" to its secret opium fund.
 
+- 1935 CE: Fascist Italian colonial medical units in occupied Ethiopia test sulfur mustard blister agents on Ethiopian civilians and soldiers to assess tissue burns and decontamination.
+
 - 07-1937 CE: Following the Marco Polo Bridge Incident and full-scale invasion of China, Imperial Japanese forces seize coastal ports and set up regional opium monopolies (such as the Mengjiang Opium Monopoly in Inner Mongolia under intelligence chief Kenji Doihara) to finance occupation armies and weaken Chinese civilian resistance.
+
+- 1937 CE: Japanese colonial health bureaus in Taiwan test experimental plague and typhus serums on Indigenous Atayal and Bunun detainees in mountain policing zones.
 
 - 1937 CE: Following the Japanese invasion of China, Japanese military Special Service Organs (*Tokumu Kikan*) in Nanjing, Shanghai, and Beijing reopen confiscated opium dens and distribute heroin-laced cigarettes ("Golden Bat" brand) to pacify occupied urban populations and fund puppet regimes.
 
@@ -893,7 +929,11 @@ title: Imperialism
 
 - 1939 CE: Following the outbreak of World War II and British naval blockades that cut off seaborne Indian and Iranian opium imports, French colonial authorities in Indochina aggressively expand domestic opium poppy cultivation among Hmong and Tai highland communities in northern Laos and Tonkin to keep the Opium Régie solvent.
 
+- 1939 CE: British colonial nutrition researchers under B. S. Platt conduct controlled vitamin-deficiency feeding experiments inside Nyasaland villages and prisons in southern Africa.
+
 - 1941 CE: Following the Nazi invasion of the Soviet Union in June, the State Defense Committee institutes the "frontline hundred grams" (narkomovskie sto gramm), issuing a daily 100-gram ration of state vodka to Red Army combat troops to numb fear, endure winter cold, and sustain morale on the Eastern Front.
+
+- 1941 CE: Vichy French colonial authorities in Algeria and Morocco intern North African Jews and political prisoners in Saharan labor camps where medical officers test typhus vaccines.
 
 - 1941 CE: After the attack on Pearl Harbor, the U.S. military includes packs of American cigarettes in daily K-rations and C-rations while issuing millions of Benzedrine (amphetamine) tablets to bomber crews, paratroopers, and infantrymen to sustain endurance during global amphibious and aerial campaigns.
 
@@ -905,23 +945,46 @@ title: Imperialism
 
 - 1942 CE: The Soviet command refines the military vodka ration policy, restricting daily 100-gram distributions strictly to frontline offensive units while awarding double rations (200 grams) to soldiers who destroy enemy tanks or hold key defensive positions.
 
+- 1942 CE: Canadian nutrition researchers Lionel Bradley Pett and Frederick Tisdall restrict milk and vitamins in Indigenous children at six Indian residential schools across Manitoba, Ontario, Alberta, and Nova Scotia.
+
+- 1943 CE: British Ministry of Supply and Indian Army chemical-warfare units expose hundreds of Indian colonial soldiers to sulfur mustard gas inside sealed chambers at Rawalpindi in British India to compare skin burns against British troops.
+
 - 1943 CE: Facing severe labor shortages on the home front, the Japanese government distributes massive quantities of Philopon over the counter and inside munitions factories, shipyards, and mines, promoting methamphetamine consumption as a patriotic duty to eliminate fatigue and maximize war output
 
 - 1944 CE: In October, as Allied forces close in on the home islands, Japan launches the Special Attack Units (kamikaze). Teenage suicide pilots are routinely issued methamphetamine tablets stamped with the imperial chrysanthemum crest ("Storming Tablets" / Tokkou-jo) mixed with green tea powder alongside ceremonial sake before one-way missions.
+
+- 1944 CE: Australian Army chemical-warfare researchers expose soldiers and Papuan carriers to mustard gas in tropical tent and jungle trials at Brook Island and Innisfail in Queensland.
 
 - 03-1945 CE: Japanese forces stage a coup against Vichy French authorities in Indochina and dismantle the colonial administration
 
 - 02-09-1945 CE: Ho Chi Minh reads the Vietnamese Declaration of Independence in Hanoi, explicitly indicting France for having "forced the use of opium and alcohol on the people to weaken our race".
 
+- 1945 CE: U.S. Navy and territorial health authorities test experimental dengue and scrub-typhus inoculations on Chamorro and Carolinian residents across occupied Guam and Saipan.
+
 - 1945 CE: Upon Japan's unconditional surrender in August, the dismantling of the Japanese Empire ends Tokyo's continental opium monopolies, while massive demobilized military stockpiles of Philopon flood Japanese civilian streets, igniting postwar Japan's first major methamphetamine epidemic
 
 - 1945 CE: Following the liberation of the Dutch East Indies and French Indochina, Indonesian and Vietnamese nationalist leaders formally abolish colonial state opium *régies* and the South African *dop* wine-wage system is condemned by postwar labor reformers (though persisting informally on Cape farms until late-20th-century legislation).
 
+- 01-10-1946: U.S. Public Health Service physician John Charles Cutler begins deliberately infecting Guatemalan prisoners, soldiers, and psychiatric patients with syphilis, gonorrhea, and chancroid in Guatemala City with Guatemalan ministry cooperation.
+
 - 1946 CE: Attempting to reconquer Indochina during the First Indochina War without sufficient metropolitan funding, French intelligence (SDECE) covertly revives the Indochinese opium monopoly under "Operation X", buying upland Hmong opium harvests and flying them to Saigon to fund anti-communist militias and secret police operations.
+
+- 1947 CE: British colonial medical officers in Malaya test experimental scrub-typhus chloramphenicol regimens on estate laborers and detainees during early insurgency operations.
+
+- 1948 CE: Canadian Indian Affairs nutritionists administer unenriched experimental flour blends to malnourished Cree and Ojibwe students at Cecilia Jeffrey and Shingwauk residential schools while withholding dental care.
+
+- 1948 CE: French colonial medical teams in Madagascar test experimental plague vaccines on Malagasy detainees following suppression of the nationalist uprising.
 
 - 1948 CE: Congress enacts the Marshall Plan (European Recovery Program), under which the U.S. government spends over $1 billion in aid funds to ship massive quantities of American surplus tobacco to war-torn Western Europe, deliberately displacing traditional Greek and Turkish leaf and locking European consumers into American cigarette brands.
 
+- 1949 CE: Australian authorities conduct malaria drug-toxicity trials on Indigenous and Papuan patients in Port Moresby under postwar territorial health administration.
+
+- 1949 CE: Soviet Ministry of Internal Affairs medical units test experimental radiation-sickness drugs on deported Baltic and Ukrainian prisoners inside Karaganda camp infirmaries in Kazakhstan.
+
 - 1950 CE: *Psychologie de la colonisation (Prospero and Caliban: The Psychology of Colonization)* by Octave Mannoni analyzes the psychological dependency complexes and projections operating between European colonizers and colonized populations in Madagascar
+
+- 1951 CE: U.S. Air Force Arctic Aeromedical Laboratory in Fairbanks, Alaska administers radioactive iodine-131 capsules to over one hundred Iñupiat and Athabascan Alaska Natives without informed consent to study thyroid cold adaptation.
+
 
 - 1951 CE: French airborne commandos (GCMA) directly organize Hmong poppy-growing guerrilla units in Laos and northwestern Vietnam, trading weapons and silver for raw opium transported on French military aircraft to counter Viet Minh supply lines.
 
@@ -929,11 +992,33 @@ title: Imperialism
 
 - 1952 CE: *Peau noire, masques blancs (Black Skin, White Masks)* by Frantz Fanon examines how colonial racism, linguistic imperialism, and cultural assimilation fracture identity and produce internalized alienation
 
+- 1953 CE: British Ministry of Supply detonates Totem nuclear tests at Emu Field in South Australia without evacuating Yankunytjatjara and Pitjantjatjara Aboriginal communities enveloped by black fallout mist.
+
+- 01-03-1954: U.S. Atomic Energy Commission detonates the fifteen-megaton Castle Bravo thermonuclear device at Bikini Atoll, showering Rongelap and Utirik Marshallese islanders in fallout before enrolling them into Project 4.1 human radiation studies.
+
 - 1954 CE: Following France's defeat at Dien Bien Phu and withdrawal from Indochina, the remnants of France's covert Laotian opium network are handed over to the United States CIA (later operating through Air America), while Corsican crime syndicates in Saigon and Marseille channel Southeast Asian morphine base into the post-war "French Connection" heroin pipeline.
 
 - 1954 CE: Under Public Law 480 (Food for Peace), Washington subsidizes global exports of American agricultural surpluses, including tens of millions of pounds of tobacco sold for local foreign currencies, using nicotine exports to build Cold War trade dependencies across developing nations.
 
+- 1955 CE: Gregory Pincus, John Rock, and G. D. Searle begin large-scale unapproved oral contraceptive trials of high-dose *Enovid* on working-class women in Río Piedras, Puerto Rico.
+
+- 1956 CE: British nuclear authorities conduct Buffalo atomic tests at Maralinga in South Australia on unceded Maralinga Tjarutja lands, exposing Aboriginal families to plutonium and fission products.
+
+- 1957 CE: U.S. Atomic Energy Commission repatriates displaced Rongelap islanders onto contaminated soil in the Marshall Islands to measure internal cesium-137 and strontium-90 uptake across human bodies.
+
+- 1957 CE: Soviet Ministry of Defense conducts nuclear tests at Semipalatinsk in Soviet Kazakhstan without relocating nearby Kazakh villagers, tracking acute and chronic radiation syndromes through Dispensary No. 4.
+
+- 1958 CE: Belgian colonial virologists led by Hilary Koprowski administer oral experimental CHAT polio vaccine to over 215,000 Congolese infants and adults in Ruzizi Valley across Belgian Congo and Ruanda-Urundi.
+
+- 1958 CE: U.S. Public Health Service conducts experimental trachoma and tuberculosis drug trials across Navajo and Hopi boarding schools in Arizona and New Mexico.
+
 - 1958 CE: Russian Premier Nikita Khrushchev launches the first post-Stalin anti-alcohol campaign, banning vodka sales in public catering outlets near factories and schools and raising retail prices to curb workplace absenteeism—though state reliance on alcohol taxes prevents deep supply cuts.
+
+- 1959 CE: French military engineers prepare Saharan nuclear test sites at Reggane in French Algeria while interning Algerian prisoners and nomads inside regional fallout zones.
+
+- 13-02-1960: France detonates *Gerboise Bleue* at Reggane in French Algeria, exposing French conscripts and Tuareg and Algerian residents to unannounced radioactive fallout during the Algerian War.
+
+- 1961 CE: U.S. Department of Defense initiates Operation Ranch Hand spraying Agent Orange and other dioxin-contaminated herbicides across rural South Vietnam, later measuring dioxin levels in Vietnamese blood and breast milk.
 
 - 1961 CE: *Les Damnes de la Terre (The Wretched of the Earth)* by Frantz Fanon documents clinical psychiatric cases from colonial Algeria and critiques French colonial psychiatry (such as the Algiers School) for pathologizing anti-colonial resistance
 
@@ -941,27 +1026,63 @@ title: Imperialism
 
 - 1962 CE: Algeria wins independence after an eight-year war, ending French settler control over North Africa's colonial wine industry—prompting Paris to nationalize Algerian wine imports briefly before restructuring metropolitan vineyards and transitioning colonial commercial influence into multinational beverage conglomerates (such as Pernod Ricard, formed in 1975).
 
+- 1962 CE: French nuclear authorities conduct underground Béryl testing at In Ekker in southern Algeria, venting radioactive lava and gas across Algerian laborers and military personnel.
+
+- 1963 CE: British and Australian Vixen B plutonium dispersion trials at Maralinga scatter twenty-two kilograms of plutonium across Pitjantjatjara hunting grounds before incomplete soil grading.
+
+- 1964 CE: U.S. Public Health Service and Indian Health Service physicians test experimental trachoma vaccines on Apache and Navajo schoolchildren at southwestern boarding schools.
+
+- 1965 CE: British colonial administration detaches the Chagos Archipelago from Mauritius to form the British Indian Ocean Territory and tests depopulation pressures ahead of forcibly expelling Chagossians to Mauritius and Seychelles.
+
 - 1965 CE: *A Dying Colonialism (L'An V de la revolution algerienne)* by Frantz Fanon analyzes how colonial medical and psychological institutions operate as instruments of state surveillance and cultural subjugation
 
+- 02-07-1966: France conducts its first atmospheric nuclear test *Aldébaran* at Moruroa Atoll in French Polynesia, dispersing iodine-131 fallout over inhabited Gambier and Tuamotu islands.
+
 - 1966 CE: Escalating the Vietnam War, the U.S. military dramatically expands stimulant distribution—issuing roughly 225 million tablets of dextroamphetamine (Dexedrine) to American troops between 1966 and 1969 for long-range reconnaissance patrols, night ambushes, and bombing runs.
+
+- 1967 CE: Emory University and Grady Memorial Hospital family-planning clinics in Atlanta enroll thousands of predominantly Black low-income women into investigational Depo-Provera contraceptive injection trials without written consent.
+
+- 1968 CE: U.S. Army and biomedical contractors test experimental plague and malaria prophylaxis regimens on Vietnamese villagers and detainees in Mekong Delta provinces.
 
 - 1968 CE: *Pedagogia do Oprimido (Pedagogy of the Oppressed)* by Paulo Freire introduces *conscientizacao* (critical consciousness) and critiques banking-model education and internalized oppressor consciousness, laying the foundation for liberation psychology
 
 - 1969 CE: Simultaneously during the Vietnam War, the CIA-backed airline Air America transports raw opium harvested by allied Hmong guerrilla armies in Laos to finance anti-communist ground operations against the Pathet Lao and North Vietnamese forces.
 
+- 1969 CE: South African Defence Force medical officers begin clandestine chemical-agent research in Pretoria precursor units targeting anti-apartheid liberation movements in southern Africa.
+
+- 1970 CE: Indian Health Service physicians perform thousands of tubal ligations on Native American women across Albuquerque, Phoenix, Aberdeen, and Oklahoma City hospitals under coercive consent forms tied to welfare threats.
+
 - 1971 CE: President Richard Nixon declares drug abuse "public enemy number one" in June, launching the modern War on Drugs, while removing cigarettes from standard military C-rations in 1975 as domestic public health consensus shifts.
 
 - 1972 CE: Under Leonid Brezhnev, the Central Committee issues new decrees restricting the sale of spirits over 30% ABV to daytime hours (11:00 AM to 7:00 PM) and sharply increasing retail prices; by the mid-1970s, alcohol excise taxes account for roughly one-third of all Soviet state budget revenues and cover virtually the entire official Soviet military budget.
 
+- 1972 CE: Investigative reporting by Jean Heller exposes the forty-year *Tuskegee Study of Untreated Syphilis in the Negro Male* in Macon County, Alabama, forcing termination of the study.
+
+- 1973 CE: Puerto Rican health ministry surveys document that roughly one-third of women of childbearing age on the island had been sterilized under U.S.-backed *La Operación* population-control programs.
+
 - 1973 CE: *The Death of White Sociology* edited by Joyce A. Ladner critiques mainstream Euro-American social and behavioral sciences for framing white middle-class norms as universal standards while pathologizing Black communities
+
+- 1974 CE: French atmospheric nuclear testing ends at Moruroa and Fangataufa in French Polynesia after forty-one open-air blasts whose thyroid-cancer toll among Polynesian residents stays classified for decades.
+
+- 1975 CE: Indian Prime Minister Indira Gandhi's Emergency government launches coercive vasectomy quotas across northern Indian states, performing over eight million sterilizations in rural and Dalit districts.
+
+- 1976 CE: U.S. General Accounting Office issues a report documenting 3,406 sterilizations of Native American women at four Indian Health Service service units over three years.
 
 - 1976 CE: *Even the Rat Was White: A Historical View of Psychology* by Robert V. Guthrie exposes the scientific racism, colonial anthropometry, and exclusionary institutional history of early Euro-American psychology
 
 - 1976 CE: *Filipino Psychology: Theory, Method, and Application (Sikolohiyang Pilipino)* by Virgilio Enriquez launches the indigenous psychology movement in the Philippines to dismantle American colonial frameworks and restore culturally grounded concepts like *kapwa*
 
+- 1979 CE: Rhodesian Central Intelligence Organisation and Selous Scouts deploy anthrax spores and cholera contamination in rural Tribal Trust Lands during the Bush War, infecting over ten thousand Zimbabwean villagers.
+
+- 1981 CE: South African Defence Force establishes *Project Coast* under cardiologist Wouter Basson in Pretoria to develop race-selective antifertility vaccines, cholera, and anthrax weapons aimed at Black South Africans.
+
 - 1982 CE: Newly appointed General Secretary Yuri Andropov introduces a cheaper, slightly lower-proof state vodka nicknamed "Andropovka" in September to undercut black-market moonshiners, win working-class popularity, and keep state alcohol cash flowing during Cold War military spending.
 
+- 1983 CE: U.S. Department of Energy declassifies partial Marshall Islands medical logs showing continued bone-marrow and thyroid sampling of Rongelap residents three decades after Castle Bravo.
+
 - 05-1985 CE: Two months after taking power, Mikhail Gorbachev launches a sweeping anti-alcohol campaign ("Suhoy Zakon"), slashing state vodka production by over 40%, bulldozing state vineyards across Moldova, Georgia, and Crimea, raising the drinking age to 21, and closing thousands of state liquor stores.
+
+- 1985 CE: Australian Royal Commission into British Nuclear Tests (McClelland Commission) publishes its report in Canberra confirming that British and Australian officials knowingly exposed Aboriginal communities at Emu Field and Maralinga.
 
 - 1985 CE: Under Section 301 of the U.S. Trade Act, the Reagan administration threatens punitive trade sanctions against Japan, Taiwan, South Korea, and Thailand unless they dismantle their state tobacco monopolies and open their domestic markets to aggressive advertising by American cigarette conglomerates like Philip Morris and R.J. Reynolds.
 
@@ -989,19 +1110,37 @@ title: Imperialism
 
 - 1992 CE: Russian President Boris Yeltsin abolishes the centuries-old state monopoly on alcohol production and trade in June as part of market "shock therapy," allowing unregulated private distilleries and cheap foreign imports to flood Russia and causing state alcohol tax share to plummet below 4% of federal revenue.
 
-- 1993 CE: Recognizing the catastrophic fiscal loss, Yeltsin issues a presidential decree attempting to restore a state monopoly on spirit production, but regional governors and organized crime syndicates retain control over local distilleries throughout the 1990s.
+- 1993 CE: Recognizing the catastrophic fiscal loss, Yeltsin issues a presidential decree attempting to restore a state monopoly on spirit production, but regional governors and organized crime syndicates retain control over local distilleries
+
+- 1993 CE: U.S. Department of Energy releases records exposing the Arctic Aeromedical Laboratory iodine-131 experiments on Alaska Native villagers after reporter Eileen Welsome's radiation disclosures.
+
+- 1994 CE: Institute of Medicine convenes hearings in Fairbanks, Alaska documenting lack of informed consent in Cold War thyroid radioiodine dosing of Iñupiat and Gwich'in residents.
 
 - 1994 CE: *Writings for a Liberation Psychology* by Ignacio Martin-Baro (edited posthumously by Adrianne Aron and Shawn Corne) introduces English-speaking audiences to decolonial critiques of mainstream clinical and social psychology
 
+- 1995 CE: South African Truth and Reconciliation Commission opens hearings in Cape Town exposing *Project Coast* biological-weapon plots and antifertility vaccine research directed by Wouter Basson.
+
+- 1996 CE: Pfizer conducts an unapproved clinical trial of the antibiotic trovafloxacin (*Trovan*) on two hundred Nigerian children during a meningitis epidemic in Kano, Nigeria, resulting in eleven child deaths.
+
+- 16-05-1997: U.S. President Bill Clinton issues a formal federal apology at the White House to surviving participants and families of the Tuskegee syphilis study.
+
 - 1997 CE: *Inventing the Psychological: Toward a Cultural History of Emotional Life in America* edited by Joel Pfister and Nancy Schnog historicizes Western psychological categories as culturally specific inventions rather than universal human realities
+
+- 1998 CE: U.S. Congress authorizes partial radiological remediation and healthcare settlements for Rongelap and Enewetak atoll communities in the Marshall Islands.
 
 - 1999 CE: *Decolonizing Methodologies: Research and Indigenous Peoples* by Linda Tuhiwai Smith critiques Western behavioral and social research paradigms for extracting data from Indigenous communities while reinforcing imperial power structures
 
-- 2000 CE: Upon becoming president, Vladimir Putin creates the state-owned enterprise Rosspirtprom in May, deploying interior ministry troops and federal regulators to seize regional distilleries from powerful governors and mayors (such as Moscow Mayor Yuri Luzhkov) and recentralize alcohol revenues under the Kremlin.
+- 05-2000 CE: Upon becoming president, Vladimir Putin creates the state-owned enterprise Rosspirtprom, deploying interior ministry troops and federal regulators to seize regional distilleries from powerful governors and mayors (such as Moscow Mayor Yuri Luzhkov) and recentralize alcohol revenues under the Kremlin.
 
 - 2000 CE: President Bill Clinton signs Plan Colombia into law, channeling billions of dollars in U.S. military hardware, intelligence, and aerial herbicide spraying into South America, combining coca eradication with counterinsurgency warfare against FARC guerrillas.
 
+- 2001 CE: Kano State families file federal Alien Tort Statute litigation in New York against Pfizer over unauthorized *Trovan* dosing of Nigerian children.
+
+- 2002 CE: British Ministry of Defence faces High Court group litigation brought by British, Fijian, and New Zealand nuclear-test veterans exposed at Christmas Island and Maralinga.
+
 - 2003 CE: Following the U.S.-led invasion of Iraq and ongoing operations in Afghanistan, the U.S. Air Force continues issuing dextroamphetamine "go pills" to fighter and bomber pilots on long-duration sorties, drawing international scrutiny after the 2002 Tarnak Farm friendly-fire incident before transitioning toward modafinil.
+
+- 2004 CE: Declassified Kazakh health archives document elevated leukemia and congenital malformations across villages bordering the former Soviet Semipalatinsk nuclear test polygon.
 
 - 2004 CE: *Indigenous and Cultural Psychology: Understanding People in Context* edited by Uichol Kim, Kuo-Shu Yang, and Kwang-Kuo Hwang challenges the uncritical global export of Euro-American psychological theories and establishes non-Western indigenous frameworks
 
@@ -1015,28 +1154,88 @@ title: Imperialism
 
 - 2009 CE: Facing a demographic crisis in which alcohol-related causes drive premature male mortality, Putin approves a national anti-alcohol strategy raising minimum retail vodka prices, banning night sales, and outlawing alcohol advertising.
 
+- 2009 CE: Pfizer reaches a $75 million settlement with Kano State authorities in Nigeria to resolve criminal and civil claims stemming from the *Trovan* meningitis trial.
+
+- 01-10-2010: Wellesley College historian Susan M. Reverby uncovers John Charles Cutler's archived Guatemala infection notebooks, prompting U.S. Secretary of State Hillary Clinton and President Barack Obama to apologize to Guatemala.
+
 - 2010 CE: Amidst global economic recovery pressures, Russian Finance Minister Alexei Kudrin publicly urges Russian citizens to drink and smoke more to help fund state social spending through excise taxes.
 
+- 2011 CE: Presidential Commission for the Study of Bioethical Issues publishes *Ethically Impossible: STD Research in Guatemala from 1946 to 1948* in Washington, D.C., documenting 1,308 exposed Guatemalan subjects and eighty-three deaths.
+
 - 2012 CE: *"Decolonizing Psychology: An Introduction"* by Glenn Adams et al. in *Journal of Social Issues* systematically outlines how coloniality persists in psychological science through epistemic violence, individualist bias, and pathologization of resistance
+
+- 16-07-2013: Food historian Ian Mosby publishes archival evidence in *Histoire sociale / Social History* exposing Canadian federal nutrition experiments on nearly one thousand Indigenous children inside residential schools and northern reserves.
+
+- 2013 CE: French Ministry of Defense declassifies fallout maps from Saharan and Polynesian nuclear tests showing iodine-131 exposure across Tahiti and the Gambier Islands.
 
 - 2013 CE: *Psychopolitics: Neoliberalism and New Technologies of Power* (published in English 2017) by Byung-Chul Han critiques how modern Western psychology and self-optimization culture internalize external domination into self-exploitation
 
 - 2014 CE: Following Western sanctions after Russia's annexation of Crimea and a sharp drop in global oil prices, Putin orders a freeze and subsequent reduction in the state minimum retail price of vodka in December to maintain public morale and prevent consumers from fleeing to untaxed black-market moonshine.
 
+- 2014 CE: British and Australian archives release records confirming Rawalpindi mustard-gas chamber tests comparing skin reactions of Indian colonial troops against British soldiers.
+
+- 2015 CE: Truth and Reconciliation Commission of Canada publishes its final report in Ottawa documenting the residential-school nutrition experiments as part of cultural genocide.
+
+- 2015 CE: Guatemalan victims file a federal lawsuit in Baltimore against Johns Hopkins University, Bristol-Myers Squibb, and the Rockefeller Foundation over the Guatemala syphilis experiments.
+
 - 2015 CE: *"Decolonizing Psychological Science"* by Glenn Adams, Ignacio Dobles, Luis H. Gomez, Tugce Kurtis, and Ludwin E. Molina in *Journal of Social and Political Psychology* identifies concrete decolonial strategies to challenge Eurocentric hegemony in research methods and curricula
+
+- 2016 CE: French Parliament amends the Morin Law easing radiation-exposure compensation thresholds for French Polynesian civilians living downwind of Moruroa and Fangataufa.
+
+- 2016 CE: Marshall Islands Nuclear Claims Tribunal documents over $2 billion in unpaid radiation-injury and land-loss awards owed to Marshallese communities.
 
 - 2017 CE: *Coloniality of Power and Hegemonic Psychology* by Sunil Bhatia (*Decolonizing Psychology: Globalization, Social Justice, and Indian Youth Identities*) examines how Western developmental and clinical psychology operates as a neo-colonial tool in the Global South
 
+- 2017 CE: U.S. federal judge in Maryland allows Guatemala infection survivors' lawsuit against Johns Hopkins University and Bristol-Myers Squibb to proceed toward discovery.
+
+- 2018 CE: Investigative journalists in France publish *Toxique* calculations estimating that roughly 110,000 French Polynesian residents absorbed reportable fallout doses during French nuclear tests.
+
 - 2018 CE: *Decoloniality and Epistemic Justice in Contemporary Community Psychology* edited by Christopher C. Sonn and colleagues critiques mainstream community psychology for reproducing settler-colonial power relations
+
+- 2019 CE: Johns Hopkins University and Bristol-Myers Squibb reach confidential settlements resolving claims by Guatemalan survivors infected by U.S. Public Health Service researchers.
+
+- 2020 CE: Algerian and French historians launch joint archival requests seeking full burial and fallout logs from Reggane and In Ekker Saharan nuclear test grounds.
 
 - 2020 CE: *Decolonizing Therapy: Oppression, Historical Trauma, and Politicizing Your Practice* by Jennifer Mullan challenges apolitical, individualistic Western psychotherapy models and centers ancestral, anti-colonial healing frameworks
 
 - 2021 CE: *"Towards a Decolonial Psychology: Defining and Confronting Coloniality in Psychological Science"* by S.M. Pillay and colleagues in *South African Journal of Psychology* maps ongoing colonial legacies in African and global psychological training, testing, and clinical practice
 
+- 2021 CE: French President Emmanuel Macron visits Papeete, Tahiti and acknowledges that France owes a debt to French Polynesia for atmospheric nuclear tests without issuing a formal apology.
+
+- 2022 CE: U.S. Congress expands Radiation Exposure Compensation Act debates to consider downwind Indigenous communities in New Mexico, Arizona, and Utah omitted from earlier statutes.
+
+- 2022 CE: Medical historians in Montgomery, Alabama reopen archival reviews around Anarcha, Betsey, and Lucy alongside monuments honoring enslaved women subjected to J. Marion Sims's surgeries.
+
 - 2022 CE: Following Russia's full-scale invasion of Ukraine and sweeping Western economic sanctions, the Kremlin raises alcohol excise taxes alongside domestic spirit production quotas, pushing legal vodka output and state excise collections upward to help finance wartime military expenditures.
 
 - 2023 CE: *"Decolonizing Psychological Science: Beyond the WEIRD Acronym"* by Glenn Adams et al. in *Annual Review of Psychology* argues that merely diversifying WEIRD samples fails if researchers continue imposing colonial Euro-American theoretical frameworks on global populations
 
+- 2023 CE: Republic of the Marshall Islands signs a renewed Compact of Free Association agreement with the United States omitting full settlement of Nuclear Claims Tribunal judgments.
+
+- 2023 CE: South African researchers publish archival audits documenting unresolved biomedical sample inventories from apartheid-era *Project Coast* facilities.
+
+- 2023 CE: Canadian Indigenous health boards in Manitoba and Saskatchewan digitize nutrition-experiment medical records returned from federal archives to survivor families.
+
 - 2023 CE: Although SEITA is now foreign-owned, the French state retains a strict retail distribution monopoly through roughly 23,500 state-licensed tobacconists (buralistes) operating under French Customs authority—with government reports finding that while tobacco and alcohol taxes generate tens of billions of euros annually, total public healthcare and social costs exceed €250 billion.
 
+- 2024 CE: U.S. Senate passes legislation extending and expanding Radiation Exposure Compensation Act eligibility to New Mexico Trinity downwinders and uranium miners before House leaders decline a floor vote.
+
+- 2024 CE: French National Assembly parliamentary commission opens hearings in Paris and Papeete auditing medical-compensation rejections among French Polynesian nuclear-test claimants.
+
+- 2024 CE: Australian heritage agencies complete updated plutonium soil surveys across Maralinga Tjarutja lands in South Australia tracking residual contamination zones.
+
+- 04-07-2025: U.S. President Donald Trump signs federal reconciliation legislation reauthorizing and expanding the *Radiation Exposure Compensation Act* to cover New Mexico, Idaho, Montana, and additional downwind counties.
+
+- 2025 CE: French parliamentary inquiry publishes recommendations in Paris calling for presumption of causation for twenty-three radiation-linked cancers across French Polynesia.
+
+- 2025 CE: Algerian parliamentary committees renew diplomatic demands in Algiers for French cleanup funding and full coordinates of buried radioactive waste at Reggane and In Ekker.
+
 - 2025 CE: The United States invokes synthetic opioid (fentanyl) precursor trafficking as a primary national-security justification to impose sweeping emergency trade tariffs on China, Mexico, and Canada, weaponizing global narcotics enforcement directly within modern trade and geopolitical statecraft.
+
+- 2026 CE: Republic of the Marshall Islands National Nuclear Commission presents updated thyroid and multi-generational health surveillance findings from Rongelap and Utirik atoll clinics.
+
+- 2026 CE: University of Manitoba and National Centre for Truth and Reconciliation archivists catalog medical files from the six residential schools involved in federal nutrition experiments.
+
+- 2026 CE: UK National Archives releases declassified Colonial Office medical files documenting postwar sleeping-sickness and malaria drug trials across East and West Africa.
+
+- 2026 CE: World Health Organization ethics committees incorporate historical colonial-trial case studies from Guatemala, Rawalpindi, and Kano into updated international clinical-research oversight manuals.

@@ -24,7 +24,7 @@ import Comments from "./Comments"
 import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import GlobalTimeline from "./GlobalTimeline"
-
+import RssFeedBox from "./RssFeedBox"
 export {
   ArticleTitle,
   Content,
@@ -51,5 +51,6 @@ export {
   Comments,
   Flex,
   ConditionalRender,
-  GlobalTimeline
+  GlobalTimeline,
+  RssFeedBox 
 }

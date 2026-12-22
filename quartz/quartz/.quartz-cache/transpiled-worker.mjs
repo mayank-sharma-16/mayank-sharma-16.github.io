@@ -12354,59 +12354,59 @@ var FileTrieNode = class _FileTrieNode {
     this.displayNameOverride = name;
   }
   get slug() {
-    const path14 = joinSegments(...this.slugSegments);
+    const path15 = joinSegments(...this.slugSegments);
     if (this.isFolder) {
-      return joinSegments(path14, "index");
+      return joinSegments(path15, "index");
     }
-    return path14;
+    return path15;
   }
   get slugSegment() {
     return this.slugSegments[this.slugSegments.length - 1];
   }
-  makeChild(path14, file) {
-    const fullPath = [...this.slugSegments, path14[0]];
+  makeChild(path15, file) {
+    const fullPath = [...this.slugSegments, path15[0]];
     const child = new _FileTrieNode(fullPath, file);
     this.children.push(child);
     return child;
   }
-  insert(path14, file) {
-    if (path14.length === 0) {
+  insert(path15, file) {
+    if (path15.length === 0) {
       throw new Error("path is empty");
     }
     this.isFolder = true;
-    const segment = path14[0];
-    if (path14.length === 1) {
+    const segment = path15[0];
+    if (path15.length === 1) {
       if (segment === "index") {
         this.data ??= file;
       } else {
-        this.makeChild(path14, file);
+        this.makeChild(path15, file);
       }
-    } else if (path14.length > 1) {
-      const child = this.children.find((c) => c.slugSegment === segment) ?? this.makeChild(path14, void 0);
+    } else if (path15.length > 1) {
+      const child = this.children.find((c) => c.slugSegment === segment) ?? this.makeChild(path15, void 0);
       const fileParts = file.filePath.split("/");
-      child.fileSegmentHint = fileParts.at(-path14.length);
-      child.insert(path14.slice(1), file);
+      child.fileSegmentHint = fileParts.at(-path15.length);
+      child.insert(path15.slice(1), file);
     }
   }
   // Add new file to trie
   add(file) {
     this.insert(file.slug.split("/"), file);
   }
-  findNode(path14) {
-    if (path14.length === 0 || path14.length === 1 && path14[0] === "index") {
+  findNode(path15) {
+    if (path15.length === 0 || path15.length === 1 && path15[0] === "index") {
       return this;
     }
-    return this.children.find((c) => c.slugSegment === path14[0])?.findNode(path14.slice(1));
+    return this.children.find((c) => c.slugSegment === path15[0])?.findNode(path15.slice(1));
   }
-  ancestryChain(path14) {
-    if (path14.length === 0 || path14.length === 1 && path14[0] === "index") {
+  ancestryChain(path15) {
+    if (path15.length === 0 || path15.length === 1 && path15[0] === "index") {
       return [this];
     }
-    const child = this.children.find((c) => c.slugSegment === path14[0]);
+    const child = this.children.find((c) => c.slugSegment === path15[0]);
     if (!child) {
       return void 0;
     }
-    const childPath = child.ancestryChain(path14.slice(1));
+    const childPath = child.ancestryChain(path15.slice(1));
     if (!childPath) {
       return void 0;
     }
@@ -12454,7 +12454,7 @@ var FileTrieNode = class _FileTrieNode {
    * @returns array containing folder state for trie
    */
   getFolderPaths() {
-    return this.entries().filter(([_, node]) => node.isFolder).map(([path14, _]) => path14);
+    return this.entries().filter(([_, node]) => node.isFolder).map(([path15, _]) => path15);
   }
 };
 
@@ -13278,8 +13278,8 @@ var Head_default = /* @__PURE__ */ __name((() => {
     const description = fileData.frontmatter?.socialDescription ?? fileData.frontmatter?.description ?? unescapeHTML(fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description);
     const { css, js, additionalHead } = externalResources;
     const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`);
-    const path14 = url.pathname;
-    const baseDir = fileData.slug === "404" ? path14 : pathToRoot(fileData.slug);
+    const path15 = url.pathname;
+    const baseDir = fileData.slug === "404" ? path15 : pathToRoot(fileData.slug);
     const iconPath = joinSegments(baseDir, "static/icon.png");
     const socialUrl = fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug);
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
@@ -14566,27 +14566,193 @@ semanticBadge.textContent = "Keyword only";
   return GlobalTimeline;
 }), "default");
 
+// quartz/components/RssFeedBox.tsx
+import { jsx as jsx38, jsxs as jsxs22 } from "preact/jsx-runtime";
+var RssFeedBox_default = /* @__PURE__ */ __name((() => {
+  const RssFeedBox = /* @__PURE__ */ __name(({ fileData }) => {
+    if (fileData.slug !== "index") return null;
+    return /* @__PURE__ */ jsxs22("section", { id: "rss-aggregator-section", className: "rss-aggregator", children: [
+      /* @__PURE__ */ jsxs22("div", { className: "rss-aggregator-header", children: [
+        /* @__PURE__ */ jsx38("h2", { children: "Aggregated Feeds" }),
+        /* @__PURE__ */ jsx38("span", { id: "rss-feed-meta", className: "rss-meta" })
+      ] }),
+      /* @__PURE__ */ jsxs22("div", { className: "rss-controls", children: [
+        /* @__PURE__ */ jsx38(
+          "input",
+          {
+            type: "search",
+            id: "rss-search-input",
+            placeholder: "Search aggregated RSS entries..."
+          }
+        ),
+        /* @__PURE__ */ jsx38("select", { id: "rss-source-filter", "aria-label": "Filter by feed source", children: /* @__PURE__ */ jsx38("option", { value: "", children: "All feeds" }) })
+      ] }),
+      /* @__PURE__ */ jsx38("div", { id: "rss-feed-list", children: /* @__PURE__ */ jsx38("p", { className: "rss-meta", children: "Loading feeds..." }) })
+    ] });
+  }, "RssFeedBox");
+  RssFeedBox.afterDOMLoaded = `
+    document.addEventListener("nav", async () => {
+      const listEl = document.getElementById("rss-feed-list");
+      const searchEl = document.getElementById("rss-search-input");
+      const sourceEl = document.getElementById("rss-source-filter");
+      const metaEl = document.getElementById("rss-feed-meta");
+      if (!listEl || !searchEl || !sourceEl || !metaEl) return;
+
+      let data;
+      try {
+        const res = await fetch("./static/rss-feed.json");
+        if (!res.ok) throw new Error("Feed JSON unavailable");
+        data = await res.json();
+      } catch {
+        listEl.innerHTML = "<p class='rss-meta'>No aggregated feed items yet.</p>";
+        return;
+      }
+
+      const feeds = Array.isArray(data.feeds) ? data.feeds : [];
+      const items = Array.isArray(data.items) ? data.items : [];
+
+      sourceEl.innerHTML = '<option value="">All feeds</option>';
+      feeds.forEach((f) => {
+        const opt = document.createElement("option");
+        opt.value = f.feedUrl;
+        opt.textContent = f.title;
+        sourceEl.appendChild(opt);
+      });
+
+      function render() {
+        const q = searchEl.value.trim().toLowerCase();
+        const selectedFeed = sourceEl.value;
+        const filtered = items.filter((item) => {
+          if (selectedFeed && item.feedUrl !== selectedFeed) return false;
+          if (!q) return true;
+          const hay = (item.title + " " + item.summary + " " + item.feedTitle).toLowerCase();
+          return hay.includes(q);
+        });
+
+        metaEl.textContent = feeds.length + " feeds \xB7 " + filtered.length + " items";
+        listEl.innerHTML = "";
+
+        if (filtered.length === 0) {
+          listEl.innerHTML = "<p class='rss-meta'>No matching feed items.</p>";
+          return;
+        }
+
+        const ul = document.createElement("ul");
+        ul.className = "rss-item-list";
+
+        filtered.slice(0, 30).forEach((item) => {
+          const li = document.createElement("li");
+          li.className = "rss-item";
+
+          const a = document.createElement("a");
+          a.href = item.link;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.className = "external rss-item-title";
+          a.textContent = item.title;
+          li.appendChild(a);
+
+          const sub = document.createElement("div");
+          sub.className = "rss-item-meta";
+          sub.textContent = item.feedTitle + (item.pubDate ? " \xB7 " + item.pubDate : "");
+          li.appendChild(sub);
+
+          if (item.summary) {
+            const p = document.createElement("p");
+            p.className = "rss-item-summary";
+            p.textContent = item.summary;
+            li.appendChild(p);
+          }
+
+          ul.appendChild(li);
+        });
+
+        listEl.appendChild(ul);
+      }
+
+      searchEl.addEventListener("input", render);
+      sourceEl.addEventListener("change", render);
+      render();
+    });
+  `;
+  RssFeedBox.css = `
+    .rss-aggregator {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--lightgray);
+    }
+    .rss-aggregator-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .rss-controls {
+      display: flex;
+      gap: 0.5rem;
+      margin: 0.75rem 0 1rem;
+      flex-wrap: wrap;
+    }
+    #rss-search-input,
+    #rss-source-filter {
+      padding: 0.4rem 0.65rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 6px;
+      background: var(--light);
+      color: var(--dark);
+      font-size: 0.9rem;
+    }
+    #rss-search-input {
+      flex: 1 1 220px;
+    }
+    .rss-item-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+    .rss-item {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--lightgray);
+    }
+    .rss-item-title {
+      font-weight: 600;
+    }
+    .rss-item-meta,
+    .rss-meta {
+      font-size: 0.82rem;
+      color: var(--gray);
+    }
+    .rss-item-summary {
+      margin: 0.25rem 0 0;
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+  `;
+  return RssFeedBox;
+}), "default");
+
 // quartz/components/scripts/pagechat.inline.ts
 var pagechat_inline_default = "";
 
 // quartz/components/PageChat.tsx
-import { jsx as jsx38, jsxs as jsxs22 } from "preact/jsx-runtime";
+import { jsx as jsx39, jsxs as jsxs23 } from "preact/jsx-runtime";
 var PageChat = /* @__PURE__ */ __name(() => {
-  return /* @__PURE__ */ jsxs22("div", { id: "page-chat-root", children: [
-    /* @__PURE__ */ jsx38("button", { id: "page-chat-toggle", "aria-label": "Ask this page", children: "Ask Page AI" }),
-    /* @__PURE__ */ jsxs22("div", { id: "page-chat-panel", hidden: true, children: [
-      /* @__PURE__ */ jsxs22("div", { id: "page-chat-header", children: [
-        /* @__PURE__ */ jsx38("strong", { children: "Ask About This Page" }),
-        /* @__PURE__ */ jsx38("button", { id: "page-chat-close", "aria-label": "Close", children: "\u2715" })
+  return /* @__PURE__ */ jsxs23("div", { id: "page-chat-root", children: [
+    /* @__PURE__ */ jsx39("button", { id: "page-chat-toggle", "aria-label": "Ask this page", children: "Ask Page AI" }),
+    /* @__PURE__ */ jsxs23("div", { id: "page-chat-panel", hidden: true, children: [
+      /* @__PURE__ */ jsxs23("div", { id: "page-chat-header", children: [
+        /* @__PURE__ */ jsx39("strong", { children: "Ask About This Page" }),
+        /* @__PURE__ */ jsx39("button", { id: "page-chat-close", "aria-label": "Close", children: "\u2715" })
       ] }),
-      /* @__PURE__ */ jsx38("div", { id: "page-chat-status", children: 'Click "Load Model" to enable local Q&A (~750 MB one-time cache).' }),
-      /* @__PURE__ */ jsxs22("div", { id: "page-chat-progress-wrap", hidden: true, children: [
-        /* @__PURE__ */ jsx38("progress", { id: "page-chat-progress", value: "0", max: "100" }),
-        /* @__PURE__ */ jsx38("span", { id: "page-chat-progress-detail", children: "0 MB" })
+      /* @__PURE__ */ jsx39("div", { id: "page-chat-status", children: 'Click "Load Model" to enable local Q&A (~750 MB one-time cache).' }),
+      /* @__PURE__ */ jsxs23("div", { id: "page-chat-progress-wrap", hidden: true, children: [
+        /* @__PURE__ */ jsx39("progress", { id: "page-chat-progress", value: "0", max: "100" }),
+        /* @__PURE__ */ jsx39("span", { id: "page-chat-progress-detail", children: "0 MB" })
       ] }),
-      /* @__PURE__ */ jsx38("div", { id: "page-chat-answer" }),
-      /* @__PURE__ */ jsxs22("form", { id: "page-chat-form", children: [
-        /* @__PURE__ */ jsx38(
+      /* @__PURE__ */ jsx39("div", { id: "page-chat-answer" }),
+      /* @__PURE__ */ jsxs23("form", { id: "page-chat-form", children: [
+        /* @__PURE__ */ jsx39(
           "input",
           {
             id: "page-chat-input",
@@ -14595,7 +14761,7 @@ var PageChat = /* @__PURE__ */ __name(() => {
             disabled: true
           }
         ),
-        /* @__PURE__ */ jsx38("button", { id: "page-chat-submit", type: "submit", children: "Load Model" })
+        /* @__PURE__ */ jsx39("button", { id: "page-chat-submit", type: "submit", children: "Load Model" })
       ] })
     ] })
   ] });
@@ -14647,9 +14813,9 @@ var Game2048_default = /* @__PURE__ */ __name((() => Game2048), "default");
 var coachstudio_inline_default = "";
 
 // quartz/components/CoachStudio.tsx
-import { jsx as jsx39 } from "preact/jsx-runtime";
+import { jsx as jsx40 } from "preact/jsx-runtime";
 var CoachStudio = /* @__PURE__ */ __name(() => {
-  return /* @__PURE__ */ jsx39("div", { id: "coach-studio-mount" });
+  return /* @__PURE__ */ jsx40("div", { id: "coach-studio-mount" });
 }, "CoachStudio");
 CoachStudio.afterDOMLoaded = coachstudio_inline_default;
 CoachStudio.css = `
@@ -14701,6 +14867,66 @@ var AkariGame = /* @__PURE__ */ __name(() => {
 AkariGame.afterDOMLoaded = akari_inline_default;
 var AkariGame_default = /* @__PURE__ */ __name((() => AkariGame), "default");
 
+// quartz/components/scripts/arkanoid.inline.ts
+var arkanoid_inline_default = "";
+
+// quartz/components/ArkanoidGame.tsx
+var ArkanoidGame = /* @__PURE__ */ __name(() => {
+  return null;
+}, "ArkanoidGame");
+ArkanoidGame.afterDOMLoaded = arkanoid_inline_default;
+var ArkanoidGame_default = /* @__PURE__ */ __name((() => ArkanoidGame), "default");
+
+// quartz/components/scripts/asteroids.inline.ts
+var asteroids_inline_default = "";
+
+// quartz/components/AsteroidsGame.tsx
+var AsteroidsGame = /* @__PURE__ */ __name(() => {
+  return null;
+}, "AsteroidsGame");
+AsteroidsGame.afterDOMLoaded = asteroids_inline_default;
+var AsteroidsGame_default = /* @__PURE__ */ __name((() => AsteroidsGame), "default");
+
+// quartz/components/scripts/backgammon.inline.ts
+var backgammon_inline_default = "";
+
+// quartz/components/BackgammonGame.tsx
+var BackgammonGame = /* @__PURE__ */ __name(() => {
+  return null;
+}, "BackgammonGame");
+BackgammonGame.afterDOMLoaded = backgammon_inline_default;
+var BackgammonGame_default = /* @__PURE__ */ __name((() => BackgammonGame), "default");
+
+// quartz/components/scripts/battleship.inline.ts
+var battleship_inline_default = "";
+
+// quartz/components/BattleshipGame.tsx
+var BattleshipGame = /* @__PURE__ */ __name(() => {
+  return null;
+}, "BattleshipGame");
+BattleshipGame.afterDOMLoaded = battleship_inline_default;
+var BattleshipGame_default = /* @__PURE__ */ __name((() => BattleshipGame), "default");
+
+// quartz/components/scripts/block-stacker.inline.ts
+var block_stacker_inline_default = "";
+
+// quartz/components/BlockStackerGame.tsx
+var BlockStackerGame = /* @__PURE__ */ __name(() => {
+  return null;
+}, "BlockStackerGame");
+BlockStackerGame.afterDOMLoaded = block_stacker_inline_default;
+var BlockStackerGame_default = /* @__PURE__ */ __name((() => BlockStackerGame), "default");
+
+// quartz/components/scripts/game-of-life.inline.ts
+var game_of_life_inline_default = "";
+
+// quartz/components/GameOfLifeSim.tsx
+var GameOfLifeSim = /* @__PURE__ */ __name(() => {
+  return null;
+}, "GameOfLifeSim");
+GameOfLifeSim.afterDOMLoaded = game_of_life_inline_default;
+var GameOfLifeSim_default = /* @__PURE__ */ __name((() => GameOfLifeSim), "default");
+
 // quartz.layout.ts
 import { h } from "preact";
 var sharedPageComponents = {
@@ -14730,6 +14956,34 @@ var sharedPageComponents = {
     ConditionalRender_default({
       component: AkariGame_default(),
       condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/akari", "condition")
+    }),
+    ConditionalRender_default({
+      component: ArkanoidGame_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/arkanoid", "condition")
+    }),
+    ConditionalRender_default({
+      component: AsteroidsGame_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/asteroids", "condition")
+    }),
+    ConditionalRender_default({
+      component: BackgammonGame_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/backgammon", "condition")
+    }),
+    ConditionalRender_default({
+      component: BattleshipGame_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/battleship", "condition")
+    }),
+    ConditionalRender_default({
+      component: RssFeedBox_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "index", "condition")
+    }),
+    ConditionalRender_default({
+      component: BlockStackerGame_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "tools/block-stacker", "condition")
+    }),
+    ConditionalRender_default({
+      component: GameOfLifeSim_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "simulations/conways-game-of-life", "condition")
     }),
     ConditionalRender_default({
       component: Graph_default({
@@ -15162,7 +15416,7 @@ var FolderPage = /* @__PURE__ */ __name((userOpts) => {
 
 // quartz/plugins/emitters/contentIndex.tsx
 import { toHtml as toHtml2 } from "hast-util-to-html";
-import { jsx as jsx40 } from "preact/jsx-runtime";
+import { jsx as jsx41 } from "preact/jsx-runtime";
 var defaultOptions20 = {
   enableSiteMap: true,
   enableRSS: true,
@@ -15273,7 +15527,7 @@ var ContentIndex = /* @__PURE__ */ __name((opts) => {
       if (opts?.enableRSS) {
         return {
           additionalHead: [
-            /* @__PURE__ */ jsx40(
+            /* @__PURE__ */ jsx41(
               "link",
               {
                 rel: "alternate",
@@ -15783,7 +16037,7 @@ var NotFoundPage = /* @__PURE__ */ __name(() => {
       const cfg = ctx.cfg.configuration;
       const slug = "404";
       const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`);
-      const path14 = url.pathname;
+      const path15 = url.pathname;
       const notFound = i18n(cfg.locale).pages.error.title;
       const [tree, vfile] = defaultProcessedContent({
         slug,
@@ -15791,7 +16045,7 @@ var NotFoundPage = /* @__PURE__ */ __name(() => {
         description: notFound,
         frontmatter: { title: notFound, tags: [] }
       });
-      const externalResources = pageResources(path14, resources);
+      const externalResources = pageResources(path15, resources);
       const componentData = {
         ctx,
         fileData: vfile.data,
@@ -16160,6 +16414,213 @@ var TimelineEmitter = /* @__PURE__ */ __name(() => {
   };
 }, "TimelineEmitter");
 
+// quartz/plugins/emitters/rssAggregator.ts
+import { visit as visit8 } from "unist-util-visit";
+import fs9 from "fs";
+import path13 from "path";
+var ORIGIN_RECHECK_MS = 1e3 * 60 * 60 * 24 * 7;
+var FEED_PATHS = ["/feed", "/rss", "/rss.xml", "/atom.xml", "/feed.xml", "/index.xml"];
+var MAX_TOTAL_ITEMS = 120;
+var MAX_ITEMS_PER_FEED = 8;
+function decodeEntities(input) {
+  return input.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+}
+__name(decodeEntities, "decodeEntities");
+function getTagContent(block, tag) {
+  const re = new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`, "i");
+  const match = block.match(re);
+  return match ? decodeEntities(match[1]) : "";
+}
+__name(getTagContent, "getTagContent");
+function getAtomLink(block) {
+  const alt = block.match(/<link[^>]*rel=["']alternate["'][^>]*href=["']([^"']+)["'][^>]*>/i);
+  if (alt) return alt[1];
+  const plain = block.match(/<link[^>]*href=["']([^"']+)["'][^>]*>/i);
+  return plain ? plain[1] : "";
+}
+__name(getAtomLink, "getAtomLink");
+function looksLikeFeed(xml) {
+  return /<(rss|feed|rdf:RDF)(\s|>)/i.test(xml.slice(0, 1200));
+}
+__name(looksLikeFeed, "looksLikeFeed");
+function parseFeedXml(xml, feedUrl, fallbackTitle) {
+  const channelTitle = getTagContent(xml, "title") || fallbackTitle;
+  const items = [];
+  const isAtom = /<feed(\s|>)/i.test(xml.slice(0, 800)) && !/<rss(\s|>)/i.test(xml.slice(0, 800));
+  const blockRegex = isAtom ? /<entry(?:\s[^>]*)?>([\s\S]*?)<\/entry>/gi : /<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi;
+  let match;
+  while ((match = blockRegex.exec(xml)) !== null && items.length < MAX_ITEMS_PER_FEED) {
+    const block = match[1];
+    const title = getTagContent(block, "title") || "Untitled";
+    const link = (isAtom ? getAtomLink(block) : getTagContent(block, "link")).trim();
+    const rawDate = getTagContent(block, "pubDate") || getTagContent(block, "published") || getTagContent(block, "updated") || getTagContent(block, "dc:date");
+    const parsedTs = rawDate ? Date.parse(rawDate) : NaN;
+    const timestamp = Number.isNaN(parsedTs) ? 0 : parsedTs;
+    const rawSummary = getTagContent(block, "description") || getTagContent(block, "summary") || getTagContent(block, "content");
+    if (!link.startsWith("http://") && !link.startsWith("https://")) continue;
+    items.push({
+      title,
+      link,
+      pubDate: timestamp ? new Date(timestamp).toISOString().slice(0, 10) : "",
+      timestamp,
+      summary: rawSummary.slice(0, 220),
+      feedTitle: channelTitle,
+      feedUrl
+    });
+  }
+  return { title: channelTitle, items };
+}
+__name(parseFeedXml, "parseFeedXml");
+async function fetchWithTimeout(url, timeoutMs = 4500) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent": "QuartzRssAggregator/1.0",
+        Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.8"
+      }
+    });
+    return res.ok ? res : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+__name(fetchWithTimeout, "fetchWithTimeout");
+async function discoverFeedForOrigin(origin) {
+  const homeRes = await fetchWithTimeout(origin);
+  if (homeRes) {
+    const contentType = homeRes.headers.get("content-type") || "";
+    const body = await homeRes.text();
+    if (contentType.includes("xml") || looksLikeFeed(body)) {
+      return origin;
+    }
+    const linkRegex = /<link\b[^>]*>/gi;
+    let tagMatch;
+    while ((tagMatch = linkRegex.exec(body)) !== null) {
+      const tag = tagMatch[0];
+      if (!/rel=["'][^"']*alternate[^"']*["']/i.test(tag)) continue;
+      if (!/type=["']application\/(rss|atom)\+xml["']/i.test(tag)) continue;
+      const hrefMatch = tag.match(/href=["']([^"']+)["']/i);
+      if (!hrefMatch) continue;
+      try {
+        const candidate = new URL(hrefMatch[1], origin).href;
+        const feedRes = await fetchWithTimeout(candidate);
+        if (feedRes && looksLikeFeed(await feedRes.text())) {
+          return candidate;
+        }
+      } catch {
+      }
+    }
+  }
+  for (const suffix of FEED_PATHS) {
+    const candidate = origin + suffix;
+    const res = await fetchWithTimeout(candidate, 3e3);
+    if (!res) continue;
+    const text = await res.text();
+    if (looksLikeFeed(text)) {
+      return candidate;
+    }
+  }
+  return null;
+}
+__name(discoverFeedForOrigin, "discoverFeedForOrigin");
+var RssAggregatorEmitter = /* @__PURE__ */ __name(() => {
+  return {
+    name: "RssAggregatorEmitter",
+    async *emit({ argv }, content) {
+      const originSources = /* @__PURE__ */ new Map();
+      for (const [tree, file] of content) {
+        const slug = file.data.slug ?? "";
+        const root = tree;
+        visit8(root, "element", (node) => {
+          if (node.tagName !== "a") return;
+          const href = typeof node.properties?.href === "string" ? node.properties.href : "";
+          if (!href.startsWith("http://") && !href.startsWith("https://")) return;
+          try {
+            const parsed = new URL(href);
+            if (parsed.hostname === "localhost" || parsed.hostname === "127.0.0.1") return;
+            const origin = parsed.origin;
+            if (!originSources.has(origin)) {
+              originSources.set(origin, /* @__PURE__ */ new Set());
+            }
+            if (slug) originSources.get(origin).add(slug);
+          } catch {
+          }
+        });
+      }
+      const cacheDir = path13.resolve(".quartz-cache");
+      const cacheFile = path13.join(cacheDir, "rss-cache.json");
+      let cache = { checkedOrigins: {}, feeds: {}, items: [] };
+      try {
+        const parsed = JSON.parse(await fs9.promises.readFile(cacheFile, "utf-8"));
+        cache = {
+          checkedOrigins: parsed.checkedOrigins ?? {},
+          feeds: parsed.feeds ?? {},
+          items: parsed.items ?? []
+        };
+      } catch {
+      }
+      const now = Date.now();
+      for (const [origin, slugs] of originSources.entries()) {
+        const prev = cache.checkedOrigins[origin];
+        const stale = !prev || now - prev.checkedAt > ORIGIN_RECHECK_MS;
+        const feedUrl = stale ? await discoverFeedForOrigin(origin) : prev.feedUrl;
+        cache.checkedOrigins[origin] = { feedUrl, checkedAt: stale ? now : prev.checkedAt };
+        if (feedUrl) {
+          const existing = cache.feeds[feedUrl];
+          const mergedSources = Array.from(
+            /* @__PURE__ */ new Set([...existing?.discoveredFrom ?? [], ...Array.from(slugs)])
+          );
+          cache.feeds[feedUrl] = {
+            feedUrl,
+            siteOrigin: origin,
+            siteTitle: existing?.siteTitle ?? new URL(origin).hostname,
+            discoveredFrom: mergedSources,
+            lastChecked: existing?.lastChecked ?? 0
+          };
+        }
+      }
+      const freshItems = [];
+      for (const feed of Object.values(cache.feeds)) {
+        const res = await fetchWithTimeout(feed.feedUrl);
+        if (!res) continue;
+        const xml = await res.text();
+        if (!looksLikeFeed(xml)) continue;
+        const parsed = parseFeedXml(xml, feed.feedUrl, feed.siteTitle);
+        feed.siteTitle = parsed.title;
+        feed.lastChecked = now;
+        freshItems.push(...parsed.items);
+      }
+      const deduped = /* @__PURE__ */ new Map();
+      for (const item of [...freshItems, ...cache.items]) {
+        if (!deduped.has(item.link)) {
+          deduped.set(item.link, item);
+        }
+      }
+      const sortedItems = Array.from(deduped.values()).sort((a, b) => b.timestamp - a.timestamp).slice(0, MAX_TOTAL_ITEMS);
+      cache.items = sortedItems;
+      await fs9.promises.mkdir(cacheDir, { recursive: true });
+      await fs9.promises.writeFile(cacheFile, JSON.stringify(cache));
+      const payload = {
+        feeds: Object.values(cache.feeds).map((f) => ({
+          title: f.siteTitle,
+          feedUrl: f.feedUrl
+        })),
+        items: sortedItems
+      };
+      const staticDir = joinSegments(argv.output, "static");
+      const outputPath = joinSegments(staticDir, "rss-feed.json");
+      await fs9.promises.mkdir(staticDir, { recursive: true });
+      await fs9.promises.writeFile(outputPath, JSON.stringify(payload));
+      yield outputPath;
+    }
+  };
+}, "RssAggregatorEmitter");
+
 // quartz.config.ts
 var config = {
   configuration: {
@@ -16250,7 +16711,8 @@ var config = {
       NotFoundPage(),
       // Comment out CustomOgImages to speed up build time
       CustomOgImages(),
-      TimelineEmitter()
+      TimelineEmitter(),
+      RssAggregatorEmitter()
     ]
   }
 };
@@ -16284,7 +16746,7 @@ var PerfTimer = class {
 
 // quartz/processors/parse.ts
 import { read } from "to-vfile";
-import path13 from "path";
+import path14 from "path";
 import workerpool from "workerpool";
 
 // quartz/util/log.ts
@@ -16316,7 +16778,7 @@ function createFileParser(ctx, fps) {
           file.value = plugin.textTransform(ctx, file.value.toString());
         }
         file.data.filePath = file.path;
-        file.data.relativePath = path13.posix.relative(argv.directory, file.path);
+        file.data.relativePath = path14.posix.relative(argv.directory, file.path);
         file.data.slug = slugifyFilePath(file.data.relativePath);
         const ast = processor.parse(file);
         const newAst = await processor.run(ast, file);
@@ -16355,7 +16817,7 @@ Failed to process html \`${file.data.filePath}\``, err);
 __name(createMarkdownParser, "createMarkdownParser");
 
 // quartz/util/sourcemap.ts
-import fs9 from "fs";
+import fs10 from "fs";
 import { fileURLToPath } from "url";
 var options = {
   // source map hack to get around query param
@@ -16364,7 +16826,7 @@ var options = {
     if (source.includes(".quartz-cache")) {
       let realSource = fileURLToPath(source.split("?", 2)[0] + ".map");
       return {
-        map: fs9.readFileSync(realSource, "utf8")
+        map: fs10.readFileSync(realSource, "utf8")
       };
     } else {
       return null;
