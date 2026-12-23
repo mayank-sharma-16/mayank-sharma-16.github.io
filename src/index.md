@@ -21,8 +21,10 @@ title: MankNotes
     - [[recovery-dharma|Recovery Dharma]]
     - [[smart-recovery|SMART Recovery]]
   - [[people|People]]
+  - [[spirituality|Religion & Spirituality]]
   - [[technology|Technology]]
   - [[television-and-film|Television & Film]]
+  - [[therapy|Therapy]]
 
 ## Recently Modified
 

@@ -69,27 +69,32 @@ title: Organizations
 - Anesta Corporation
 - AstraZeneca
 - Bayer
+- Boehringer Ingelheim
 - Bristol Myers Squibb
 - Cephalon
 - Dainippon Pharmaceutical Company
 - DuPont Pharmaceuticals
 - Eli Lilly
 - Endo Laboratories
+- Gilead Sciences
 - Glaxo Wellcome
-- GSK
+- GlaxoSmithKline (GSK)
 - Hoshi Pharmaceutical
 - Janssen Pharmaceutica
 - Johnson & Johnson
   - McNeil Laboratories
 - Merck
 - Novartis
+- Novo Nordisk
 - Pfizer
 - Purdue Pharma
+- Regeneron Pharmaceuticals
 - Roche
 - Sankyo
 - Sanofi
 - Shanghai Benemae Pharmaceutical
 - Takeda Pharmaceutical
+- Vertex Pharmaceuticals
 
 ## Education and Research
 - Association for Multidisciplinary Education and Research in Substance use and Addiction (AMERSA)

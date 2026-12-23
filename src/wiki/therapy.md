@@ -2,6 +2,247 @@
 title: Therapy
 ---
 
+# List
+
+## Behavioral and Cognitive
+
+### Behavior Therapy (First Wave)
+- [[classical-conditioning|Classical conditioning]]
+  - Systematic desensitization (Joseph Wolpe)
+  - Flooding and implosive therapy
+  - Aversion therapy
+- Operant conditioning lineages
+  - Applied Behavior Analysis (ABA)
+  - Contingency management
+  - Token economy programs
+  - Habit Reversal Training (HRT)
+  - Comprehensive Behavioral Intervention for Tics (CBIT)
+  - Functional Analytic Psychotherapy (FAP)
+- Exposure lineages
+  - Exposure and Response Prevention (ERP)
+  - Prolonged Exposure (PE)
+  - Interoceptive exposure
+- Behavioral Activation (BA)
+  - Brief Behavioral Activation Treatment for Depression (BATD)
+
+### Cognitive and Cognitive-Behavioral Therapy (Second Wave)
+- Rational Emotive Behavior Therapy (REBT, Albert Ellis)
+- Beckian Cognitive Therapy (Aaron T. Beck)
+  - Standard Cognitive Behavioral Therapy (CBT)
+  - Cognitive Therapy for Psychosis (CBTp)
+  - Cognitive Behavioral Therapy for Insomnia (CBT-I)
+  - Enhanced Cognitive Behavior Therapy for Eating Disorders (CBT-E)
+  - Trauma-Focused Cognitive Behavioral Therapy (TF-CBT)
+- Cognitive Processing Therapy (CPT)
+- Problem-Solving Therapy (PST)
+- Self-Instructional Training and Stress Inoculation Training (Donald Meichenbaum)
+- Schema Therapy (Jeffrey Young)
+
+### Contextual Behavioral and Mindfulness-Based Therapies (Third Wave)
+- Acceptance and Commitment Therapy (ACT, Steven C. Hayes)
+  - Focused Acceptance and Commitment Therapy (fACT)
+- Dialectical Behavior Therapy (DBT, Marsha Linehan)
+  - Radically Open Dialectical Behavior Therapy (RO-DBT, Thomas Lynch)
+  - DBT for PTSD (DBT-PTSD)
+- Mindfulness-Based Interventions
+  - Mindfulness-Based Stress Reduction (MBSR, Jon Kabat-Zinn)
+  - Mindfulness-Based Cognitive Therapy (MBCT, Segal, Williams, Teasdale)
+  - Mindfulness-Based Relapse Prevention (MBRP)
+- Metacognitive Therapy (MCT, Adrian Wells)
+- Compassion-Focused Therapy (CFT, Paul Gilbert)
+- Inference-Based Cognitive Behavioral Therapy (I-CBT)
+- Process-Based Therapy (PBT)
+
+## Body-Oriented, Somatic, and Neurobiological
+
+### Reichian and Neo-Reichian Body Psychotherapy
+- Vegetotherapy and Orgonomy (Wilhelm Reich)
+- Bioenergetic Analysis (Alexander Lowen)
+- Biosynthesis (David Boadella)
+- Biodynamic Psychology (Gerda Boyesen)
+- Core Energetics (John Pierrakos)
+- Radix (Charles Kelley)
+
+### Trauma-Focused Somatic Therapies
+- Somatic Experiencing (SE, Peter Levine)
+- Sensorimotor Psychotherapy (Pat Ogden)
+- Trauma Releasing Exercises (TRE, David Berceli)
+- NeuroAffective Relational Model (NARM, Laurence Heller)
+
+### Movement, Posture, and Interoceptive Modalities
+- Hakomi Method (Ron Kurtz)
+- Dance/Movement Therapy (DMT)
+- Authentic Movement
+- Feldenkrais Method (Functional Integration and Awareness Through Movement)
+- Alexander Technique
+- Rolfing (Structural Integration)
+
+### Bilateral, Neurofeedback, and Autonomic Regulation
+- Eye Movement Desensitization and Reprocessing (EMDR, Francine Shapiro)
+  - Attachment-Focused EMDR (Laurel Parnell)
+- Brainspotting (David Grand)
+- Accelerated Resolution Therapy (ART)
+- Neurofeedback (EEG biofeedback)
+  - Infra-Low Frequency (ILF) neurofeedback
+  - Alpha-theta training
+- HRV Biofeedback and Polyvagal-informed clinical protocols (Safe and Sound Protocol)
+
+## Constructivist, Narrative, and Postmodern
+
+### Narrative Therapy
+- Re-authoring and externalizing conversations (Michael White and David Epston)
+- Collective narrative practice (Tree of Life, Team of Life)
+
+### Solution-Focused Brief Therapy (SFBT)
+- Milwaukee brief therapy lineage (Steve de Shazer and Insoo Kim Berg)
+- Solution-Oriented Therapy (Bill O'Hanlon)
+
+### Constructivist and Collaborative Therapies
+- Personal Construct Therapy (George Kelly)
+- Coherence Therapy (Bruce Ecker and Laurel Hulley)
+- Collaborative-Dialogic Therapy (Harlene Anderson and Harry Goolishian)
+- Open Dialogue (Jaakko Seikkula, Western Lapland)
+- Reflecting Team model (Tom Andersen)
+
+## Contemplative and East Asian Clinical Lineages
+
+### Japanese Clinical Therapies
+- Morita Therapy (Shoma Morita)
+- Naikan Therapy (Ishin Yoshimoto)
+- Dohsa-hou (Gosaku Naruse)
+
+### Buddhist-Derived and Contemplative Clinical Systems
+- Contemplative Psychotherapy (Karuna Training / Naropa lineage)
+- Mindful Self-Compassion (MSC, Kristin Neff and Christopher Germer)
+- Internal Family Systems–informed contemplative protocols
+
+## Expressive and Creative Arts Therapies
+
+### Visual Art Therapy
+- Psychodynamic art therapy (Margaret Naumburg)
+- Art as therapy (Edith Kramer)
+- Expressive Therapies Continuum (ETC)
+
+### Music Therapy
+- Nordoff-Robbins Music Therapy (Creative Music Therapy)
+- Guided Imagery and Music (Bonny Method, GIM)
+- Neurologic Music Therapy (NMT)
+
+### Drama and Action Therapies
+- Psychodrama (Jacob L. Moreno)
+  - Sociodrama
+- Drama Therapy
+  - Developmental Transformations (DvT, David Read Johnson)
+  - Role Method (Robert Landy)
+- Playback Theatre
+
+### Bibliotherapy and Writing Therapies
+- Expressive Writing protocol (James Pennebaker)
+- Poetry Therapy
+- Clinical bibliotherapy
+
+## Humanistic, Existential, and Experiential
+
+### Person-Centered Lineage
+- Person-Centered (Client-Centered) Therapy (Carl Rogers)
+- Focusing-Oriented Psychotherapy (Eugene Gendlin)
+- Pre-Therapy (Garry Prouty)
+
+### Gestalt Lineage
+- Gestalt Therapy (Fritz Perls, Laura Perls, Paul Goodman)
+  - Cleveland Institute relational Gestalt
+  - Dialogic Gestalt
+
+### Emotion-Focused Lineage
+- Emotion-Focused Therapy (EFT, Leslie Greenberg and Robert Elliott)
+- Accelerated Experiential Dynamic Psychotherapy (AEDP, Diana Fosha)
+
+### Existential and Phenomenological Therapies
+- Daseinsanalysis (Ludwig Binswanger and Medard Boss)
+- Logotherapy (Viktor Frankl)
+- Existential-Humanistic Therapy (Rollo May and James Bugental)
+- British School of Existential Analysis (Emmy van Deurzen and Ernesto Spinelli)
+
+### Transpersonal and Psychedelic-Assisted Psychotherapies
+- Transpersonal Psychotherapy (Stanislav Grof and Anthony Sutich)
+  - Holotropic Breathwork
+- Psychosynthesis (Roberto Assagioli)
+- Psychedelic-Assisted Therapy protocols
+  - MDMA-Assisted Therapy (MAPS protocol)
+  - Psilocybin-Assisted Therapy (Johns Hopkins and Imperial College protocols)
+  - Ketamine-Assisted Psychotherapy (KAP)
+
+## Psychodynamic and Psychoanalytic
+
+### Classical Drive and Ego Psychology
+- Freudian Psychoanalysis (Sigmund Freud)
+- Ego Psychology (Anna Freud, Heinz Hartmann, Erik Erikson)
+- Modern Psychoanalysis (Hyman Spotnitz)
+
+### Object Relations
+- Kleinian Psychoanalysis (Melanie Klein)
+  - Bionian field and container-contained lineage (Wilfred Bion)
+- British Independent Group (Donald Winnicott, W. R. D. Fairbairn, Michael Balint)
+- Transference-Focused Psychotherapy (TFP, Otto Kernberg)
+
+### Self Psychology and Relational Psychoanalysis
+- Self Psychology (Heinz Kohut)
+  - Intersubjective Systems Theory (Robert Stolorow and George Atwood)
+- Interpersonal Psychoanalysis (Harry Stack Sullivan, Clara Thompson, Erich Fromm)
+- Relational Psychoanalysis (Stephen Mitchell, Jessica Benjamin, Lewis Aron)
+
+### Structural and Post-Structural Psychoanalysis
+- Lacanian Psychoanalysis (Jacques Lacan)
+  - École de la Cause freudienne
+  - World Association of Psychoanalysis
+
+### Individual and Archetypal Depth Psychologies
+- Adlerian Individual Psychology (Alfred Adler)
+- Jungian Analytical Psychology (Carl Jung)
+  - Classical Zurich school
+  - Developmental London school (Michael Fordham)
+  - Archetypal Psychology (James Hillman)
+
+### Short-Term, Attachment, and Mentalization-Based Psychodynamic Therapies
+- Intensive Short-Term Dynamic Psychotherapy (ISTDP, Habib Davanloo)
+- Short-Term Anxiety-Provoking Psychotherapy (Peter Sifneos)
+- Time-Limited Dynamic Psychotherapy (TLDP, Hans Strupp and Jeffrey Binder)
+- Mentalization-Based Treatment (MBT, Peter Fonagy and Anthony Bateman)
+- Dynamic Interpersonal Therapy (DIT)
+- Panic-Focused Psychodynamic Psychotherapy (PFPP)
+- Child-Parent Psychotherapy (CPP, Alicia Lieberman)
+
+## Systemic, Family, and Couples
+
+### First-Order Family Systems
+- Bowen Family Systems Theory (Murray Bowen)
+- Structural Family Therapy (Salvador Minuchin)
+- Strategic Family Therapy
+  - Mental Research Institute (MRI) Brief Therapy (Don Jackson, Paul Watzlawick, John Weakland)
+  - Haley-Madanes Strategic Family Therapy (Jay Haley and Cloé Madanes)
+- Contextual Family Therapy (Ivan Boszormenyi-Nagy)
+- Experiential Family Therapy
+  - Human Validation Process Model (Virginia Satir)
+  - Symbolic-Experiential Family Therapy (Carl Whitaker)
+
+### Second-Order and Post-Milan Family Systems
+- Milan Systemic Family Therapy (Mara Selvini Palazzoli, Luigi Boscolo, Gianfranco Cecchin, Giuliana Prata)
+- Internal Family Systems (IFS, Richard Schwartz)
+
+### Couples and Relational Systems
+- Emotionally Focused Couples Therapy (EFCT, Sue Johnson)
+- Gottman Method Couples Therapy (John and Julie Gottman)
+- Integrative Behavioral Couple Therapy (IBCT, Andrew Christensen and Neil Jacobson)
+- Imago Relationship Therapy (Harville Hendrix)
+- Psychobiological Approach to Couple Therapy (PACT, Stan Tatkin)
+
+### Ecological and Community Systems
+- Multisystemic Therapy (MST, Scott Henggeler)
+- Multidimensional Family Therapy (MDFT, Howard Liddle)
+- Functional Family Therapy (FFT, James Alexander)
+- Liberation Psychology clinical frameworks (Ignacio Martín-Baró)
+
+
 # Historical Context
 
 ## Timeline
@@ -365,3 +606,1405 @@ title: Therapy
 - 1920 CE: Sándor Ferenczi delivers *Weiterer Ausbau der "aktiven Technik" in der Psychoanalyse* at the Sixth International Psychoanalytic Congress in The Hague.
 - 1920 CE: American psychiatrist Adolf Meyer standardizes daily occupational-therapy craft rooms alongside conversational ward interviews at Johns Hopkins Hospital in Baltimore.
 - 1920 CE: Swiss psychiatrist Carl Gustav Jung publishes *Psychologische Typen* manuscripts in Zurich introducing extraversion, introversion, thinking, feeling, sensation, and intuition to guide analyst-patient matching.
+- 01-04-1921: Romanian-born physician Jacob L. Moreno stages an unscripted solo *psychodrama* session at the Komödienhaus in Vienna, inviting audience members onstage to enact civic and personal dilemmas.
+- 1921 CE: Swiss psychiatrist Hermann Rorschach publishes *Psychodiagnostik* in Bern with ten symmetrical inkblot plates used to evaluate perceptual style and affect during clinical interviews.
+- 1921 CE: Hermine Hug-Hellmuth publishes *Zur Technik der Kinderanalyse* in the *Internationale Zeitschrift für Psychoanalyse* in Vienna, cautioning against interpreting young children's play too abruptly.
+- 1921 CE: Melanie Klein relocates from Budapest to Berlin at Karl Abraham's invitation, equipping a consulting room with miniature wooden figures, carts, and paper for child play analysis.
+- 1921 CE: Indian physician Girindrasekhar Bose founds the *Indian Psychoanalytical Society* in Calcutta, adapting free-association sessions to Hindu family structures.
+- 1921 CE: Austrian analyst Wilhelm Reich begins attending *Vienna Psychoanalytic Society* meetings while treating working-class patients in outpatient neurosis rooms.
+- 1921 CE: American physician Trigant Burrow conducts residential *group analysis* camp sessions with Clarence Shields in the Adirondack Mountains of New York, examining mutual social defenses.
+- 1921 CE: French pharmacist Émile Coué publishes *La Maîtrise de soi-même par l'autosuggestion consciente* in Nancy, spreading daily positive-phrasing drills across Europe and North America.
+- 1921 CE: British physician William Brown publishes *Psychology and Psychotherapy* in London, detailing cathartic abreaction of battle memories.
+- 1921 CE: American psychiatrist Harry Stack Sullivan joins St. Elizabeths Hospital in Washington, D.C., beginning extended bedside conversations with young men diagnosed with schizophrenia.
+- 22-05-1922: Eduard Hitschmann, Paul Federn, and Wilhelm Reich open the *Vienna Psychoanalytic Ambulatorium* at Pelikangasse 18 in Vienna, offering free outpatient analysis to low-income residents.
+- 1922 CE: Wilhelm Reich launches the *Technical Seminar* at the Vienna Ambulatorium, auditing stalled analyses to map repetitive posture and vocal tone before interpreting content.
+- 1922 CE: Jacob L. Moreno opens *Das Stegreiftheater* (*Theatre of Spontaneity*) on Maysedergasse in Vienna, having actors and couples improvise marital conflicts onstage to unlock rigid roles.
+- 1922 CE: Anna Freud joins the *Vienna Psychoanalytic Society* after presenting *Schlagephantasie und Tagtraum*, beginning preparatory play sessions with children in Vienna.
+- 1922 CE: French physician Henri Claude establishes a dedicated psychoanalytic consultation unit inside Sainte-Anne Hospital in Paris under René Laforgue.
+- 1922 CE: German physician Georg Groddeck delivers lectures at the Hague congress later issued as *Das Buch vom Es*, framing chronic organ symptoms as expressive body speech.
+- 1922 CE: American psychiatrist Adolf Meyer trains Johns Hopkins residents in Baltimore to chart life stressors alongside sleep and appetite curves before prescribing talk plans.
+- 1922 CE: Commonwealth Fund opens demonstration child-guidance therapy clinics in St. Louis and Norfolk pairing psychiatric social workers with parent counseling.
+- 1922 CE: British physician Hugh Crichton-Miller publishes *The New Psychology and the Teacher* in London, adapting Tavistock Clinic listening techniques for school counselors.
+- 1922 CE: Swiss psychiatrist Ludwig Binswanger delivers *Über Phänomenologie* in Zurich, bringing Edmund Husserl's phenomenological inquiry into psychiatric patient interviews.
+- 1923 CE: Sigmund Freud publishes *Das Ich und das Es* in Leipzig, Vienna, and Zurich, reorganizing clinical listening around ego defenses, superego guilt, and id impulses.
+- 1923 CE: Harry Stack Sullivan moves to Sheppard and Enoch Pratt Hospital in Towson, Maryland, opening a six-bed inpatient ward staffed by hand-picked attendants trained to converse calmly with psychotic young men.
+- 1923 CE: Hungarian analyst Sándor Ferenczi and Otto Rank complete *Entwicklungsziele der Psychoanalyse* in Vienna, emphasizing immediate emotional experience inside the consulting room over archival memory hunts.
+- 1923 CE: American neurologist Edmund Jacobson publishes preliminary muscle-tension experiments at the University of Chicago testing systematic tensing and releasing of skeletal muscle groups for anxiety.
+- 1923 CE: German physician Johannes Heinrich Schultz presents *autogenic training* exercises in Berlin, guiding patients through six self-directed formulas targeting limb heaviness, warmth, heartbeat, breath, abdomen, and forehead coolness.
+- 1923 CE: British analyst James Glover and Edward Glover open the *London Clinic of Psycho-Analysis* precursors following Ernest Jones's training-committee reorganization.
+- 1923 CE: German analyst Karen Horney begins questioning penis-envy interpretations during clinical case seminars at the Berlin Psychoanalytic Institute.
+- 1923 CE: Austrian analyst August Aichhorn directs the Oberhollabrunn youth home near Vienna, replacing punitive lockups with warm rapport for runaway and aggressive boys.
+- 1923 CE: French analyst Marie Bonaparte enters analysis with Sigmund Freud in Vienna, later financing clinical institutes and translations in Paris.
+- 1923 CE: Russian analyst Vera Schmidt opens the *Detsky Dom* experimental kindergarten laboratory in Moscow, applying non-punitive analytic listening to toddlers.
+- 1924 CE: Austrian analyst Otto Rank publishes *Das Trauma der Geburt* in Leipzig, Vienna, and Zurich, proposing pre-set termination dates to work through separation anxiety inside therapy.
+- 1924 CE: Psychologist Mary Cover Jones publishes *A Laboratory Study of Fear: The Case of Peter* in *The Pedagogical Seminary*, extinguishing a toddler's rabbit phobia by pairing gradual approach with favorite snacks.
+- 1924 CE: Mary Cover Jones publishes *The Elimination of Children's Fears* in the *Journal of Experimental Psychology*, comparing seven fear-reduction methods and finding direct conditioning and social imitation effective.
+- 1924 CE: Melanie Klein presents *Die Rollenbildung im Kinderspiel* at the Salzburg congress, treating spontaneous play with small toys as equivalent to adult free association.
+- 1924 CE: American physician William Alanson White and Smith Ely Jelliffe expand psychoanalytic supervision rounds at St. Elizabeths Hospital in Washington, D.C.
+- 1924 CE: German analyst Karl Abraham publishes *Versuch einer Entwicklungsgeschichte der Libido* in Leipzig, detailing clinical handling of severe melancholic self-reproach.
+- 1924 CE: British physician John Rickman begins training analyses in London alongside Ernest Jones, structuring British training-analyst oversight.
+- 1924 CE: Italian psychiatrist Edoardo Weiss opens outpatient analytic consultations in Trieste before relocating to Rome.
+- 1924 CE: French physician René Laforgue and Édouard Pichon publish clinical technique notes in Paris adapting analytic listening to French hospital wards.
+- 1924 CE: Swiss analyst Emil Oberholzer incorporates Hermann Rorschach's inkblot protocol into outpatient psychotherapy intake interviews in Zurich.
+- 1925 CE: August Aichhorn publishes *Verwahrloste Jugend* (*Wayward Youth*) in Vienna, demonstrating how calm acceptance disarms defiant adolescents during initial interviews.
+- 1925 CE: Sándor Ferenczi publishes *Zur Psychoanalyse von Sexualgewohnheiten* in Budapest, retreating from strict behavioral prohibitions after seeing them heighten patient compliance and resentment.
+- 1925 CE: Melanie Klein delivers six lectures on child play analysis in London at Ernest Jones's invitation, demonstrating direct interpretation of anxious play themes.
+- 1925 CE: Jacob L. Moreno emigrates from Vienna to New York City, introducing role-reversal and sociometric group exercises to American hospital staff.
+- 1925 CE: Menninger Clinic founders Charles Frederick Menninger and Karl Menninger open inpatient psychiatric beds in Topeka, Kansas integrating daily analytic conversations with craft workshops.
+- 1925 CE: Trigant Burrow publishes *A Relative Concept of Consciousness* in New York City, naming his peer-feedback group method *phyloanalysis*.
+- 1925 CE: American psychologist Grace Fernald expands kinesthetic tracing therapy inside her UCLA Clinic School in Los Angeles for children unable to read via phonics drills.
+- 1925 CE: Japanese psychiatrist Shoma Morita publishes *Shinkeishitsu no ryoho* in Tokyo, detailing exact daily schedules for bed rest, light chores, heavy labor, and social reentry.
+- 1925 CE: German analyst Frieda Fromm-Reichmann opens a private psychoanalytic sanatorium in Heidelberg blending observant Jewish communal living with intensive daily analysis.
+- 1925 CE: French analyst René Allendy opens outpatient analytic consultations in Paris integrating dream interpretation with psychosomatic symptom logs.
+- 06-05-1926: Ernest Jones opens the *London Clinic of Psycho-Analysis* on Gloucester Place in London, providing sliding-scale outpatient analysis to working-class adults and children.
+- 1926 CE: Sigmund Freud publishes *Die Frage der Laienanalyse* in Leipzig, Vienna, and Zurich, defending non-medical analysts trained in personal analysis and supervised clinical work.
+- 1926 CE: Sigmund Freud publishes *Hemmung, Symptom und Angst* in Leipzig, Vienna, and Zurich, recasting anxiety as an ego warning signal guiding defensive interpretation.
+- 1926 CE: Melanie Klein settles permanently in London, establishing dedicated child-analysis playrooms equipped with individual locked toy drawers for each child.
+- 04-11-1926: René Laforgue, Marie Bonaparte, Rudolph Loewenstein, and Angelo Hesnard found the *Société psychanalytique de Paris* to oversee analytic training in France.
+- 1926 CE: Karen Horney publishes *Flucht aus der Weiblichkeit* in the *Internationale Zeitschrift für Psychoanalyse*, revising clinical listening to address cultural subordination of women.
+- 1926 CE: Otto Rank relocates to Paris and New York City, developing time-limited *will therapy* centered on present-tense separation and creative agency.
+- 1926 CE: German analyst Ernst Simmel opens *Schloss Tegel* sanatorium outside Berlin as the first inpatient psychoanalytic clinic equipped for severe addiction and psychosis.
+- 1926 CE: American psychologist Lightner Witmer expands diagnostic speech and habit-training clinics at the University of Pennsylvania in Philadelphia.
+- 1926 CE: Swiss psychiatrist Carl Gustav Jung conducts dream-interpretation interviews with Mount Elgon informants in East Africa while examining cultural dream categories.
+- 1927 CE: Anna Freud publishes *Einführung in die Technik der Kinderanalyse* in Leipzig, Vienna, and Zurich, advocating a warm preparatory phase before interpreting children's play.
+- 1927 CE: Wilhelm Reich publishes *Die Funktion des Orgasmus* in Vienna and presents character-resistance technique cases analyzing habitual muscular armor and polite deference.
+- 1927 CE: Trigant Burrow publishes *The Social Basis of Consciousness* in New York City, reporting group-session transcripts where clinicians examine their own defensiveness alongside patients.
+- 1927 CE: Alfred Adler makes his first lecture tour across the United States, demonstrating live family-counseling interviews in New York City and Chicago.
+- 1927 CE: American neurologist Smith Ely Jelliffe and William Alanson White expand psychoanalytic case conferences inside Washington, D.C. hospital wards.
+- 1927 CE: British physician John Rickman compiles *Index Psychoanalyticus* in London, indexing clinical technique literature for institute trainees.
+- 1927 CE: German analyst Erich Fromm completes psychoanalytic training in Berlin and begins combining social-class analysis with individual therapy sessions.
+- 1927 CE: Austrian analyst Paul Federn publishes ego-boundary papers in Vienna adapting analytic dialogue to preserve reality contact in psychotic patients.
+- 1927 CE: French physician Pierre Janet publishes *La Pensée intérieure et ses troubles* in Paris, detailing guided narrative reconstruction of overwhelming events.
+- 1927 CE: American psychiatrist Harry Stack Sullivan presents ward outcome reports from Sheppard Pratt showing high recovery rates among young schizophrenic men treated without shock or restraint.
+- 1928 CE: Sándor Ferenczi publishes *Die Elastizität der psychoanalytischen Technik* in Budapest, urging analysts to practice *tact* and acknowledge interpretive mistakes openly to patients.
+- 1928 CE: Wilhelm Reich and Marie Frischauf open free *Sex-Pol* youth counseling centers in working-class districts of Vienna, combining contraception advice with brief anxiety counseling.
+- 1928 CE: American psychologist Knight Dunlap publishes *A Revision of the Fundamental Law of Habit Formation* in *Science*, introducing *negative practice*—deliberate repetition of tics, nail-biting, and typing errors—to extinguish unwanted habits.
+- 1928 CE: British analyst Ella Freeman Sharpe begins delivering technical lectures at the London Institute of Psycho-Analysis training candidates in metaphor and diction listening.
+- 1928 CE: German analyst Harald Schultz-Hencke opens neo-analytic outpatient seminars in Berlin streamlining sessions around inhibition and goal pursuit.
+- 1928 CE: American physician Trigant Burrow founds the *Lifwynn Foundation* in New York City to sustain peer-group behavioral observation sessions.
+- 1928 CE: Swiss psychiatrist Carl Gustav Jung publishes *Die Beziehungen zwischen dem Ich und dem Unbewussten* in Darmstadt, detailing active-imagination dialogue with personified inner figures.
+- 1928 CE: British physician Hugh Crichton-Miller expands children's play-observation rooms inside the Tavistock Clinic in London.
+- 1928 CE: Austrian analyst Siegfried Bernfeld opens training seminars at the Berlin Psychoanalytic Institute integrating adolescent group work with analytic listening.
+- 1928 CE: American psychiatrist William C. Menninger joins the Menninger Clinic in Topeka, Kansas, writing individualized nurse *attitude therapy* prescriptions specifying active friendliness or matter-of-fact calm for each patient.
+- 1929 CE: Edmund Jacobson publishes *Progressive Relaxation* at the University of Chicago Press, providing step-by-step muscle-group contraction and release protocols for insomnia, tension, and phobias.
+- 1929 CE: Sándor Ferenczi publishes *Das unwillkommene Kind und sein Todestrieb* in Budapest, linking chronic suicidal despair to early parental rejection and adjusting sessions toward gentle holding.
+- 16-02-1929: Karl Landauer, Heinrich Meng, Erich Fromm, and Frieda Fromm-Reichmann open the *Frankfurt Psychoanalytic Institute* inside the Institute for Social Research building in Frankfurt am Main.
+- 1929 CE: American physician Morton Prince's Harvard Psychological Clinic continues dissociation-interview training under Henry A. Murray in Cambridge, Massachusetts.
+- 1929 CE: Otto Rank publishes *Technik der Psychoanalyse* in Leipzig and Vienna, detailing present-centered *here-and-now* emotional tracking inside short-term sessions.
+- 1929 CE: Swiss psychiatrist Ludwig Binswanger begins drafting *Traum und Existenz* in Kreuzlingen, applying Martin Heidegger's existential analysis (*Daseinsanalyse*) to dream conversations.
+- 1929 CE: British analyst Edward Glover circulates clinical technique questionnaires among British Psycho-Analytical Society members in London, documenting wide divergence in session rules.
+- 1929 CE: German physician Viktor von Weizsäcker opens internal-medicine wards in Heidelberg pairing biographical life-crisis interviews with cardiac and digestive care.
+- 1929 CE: American social worker Virginia Robinson begins drafting *A Changing Psychology in Social Case Work* at the Pennsylvania School of Social Work in Philadelphia, adapting Otto Rank's relationship therapy to agency intake interviews.
+- 1929 CE: Japanese analyst Heisaku Kosawa visits Vienna to train in psychoanalysis before introducing *Ajase complex* maternal-forgiveness themes to Tokyo sessions.
+- 1930 CE: Sándor Ferenczi publishes *Relaxationsprinzip und Neokatharsis* in the *Internationale Zeitschrift für Psychoanalyse*, permitting emotional expression and relaxed posture when rigid abstinence re-traumatizes patients.
+- 1930 CE: Austrian-born analyst Franz Alexander arrives at the University of Chicago as visiting professor of psychoanalysis, preparing brief goal-directed therapy protocols.
+- 1930 CE: Wilhelm Reich moves from Vienna to Berlin, expanding free working-class sexual and anxiety counseling clinics across Wedding and Kreuzberg.
+- 1930 CE: Virginia Robinson publishes *A Changing Psychology in Social Case Work* in Chapel Hill, North Carolina, shifting social-work interviews from fact interrogation to client-centered relationship dynamics.
+- 1930 CE: British analyst Ella Freeman Sharpe publishes *The Technique of Psycho-Analysis* in the *International Journal of Psycho-Analysis* in London, mapping opening-phase listening and dream imagery.
+- 1930 CE: German psychiatrist Arthur Kronfeld publishes *Perspektiven der Seelenheilkunde* in Leipzig, comparing phenomenological, existential, and analytic psychotherapy methods.
+- 1930 CE: American psychiatrist Harry Stack Sullivan opens a private consulting room in New York City, refining participant-observer interviewing focused on interpersonal anxiety.
+- 1930 CE: Austrian analyst Theodor Reik publishes *Gebete* and technical essays in Berlin defending intuitive *third-ear* listening over rigid manualized rules.
+- 1930 CE: Swiss psychiatrist Oskar Pfister publishes *Analytische Seelsorge* in Göttingen, setting ethical boundaries for clergy conducting counseling conversations.
+- 1930 CE: American psychologist John Dollard begins training at the Berlin Psychoanalytic Institute ahead of his Yale learning-theory translations of psychotherapy.
+- 1931 CE: American psychiatrists Isador Coriat, Ives Hendrick, and Martin Peck organize the *Boston Psychoanalytic Society*, expanding outpatient training analyses in New England.
+- 1931 CE: Jacob L. Moreno introduces the term *group psychotherapy* in his report *Application of the Group Method to Classification*, presenting sociometric placement trials conducted at Sing Sing Prison in Ossining, New York.
+- 1931 CE: German neurologist Johannes Heinrich Schultz publishes *Das autogene Training* in Leipzig, standardizing six self-hypnotic concentration formulas for anxiety, vascular tension, and sleep disturbance.
+- 1931 CE: Austrian analyst Wilhelm Reich publishes *Der Einbruch der Sexualmoral* in Berlin, linking character rigidity observed in outpatient sessions to authoritarian family discipline.
+- 1931 CE: British psychiatrist Henry Dicks joins the *Tavistock Clinic* in London, adapting object-relations listening to marital and psychosomatic consultations.
+- 1931 CE: French analyst Jacques Lacan completes clinical interviews with patient Marguerite Pantaine (*Aimée*) at Sainte-Anne Hospital in Paris, tracking self-punishing paranoia inside biographical dialogue.
+- 1931 CE: American psychologist Carl Rogers works as director of the Society for the Prevention of Cruelty to Children clinic in Rochester, New York, shifting intake sessions from diagnostic advice toward reflective listening.
+- 1931 CE: Swiss psychiatrist Ludwig Binswanger publishes *Über Ideenflucht* in Zurich, applying existential phenomenological analysis to manic flight of ideas during ward interviews.
+- 1931 CE: Japanese psychiatrist Heisaku Kosawa returns from Vienna to open a private psychoanalytic consulting room in Tokyo.
+- 1931 CE: American physician William Alanson White expands supervised psychotherapy seminars for resident physicians at St. Elizabeths Hospital in Washington, D.C.
+- 04-09-1932: Sándor Ferenczi delivers *Sprachverwirrung zwischen den Erwachsenen und dem Kind* (*Confusion of Tongues*) at the Twelfth International Psychoanalytic Congress in Wiesbaden, linking severe dissociation to real childhood sexual abuse and adult denial.
+- 1932 CE: Melanie Klein publishes *The Psycho-Analysis of Children* in London, detailing play-room interpretation of early persecutory and depressive anxieties.
+- 1932 CE: Franz Alexander opens the *Chicago Institute for Psychoanalysis* in Illinois, launching systematic trials of shortened, flexible-frequency analytic therapy for psychosomatic illness.
+- 1932 CE: German analyst Karen Horney emigrates from Berlin to Chicago to serve as associate director of the *Chicago Institute for Psychoanalysis*.
+- 1932 CE: French psychiatrist Jacques Lacan defends his doctoral thesis *De la psychose paranoïaque dans ses rapports avec la personnalité* in Paris, grounding clinical formulation in spoken life history.
+- 1932 CE: British physician John Rickman and Wilfred Bion begin clinical collaborations in London examining group tensions inside outpatient consultations.
+- 1932 CE: American psychiatrist Louis Wender conducts inpatient group psychotherapy discussions at Hastings Hillside Hospital in Hastings-on-Hudson, New York, combining ward meetings with individual hours.
+- 1932 CE: Swiss analyst Gustav Bally begins practicing existential and analytic psychotherapy in Zurich, emphasizing bodily posture and relational presence.
+- 1932 CE: American psychologist O. Hobart Mowrer begins conditioned-avoidance experiments at Johns Hopkins University informing two-factor learning models of phobic therapy.
+- 1932 CE: Dutch psychiatrist Jeanne Lampl-de Groot leaves Berlin to establish analytic training seminars in Vienna and subsequently Amsterdam.
+- 1933 CE: Wilhelm Reich publishes *Charakteranalyse* in Vienna, codifying systematic interpretation of habitual posture, facial expression, and conversational style before addressing repressed memories.
+- 1933 CE: Hungarian analyst Sándor Ferenczi records final clinical diary notes in Budapest documenting experimental *mutual analysis* sessions with Elizabeth Severn (*R. N.*), in which patient and analyst alternated roles.
+- 1933 CE: German Jewish analysts including Otto Fenichel, Edith Jacobson, and Annie Reich flee Berlin after Nazi decrees purge Jewish clinicians from medical societies and the Berlin Poliklinik.
+- 1933 CE: Swiss psychiatrist Carl Gustav Jung delivers the *Tavistock* preparatory Eranos lectures in Ascona, Switzerland, training clinicians in symbolic amplification of patient drawings.
+- 1933 CE: American psychiatrist Paul Schilder organizes group psychotherapy sessions for outpatient neurosis and schizophrenia patients at Bellevue Hospital in New York City.
+- 1933 CE: Austrian analyst Michael Balint assumes leadership of the Budapest Psychoanalytic Poliklinik following Sándor Ferenczi's death, focusing technique on *primary love* and doctor-patient rapport.
+- 1933 CE: American psychologist Saul Rosenzweig drafts early comparative outcome notes at Worcester State Hospital in Massachusetts proposing that shared therapeutic factors drive improvement across rival schools.
+- 1933 CE: British analyst Donald Winnicott begins combining pediatric clinic consultations at Paddington Green Children's Hospital in London with psychoanalytic child therapy.
+- 1933 CE: French analyst Françoise Dolto begins clinical training in Paris, developing direct verbal explanation of bodily distress to infants and young children.
+- 1933 CE: American psychiatrist Smiley Blanton opens a pastoral-psychiatry counseling clinic at Marble Collegiate Church in New York City alongside minister Norman Vincent Peale.
+- 1934 CE: British analyst James Strachey publishes *The Nature of the Therapeutic Action of Psycho-Analysis* in the *International Journal of Psycho-Analysis* in London, defining *mutative interpretation* linking immediate transference feeling to past figures.
+- 1934 CE: Jacob L. Moreno publishes *Who Shall Survive?* in Washington, D.C., providing sociometric mapping charts used to compose inpatient therapy and cottage groups.
+- 1934 CE: Karen Horney relocates from Chicago to New York City, opening private analytic consultations focused on present-day cultural anxiety rather than infantile instinctual stages.
+- 1934 CE: German analyst Erich Fromm emigrates to New York City and joins Columbia University's transplanted Institute for Social Research, revising clinical listening around social character.
+- 1934 CE: American physician Edmund Jacobson publishes *You Must Relax* in New York City, translating laboratory progressive muscle relaxation into a self-help manual for anxious readers.
+- 1934 CE: British psychiatrist Joshua Bierer begins testing therapeutic social clubs and patient-run group discussions at Runwell Hospital in Essex, England.
+- 1934 CE: German neurologist Kurt Goldstein emigrates to Amsterdam and writes *Der Aufbau des Organismus*, detailing catastrophic anxiety reactions and calm environmental pacing for brain-injured patients.
+- 1934 CE: Austrian analyst Otto Fenichel begins circulating clandestine *Rundbriefe* circular letters from Oslo and Prague coordinating technique debates among exiled European analysts.
+- 1934 CE: American social worker Jessie Taft publishes *The Dynamics of Therapy in a Controlled Relationship* in New York City, applying Otto Rank's time-limited relationship therapy to child placement sessions.
+- 1934 CE: Japanese psychiatrist Shoma Morita retires from Jikei University Hospital while his pupil Takehisa Kora expands residential *Morita therapy* beds in Tokyo.
+- 1935 CE: German analyst Frieda Fromm-Reichmann emigrates to the United States and joins Dexter Bullard's *Chestnut Lodge* sanatorium in Rockville, Maryland, initiating intensive daily psychotherapy for schizophrenia without shock or lobotomy.
+- 10-06-1935: Stockbroker Bill Wilson and surgeon Bob Smith meet in Akron, Ohio, establishing the peer-led twelve-step mutual-aid recovery fellowship that becomes *Alcoholics Anonymous*.
+- 1935 CE: Melanie Klein publishes *A Contribution to the Psychogenesis of Manic-Depressive States* in London, guiding child and adult analysts to track guilt and reparation inside the *depressive position*.
+- 30-09-1935: Carl Gustav Jung delivers the first of five *Tavistock Lectures* at the Institute of Medical Psychology in London, demonstrating word-association and dream-series interpretation to British clinicians.
+- 1935 CE: American psychiatrist Lauretta Bender introduces puppet shows and group art sessions on the children's ward at Bellevue Hospital in New York City to elicit unspoken fears.
+- 1935 CE: British pediatrician and analyst Donald Winnicott presents *The Manic Defence* to the British Psycho-Analytical Society in London, examining humor and activity used to ward off grief in sessions.
+- 1935 CE: German-born physician Fritz Perls settles in Johannesburg, South Africa and establishes the *South African Institute for Psychoanalysis*, revising oral resistance theory during sessions.
+- 1935 CE: American psychiatrist Harry Stack Sullivan joins the *William Alanson White Psychiatric Foundation* in Washington, D.C., structuring training around interpersonal interviewing.
+- 1935 CE: Austrian analyst Heinz Hartmann presents ego-adaptation papers in Vienna distinguishing conflict-free memory and perception from neurotic defense during analysis.
+- 1935 CE: French analyst René Laforgue and clinical colleagues organize French-speaking psychoanalytic congresses in Paris refining session-frequency standards.
+- 1936 CE: Anna Freud publishes *Das Ich und die Abwehrmechanismen* (*The Ego and the Mechanisms of Defense*) in Vienna, codifying clinical analysis of repression, projection, intellectualization, and identification with the aggressor.
+- 1936 CE: Jacob L. Moreno opens *Beacon Hill Sanitarium* and a circular wooden *psychodrama theater* in Beacon, New York, staging auxiliary-ego enactments for psychiatric inpatients.
+- 03-08-1936: French analyst Jacques Lacan delivers his initial paper on the *mirror stage* at the Fourteenth International Psychoanalytic Congress in Marienbad, Czechoslovakia.
+- 1936 CE: Saul Rosenzweig publishes *Some Implicit Common Factors in Diverse Methods of Psychotherapy* in the *American Journal of Orthopsychiatry*, introducing the *Dodo bird verdict* hypothesis.
+- 1936 CE: Washington School of Psychiatry opens in Washington, D.C. under Harry Stack Sullivan and Frieda Fromm-Reichmann, training clinicians in interpersonal psychotherapy for psychosis.
+- 1936 CE: German analyst Edith Jacobson is imprisoned by the Gestapo in Berlin for refusing to disclose names of anti-Nazi psychotherapy patients, recording inner-world notes in custody.
+- 1936 CE: American psychologist Margaret Lowenfeld expands *World Technique* miniature sand-tray therapy at the Institute of Child Psychology in London, letting children build scenes without verbal questioning.
+- 1936 CE: Austrian analyst Wilhelm Reich opens vegetative-therapy sessions in Oslo combining deep breathing drills with direct release of jaw, chest, and pelvic tension.
+- 1936 CE: British analyst Susan Isaacs leads child-development seminars at the University of London training clinicians in non-intrusive play observation.
+- 1936 CE: American physician Smiley Blanton and Norman Vincent Peale expand the church-based counseling clinic in Manhattan into the *American Foundation of Religion and Psychiatry*.
+- 1937 CE: Karen Horney publishes *The Neurotic Personality of Our Time* in New York City, guiding therapists to analyze present-day strategies of moving toward, against, or away from others.
+- 1937 CE: Sigmund Freud publishes *Die endliche und die unendliche Analyse* (*Analysis Terminable and Interminable*) in Vienna, examining realistic limits of symptom resolution and analyst self-analysis.
+- 1937 CE: Sigmund Freud publishes *Konstruktionen in der Analyse* in Vienna, comparing the therapist's historical reconstruction to an archaeologist piecing together buried fragments.
+- 1937 CE: American psychiatrist Samuel R. Slavson launches *activity group therapy* at the Jewish Board of Guardians in New York City, pairing woodworking snacks with permissive adult presence for withdrawn boys.
+- 1937 CE: Austrian analyst Heinz Hartmann delivers *Ich-Psychologie und Anpassungsproblem* before the Vienna Psychoanalytic Society, inaugurating *ego psychology* technique.
+- 1937 CE: British physician John Bowlby begins child-guidance clinic work at the London Child Guidance Clinic in Canonbury, interviewing mothers alongside separated young children.
+- 1937 CE: Swiss psychiatrist Marguerite Sechehaye begins intensive symbolic-realization therapy with patient Renée in Geneva, offering apples and physical care to repair early deprivation.
+- 1937 CE: French physician Robert Desoille develops *rêve éveillé dirigé* (*directed waking dream*) in Paris, guiding relaxed patients aloud through imagined ascents and descents.
+- 1937 CE: American psychologist Carl Rogers drafts manuscript chapters of *The Clinical Treatment of the Problem Child* in Rochester, New York, comparing directive persuasion with relationship therapy.
+- 1937 CE: Menninger Clinic in Topeka, Kansas expands milieu-therapy prescribing manuals assigning specific craft, garden, and conversational routines to inpatient nurses.
+- 1938 CE: Psychologists O. Hobart Mowrer and Willie Mae Mowrer publish *Enuresis—A Method for Its Study and Treatment* in the *American Journal of Orthopsychiatry*, introducing the urine-triggered bell-and-pad classical conditioning device for bedwetting.
+- 1938 CE: Harry Stack Sullivan launches the quarterly journal *Psychiatry* in Washington, D.C. to publish interpersonal psychotherapy case transcripts and social-science studies.
+- 06-06-1938: Sigmund Freud and Anna Freud arrive in London after escaping annexed Vienna, relocating the berggasse consulting couch to 20 Maresfield Gardens in Hampstead.
+- 1938 CE: Austrian analyst Otto Fenichel settles in Los Angeles, training West Coast psychiatrists in systematic defense analysis.
+- 1938 CE: British psychiatrist Joshua Bierer establishes an outpatient therapeutic social club at Runwell Hospital in Essex where discharged patients govern meeting agendas.
+- 1938 CE: American psychologist Abraham Maslow begins personality interviews in Brooklyn and New York City with Ruth Benedict and Max Wertheimer informing self-actualization theory.
+- 1938 CE: Swiss psychiatrist Medard Boss begins training in existential analysis under Ludwig Binswanger in Kreuzlingen before adapting *Daseinsanalyse* to outpatient sessions in Zurich.
+- 1938 CE: German analyst Frieda Fromm-Reichmann publishes clinical notes from Chestnut Lodge in *Psychiatry*, demonstrating that mute schizophrenic patients remain sensitive to therapist candor.
+- 1938 CE: American psychiatrist Clara Thompson joins Harry Stack Sullivan and Erich Fromm in New York City seminars forming the interpersonal-cultural school of therapy.
+- 1938 CE: French analyst Marie Bonaparte secures release of exiled analysts from Vienna to London, Paris, and New York training institutes.
+- 1939 CE: Carl Rogers publishes *The Clinical Treatment of the Problem Child* in Boston, contrasting interpretive advice with client-led exploration.
+- 10-04-1939: Works Publishing issues the first printing of *Alcoholics Anonymous* (*Big Book*) in New York City, codifying twelve sequential recovery steps practiced through sponsorship pairs and group meetings.
+- 1939 CE: Karen Horney publishes *New Ways in Psychoanalysis* in New York City, rejecting biological libido orthodoxy in favor of analyzing character defenses in session.
+- 1939 CE: Austrian analyst Heinz Hartmann publishes *Ich-Psychologie und Anpassungsproblem* in Zurich, establishing ego-strength assessment prior to deep interpretation.
+- 1939 CE: British analysts John Bowlby, Emanuel Miller, and Donald Winnicott warn in the *British Medical Journal* that separating toddlers from mothers during wartime city evacuations inflicts lasting emotional trauma.
+- 1939 CE: German-born analyst S. H. Foulkes opens private analytic practice in Exeter, England, preparing small circle-seating *group-analytic* sessions.
+- 1939 CE: American psychologist Rollo May publishes *The Art of Counseling* in Nashville, Tennessee, integrating Alfred Adler's goal questioning with pastoral dialogue.
+- 1939 CE: Wilhelm Reich emigrates from Oslo to New York City, teaching character-analysis seminars at the New School for Social Research.
+- 1939 CE: British psychiatrist Wilfred Bion joins the Tavistock Clinic staff in London, studying leaderless group dynamics ahead of military officer selection.
+- 1939 CE: American psychologist John Dollard, Neal E. Miller, Leonard Doob, O. Hobart Mowrer, and Robert Sears publish *Frustration and Aggression* at Yale University, translating analytic defense terms into learning theory.
+- 1940 CE: Anna Freud and Dorothy Burlingham open the *Hampstead War Nurseries* in London, pairing small family-group caregivers with daily observation logs for bombed-out and separated children.
+- 11-12-1940: Carl Rogers delivers *Newer Concepts in Psychotherapy* before the Psi Chi chapter at the University of Minnesota in Minneapolis, introducing *nondirective* counseling centered on reflecting client feelings without advice.
+- 1940 CE: British psychiatrist Maxwell Jones opens an effort-syndrome ward at Mill Hill Emergency Hospital in London, lecturing one hundred soldiers together on panic physiology and launching *therapeutic community* discussions.
+- 1940 CE: S. H. Foulkes starts his first outpatient *group-analytic psychotherapy* circle in Exeter, England, treating the group network itself as the primary instrument of communication.
+- 1940 CE: Harry Stack Sullivan delivers the William Alanson White Memorial Lectures in Washington, D.C., defining psychotherapy as participant observation of *parataxic distortions* between clinician and patient.
+- 1940 CE: Scottish analyst W. Ronald D. Fairbairn publishes *Schizoid Factors in the Personality* in Edinburgh, shifting analytic listening from pleasure seeking to internal object attachment.
+- 1940 CE: American psychiatrist Abram Kardiner completes *The Traumatic Neuroses of War* manuscripts in New York City, mapping startle reflexes, battle nightmares, and constricted affect from World War I veteran interviews.
+- 1940 CE: British psychiatrist John Bowlby publishes *The Influence of Early Environment in the Development of Neurosis and Neurotic Character* in London, linking prolonged early separation to affectionless conduct.
+- 1940 CE: American psychologist Frederick C. Thorne begins drafting *directive psychotherapy* case protocols in Brandon, Vermont matching clinical tools to diagnosis.
+- 1940 CE: Hungarian analyst Michael Balint settles in Manchester, England, initiating clinical supervision seminars for British general practitioners on emotional doctor-patient interviews.
+- 1941 CE: Karen Horney resigns from the *New York Psychoanalytic Society* over restrictions on cultural interpretations and founds the *Association for the Advancement of Psychoanalysis* in New York City.
+- 1941 CE: Erich Fromm publishes *Escape from Freedom* in New York City, guiding therapists to examine authoritarian submission and automaton conformity inside clinical sessions.
+- 1941 CE: Abram Kardiner publishes *The Traumatic Neuroses of War* in New York City, detailing physiopsychological startle symptoms and cathartic recall in combat veterans.
+- 1941 CE: British analyst Melanie Klein and Anna Freud begin formal debates inside the *British Psycho-Analytical Society* in London (*Controversial Discussions*) over infant fantasy and child-analysis technique.
+- 1941 CE: American psychiatrist Roy Grinker and John Spiegel begin treating stunned Allied airmen in North Africa using sodium pentothal *narcosynthesis* interviews to recover battle memories.
+- 1941 CE: Scottish analyst W. Ronald D. Fairbairn publishes *A Revised Psychopathology of the Psychoses and Psychoneuroses* in Edinburgh, formulating object-seeking attachment over instinct discharge.
+- 1941 CE: American psychologist Carl Rogers accepts a professorship at Ohio State University in Columbus, recording student counseling sessions on acetate phonograph discs for verbatim transcript review.
+- 1941 CE: Austrian analyst Wilhelm Reich relocates his character-analytic and orgone-accumulator sessions to Forest Hills, Queens, New York.
+- 1941 CE: Swiss psychiatrist Ludwig Binswanger publishes *Grundformen und Erkenntnis menschlichen Daseins* precursors in Zurich, framing existential encounter (*Mitsein*) in clinical dialogue.
+- 1941 CE: American physician Jacob L. Moreno opens the *Sociometric Institute* and *Psychodramatic Institute* on Park Avenue in New York City.
+- 1942 CE: Carl Rogers publishes *Counseling and Psychotherapy: Newer Concepts in Practice* in Boston, printing the complete verbatim transcript of Herbert Bryan's eight nondirective sessions.
+- 1942 CE: British psychiatrists Wilfred Bion and John Rickman launch the first *Northfield Experiment* at Hollymoor Military Hospital in Birmingham, turning a chaotic training wing into a self-governing group ward.
+- 1942 CE: Karen Horney publishes *Self-Analysis* in New York City, outlining structured written free association for readers working outside formal analytic hours.
+- 1942 CE: Jacob L. Moreno founds the *American Society of Group Psychotherapy and Psychodrama* in New York City to standardize group-action training.
+- 1942 CE: American psychiatrist Samuel R. Slavson publishes *An Introduction to Group Therapy* in New York City, codifying permissive activity groups for latency-age children.
+- 1942 CE: German-born analyst Fritz Perls completes *Ego, Hunger and Aggression* in Johannesburg, revising Freud's oral stage into dental aggression and present-tense awareness exercises.
+- 1942 CE: Ludwig Binswanger publishes *Grundformen und Erkenntnis menschlichen Daseins* in Zurich, establishing *Daseinsanalyse* as an existential framework for psychiatric interviews.
+- 1942 CE: American psychologist Andrew Salter opens private conditioning consultations in New York City, coaching shy patients to practice direct emotional speech and facial expression.
+- 1942 CE: Swiss psychiatrist Carl Gustav Jung publishes *Paracelsica* in Zurich alongside clinical seminars on active imagination during midlife transitions.
+- 1942 CE: British psychiatrist S. H. Foulkes receives transfer to Northfield Military Hospital in Birmingham to prepare ward-wide group-analytic circles.
+- 1943 CE: Clara Thompson, Erich Fromm, Harry Stack Sullivan, Frieda Fromm-Reichmann, David Rioch, and Janet Rioch found the *William Alanson White Institute* in New York City to train medical and non-medical interpersonal therapists.
+- 1943 CE: S. H. Foulkes, Tom Main, and Harold Bridger launch the second *Northfield Experiment* at Hollymoor Military Hospital in Birmingham, organizing the entire hospital into interlocking therapy groups.
+- 1943 CE: American psychologist Abraham Maslow publishes *A Theory of Human Motivation* in *Psychological Review*, ordering physiological, safety, belonging, esteem, and self-actualization needs used in counseling formulations.
+- 1943 CE: Samuel R. Slavson founds the *American Group Psychotherapy Association* in New York City to certify group clinicians.
+- 1943 CE: American psychiatrist Erich Lindemann begins interviewing bereaved survivors and relatives after the Cocoanut Grove nightclub fire in Boston, mapping acute grief work.
+- 1943 CE: American neurologist Jules Masserman publishes *Behavior and Neurosis* in Chicago, inducing experimental conflict phobias in cats and extinguishing them through guided feeding and petting.
+- 1943 CE: British pediatrician and analyst Donald Winnicott publishes *Delinquency Research* notes in London connecting wartime billeting disruptions to antisocial theft.
+- 1943 CE: American psychiatrist William C. Menninger takes charge of the U.S. Army Neuropsychiatry Consultants Division in Washington, D.C., deploying forward combat-stress talk stations.
+- 1943 CE: Austrian analyst Bruno Bettelheim joins the University of Chicago and begins planning residential milieu care for severely withdrawn children.
+- 1943 CE: Hungarian analyst Franz Alexander conducts systematic intake assignments at the Chicago Institute for Psychoanalysis varying weekly session frequency to prevent passive regression.
+- 1944 CE: Erich Lindemann publishes *Symptomatology and Management of Acute Grief* in the *American Journal of Psychiatry*, instructing clinicians to help mourners review memories and adjust to life without the deceased.
+- 1944 CE: Bruno Bettelheim assumes direction of the *Sonia Shankman Orthogenic School* at the University of Chicago, replacing locked seclusion with round-the-clock counselor acceptance for autistic and disturbed children.
+- 1944 CE: American psychologist Carl Rogers directs counseling services for the United Service Organizations in New York City, training lay interviewers in reflective listening for returning soldiers.
+- 1944 CE: Scottish analyst W. Ronald D. Fairbairn publishes *Endopsychic Structure Considered in Terms of Object-Relationships* in Edinburgh, mapping split internal caregiver ties encountered in therapy.
+- 1944 CE: British psychiatrist Wilfred Bion publishes *Intra-Group Tensions in Therapy* in *The Lancet*, documenting how leaderless groups confront shared avoidance.
+- 1944 CE: American psychiatrists Roy Grinker and John Spiegel circulate *War Neuroses in North Africa* detailing sodium pentothal catharsis paired with waking ego integration.
+- 1944 CE: Austrian analyst Helene Deutsch publishes the first volume of *The Psychology of Women* in New York City, shaping postwar analytic supervision of female patients.
+- 1944 CE: Swiss psychiatrist Carl Gustav Jung publishes *Psychologie und Alchemie* in Zurich, pairing patient dream series with historical woodcut symbols.
+- 1944 CE: American psychologist Frederick C. Thorne launches the *Journal of Clinical Psychology* in Brandon, Vermont to publish eclectic psychotherapy case studies.
+- 1944 CE: British analyst Anna Freud and Dorothy Burlingham publish *Infants Without Families* in London, documenting attachment continuity inside residential child care.
+- 1945 CE: Karen Horney publishes *Our Inner Conflicts* in New York City, organizing character therapy around resolving clashes between compliance, aggression, and detachment.
+- 1945 CE: Otto Fenichel publishes *The Psychoanalytic Theory of Neurosis* in New York City, compiling the standard encyclopedic reference on defense interpretation.
+- 1945 CE: Roy Grinker and John Spiegel publish *Men Under Stress* in Philadelphia, documenting brief psychotherapeutic recovery in Army Air Forces combat crews.
+- 1945 CE: Carl Rogers establishes the *Counseling Center* at the University of Chicago, launching empirical tape-recorded studies of client-centered therapy outcomes.
+- 1945 CE: Austrian analyst René Spitz publishes *Hospitalism* in *The Psychoanalytic Study of the Child*, filming severe withdrawal in foundling-home infants deprived of responsive holding.
+- 1945 CE: American psychiatrist Karl Menninger and William C. Menninger expand the *Winter Veterans Administration Hospital* in Topeka, Kansas into the largest psychiatric psychotherapy training site in the United States.
+- 1945 CE: British psychiatrist Joshua Bierer founds the *Institute of Social Psychiatry* in London, coordinating day hospitals and outpatient social-therapy clubs.
+- 1945 CE: American psychologist Virginia Axline begins conducting nondirective play therapy sessions with young children under Carl Rogers at the University of Chicago.
+- 1945 CE: French analyst Jacques Lacan resumes clinical seminars in Paris, criticizing fixed fifty-minute clock endings as mechanical shields against unconscious speech.
+- 1945 CE: American psychiatrist Jacob L. Moreno launches the quarterly journal *Sociometry* expansion into group-psychotherapy role training in Beacon, New York.
+- 1946 CE: Franz Alexander and Thomas Morton French publish *Psychoanalytic Therapy: Principles and Application* in New York City, introducing the *corrective emotional experience* in which therapists respond differently from harsh parents.
+- 1946 CE: Viennese psychiatrist Viktor Frankl publishes *Ein Psycholog erlebt das Konzentrationslager* (later translated as *Man's Search for Meaning*) in Vienna, laying the clinical basis of *logotherapy* centered on meaning under suffering.
+- 1946 CE: Melanie Klein publishes *Notes on Some Schizoid Mechanisms* in London, defining *projective identification* and splitting inside the paranoid-schizoid position.
+- 1946 CE: British psychiatrist Tom Main coins the term *therapeutic community* in the *Bulletin of the Menninger Clinic*, describing Northfield's participatory hospital ward model.
+- 1946 CE: U.S. Veterans Administration and U.S. Public Health Service launch national doctoral fellowships training clinical psychologists directly in individual and group psychotherapy.
+- 03-07-1946: U.S. President Harry S. Truman signs the *National Mental Health Act* in Washington, D.C., authorizing federal grants for psychotherapy training and outpatient community clinics.
+- 1946 CE: German-born analyst Fritz Perls and Laura Perls relocate from South Africa to New York City, convening apartment seminars that launch *Gestalt therapy*.
+- 1946 CE: British psychoanalyst Society formalizes the *Gentlemen's Agreement* in London dividing clinical training into Kleinian, Anna Freudian, and Independent (*Middle Group*) tracks.
+- 1946 CE: Swiss psychiatrist Carl Gustav Jung publishes *Die Psychologie der Übertragung* in Zurich, analyzing mutual transformation inside the therapist-patient bond.
+- 1946 CE: American psychologist Grace Fernald expands kinesthetic remediation clinics at UCLA integrating emotional reassurance into literacy tutoring.
+- 1947 CE: American psychologist Virginia Axline publishes *Play Therapy: The Inner Dynamics of Childhood* in Boston, codifying eight nondirective principles for child playrooms.
+- 1947 CE: British psychiatrist Maxwell Jones opens the *Industrial Neurosis Unit* (later *Henderson Hospital*) at Belmont Hospital in Sutton, Surrey, running daily eighty-patient community meetings without locked doors.
+- 1947 CE: South African psychiatrist Joseph Wolpe begins feeding-based fear-extinction experiments on cats at the University of the Witwatersrand in Johannesburg, developing *reciprocal inhibition*.
+- 1947 CE: American psychologist George Kelly begins drafting *personal construct* repertory-grid interviews at Ohio State University in Columbus, asking clients to compare important people in their lives.
+- 1947 CE: Donald Winnicott delivers *Hate in the Counter-Transference* to the British Psycho-Analytical Society in London, acknowledging ordinary frustration felt by clinicians caring for severely disturbed patients.
+- 1947 CE: American psychiatrist Harry Stack Sullivan publishes *Conceptions of Modern Psychiatry* in Washington, D.C., circulating interpersonal interview transcripts across residency programs.
+- 1947 CE: Austrian analyst Viktor Frankl assumes direction of the neurology department at the Vienna Poliklinik, testing *paradoxical intention* by asking anxious patients to wish for their feared tremor or blush.
+- 1947 CE: British psychiatrist S. H. Foulkes founds the *Group-Analytic Society* precursors in London, training outpatient clinicians in free-floating group discussion.
+- 1947 CE: American psychologist Rollo May completes clinical pastoral-and-existential interviews at the William Alanson White Institute in New York City.
+- 1947 CE: French analyst Françoise Dolto opens outpatient pediatric consultations at Trousseau Hospital in Paris, speaking directly to infants about family losses.
+- 1948 CE: Theodor Reik publishes *Listening with the Third Ear* in New York City, urging therapists to attend to fleeting hunches, rhythms, and silences rather than checklist formulas.
+- 1948 CE: S. H. Foulkes publishes *Introduction to Group-Analytic Psychotherapy* in London, establishing the conductor role in eight-member outpatient circles.
+- 1948 CE: Former Rockland State Hospital patients open *Fountain House* on West 47th Street in New York City, creating the peer-run *clubhouse model* of psychosocial rehabilitation.
+- 1948 CE: American psychologist B. F. Skinner publishes *Walden Two* in New York City, sketching operant token economies later adapted to inpatient behavioral wards.
+- 1948 CE: British psychiatrist Wilfred Bion begins leading outpatient therapy groups at the *Tavistock Clinic* in London, identifying *dependency*, *fight-flight*, and *pairing* basic assumptions.
+- 1948 CE: American psychologist Nathaniel Raskin and Carl Rogers publish coding scales at the University of Chicago measuring client shift from external blame to self-locus during recorded sessions.
+- 1948 CE: Swiss psychiatrist Marguerite Sechehaye publishes *La Réalisation symbolique* in Bern, detailing concrete nurturing gestures used to reach withdrawn schizophrenic patients.
+- 1948 CE: American psychiatrist Hilde Bruch opens outpatient eating-disorder consultations in New York City, shifting interviews away from drive interpretations toward bodily autonomy and hunger perception.
+- 1948 CE: German psychiatrist Viktor von Weizsäcker resumes psychosomatic ward teaching in Heidelberg pairing biographical life-crisis talks with internal medicine.
+- 1948 CE: American psychologist Julian Rotter directs clinical psychology training at Ohio State University, developing social-learning expectancy interviews.
+- 1949 CE: Andrew Salter publishes *Conditioned Reflex Therapy* in New York City, prescribing six *excitatory* exercises including feeling-talk, facial expression, and contradicting others as early assertiveness training.
+- 20-08-1949: Seventy-three psychologists convene at the *Boulder Conference on Graduate Education in Clinical Psychology* in Boulder, Colorado, adopting the *scientist-practitioner* training model combining research with psychotherapy practice.
+- 1949 CE: American psychiatrist John Rosen opens *direct analysis* inpatient sessions in New York and Doylestown, Pennsylvania, entering delusional scenarios verbally with acutely psychotic patients.
+- 1949 CE: American psychiatrist Gregory Bateson and Jurgen Ruesch begin communication-pattern research at Langley Porter Clinic in San Francisco, studying double-bind family messages.
+- 1949 CE: British analyst Michael Balint begins leading case-discussion seminars at the Tavistock Clinic in London (*Balint groups*) helping family doctors unpack difficult patient encounters.
+- 1949 CE: American psychologist O. Hobart Mowrer introduces *integrity therapy* group discussions at the University of Illinois in Urbana, emphasizing personal accountability and confession to peers.
+- 1949 CE: Joseph Wolpe completes his medical doctorate at the University of the Witwatersrand in Johannesburg, beginning systematic relaxation hierarchies with phobic human outpatients.
+- 1949 CE: American psychologist Albert Ellis begins questioning classical analytic passivity in his New York City practice, experimenting with active questioning of self-defeating beliefs.
+- 1949 CE: French psychiatrist Jacques Lacan delivers his revised *mirror stage* paper at the Sixteenth International Psychoanalytic Congress in Zurich.
+- 1949 CE: Japanese psychiatrist Takehisa Kora expands outpatient *Morita therapy* support groups (*Seikatsu no Hakkenkai* precursors) in Tokyo.
+- 1950 CE: Frieda Fromm-Reichmann publishes *Principles of Intensive Psychotherapy* at the University of Chicago Press, codifying warm, respectful, reality-grounded interviewing for both neurotic and psychotic patients.
+- 1950 CE: John Dollard and Neal E. Miller publish *Personality and Psychotherapy* in New York City, translating repression, conflict, and extinction into reinforcement-learning terminology.
+- 1950 CE: Rollo May publishes *The Meaning of Anxiety* in New York City, integrating Søren Kierkegaard's existential dread into American psychotherapy case formulation.
+- 1950 CE: Erik H. Erikson publishes *Childhood and Society* in New York City, mapping eight psychosocial life-stage crises used in adolescent and adult counseling.
+- 1950 CE: Karen Horney publishes *Neurosis and Human Growth* in New York City, describing the "tyranny of the should" driving self-alienation encountered in therapy hours.
+- 1950 CE: Fritz Perls, Ralph Hefferline, and Paul Goodman complete manuscript drafts of *Gestalt Therapy* in New York City, pairing sensory awareness drills with present-tense dialogue.
+- 1950 CE: Hungarian analyst Michael Balint publishes *Changing Therapeutic Aims and Techniques in Psycho-Analysis* in London, introducing the *new beginning* concept for regressed patients.
+- 1950 CE: South African psychiatrist Joseph Wolpe treats human phobic outpatients in Johannesburg by pairing progressive muscle relaxation with graded imagined scenes (*systematic desensitization*).
+- 1950 CE: American psychologist Carl Rogers accepts a faculty post at the University of Chicago completing manuscripts for *Client-Centered Therapy*.
+- 1950 CE: French analyst Jacques Lacan begins weekly Wednesday case seminars at his Rue de Lille apartment in Paris using variable-length sessions to punctuate spoken signifiers.
+- 1951 CE: Carl Rogers publishes *Client-Centered Therapy: Its Current Practice, Implications, and Theory* in Boston, replacing diagnostic interpretation with empathic reflection and client self-direction.
+- 1951 CE: Fritz Perls, Ralph Hefferline, and Paul Goodman publish *Gestalt Therapy: Excitement and Growth in the Human Personality* in New York City, combining body-awareness experiments with present-moment dialogue.
+- 1951 CE: British pediatrician and analyst Donald Winnicott presents *Transitional Objects and Transitional Phenomena* to the British Psycho-Analytical Society in London, framing the consulting room as a holding space between inner fantasy and outer reality.
+- 1951 CE: Communication researchers Jurgen Ruesch and Gregory Bateson publish *Communication: The Social Matrix of Psychiatry* in New York City, analyzing psychiatric interviews as reciprocal feedback loops.
+- 1951 CE: British analyst John Bowlby submits *Maternal Care and Mental Health* to the World Health Organization in Geneva, guiding child-guidance clinics to preserve caregiver bonds during treatment.
+- 1951 CE: American psychiatrist Jurgen Ruesch opens outpatient communication-focused consultations at the Langley Porter Clinic in San Francisco.
+- 1951 CE: British psychiatrist S. H. Foulkes and colleagues formally constitute the *Group-Analytic Society* in London to certify circle-seating group conductors.
+- 1951 CE: American psychologist Arthur W. Combs and Donald Snygg expand perceptual-field counseling seminars at Syracuse University in New York.
+- 1951 CE: Japanese psychiatrist Takehisa Kora establishes outpatient counseling circles in Tokyo adapting residential *Morita therapy* rules for commuting office workers.
+- 1951 CE: French analyst Jacques Lacan relocates his weekly clinical teaching seminars to Sainte-Anne Hospital in Paris, debating variable-length punctuation with psychiatric residents.
+- 1951 CE: Hong Kong psychiatrist Pow Meng Yap publishes *Mental Diseases Peculiar to Certain Cultures* in the *Journal of Mental Science*, introducing *culture-bound psychogenic psychoses* after documenting *koro* and *latah* cases.
+- 1952 CE: British psychologist Hans Eysenck publishes *The Effects of Psychotherapy: An Evaluation* in the *Journal of Consulting Psychology*, arguing that neurotic recovery rates without formal therapy matched eclectic and psychoanalytic outcomes.
+- 1952 CE: Fritz Perls and Laura Perls open the *New York Institute for Gestalt Therapy* inside their Manhattan apartment, training clinicians through live hot-seat awareness demonstrations.
+- 1952 CE: British psychiatrist Maxwell Jones publishes *Social Psychiatry: A Study of Therapeutic Communities* in London, documenting daily ward meetings and shared decision-making at Belmont Hospital.
+- 1952 CE: British psychiatrist Wilfred Bion publishes *Group Dynamics: A Re-View* in the *International Journal of Psycho-Analysis*, outlining how therapists interpret unspoken shared group assumptions.
+- 1952 CE: American psychiatrist Nathan Ackerman establishes the *Family Mental Health Clinic* at the Jewish Family Service in New York City, interviewing spouses and children together in one room.
+- 1952 CE: American psychologist Rollo May opens existential psychotherapy seminars at the William Alanson White Institute in New York City.
+- 1952 CE: Martinican psychiatrist Frantz Fanon publishes *Peau noire, masques blancs* (*Black Skin, White Masks*) in Paris, arguing that colonized patients' distress stems from racialized social structure rather than Oedipal family conflict.
+- 1952 CE: Austrian analyst Michael Balint and Enid Balint launch structured case-discussion groups for British general practitioners at the Tavistock Clinic in London.
+- 1952 CE: American psychologist Ogden Lindsley begins operant reinforcement sessions with chronic psychotic patients inside a laboratory room at Metropolitan State Hospital in Waltham, Massachusetts.
+- 1952 CE: French analyst Françoise Dolto begins broadcasting parent-child guidance answers on French radio under the pseudonym *Docteur X*.
+- 1952 CE: American psychiatrist Don D. Jackson opens private family-system consultations in Palo Alto, California examining homeostatic roles keeping one member symptomatic.
+- 1953 CE: Frantz Fanon assumes direction of a ward at Blida-Joinville Psychiatric Hospital in French Algeria, dismantling European occupational routines that failed Muslim Algerian patients and introducing a Moorish café and traditional storytelling evenings.
+- 1953 CE: Harry Stack Sullivan's lectures appear posthumously as *The Interpersonal Theory of Psychiatry* in New York City, structuring clinical interviews around developmental epochs and security operations.
+- 1953 CE: B. F. Skinner, Ogden Lindsley, and Harry C. Solomon use the term *behavior therapy* in a U.S. Office of Naval Research status report describing operant conditioning rooms at Metropolitan State Hospital.
+- 02-11-1953: Anglican vicar Chad Varah opens *The Samaritans* telephone crisis-befriending line at St Stephen Walbrook in London, offering anonymous non-judgmental listening to suicidal callers.
+- 1953 CE: American psychologist Albert Ellis breaks formally with psychoanalytic supervision in New York City to test active logical disputing of irrational beliefs.
+- 1953 CE: American anthropologist Gregory Bateson launches his Palo Alto research project with Jay Haley, John Weakland, and William Fry recording family therapy conversations on audiotape.
+- 1953 CE: American psychologist Carl Rogers and Rosalind Dymond complete tape-recorded outcome trials at the University of Chicago measuring ideal-self versus perceived-self convergence.
+- 1953 CE: French analyst Jacques Lacan delivers *Fonction et champ de la parole et du langage en psychanalyse* in Rome, anchoring analytic listening in spoken signifiers rather than ego adaptation.
+- 1953 CE: American psychiatrist Murray Bowen begins live-in family observation research at the Menninger Clinic in Topeka, Kansas housing mothers alongside hospitalized schizophrenic daughters.
+- 1953 CE: American psychologist Abraham Maslow publishes *Motivation and Personality* manuscript revisions at Brandeis University in Waltham, Massachusetts introducing self-actualizing case profiles.
+- 1953 CE: Swiss psychiatrist Medard Boss founds the *Swiss Society for Daseinsanalysis* in Zurich, training analysts to question patients on lived spatial and temporal experience.
+- 1954 CE: French-Hungarian psychoanalyst Georges Devereux publishes *A Study of Abortion in Primitive Societies* ahead of his Mojave psychotherapy sessions in Topeka, Kansas, coining *ethnopsychiatry* to separate universal psychic process from cultural idiom.
+- 1954 CE: Carl Rogers and Rosalind Dymond edit *Psychotherapy and Personality Change* at the University of Chicago Press, publishing the first controlled wait-list outcome study using recorded transcripts.
+- 1954 CE: Japanese lay Buddhist reformer Ishin Yoshimoto opens a residential *Naikan* introspection center in Yamatokoriyama, Nara Prefecture, guiding clients behind folding screens to review three questions about care received, care returned, and trouble caused.
+- 1954 CE: Murray Bowen moves to the National Institute of Mental Health in Bethesda, Maryland, hospitalizing entire families together on a research ward to map emotional triangles and differentiation.
+- 1954 CE: American psychologist Julian Rotter publishes *Social Learning and Clinical Psychology* in Englewood Cliffs, New Jersey, framing therapy around modifying generalized expectancies and locus of control.
+- 1954 CE: American psychiatrist Don D. Jackson delivers *The Question of Family Homeostasis* at the American Psychiatric Association meeting, warning that one spouse's recovery often triggers distress in the partner.
+- 1954 CE: British psychiatrist John Bowlby hires social worker James Robertson at the Tavistock Clinic to film hospitalized toddlers and coach ward nurses in continuous caregiver visiting.
+- 1954 CE: American psychologist Arnold Lazarus begins graduate training under Joseph Wolpe in Johannesburg, testing muscle relaxation and assertive rehearsal on phobic outpatients.
+- 1954 CE: German psychiatrist Hanscarl Leuner introduces *Guided Affective Imagery* (*Katathymes Bilderleben*) in Göttingen, asking relaxed patients to describe imagined meadows, brooks, and mountains aloud.
+- 1954 CE: American psychiatrist Eric Berne begins questioning ego-psychology terminology in Carmel, California after observing abrupt shifts between childlike, parental, and adult voice tones in a single client.
+- 1954 CE: British analyst Donald Winnicott presents *Metapsychological and Clinical Aspects of Regression within the Psycho-Analytical Set-Up* in London, adjusting analytic management for early environmental failure.
+- 1955 CE: McGill University establishes the Section of Transcultural Psychiatric Studies in Montreal under Eric Wittkower, circulating international mimeographed newsletters comparing diagnostic idioms across Asia and Africa.
+- 1955 CE: Albert Ellis launches *Rational Therapy* (later *Rational Emotive Behavior Therapy*) in New York City, teaching clients the *ABC* model linking activating events, irrational beliefs, and emotional consequences.
+- 1955 CE: George Kelly publishes the two-volume *The Psychology of Personal Constructs* in New York City, introducing *fixed-role therapy* in which clients rehearse a scripted alternate persona for two weeks.
+- 1955 CE: American psychiatrist Aaron T. Beck completes analytic training at the Philadelphia Psychoanalytic Institute and opens private consultations where he records depressed patients' fleeting self-critical thoughts.
+- 1955 CE: American psychologist Eugene Gendlin conducts recorded therapy-process research under Carl Rogers at the University of Chicago, noticing that clients who pause to check vague bodily sensations improve most.
+- 1955 CE: British psychiatrist Victor Meyer begins testing behavioral exposure assignments on phobic and neurological outpatients at the Maudsley Hospital in London.
+- 1955 CE: Canadian psychiatrist Gerald Caplan establishes community crisis-intervention consultations at Harvard School of Public Health in Boston, coaching teachers and nurses in brief acute-crisis talks.
+- 1955 CE: American psychiatrist Robert Lindner publishes *The Fifty-Minute Hour* in New York City, presenting narrative case transcripts including Kirk Allen's science-fiction fantasy sessions.
+- 1955 CE: American psychiatrist Thomas Szasz takes a faculty post at Upstate Medical Center in Syracuse, New York, challenging involuntary psychiatric confinement in favor of voluntary contractual talk therapy.
+- 1955 CE: American psychologist George Albee surveys national clinic staffing shortages in Washington, D.C., advocating non-medical psychotherapy training tracks.
+- 1955 CE: British analyst Melanie Klein publishes *On Identification* in London, expanding clinical work with projective identification inside adult consulting hours.
+- 1956 CE: Gregory Bateson, Don D. Jackson, Jay Haley, and John Weakland publish *Toward a Theory of Schizophrenia* in *Behavioral Science*, formulating the *double bind* hypothesis of conflicting family communication.
+- 1956 CE: Frantz Fanon submits his letter of resignation to the Resident Minister of Algeria in Algiers, stating that psychiatric therapy cannot cure alienation while colonial torture and subjugation remain intact.
+- 1956 CE: Albert Ellis presents *Rational Psychotherapy* at the American Psychological Association convention in Chicago, demonstrating active Socratic disputation of absolutist *must* statements.
+- 1956 CE: American psychiatrist Eric Berne publishes *Intuition V: The Ego Image* in *Psychiatric Quarterly*, isolating *Parent*, *Adult*, and *Child* ego states observed during therapy sessions.
+- 1956 CE: American psychologist Charles Ferster and B. F. Skinner refine intermittent reinforcement schedules informing behavioral parent-training protocols.
+- 1956 CE: American psychiatrist Carl Whitaker and Thomas Malone publish *The Roots of Psychotherapy* in New York City, advocating co-therapy pairs and candid playful confrontation in family sessions.
+- 1956 CE: British psychiatrist Michael Balint publishes *The Doctor, His Patient and the Illness* in London, codifying *Balint group* case seminars across primary-care clinics.
+- 1956 CE: South African psychiatrist Joseph Wolpe accepts a visiting fellowship at the Center for Advanced Study in the Behavioral Sciences in Stanford, California, introducing systematic desensitization to U.S. clinicians.
+- 1956 CE: American psychologist Albert Bandura accepts a faculty post at Stanford University, preparing guided participant-modeling studies for snake and dog phobias.
+- 1956 CE: British analyst Donald Winnicott delivers *Primary Maternal Preoccupation* in London, refining caregiver-attunement analogies for analytic listening.
+- 1956 CE: American psychiatrist Silvano Arieti publishes *Interpretation of Schizophrenia* clinical revisions in New York City detailing gentle reality-bridging talks with delusional patients.
+- 1957 CE: Carl Rogers publishes *The Necessary and Sufficient Conditions of Therapeutic Personality Change* in the *Journal of Consulting Psychology*, specifying congruence, unconditional positive regard, and accurate empathy.
+- 1957 CE: Eric Berne introduces *Transactional Analysis* (*TA*) in Carmel and San Francisco, mapping crossed and ulterior communication vectors between speakers' ego states.
+- 1957 CE: British psychiatrist John Bowlby delivers *The Nature of the Child's Tie to His Mother* to the British Psycho-Analytical Society in London, anchoring attachment-informed parent-child therapy.
+- 1957 CE: American psychiatrist Fritz Perls moves to Miami, Florida, conducting intensive individual awareness sessions centered on unfinished emotional business.
+- 1957 CE: American psychologist Rollo May, Ernest Angel, and Henri Ellenberger edit manuscript proofs of *Existence* in New York City, introducing European *Daseinsanalyse* case transcripts to U.S. therapists.
+- 1957 CE: Italian psychiatrist Roberto Assagioli opens the *Istituto di Psicosintesi* in Florence, pairing guided subpersonality dialogue with disidentification exercises.
+- 1957 CE: American psychiatrist Nathan Ackerman publishes *The Psychodynamics of Family Life* drafts in New York City, integrating child, marital, and grandparent sessions.
+- 1957 CE: British psychologist Monte Shapiro establishes single-case experimental measurement designs at the Institute of Psychiatry in London to track symptom shifts session by session.
+- 1957 CE: American psychologist Frederick Kanfer begins self-monitoring and self-regulation behavior-therapy experiments at Purdue University in West Lafayette, Indiana.
+- 1957 CE: Swiss psychiatrist Gaetano Benedetti and Christian Müller launch international symposia on the psychotherapy of schizophrenia in Lausanne, Switzerland.
+- 1958 CE: Joseph Wolpe publishes *Psychotherapy by Reciprocal Inhibition* at Stanford University Press, providing fear-hierarchy construction, relaxation scripts, and clinical outcome tables for phobias.
+- 1958 CE: Rollo May, Ernest Angel, and Henri Ellenberger publish *Existence: A New Dimension in Psychiatry and Psychology* in New York City, translating Ludwig Binswanger's and Medard Boss's existential case studies into English.
+- 1958 CE: Hans Eysenck uses the term *behavior therapy* at a Royal Medico-Psychological Association lecture in London, advocating learning-theory interventions over psychoanalytic interpretation.
+- 1958 CE: Psychologists Edwin Shneidman and Norman Farberow open the *Los Angeles Suicide Prevention Center* in California, pioneering psychological autopsies and twenty-four-hour crisis counseling.
+- 1958 CE: Eric Berne launches weekly Tuesday-evening *Transactional Analysis* clinical seminars in San Francisco, analyzing recurring interpersonal *games* and payoffs.
+- 1958 CE: Arnold Lazarus publishes *New Methods in Psychotherapy: A Case Study* in the *South African Medical Journal*, introducing *behavior therapy* and *behavior therapist* into medical journal print.
+- 1958 CE: American psychologist Teodoro Ayllon and Jack Michael begin ward-wide operant nurse training at Saskatchewan Hospital in Weyburn, Canada, reinforcing self-care speech instead of delusional talk.
+- 1958 CE: British psychiatrist R. D. Laing completes clinical interviews with hospitalized women at Gartnavel Royal Hospital in Glasgow, treating fragmented speech as intelligible family communication.
+- 1958 CE: American psychiatrist Don D. Jackson founds the *Mental Research Institute* (*MRI*) in Palo Alto, California to develop brief systemic family therapy.
+- 1958 CE: American psychiatrist Albert Stunkard launches group weight-management behavioral counseling trials at the University of Pennsylvania in Philadelphia.
+- 1959 CE: Frantz Fanon treats traumatized Algerian National Liberation Front fighters and French police torturers at Charles-Nicolle Hospital in Tunis, recording symptom case notes later printed in *Les Damnés de la terre*.
+- 1959 CE: Aaron T. Beck conducts dream-content comparisons in depressed outpatients at the University of Pennsylvania, finding themes of defeat and deprivation rather than inverted anger and launching cognitive therapy research.
+- 1959 CE: Frantz Fanon treats traumatized Algerian National Liberation Front fighters and French police torturers at Charles-Nicolle Hospital in Tunis, recording symptom case notes later printed in *Les Damnés de la terre*.
+- 1959 CE: American social worker Virginia Satir joins Don D. Jackson at the *Mental Research Institute* in Palo Alto, California, establishing the first formal training program in conjoint family therapy.
+- 1959 CE: Teodoro Ayllon and Jack Michael publish *The Psychiatric Nurse as a Behavioral Engineer* in the *Journal of the Experimental Analysis of Behavior*, documenting extinction of floor-sweeping and hoarding rituals.
+- 1959 CE: American psychologist Arthur Staats and Carolyn Staats test language-conditioning and token-reinforcement reading procedures in Arizona informing classroom behavior therapy.
+- 1959 CE: American psychologist Donald Meichenbaum begins clinical psychology studies at the University of Illinois, preparing self-instructional talk protocols.
+- 1959 CE: British analyst Wilfred Bion publishes *Attacks on Linking* in London, introducing *container-contained* emotional processing inside analytic sessions.
+- 1959 CE: American psychiatrist Murray Bowen relocates from NIMH to Georgetown University Medical Center in Washington, D.C., launching multi-generational family-systems coaching.
+- 1959 CE: American psychologist Carl Rogers accepts a joint professorship in psychology and psychiatry at the University of Wisconsin–Madison to test client-centered therapy with hospitalized schizophrenic patients.
+- 1959 CE: Austrian psychiatrist Viktor Frankl delivers invited lectures at Harvard University introducing *logotherapy* and *paradoxical intention* to American clinicians.
+- 1959 CE: British psychologist Stanley Rachman joins Hans Eysenck's unit at the Maudsley Hospital in London to run controlled systematic-desensitization trials.
+- 1960 CE: Arthur J. Rubel conducts fieldwork among Mexican American households in Hidalgo County, Texas, documenting *susto* (soul loss after sudden fright) as a structured social and somatic illness requiring *barrida* sweeping rituals.
+- 1960 CE: Scottish psychiatrist R. D. Laing publishes *The Divided Self* in London, interpreting ontological insecurity and withdrawal through existential phenomenology during clinical interviews.
+- 1960 CE: Hans Eysenck edits *Behaviour Therapy and the Neuroses* in Oxford, compiling case reports of systematic desensitization, flooding, and aversion therapy across Britain and South Africa.
+- 1960 CE: Donald Winnicott publishes *Ego Distortion in Terms of True and False Self* in London, guiding therapists to wait patiently for spontaneous gestures rather than reinforcing compliant speech.
+- 1960 CE: American psychiatrist Milton H. Erickson opens expanded teaching seminars in Phoenix, Arizona demonstrating indirect hypnotic metaphors, handshake interruptions, and ordeal tasks.
+- 1960 CE: American psychologist Richard Stuart and Montrose Wolf begin applied operant parent-training protocols in Washington and Kansas coaching parents to reinforce cooperative speech at home.
+- 1960 CE: American psychiatrist Jerome D. Frank completes *Persuasion and Healing* manuscripts at Johns Hopkins Hospital in Baltimore, attributing symptom relief to demoralization reversal across therapies.
+- 1960 CE: American psychologist Israel Goldiamond introduces *constructional* behavior analysis at Arizona State University, building desired daily repertoires rather than merely suppressing symptoms.
+- 1960 CE: American psychiatrist Gerald Caplan publishes *An Approach to Community Mental Health* drafts in Boston structuring brief preventive crisis counseling.
+- 1960 CE: American psychologist Sidney Jourard begins self-disclosure counseling research at the University of Florida in Gainesville examining how measured therapist openness affects client candor.
+- 1960 CE: French analyst Jacques Lacan delivers *Subversion du sujet et dialectique du désir* at Royaumont Abbey outside Paris, refining analyst silence and punctuation rules.
+- 1961 CE: Jerome D. Frank publishes *Persuasion and Healing* at Johns Hopkins Press in Baltimore, analyzing shared healing factors—confiding relationship, healing setting, rationale, and ritual—across psychotherapies.
+- 1961 CE: Carl Rogers publishes *On Becoming a Person* in Boston, presenting recorded counseling excerpts illustrating congruence and empathic listening to general clinicians.
+- 1961 CE: Teodoro Ayllon and Nathan H. Azrin launch the first ward-wide hospital *token economy* at Anna State Hospital in Illinois, exchanging plastic tokens for commissary items and private rooms to build self-care habits.
+- 1961 CE: Frantz Fanon publishes *Les Damnés de la terre* (*The Wretched of the Earth*) in Paris, devoting its final chapter *Guerre coloniale et troubles mentaux* to clinical case transcripts of colonial war trauma.
+- 1961 CE: Thomas Szasz publishes *The Myth of Mental Illness* in New York City, advocating autonomous, fee-paying contractual psychotherapy free of state coercion.
+- 1961 CE: Psychologists Montrose Wolf, Todd Risley, and Hayden Mees begin applied operant shaping with three-year-old Dicky at the University of Washington in Seattle to restore eyeglass wear and reduce tantrums.
+- 1961 CE: American psychiatrist Thomas Stampfl introduces *implosive therapy* at John Carroll University in Cleveland, asking phobic patients to imagine prolonged catastrophic scenes without escaping until anxiety drops.
+- 1961 CE: Psychiatrist Aaron T. Beck, C. H. Ward, M. Mendelson, J. Mock, and J. Erbaugh publish the twenty-one-item *Beck Depression Inventory* in the *Archives of General Psychiatry* to measure therapy progress.
+- 1961 CE: American psychiatrist Eric Berne publishes *Transactional Analysis in Psychotherapy* in New York City, detailing structural script analysis across group sessions.
+- 1961 CE: American psychologist Eugene Gendlin publishes *Experiencing: A Variable in the Process of Therapeutic Change* in the *American Journal of Psychotherapy*, defining bodily *felt sense* checking.
+- 1961 CE: American psychologist Ivar Lovaas begins discrete-trial operant speech-training sessions with autistic children at the University of California, Los Angeles.
+- 1962 CE: Pow Meng Yap coins the exact term *culture-bound syndrome* in Hong Kong psychiatric bulletins to warn Western clinicians against forcing *koro* genital-retraction panic into European delusion categories.
+- 1962 CE: French ethnologist and analyst Tobie Nathan's mentor Georges Devereux lectures in Paris on how Western therapists misread culturally sanctioned spirit idioms as psychotic delusions.
+- 1962 CE: Albert Ellis publishes *Reason and Emotion in Psychotherapy* in New York City, formalizing active logical disputation of catastrophizing and self-rating beliefs inside sessions.
+- 1962 CE: Don D. Jackson, Jay Haley, and Nathan Ackerman launch the interdisciplinary journal *Family Process* in Palo Alto, California to publish systemic family therapy transcripts.
+- 1962 CE: Michael Murphy and Richard Price open the *Esalen Institute* at Big Sur, California, hosting residential Gestalt, sensory-awareness, and encounter-group workshops.
+- 1962 CE: British analyst Wilfred Bion publishes *Learning from Experience* in London, introducing *alpha-function* to describe how a therapist digests raw emotional distress into thinkable form.
+- 1962 CE: American psychiatrist Salvador Minuchin launches home-and-clinic family sessions with low-income boys at the Wiltwyck School in Esopus, New York, forming *Structural Family Therapy*.
+- 1962 CE: Psychologists Peter J. Lang and A. David Lazovik conduct controlled systematic-desensitization trials on snake-phobic undergraduates at the University of Pittsburgh, separating relaxation from graded exposure.
+- 1962 CE: British psychiatrist R. D. Laing begins planning residential anti-asylum households in London with Aaron Esterson and David Cooper to house psychotic guests without neuroleptics.
+- 1962 CE: American psychologist Sidney Jourard publishes *Some Lethal Aspects of the Male Role* in *Journal of Existential Psychiatry*, linking restricted emotional disclosure in men to counseling avoidance.
+- 1962 CE: American psychiatrist William Glasser begins testing *Reality Therapy* interviews at the Ventura School for Girls in California, focusing on present choices rather than past excuses.
+- 1962 CE: French analyst Jacques Lacan conducts case seminars at Sainte-Anne Hospital in Paris formalizing *objet petit a* as the elusive cause of desire voiced in analysis.
+- 1963 CE: Aaron T. Beck publishes *Thinking and Depression: Idiosyncratic Content and Cognitive Distortions* in the *Archives of General Psychiatry*, cataloging arbitrary inference, overgeneralization, and magnification.
+- 1963 CE: Hans Eysenck and Stanley Rachman launch *Behaviour Research and Therapy* in Oxford as the first peer-reviewed journal dedicated to learning-theory psychotherapy trials.
+- 1963 CE: Fritz Perls moves into residence at the *Esalen Institute* in Big Sur, California, demonstrating empty-chair dialogues with split parts of the self before workshop groups.
+- 31-10-1963: U.S. President John F. Kennedy signs the *Community Mental Health Act* in Washington, D.C., funding neighborhood outpatient counseling centers across the United States.
+- 1963 CE: American psychologist Nathan H. Azrin and Teodoro Ayllon refine token-reinforcement measurement charts at Anna State Hospital in Illinois tracking exact ward work hours.
+- 1963 CE: American psychologist Joseph Cautela begins testing *covert sensitization* at Boston College, pairing imagined alcohol or smoking urges with vivid imagined nausea.
+- 1963 CE: American psychologist John D. Krumboltz introduces *behavioral counseling* at Stanford University, reinforcing specific information-seeking steps during career and life interviews.
+- 1963 CE: American psychiatrist Irvin D. Yalom joins Stanford University School of Medicine, launching structured inpatient and outpatient interpersonal therapy groups.
+- 1963 CE: Swiss psychiatrist Medard Boss publishes *Psychoanalysis and Daseinsanalysis* in New York City translation, contrasting open phenomenological listening with causal drive speculation.
+- 1963 CE: American psychologist Charles Truax and Robert Carkhuff develop five-point rating scales at the University of Wisconsin–Madison scoring therapist empathy, warmth, and genuineness on audio tapes.
+- 1964 CE: Virginia Satir publishes *Conjoint Family Therapy* in Palo Alto, California, mapping *placating*, *blaming*, *computing*, and *distracting* family communication stances.
+- 1964 CE: Senegalese psychiatrist Henri Collomb expands the Fann Hospital clinic in Dakar, Senegal, inviting Wolof and Serer *ndëp* ritual healers and extended kin directly into psychiatric case conferences.
+- 1964 CE: Eric Berne publishes *Games People Play* in New York City, translating transactional-analysis script payoffs into accessible interpersonal diagrams.
+- 1964 CE: Aaron T. Beck publishes *Thinking and Depression: Theory and Therapy* in the *Archives of General Psychiatry*, outlining collaborative questioning of automatic thoughts inside outpatient sessions.
+- 21-06-1964: Jacques Lacan founds the *École Freudienne de Paris* after splitting from the International Psychoanalytical Association over variable-length analytic hours.
+- 1964 CE: American psychologist Gerald R. Patterson begins home-visit behavioral coaching in Eugene, Oregon teaching parents to replace yelling with brief time-outs and token points.
+- 1964 CE: American psychologist Frederick Kanfer and Jeanne Phillips publish *Behavior Therapy: A Panacea for All Ills or a Passing Fancy?* in *Psychological Bulletin*, outlining self-monitoring homework logs.
+- 1964 CE: American psychologist Richard Alpert and Timothy Leary publish *The Psychedelic Experience* in New York City, outlining set-and-setting preparation for guided psychedelic sessions.
+- 1964 CE: American psychiatrist Walter Pahnke and Stanislav Grof expand guided LSD psychotherapy protocols at Spring Grove State Hospital in Catonsville, Maryland for terminal cancer distress.
+- 1964 CE: British analyst Donald Winnicott introduces *The Use of an Object* precursors in London, analyzing how patients test whether a therapist survives anger without retaliating.
+- 1964 CE: American psychologist Leonard Ullmann and Leonard Krasner edit manuscript chapters of *Case Studies in Behavior Modification* at Palo Alto Veterans Administration Hospital.
+- 1965 CE: William Glasser publishes *Reality Therapy: A New Approach to Psychiatry* in New York City, instructing counselors to ask clients what they are doing now and whether it helps.
+- 1965 CE: R. D. Laing, Joseph Berke, and Philadelphia Association colleagues open *Kingsley Hall* in Bromley-by-Bow, London, housing Mary Barnes and fellow residents without locked doors or forced medication.
+- 1965 CE: Leonard Ullmann and Leonard Krasner publish *Case Studies in Behavior Modification* in New York City, compiling inpatient and outpatient operant therapy reports.
+- 1965 CE: Eric Berne and colleagues formally incorporate the *International Transactional Analysis Association* in San Francisco to certify group and individual script analysts.
+- 1965 CE: American psychologist Nathan Ackerman opens the *Family Institute* (later *Ackerman Institute for the Family*) in New York City to train live one-way-mirror family therapists.
+- 1965 CE: American psychologist Carl Rogers relocates to the Western Behavioral Sciences Institute in La Jolla, California, leading weekend *basic encounter groups* with business and civic participants.
+- 1965 CE: British psychiatrist Victor Meyer treats two patients with severe washing and checking rituals at Middlesex Hospital in London using continuous supervised *exposure and response prevention*.
+- 1965 CE: American psychologist Thomas Gordon begins teaching *Parent Effectiveness Training* (*P.E.T.*) classes in Pasadena, California using *I-messages* and active listening.
+- 1965 CE: American psychologist Martin E. P. Seligman begins inescapable-shock experiments with Bruce Overmier and Steven Maier at the University of Pennsylvania informing *learned helplessness* models of depression therapy.
+- 1965 CE: American psychiatrist Heinz Kohut begins drafting narcissistic-transference papers in Chicago identifying *mirroring* and *idealizing* needs in analytic sessions.
+- 1966 CE: Victor Meyer publishes *Modification of Expectations in Cases with Obsessional Rituals* in *Behaviour Research and Therapy*, reporting rapid symptom clearance through prolonged exposure paired with ritual blocking.
+- 1966 CE: Behavior therapists led by Cyril Franks and Dorothy Susskind found the *Association for Advancement of Behavior Therapy* (*AABT*) in New York City.
+- 1966 CE: American gynecologist William H. Masters and Virginia E. Johnson publish *Human Sexual Response* in Boston, establishing sensate-focus homework exercises for couples sex therapy.
+- 1966 CE: American psychologist Arnold Lazarus introduces the *BASIC ID* precursors in Johannesburg and Philadelphia, advocating *technical eclecticism* combining relaxation, imagery, and cognitive disputing.
+- 1966 CE: American psychologist Jerome D. Frank and Lester Luborsky expand comparative psychotherapy outcome trials at Johns Hopkins and the University of Pennsylvania.
+- 1966 CE: Nigerian psychiatrist Tolani Asuni expands outpatient community counseling at Aro Hospital in Abeokuta, pairing brief clinical talks with Yoruba family mediation rather than European asylum isolation.
+- 1966 CE: American psychiatrist Salvador Minuchin assumes direction of the *Philadelphia Child Guidance Clinic*, training therapists via live bug-in-the-ear supervision behind one-way mirrors.
+- 1966 CE: British psychiatrist John Bowlby completes drafts of *Attachment* at the Tavistock Clinic in London detailing secure-base responsiveness in parent-infant therapy.
+- 1966 CE: American psychologist Albert Bandura, Joan E. Grusec, and Frances L. Menlove demonstrate live peer modeling extinguishing dog fears in nursery-school children at Stanford University.
+- 1966 CE: American psychiatrist Robert J. Lifton begins structured witness interviews with Hiroshima *hibakusha* survivors shaping trauma narrative listening.
+- 1966 CE: Jacques Lacan publishes *Écrits* in Paris, collecting his clinical essays on punctuation, speech, and analyst desire.
+- 1967 CE: Paul Watzlawick, Janet Helmick Beavin, and Don D. Jackson publish *Pragmatics of Human Communication* at the Mental Research Institute in Palo Alto, defining symmetrical and complementary relationship loops.
+- 1967 CE: Georges Devereux publishes *From Anxiety to Method in the Behavioral Sciences* in The Hague, analyzing how Western clinicians use diagnostic jargon to defend against anxiety when meeting colonized subjects.
+- 1967 CE: Salvador Minuchin, Braulio Montalvo, Bernard G. Guerney Jr., Bernice L. Rosman, and Florence Schumer publish *Families of the Slums* in New York City, detailing active boundary-setting moves in family sessions.
+- 1967 CE: Aaron T. Beck publishes *Depression: Clinical, Experimental, and Theoretical Aspects* in New York City, outlining the *cognitive triad* of negative views toward self, world, and future.
+- 1967 CE: Italian psychiatrist Mara Selvini Palazzoli founds the *Institute for Family Study* in Milan, shifting from individual anorexia analysis to four-therapist systemic team consultations.
+- 1967 CE: American psychologist Gerald R. Patterson and Marion S. Forgatch publish *Families* in Eugene, Oregon, giving parents written contingency-contract worksheets.
+- 1967 CE: American psychologist Arthur Janov conducts his first *primal therapy* session in Los Angeles with patient Danny Wilson, prompting sustained weeping and screaming around childhood parental rejection.
+- 1967 CE: American psychiatrist Richard A. Gardner introduces the *Mutual Storytelling Technique* in New York City, inviting children to invent stories on tape before replying with a healthier ending.
+- 1967 CE: American psychologist Peter M. Lewinsohn launches behavioral-activation mood-and-activity logs at the University of Oregon in Eugene for depressed outpatients.
+- 1967 CE: British psychiatrist Isaac Marks begins outpatient flooding and exposure trials for agoraphobia and specific phobias at the Maudsley Hospital in London.
+- 1967 CE: American psychiatrist Heinz Kohut presents *Forms and Transformations of Narcissism* in Chicago, replacing confrontation of grandiosity with empathic immersion.
+- 1968 CE: Richard Fisch, John Weakland, Paul Watzlawick, and Arthur Bodin launch the *Brief Therapy Center* at the Mental Research Institute in Palo Alto, capping systemic therapy at ten sessions aimed at halting attempted solutions that maintain problems.
+- 1968 CE: Black American psychiatrists William H. Grier and Price M. Cobbs publish *Black Rage* in New York City, distinguishing adaptive suspicion toward white institutions (*cultural paranoia*) from clinical delusion inside therapy.
+- 1968 CE: Teodoro Ayllon and Nathan H. Azrin publish *The Token Economy: A Motivational System for Therapy and Rehabilitation* in New York City, documenting controlled reversal designs on hospital wards.
+- 1968 CE: American psychologist Walter Mischel publishes *Personality and Assessment* in New York City, pushing therapists to assess situation-specific triggers rather than global fixed traits.
+- 1968 CE: American psychologist Donald Meichenbaum tests *self-instructional training* at the University of Waterloo in Ontario, coaching impulsive children to talk themselves aloud through tasks before whispering silently.
+- 1968 CE: American psychiatrist Elisabeth Kübler-Ross conducts bedside listening interviews with terminally ill patients at Billings Hospital in Chicago, informing grief and palliative counseling.
+- 1968 CE: Montrose Wolf, Donald M. Baer, and Todd R. Risley launch the *Journal of Applied Behavior Analysis* in Lawrence, Kansas to publish single-subject clinical behavior interventions.
+- 1968 CE: American psychologist Jack Annon begins developing the four-step *PLISSIT* sex-therapy counseling model in Honolulu moving from permission to intensive therapy.
+- 1968 CE: French analyst Jacques Lacan introduces the *pass* procedure in Paris allowing analysands to testify before a committee on concluding their analysis.
+- 1968 CE: American psychiatrist Aaron T. Beck initiates structured cognitive-therapy pilot sessions for depressed outpatients at Philadelphia General Hospital.
+- 1968 CE: British psychiatrist Maxwell Jones publishes *Beyond the Therapeutic Community* in New Haven, Connecticut, extending open-forum leadership to schools and prisons.
+- 1969 CE: Psychiatrist Raymond Prince documents *brain fag syndrome* among Nigerian secondary and university students in Ibadan, linking burning head sensations and reading fatigue to exam pressure and family expectations.
+- 1969 CE: Fritz Perls publishes *Gestalt Therapy Verbatim* in Lafayette, California, compiling transcribed dreamwork sessions where clients speak aloud as each object in a dream.
+- 1969 CE: Albert Bandura publishes *Principles of Behavior Modification* in New York City, synthesizing modeling, guided participation, and self-regulation protocols for phobias and habits.
+- 1969 CE: American psychologist Eugene Gendlin publishes *Focusing* in *Psychotherapy: Theory, Research and Practice*, teaching a six-step sequence for attending to vague bodily feelings until a verbal *felt shift* occurs.
+- 1969 CE: American psychologist Arnold Lazarus publishes *Behavior Therapy and Beyond* manuscript drafts advocating multimodal assessment across behavior, affect, sensation, imagery, cognition, interpersonal ties, and biology.
+- 1969 CE: British psychiatrist Isaac Marks publishes *Fears and Phobias* in London, summarizing exposure-therapy outcome data across agoraphobia, social anxiety, and animal fears.
+- 1969 CE: American psychiatrist Elisabeth Kübler-Ross publishes *On Death and Dying* in New York City, introducing denial, anger, bargaining, depression, and acceptance into hospice counseling vocabularies.
+- 1969 CE: American psychologist Thomas A. Harris publishes *I'm OK – You're OK* in New York City, popularizing transactional-analysis life-position charts for outpatient groups.
+- 1969 CE: American psychologist Joseph Wolpe publishes the first edition of *The Practice of Behavior Therapy* in New York City, standardizing subjective units of distress (*SUDS*) zero-to-one-hundred ratings.
+- 1969 CE: American psychiatrist Chaim Shatan and Robert Jay Lifton begin organizing informal *rap groups* in New York City with returning Vietnam War veterans outside Veterans Administration hospitals.
+- 1969 CE: American psychologist Marvin R. Goldfried begins reframing systematic desensitization at Stony Brook University as an active coping skill clients deploy whenever anxiety rises.
+- 1970 CE: Irvin D. Yalom publishes *The Theory and Practice of Group Psychotherapy* in New York City, codifying eleven therapeutic factors including universality, altruism, interpersonal learning, and cohesiveness.
+- 1970 CE: Georges Devereux publishes *Essais d'ethnopsychiatrie générale* in Paris, formalizing *complementarism* requiring therapists to shift between psychoanalytic and anthropological frames without reducing one to the other.
+- 1970 CE: William H. Masters and Virginia E. Johnson publish *Human Sexual Inadequacy* in Boston, standardizing two-week co-therapy sensate-focus formats for couples.
+- 1970 CE: Arthur Janov publishes *The Primal Scream* in New York City, popularizing intensive regression sessions aimed at releasing repressed infant pain.
+- 1970 CE: American psychologist Albert Bandura, Edward B. Blanchard, and Brunhilde Ritter demonstrate in the *Journal of Personality and Social Psychology* that guided live contact with snakes outperforms symbolic desensitization.
+- 1970 CE: American psychologist Thomas J. D'Zurilla and Marvin R. Goldfried draft *Problem-Solving Therapy* protocols at Stony Brook University teaching five sequential steps from problem orientation to solution verification.
+- 1970 CE: American psychologist Robert E. Alberti and Michael L. Emmons publish *Your Perfect Right* in San Luis Obispo, California, launching structured assertiveness-training groups.
+- 1970 CE: American psychiatrist Aaron T. Beck publishes *Cognitive Therapy: Nature and Relation to Behavior Therapy* in the inaugural volume of *Behavior Therapy*, distinguishing cognitive restructuring from conditioning.
+- 1970 CE: American psychologist Carl Rogers publishes *Carl Rogers on Encounter Groups* in New York City, documenting facilitator norms inside weekend intensive groups.
+- 1970 CE: British psychiatrist John Bowlby expands parent-infant attachment clinics at the Tavistock Clinic in London using video feedback of separation reunions.
+- 1970 CE: American psychologist Kenneth H. Craik and Paul Ekman establish facial-affect coding training at the University of California, San Francisco used to study nonverbal cues in filmed psychotherapy interviews.
+- 1970 CE: Cyril Franks launches the quarterly journal *Behavior Therapy* under the Association for Advancement of Behavior Therapy in New York City to publish clinical conditioning and exposure trials.
+- 1970 CE: British psychiatrist Stanley Rachman, Ray Hodgson, and Isaac Marks begin inpatient *flooding* and *modeling* trials for severe obsessive-compulsive rituals at the Maudsley Hospital in London.
+- 1970 CE: American psychologist Frederick Kanfer publishes *Self-Regulation: Research, Issues, and Speculations* in New York City, dividing outpatient habit change into self-monitoring, self-evaluation, and self-reinforcement.
+- 1970 CE: American psychologist Richard Stuart publishes *Trick or Treatment: How and When Psychotherapy Fails* in Champaign, Illinois, introducing written behavioral marital reciprocity contracts.
+- 1970 CE: American psychologist Lynn P. Rehm begins developing *self-control therapy* for depressed outpatients at the University of Pittsburgh around goal setting and self-reward logs.
+- 1970 CE: American psychiatrist Lawrence S. Kubie publishes technique critiques in Baltimore warning against audio-visual intrusion inside free-association hours.
+- 1970 CE: British analyst Donald Winnicott prepares final revisions of *Playing and Reality* in London, framing psychotherapy as overlapping play between two people.
+- 1970 CE: American psychologist Erving Polster and Miriam Polster take leadership of the *Gestalt Institute of Cleveland*, formalizing multi-year contact-boundary training for clinicians.
+- 1970 CE: American psychiatrist Robert Langs begins auditing frame deviations, fee changes, and unscheduled phone calls inside outpatient psychoanalytic sessions in New York City.
+- 1970 CE: Swiss psychiatrist Gaetano Benedetti publishes clinical transcripts in Basel demonstrating dream-sharing dialogues with hospitalized schizophrenic patients.
+- 1970 CE: Psychologist Phyllis Chesler begins clinical interviews in New York City comparing how male therapists diagnose assertive women versus passive women.
+- 1970 CE: Radical Therapist collective founders Jerome Agel and Claude Steiner publish *The Radical Therapist* newspaper in Minot, North Dakota, organizing peer counseling groups countering psychiatric labeling.
+- 1970 CE: American psychiatrist Alexander Lowen expands *bioenergetic analysis* workshops in New York City, pairing grounded standing postures and deep exhalation with verbal emotional release.
+- 1970 CE: American psychologist John Welwood begins integrating Buddhist breath awareness with Eugene Gendlin's bodily felt-sense inquiry at the University of Chicago.
+- 1970 CE: American psychiatrist George Vaillant begins scoring adaptive defense mechanisms—humor, sublimation, anticipation, and suppression—across longitudinal Grant Study interviews at Harvard.
+- 1970 CE: Canadian psychiatrist Vivian Rakoff and Nathan Epstein establish structured family-assessment interviews at McMaster University in Hamilton, Ontario.
+- 1970 CE: American psychologist Arthur Staats publishes *Social Behaviorism* clinical drafts in Honolulu uniting language repertoires with token-reinforcement counseling.
+- 1970 CE: French psychoanalyst André Green introduces clinical seminars in Paris on the *dead mother* complex encountered in emotionally absorbed caregivers' adult children.
+- 1970 CE: American psychiatrist Otto Kernberg expands expressive psychotherapy protocols at the Menninger Foundation in Topeka, Kansas for borderline personality organization.
+- 1970 CE: British psychiatrist Anthony Ryle begins testing time-limited written reformulation letters with university counseling patients at the University of Sussex in Brighton.
+- 1970 CE: Italian psychiatrists Mara Selvini Palazzoli, Luigi Boscolo, Gianfranco Cecchin, and Giuliana Prata formalize the four-member *Milan Associates* team observing families from behind a one-way mirror.
+- 1970 CE: American psychiatrist Loren Mosher begins designing *Soteria House* at the National Institute of Mental Health in Rockville, Maryland as a non-hospital residence staffed by lay peers for first-episode psychosis.
+- 1970 CE: American psychologist Ernest R. Hilgard establishes hypnotic pain-control trials at Stanford University using cold-pressor water immersion and hidden-observer reporting.
+- 1970 CE: American psychiatrist Herbert Benson begins recording oxygen consumption and heart-rate drops during silent mantra repetition at Harvard Medical School's Thorndike Memorial Laboratory.
+- 1970 CE: American psychologist Gary E. Schwartz and Neal E. Miller launch clinical biofeedback trials at Harvard and Rockefeller University training patients to lower systolic blood pressure using tone cues.
+- 1970 CE: American psychologist Elmer Green and Alyce Green train migraine outpatients at the Menninger Foundation in Topeka to warm their fingers using skin-temperature feedback meters.
+- 1970 CE: American psychologist Thomas Budzynski and Johann Stoyva test frontalis-muscle electromyography (*EMG*) biofeedback at the University of Colorado Medical Center in Denver for tension headaches.
+- 1970 CE: British psychologist Fay Fransella initiates repertory-grid personal-construct therapy trials with adults who stutter at St George's Hospital in London.
+- 1970 CE: American psychiatrist Ari Kiev opens outpatient crisis-counseling clinics at Cornell University Medical College in New York City adapting brief intervention to minority neighborhoods.
+- 1970 CE: German psychologist Dieter Schulte begins manualized exposure-therapy training clinics at Ruhr University Bochum in West Germany.
+- 1970 CE: American psychologist Lester Luborsky launches the Penn Psychotherapy Project at the University of Pennsylvania, audiotaping sessions to trace recurring relationship themes across transcripts.
+- 1970 CE: American psychologist Robert L. Weiss, Hyman Hops, and Gerald R. Patterson develop the *Marital Interaction Coding System* in Eugene, Oregon to score problem-solving talks between spouses.
+- 1970 CE: Harvey Jackins expands *Re-evaluation Counseling* (*co-counseling*) peer pairs in Seattle, training lay partners to trade equal timed turns listening without giving advice.
+- 1970 CE: American psychiatrist Peter Sifneos initiates videotaped *Short-Term Anxiety-Provoking Psychotherapy* (*STAPP*) interviews at Massachusetts General Hospital in Boston for focal oedipal conflicts.
+- 1970 CE: Canadian psychiatrist Habib Davanloo begins videotaping confrontational *Intensive Short-Term Dynamic Psychotherapy* (*ISTDP*) trial interviews at Montreal General Hospital.
+- 1970 CE: American psychologist Allen E. Ivey publishes microcounseling training manuals at the University of Massachusetts Amherst breaking interviews into eye contact, open questions, and paraphrasing.
+- 1970 CE: American psychologist Robert R. Carkhuff publishes *Helping and Human Relations* training drills in Amherst scoring counselor empathy on recorded practice tapes.
+- 1970 CE: British psychiatrist John Birtchnell begins outpatient bereavement interviews at Graylingwell Hospital in Chichester tracking early parental loss during adult depression therapy.
+- 1970 CE: American psychologist Charles D. Spielberger publishes the *State-Trait Anxiety Inventory* (*STAI*) in Palo Alto, California to separate acute session anxiety from baseline proneness.
+- 1970 CE: Australian psychiatrist John Cade's clinic peers in Melbourne pair lithium maintenance visits with structured family psychoeducation talks.
+- 1971 CE: Arnold Lazarus publishes *Behavior Therapy and Beyond* in New York City, formally introducing *multimodal therapy* assessing clients across behavior, affect, sensation, imagery, cognition, interpersonal ties, and biology.
+- 1971 CE: Heinz Kohut publishes *The Analysis of the Self* in New York City, codifying empathic handling of *mirroring* and *idealizing* transferences in narcissistic patients.
+- 1971 CE: American ex-patients Judi Chamberlin, Leonard Roy Frank, and Howie the Harp organize early psychiatric-survivor peer groups including the *Insane Liberation Front* in Portland, Oregon and the *Mental Patients' Liberation Front* in Boston.
+- 1971 CE: Thomas J. D'Zurilla and Marvin R. Goldfried publish *Problem Solving and Behavior Modification* in the *Journal of Abnormal Psychology*, formalizing five-step clinical problem-solving training.
+- 1971 CE: Donald Meichenbaum and Joseph Goodman publish *Training Impulsive Children to Talk to Themselves* in the *Journal of Abnormal Psychology*, providing aloud-to-whispered self-instruction scripts.
+- 1971 CE: Loren Mosher opens the first *Soteria House* residence in San Jose, California, pairing six young adults experiencing acute psychosis with non-professional staff practicing quiet *being with* accompaniment.
+- 1971 CE: Donald Winnicott's *Playing and Reality* appears posthumously in London, detailing how therapists safeguard imaginative space between literal reality and inner fantasy.
+- 1971 CE: Ray Hodgson, Stanley Rachman, and Isaac Marks publish *The Treatment of Chronic Obsessive-Compulsive Neurosis* in *Behaviour Research and Therapy*, comparing live therapist modeling against flooding.
+- 1971 CE: Lester Luborsky, Michael Chandler, Arthur H. Auerbach, Jacob Cohen, and Harold M. Bachrach publish *Factors Influencing the Outcome of Psychotherapy* in *Psychological Bulletin*, reviewing 166 quantitative therapy studies.
+- 1971 CE: American psychiatrist Aaron T. Beck initiates systematic cognitive-therapy case series with moderately and severely depressed outpatients at the Hospital of the University of Pennsylvania.
+- 1971 CE: American psychologist Alan E. Kazdin begins token-reinforcement and vicarious-reinforcement classroom trials at the University of Illinois in Urbana-Champaign.
+- 1971 CE: American psychologist John M. Gottman begins videotaping married couples discussing household disagreements at the University of Wisconsin–Madison to isolate positive-to-negative speech ratios.
+- 1971 CE: American psychologist Neil S. Jacobson starts graduate behavioral marital-therapy training in Chapel Hill, North Carolina designing positive-exchange homework assignments.
+- 1971 CE: American psychologist Edna B. Foa completes postdoctoral exposure-therapy training at Temple University in Philadelphia under Joseph Wolpe before launching obsessive-compulsive exposure trials.
+- 1971 CE: American psychologist David H. Barlow establishes clinical anxiety-and-arousal behavior-therapy labs at the University of Mississippi Medical Center in Jackson.
+- 1971 CE: American psychologist G. Terence Wilson begins controlled systematic-desensitization and alcohol-counseling trials at Rutgers University in New Brunswick, New Jersey.
+- 1971 CE: American psychologist Michael J. Mahoney begins *cognitive learning* self-reward experiments at Stanford University linking covert self-talk to weight and habit change.
+- 1971 CE: American psychologist Carl E. Thoresen introduces behavioral self-observation diaries for anxious high-school and college counseling clients at Stanford University.
+- 1971 CE: American psychologist Richard M. Suinn publishes *Anxiety Management Training* (*AMT*) protocols at Colorado State University in Fort Collins, teaching clients to cue relaxation directly from bodily tension spikes.
+- 1971 CE: American psychologist Paul M. Emmelkamp launches outpatient agoraphobia *in vivo* exposure trials in Groningen, Netherlands, walking clients into crowded shops without relaxation tapes.
+- 1971 CE: British psychologist David A. Shapiro begins psychotherapy process-coding studies at the University of Sheffield comparing directive and exploratory therapist utterances.
+- 1971 CE: Claude Steiner publishes *Games Alcoholics Play* in New York City, introducing *stroke economy* exercises and written sobriety contracts into transactional-analysis groups.
+- 1971 CE: Hogie Wyckoff and Claude Steiner run *Radical Psychiatry* problem-solving groups in Berkeley, California, combining transactional analysis with awareness of sexism and class stress.
+- 1971 CE: American psychologist Muriel James and Dorothy Jongeward publish *Born to Win* in Reading, Massachusetts, combining Eric Berne's transactional analysis with Fritz Perls's empty-chair Gestalt drills.
+- 1971 CE: American psychologist Claudio Naranjo leads *Seekers After Truth* (*SAT*) workshops in Berkeley, California integrating Gestalt awareness, Enneagram personality types, and meditation.
+- 1971 CE: American psychologist Jack Downing and Robert Marmorstein publish *Dreams and Nightmares* in New York City summarizing Esalen Gestalt group dreamwork formats.
+- 1971 CE: American psychologist Sidney Jourard publishes *The Transparent Self* revised edition in New York City, compiling experimental evidence on therapist self-disclosure and client trust.
+- 1971 CE: American psychiatrist Irvin D. Yalom and Morton A. Lieberman complete data collection on eighteen encounter groups at Stanford University, documenting *casualty* rates under aggressive leader confrontation.
+- 1971 CE: American psychologist Albert Ellis and Robert A. Harper expand rational-emotive group workshops at the Institute for Advanced Study in Rational Psychotherapy on East 65th Street in New York City.
+- 1971 CE: American psychologist Howard Kassinove launches rational-emotive counseling clinics for school-age children and parents at Hofstra University in Hempstead, New York.
+- 1971 CE: American psychologist Raymond DiGiuseppe begins training in active Socratic belief-disputation workshops in New York City.
+- 1971 CE: Jay Haley edits *Changing Families: A Family Therapy Reader* in New York City, anthologizing systemic transcripts from Palo Alto, Philadelphia, and New York clinics.
+- 1971 CE: American psychiatrist Salvador Minuchin publishes *Structural Family Therapy* clinical demonstrations from the Philadelphia Child Guidance Clinic illustrating *joining*, *enactment*, and *unbalancing*.
+- 1971 CE: American psychologist Peggy Papp joins the Ackerman Family Institute in New York City, developing *family sculpting* where members physically position one another to display closeness and distance.
+- 1971 CE: American social worker Olga Silverstein and Marianne Walters begin feminist family-therapy supervision seminars in New York City and Washington, D.C. questioning mother-blaming formulations.
+- 1971 CE: American psychologist Monica McGoldrick begins family-diagram *genogram* charting during residency interviews in New York and New Jersey to map three generations of losses and cutoffs.
+- 1971 CE: American psychiatrist Michael E. Kerr joins Murray Bowen's family-systems training faculty at Georgetown University Medical Center in Washington, D.C.
+- 1971 CE: American psychologist Philip J. Guerin Jr. opens the *Center for Family Learning* in New Rochelle, New York to train clinicians in Bowenian coaching.
+- 1971 CE: American psychiatrist Thomas Fogarty introduces *four-dimensional* emotional-distance diagrams inside family-therapy supervision groups in New Rochelle, New York.
+- 1971 CE: Italian psychiatrist Mara Selvini Palazzoli publishes *Self-Starvation* revisions in Milan tracing systemic team prescriptions for families of anorexic adolescents.
+- 1971 CE: British family therapist Robin Skynner launches group-analytic family consultations at the Institute of Group Analysis in London.
+- 1971 CE: American psychologist Hans H. Strupp and Allen E. Bergin publish *Handbook of Psychotherapy and Behavior Change* inaugural edition in New York City, establishing empirical review benchmarks across therapy modalities.
+- 1971 CE: American psychologist Sol L. Garfield publishes client-attrition analyses in *Handbook of Psychotherapy and Behavior Change*, documenting median session counts far below multi-year analytic plans.
+- 1971 CE: American psychologist Kenneth I. Howard begins dose-effect outpatient tracking in Evanston, Illinois charting session-by-session improvement curves.
+- 1971 CE: American psychologist Gene V. Glass begins exploring quantitative effect-size aggregation methods in Boulder, Colorado later applied to psychotherapy meta-analysis.
+- 1971 CE: American psychologist Edward S. Bordin begins formulating the tripartite *working alliance* model at the University of Michigan around shared goals, tasks, and bond.
+- 1971 CE: American psychologist Clara E. Hill starts graduate verbal-response coding research at Southern Illinois University in Carbondale measuring counselor reflections and interpretations.
+- 1971 CE: American psychiatrist Gerald L. Klerman and Myrna M. Weissman initiate controlled outpatient maintenance trials of *Interpersonal Psychotherapy* (*IPT*) for depressed women in New Haven, Connecticut.
+- 1971 CE: American psychologist Eugene S. Paykel joins Klerman and Weissman in New Haven to anchor weekly depression counseling around grief, role disputes, role transitions, and interpersonal deficits.
+- 1971 CE: American psychiatrist Mardi J. Horowitz begins film-induced stress-response experiments at Mount Zion Hospital in San Francisco mapping intrusive imagery and denial oscillations in trauma therapy.
+- 1971 CE: American psychologist Charles R. Figley begins interviewing returning Vietnam War veterans at Pennsylvania State University to build family-inclusive trauma counseling protocols.
+- 1971 CE: American art therapist Margaret Naumburg teaches dynamically oriented spontaneous-painting seminars at New York University linking image making directly to verbal association.
+- 1971 CE: American art therapist Edith Kramer publishes *Art as Therapy with Children* in New York City, emphasizing sublimation inside the creative act itself alongside verbal talk.
+- 1971 CE: British music therapist Juliette Alvin opens postgraduate music-therapy diploma training at the Guildhall School of Music and Drama in London using free improvisation with withdrawn children.
+- 1971 CE: American music therapists Paul Nordoff and Clive Robbins publish *Therapy in Music for Handicapped Children* in London, detailing responsive piano improvisation matching a child's vocal pitch.
+- 1971 CE: Canadian psychiatrist Eric Wittkower expands transcultural psychotherapy case conferences at McGill University in Montreal examining idiom differences across immigrant patients.
+- 1971 CE: Nigerian psychiatrist Thomas Adeoye Lambo expands Aro village-system community care near Abeokuta, pairing outpatient clinic talks with lodging inside local Yoruba family compounds.
+- 1971 CE: Japanese psychiatrist Takeo Doi publishes *Amae no Kozo* (*The Anatomy of Dependence*) in Tokyo, guiding Japanese therapists to recognize unspoken wishes for indulgent care during sessions.
+- 1971 CE: Argentine psychoanalyst Enrique Pichon-Rivière consolidates *grupo operativo* (*operative group*) task-centered therapy circles in Buenos Aires linking personal anxiety to shared group tasks.
+- 1971 CE: Brazilian analyst Helio Pellegrino and Rio de Janeiro clinicians expand social-clinic psychotherapy sessions serving low-income favela residents.
+- 1971 CE: Australian psychiatrist Ainslie Meares opens still-mind meditation clinics in Melbourne, teaching anxious and cancer patients silent posture relaxation without spoken suggestion.
+- 1972 CE: Phyllis Chesler publishes *Women and Madness* in Garden City, New York, challenging patriarchal diagnostic double standards inside outpatient psychotherapy.
+- 1972 CE: Black psychologists led by Joseph L. White, Robert L. Williams, and Wade W. Nobles expand *Association of Black Psychologists* clinical frameworks in the United States rejecting Eurocentric deficit norms in counseling.
+- 1972 CE: American psychologists George M. Hunt and Nathan H. Azrin test the *Community Reinforcement Approach* at Anna State Hospital in Illinois, pairing job placement, social clubs, and marital counseling to treat alcohol dependence.
+- 1972 CE: Dutch patient-advocacy groups establish *Clientenbond* in Amsterdam, demanding unlocked crisis beds and peer advocates inside psychiatric intake interviews.
+- 1972 CE: American psychologist Arthur Janov relocates his *Primal Institute* to West Hollywood, California, running three-week intensive individual regressions followed by group sessions.
+- 1972 CE: British psychiatrist Anthony Ryle introduces written *reformulation letters* and sequential diagrams at the University of Sussex in Brighton, forming early *Cognitive Analytic Therapy*.
+- 1972 CE: American psychologists Erving Polster and Miriam Polster complete *Gestalt Therapy Integrated* manuscripts in Cleveland, emphasizing contact boundaries over theatrical hot-seat confrontation.
+- 1973 CE: American psychologists convene at the *Vail Conference on Levels and Patterns of Professional Training in Psychology* in Vail, Colorado, endorsing the practice-focused *Doctor of Psychology* (*PsyD*) degree.
+- 1973 CE: Swiss psychiatrist Luc Ciompi begins longitudinal outcome tracking in Lausanne demonstrating that social recovery in schizophrenia improves when patients keep unlocked community housing and work ties.
+- 1973 CE: Irvin D. Yalom, Morton A. Lieberman, and Matthew B. Miles publish *Encounter Groups: First Facts* in New York City, showing that caring structure outperforms aggressive leader confrontation.
+- 1973 CE: American psychologist Nathan H. Azrin and R. Gregory Nunn publish *Habit-Reversal: A Method of Eliminating Nervous Habits and Tics* in *Behaviour Research and Therapy*, pairing awareness training with competing muscle responses.
+- 1973 CE: American psychologist Arnold Lazarus publishes *Multimodal Behavior Therapy* case checklists in New York City using the seven-letter *BASIC ID* profile to match interventions to client modalities.
+- 1973 CE: American psychiatrist Hilde Bruch publishes *Eating Disorders: Obesity, Anorexia Nervosa, and the Person Within* in New York City, guiding therapists to help patients identify internal hunger and emotional cues.
+- 1974 CE: Loren Mosher opens a second non-hospital peer-staffed crisis house (*Emanon*) in the San Francisco Bay Area replicating *Soteria*'s unlocked household care without routine neuroleptics.
+- 1974 CE: Paul Watzlawick, John Weakland, and Richard Fisch publish *Change: Principles of Problem Formation and Problem Resolution* in New York City, codifying reframing and paradoxical symptom prescription.
+- 1974 CE: Salvador Minuchin publishes *Families and Family Therapy* at Harvard University Press in Cambridge, Massachusetts, illustrating structural boundary maps across enmeshed and disengaged households.
+- 1974 CE: American psychologist Michael J. Mahoney publishes *Cognition and Behavior Modification* in Cambridge, Massachusetts, bridging covert self-talk with empirical behavior therapy.
+- 1974 CE: American psychiatrist Gerald L. Klerman, Alberto DiMascio, Myrna M. Weissman, Brigitte A. Prusoff, and Eugene S. Paykel publish controlled depression-maintenance trial results in the *American Journal of Psychiatry* validating *Interpersonal Psychotherapy*.
+- 1974 CE: American psychologists Ann Wolbert Burgess and Lynda Lytle Holmstrom publish *Rape Trauma Syndrome* in the *American Journal of Psychiatry* from Boston City Hospital emergency counseling interviews.
+- 1974 CE: American psychologist Steven C. Hayes begins doctoral operant-language research at West Virginia University in Morgantown informing later contextual behavior therapy.
+- 1974 CE: American psychologist Marsha M. Linehan begins postdoctoral behavior-therapy training at Stony Brook University in New York before studying chronically suicidal adults.
+- 1974 CE: American psychiatrist Helen Singer Kaplan publishes *The New Sex Therapy* in New York City, adding desire-phase exploration to Masters and Johnson's sensate-focus homework.
+- 1974 CE: American psychologist Richard Bandler and linguist John Grinder record therapy sessions of Fritz Perls and Virginia Satir in Santa Cruz, California, drafting early *Neuro-Linguistic Programming* scripts.
+- 1974 CE: American psychologist Howard Gardner and developmental clinicians expand play-symbol coding in Boston pediatric counseling clinics.
+- 1975 CE: Lester Luborsky, Barton Singer, and Lise Luborsky publish *Comparative Studies of Psychotherapies: Is It True That "Everyone Has Won and All Must Have Prizes"?* in the *Archives of General Psychiatry*, reviving Saul Rosenzweig's equivalence hypothesis across controlled trials.
+- 1975 CE: Herbert Benson and Miriam Z. Klipper publish *The Relaxation Response* in New York City, translating silent word-repetition breath practice into a secular stress-reduction protocol.
+- 1975 CE: Richard Bandler and John Grinder publish *The Structure of Magic I* in Palo Alto, California, cataloging meta-model questions targeting deletions, distortions, and generalizations in client speech.
+- 1975 CE: American psychologist Albert Ellis and Robert A. Harper publish *A New Guide to Rational Living* in North Hollywood, California, standardizing written thought-disputation homework sheets.
+- 1975 CE: American psychologist Peter M. Lewinsohn publishes *The Behavioral Study and Treatment of Depression* in New York City, pairing pleasant-events schedules with social-skills coaching.
+- 1975 CE: American psychiatrist Mardi J. Horowitz publishes *Stress Response Syndromes* drafts in San Francisco outlining phase-oriented psychotherapy for intrusive imagery and avoidance after trauma.
+- 1975 CE: American psychologist Edna B. Foa joins Temple University Medical School in Philadelphia, launching controlled exposure-and-response-prevention trials for obsessive-compulsive disorder.
+- 1975 CE: American psychologist G. Alan Marlatt begins relapse-prevention counseling trials at the University of Washington in Seattle treating high-risk drinking situations as skill lapses rather than moral failure.
+- 1975 CE: American psychologist William R. Miller begins testing brief empathetic feedback interviews with problem drinkers at the University of New Mexico in Albuquerque.
+- 1975 CE: British psychiatrist Anthony Ryle begins testing sixteen-session written reformulation contracts with outpatient psychotherapy clients at Guy's Hospital in London.
+- 1976 CE: Aaron T. Beck publishes *Cognitive Therapy and the Emotional Disorders* in New York City, detailing collaborative empiricism and Socratic testing of automatic thoughts.
+- 1976 CE: Jay Haley publishes *Problem-Solving Therapy* in San Francisco, structuring initial family interviews into social, problem, interaction, and goal-setting stages.
+- 1976 CE: American psychologist Thomas J. D'Zurilla and Arthur M. Nezu expand clinical problem-solving manuals linking mood distress to ineffective solution generation.
+- 1976 CE: American psychologist Marvin R. Goldfried and Gerald C. Davison publish *Clinical Behavior Therapy* in New York City, integrating cognitive restructuring directly into behavior-therapy practice.
+- 1976 CE: Harvard psychiatrist and anthropologist Arthur Kleinman conducts outpatient interviews in Taipei, Taiwan, coining *explanatory models* to elicit how patients and families name illness causes before diagnosis.
+- 1976 CE: American psychologist Arnold Lazarus publishes *Multimodal Behavior Therapy* in New York City, formalizing modality-profile firing orders across outpatient sessions.
+- 1976 CE: Salvadoran Jesuit psychologist Ignacio Martín-Baró begins teaching social and clinical psychology at the Central American University in San Salvador, linking peasant distress to state terror and land dispossession.
+- 1976 CE: American psychologist Francine Shapiro begins personal observation of rapid eye movement calming distressing thoughts while walking in a Los Gatos, California park prior to formal clinical trials.
+- 1976 CE: American psychiatrist Otto Kernberg publishes *Object Relations Theory and Clinical Psychoanalysis* in New York City, refining confrontational interpretation of splitting in borderline patients.
+- 1976 CE: American psychologist Kenneth S. Pope and Jacqueline C. Bouhoutsos initiate survey research on sexual boundary violations by therapists in California.
+- 1976 CE: American psychologist Laura S. Brown begins feminist trauma-therapy practice in Seattle integrating cultural power analysis into clinical assessment.
+- 1976 CE: American psychiatrist David Spiegel expands single-session hypnotic induction protocols at Stanford University for acute pain and procedural anxiety.
+- 1977 CE: Mary Lee Smith and Gene V. Glass publish *Meta-Analysis of Psychotherapy Outcome Studies* in *American Psychologist*, aggregating 375 controlled studies and reporting an average treated client surpassing seventy-five percent of untreated controls.
+- 1977 CE: A. John Rush, Aaron T. Beck, Maria Kovacs, and Steven D. Hollon publish *Comparative Efficacy of Cognitive Therapy and Pharmacotherapy in the Treatment of Depressed Outpatients* in *Cognitive Therapy and Research*, showing cognitive therapy matching or exceeding imipramine.
+- 1977 CE: Donald Meichenbaum publishes *Cognitive-Behavior Modification: An Integrative Approach* in New York City, detailing three-phase *stress inoculation training* combining education, coping rehearsal, and graded application.
+- 1977 CE: Arthur Kleinman publishes *Depression, Somatization and the "New Cross-Cultural Psychiatry"* in *Social Science & Medicine*, proving that Taiwanese patients reporting chest tightness and insomnia express depressive distress through bodily idioms.
+- 1977 CE: Lynn P. Rehm publishes *A Self-Control Model of Depression* in *Behavior Therapy*, structuring group sessions around self-monitoring, realistic subgoals, and self-reward.
+- 1977 CE: Heinz Kohut publishes *The Restoration of the Self* in New York City, centering analytic cure on transmuting internalization after optimal empathic failures.
+- 1977 CE: American psychologist Marsha M. Linehan joins the University of Washington in Seattle, beginning video-recorded skills and validation sessions with chronically suicidal borderline patients.
+- 1977 CE: American psychologist Leslie S. Greenberg begins task-analysis research at the University of British Columbia in Vancouver studying resolution of unfinished business via Gestalt two-chair dialogue.
+- 1977 CE: American psychologist Robert J. Kohlenberg begins functional-analytic observations at the University of Washington tracking clinically relevant behaviors occurring live between therapist and client.
+- 1977 CE: American psychologist Steven C. Hayes accepts a faculty post at the University of North Carolina at Greensboro, testing rule-governed avoidance experiments informing *Acceptance and Commitment Therapy*.
+- 1977 CE: American psychologist Michael White begins family-therapy work at Adelaide Children's Hospital in South Australia, separating children's identities from encopresis by naming the symptom *Sneaky Poo*.
+- 13-05-1978: Italian Parliament enacts *Law 180* (*Basaglia Law*) in Rome, barring new admissions to public mental hospitals and routing acute crises into unlocked community centers and small general-hospital beds.
+- 1978 CE: Mara Selvini Palazzoli, Luigi Boscolo, Gianfranco Cecchin, and Giuliana Prata publish *Paradox and Counterparadox* in New York City, detailing positive connotation and invariant prescriptions for rigid family systems.
+- 1978 CE: Eugene Gendlin publishes *Focusing* in New York City, giving lay readers and therapists a six-step sequence for listening to bodily felt senses.
+- 1978 CE: Murray Bowen publishes *Family Therapy in Clinical Practice* in New York City, compiling essays on differentiation of self, emotional cutoff, and detriangling inside extended families.
+- 1978 CE: American psychologist Lyn Y. Abramson, Martin E. P. Seligman, and John D. Teasdale publish the *reformulated learned helplessness* model in the *Journal of Abnormal Psychology*, guiding therapists to target internal, stable, and global attributions.
+- 1978 CE: Judi Chamberlin publishes *On Our Own: Patient-Controlled Alternatives to the Mental Health System* in New York City, specifying operating rules for peer-run unlocked crisis houses free of forced medication.
+- 1978 CE: American psychologist Albert Bandura publishes *Self-Efficacy: Toward a Unifying Theory of Behavioral Change* in *Psychological Review*, framing mastery exposure as the primary route to confidence.
+- 1978 CE: American psychologist John M. Gottman and Cliff Notarius publish observational coding manuals in New York City tracking start-up tone and repair attempts during couples therapy.
+- 1978 CE: American psychologist Neil S. Jacobson and Gayla Margolin draft behavioral marital-therapy protocols pairing behavior exchange with structured communication training.
+- 1978 CE: American psychologist Edna B. Foa and Michael J. Kozak begin emotional-processing research in Philadelphia specifying fear-structure activation and corrective information during exposure.
+- 1978 CE: Australian family therapist Michael White and New Zealand therapist David Epston begin exchanging correspondence across the Tasman Sea linking anthropology to narrative therapy letters.
+- 1978 CE: American psychologist Steve de Shazer and Insoo Kim Berg establish the *Brief Family Therapy Center* in Milwaukee, Wisconsin to study client exceptions rather than problem origins.
+- 1979 CE: Aaron T. Beck, A. John Rush, Brian F. Shaw, and Gary Emery publish *Cognitive Therapy of Depression* in New York City, issuing the first widely adopted session-by-session psychotherapy treatment manual.
+- 1979 CE: Jon Kabat-Zinn opens the *Stress Reduction Clinic* at the University of Massachusetts Medical Center in Worcester, launching the eight-week *Mindfulness-Based Stress Reduction* (*MBSR*) curriculum combining body scan, sitting breath awareness, and gentle yoga.
+- 1979 CE: Edward S. Bordin publishes *The Generalizability of the Psychoanalytic Concept of the Working Alliance* in *Psychotherapy: Theory, Research & Practice*, defining agreement on goals, agreement on tasks, and emotional bond across all therapies.
+- 1979 CE: Neil S. Jacobson and Gayla Margolin publish *Marital Therapy: Strategies Based on Social Learning and Behavior Exchange Principles* in New York City.
+- 1979 CE: American psychologist Leslie S. Greenberg and Laura North Rice publish process-experiential task analyses in Toronto mapping vocal quality during client emotional shifts.
+- 1979 CE: American psychologist Susan M. Johnson begins doctoral couples-therapy training under Leslie S. Greenberg at the University of British Columbia in Vancouver, laying groundwork for *Emotionally Focused Therapy*.
+- 1979 CE: American psychologist David H. Barlow establishes the Phobia and Anxiety Disorders Clinic at the University at Albany, State University of New York, developing panic-control exposure protocols.
+- 1979 CE: American psychologist Thomas D. Borkovec launches controlled worry-postponement and relaxation trials for generalized anxiety at Pennsylvania State University.
+- 1979 CE: American psychologist Judith Lewis Herman conducts clinical interviews in Boston with adult women disclosing childhood incest, informing phase-based trauma recovery.
+- 1979 CE: French ethnopsychiatrist Tobie Nathan opens the first dedicated *ethnopsychiatry* outpatient consultation for West and North African migrant families at Avicenne Hospital in Bobigny outside Paris.
+- 1979 CE: British psychiatrist Isaac Marks establishes nurse-therapist behavioral exposure training clinics at the Maudsley Hospital in London.
+- 1980 CE: Mara Selvini Palazzoli, Luigi Boscolo, Gianfranco Cecchin, and Giuliana Prata publish *Hypothesizing—Circularity—Neutrality: Three Guidelines for the Conductor of the Session* in *Family Process*, introducing circular questions comparing family perspectives.
+- 1980 CE: Irvin D. Yalom publishes *Existential Psychotherapy* in New York City, organizing clinical exploration around death, freedom, isolation, and meaninglessness.
+- 1980 CE: New Zealand therapists Charles Waldegrave, Kiwi Tamasese, Flora Tuhaka, and Wully Campbell launch the *Just Therapy* team at the Family Centre in Lower Hutt, Wellington, separating Māori, Samoan, and Pākehā counseling caucuses to prevent settler dominance.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., codifying *Posttraumatic Stress Disorder* (*PTSD*) and accelerating manualized trauma-focused psychotherapy trials.
+- 1980 CE: Arthur Kleinman publishes *Patients and Healers in the Context of Culture* at the University of California Press in Berkeley, releasing eight clinical questions clinicians ask to compare patient and doctor illness models.
+- 1980 CE: G. Alan Marlatt and Judith R. Gordon publish *Determinants of Relapse* in New York City, distinguishing a single *abstinence violation* slip from full relapse in addiction counseling.
+- 1980 CE: Mary Lee Smith, Gene V. Glass, and Thomas I. Miller publish *The Benefits of Psychotherapy* at Johns Hopkins University Press in Baltimore, analyzing 475 controlled outcome trials.
+- 1980 CE: American psychologist Marvin R. Goldfried publishes *Toward the Delineation of Therapeutic Change Principles* in *American Psychologist*, launching the modern psychotherapy-integration movement.
+- 1980 CE: American psychologist Paul L. Wachtel expands cyclical-psychodynamic integration seminars at City College of New York combining relational insight with active homework assignments.
+- 1980 CE: American psychologist Jeffrey E. Young completes postdoctoral training under Aaron T. Beck at the University of Pennsylvania before developing *Schema Therapy* for chronic character patterns.
+- 1980 CE: American psychologist Christine A. Padesky begins teaching collaborative cognitive-therapy workshops in Newport Beach, California using structured thought records.
+- 1980 CE: American psychologist Judith S. Beck begins assisting Aaron T. Beck's training clinics at the Center for Cognitive Therapy in Philadelphia.
+- 1980 CE: National Institute of Mental Health launches the multi-site *Treatment of Depression Collaborative Research Program* led by Irene Elkin, comparing cognitive-behavioral therapy, interpersonal psychotherapy, imipramine, and placebo.
+- 1980 CE: Steve de Shazer and Insoo Kim Berg test future-oriented hypothetical goal questions with Milwaukee clinic families that evolve into the *Miracle Question*.
+- 1980 CE: American psychologist Lester Luborsky publishes the *Core Conflictual Relationship Theme* (*CCRT*) scoring guide in Philadelphia to identify wish, response of other, and response of self across therapy narratives.
+- 1980 CE: American psychologist Jeremy D. Safran begins graduate psychotherapy-alliance research at the University of British Columbia examining in-session ruptures and repairs.
+- 1980 CE: American psychologist Clara E. Hill publishes verbal-response-mode coding manuals at the University of Maryland tracking therapist disclosure, interpretation, and silence.
+- 1980 CE: American psychologist Robert A. Neimeyer begins constructivist grief-counseling trials at Memphis State University centered on meaning reconstruction after bereavement.
+- 1980 CE: American psychologist William R. Miller publishes *The Addictive Behaviors* in Oxford, documenting empathetic therapist style predicting lower drinking outcomes than confrontation.
+- 1980 CE: American psychologist Alan E. Kazdin launches parent-management training and problem-solving skills trials at Western Psychiatric Institute and Clinic in Pittsburgh.
+- 1980 CE: American psychologist Philip C. Kendall initiates manualized cognitive-behavioral anxiety trials for children at the University of Minnesota in Minneapolis.
+- 1980 CE: American psychologist Patricia A. Resick begins rape-trauma cognitive-processing interviews at the University of South Dakota in Vermillion.
+- 1980 CE: American psychologists Hannah Lerman, Laura S. Brown, and Lenore E. Walker organize the *Feminist Therapy Institute* drafting egalitarian power-analysis ethics codes for clinicians.
+- 1980 CE: American psychologist Lenore E. Walker expands battered-woman survivor counseling protocols in Denver integrating safety planning with trauma validation.
+- 1980 CE: American psychologist Terence M. Keane establishes behavioral exposure trials for Vietnam War combat veterans at the Jackson Veterans Administration Medical Center in Mississippi.
+- 1980 CE: British psychologist David M. Clark begins cognitive-model panic research at the University of Oxford linking catastrophic misinterpretation of heartbeat spikes to panic attacks.
+- 1980 CE: British psychologist Paul M. Salkovskis begins intrusive-thought appraisal trials in Leeds and Oxford distinguishing normal unwanted thoughts from inflated responsibility beliefs.
+- 1980 CE: British psychologist Christopher G. Fairburn initiates outpatient cognitive-behavioral therapy trials for bulimia nervosa at the University of Oxford.
+- 1980 CE: Canadian psychologist Zindel V. Segal begins cognitive vulnerability research at the Clarke Institute of Psychiatry in Toronto preparing relapse-prevention depression protocols.
+- 1980 CE: British psychologist John D. Teasdale tests mood-dependent negative memory retrieval at the University of Oxford informing *Mindfulness-Based Cognitive Therapy*.
+- 1980 CE: British psychologist Mark G. Williams begins autobiographical-memory specificity interviews in Oxford and Cambridge with depressed and suicidal outpatients.
+- 1980 CE: German psychologist Klaus Grawe opens empirical process-outcome psychotherapy clinics at the University of Bern in Switzerland recording video feedback across behavioral and interpersonal sessions.
+- 1981 CE: Psychiatrists Jaakko Seikkula, Jyrki Keränen, and Birgitta Alakare begin open family-network meetings at Keropudas Hospital in Tornio, Finnish Western Lapland, replacing isolated admission interviews with joint home dialogues.
+- 1981 CE: American psychologist Steven C. Hayes begins testing *Comprehensive Distancing* (early *Acceptance and Commitment Therapy*) at the University of North Carolina at Greensboro, using defusion metaphors instead of arguing with thoughts.
+- 1981 CE: British psychologist Christopher G. Fairburn publishes *A Cognitive Behavioural Approach to the Treatment of Bulimia* in *Psychological Medicine*, introducing regular eating schedules and self-monitoring food logs.
+- 1982 CE: American psychologist Marsha M. Linehan secures National Institute of Mental Health grant funding at the University of Washington in Seattle to run the first randomized trial of *Dialectical Behavior Therapy* (*DBT*).
+- 1982 CE: Puerto Rican psychologist Lillian Comas-Díaz establishes outpatient ethnocultural counseling groups in New Haven, Connecticut addressing colonial migration grief among Puerto Rican women.
+- 1983 CE: American psychologist William R. Miller publishes *Motivational Interviewing with Problem Drinkers* in *Behavioural Psychotherapy*, outlining reflective listening to elicit *change talk* rather than confronting denial.
+- 1983 CE: Argentine psychoanalyst Marie Langer publishes clinical reflections from exile in Mexico City and Nicaragua detailing community group therapy organized under Sandinista public-health brigades.
+- 1983 CE: American psychologists Marvin R. Goldfried and Paul L. Wachtel co-found the *Society for the Exploration of Psychotherapy Integration* (*SEPI*) to coordinate cross-orientation clinical dialogue.
+- 1983 CE: American psychologist Stephen A. Mitchell and Jay R. Greenberg publish *Object Relations in Psychoanalytic Theory* at Harvard University Press, anchoring the *relational psychoanalysis* movement around two-person interaction.
+- 1983 CE: Canadian psychologists Leslie S. Greenberg and Susan M. Johnson launch the first randomized couples trial of *Emotionally Focused Therapy* (*EFT*) at the University of British Columbia in Vancouver.
+- 1983 CE: American psychologist Ivar Lovaas completes outcome data collection on his UCLA Young Autism Project comparing forty weekly hours of discrete-trial behavioral intervention against minimal treatment.
+- 1983 CE: British psychologist David M. Clark and Paul M. Salkovskis establish cognitive-behavioral panic-control clinics at the Warneford Hospital in Oxford.
+- 1983 CE: American psychologist David H. Barlow launches controlled trials combining interoceptive spin-and-hyperventilation exposure with cognitive restructuring for panic disorder in Albany, New York.
+- 1984 CE: South African clinical psychologists organize the *Organisation for Appropriate Social Services in South Africa* (*OASSSA*) in Johannesburg to provide confidential trauma counseling to anti-apartheid detainees outside state clinics.
+- 1984 CE: Gerald L. Klerman, Myrna M. Weissman, Bruce J. Rounsaville, and Eve S. Chevron publish *Interpersonal Psychotherapy of Depression* in New York City, releasing the standard sixteen-session IPT manual.
+- 1984 CE: Lester Luborsky publishes *Principles of Psychoanalytic Psychotherapy: A Manual for Supportive-Expressive Treatment* in New York City, operationalizing Core Conflictual Relationship Theme interpretations.
+- 1984 CE: American psychologist Hans H. Strupp and Jeffrey L. Binder publish *Psychotherapy in a New Key: A Guide to Time-Limited Dynamic Psychotherapy* in New York City, focusing twenty-five sessions on cyclical maladaptive patterns.
+- 1984 CE: American psychologist Judith A. Cohen and Anthony P. Mannarino begin developing *Trauma-Focused Cognitive Behavioral Therapy* (*TF-CBT*) for sexually abused children at Allegheny General Hospital in Pittsburgh.
+- 1984 CE: Swiss psychiatrist Luc Ciompi opens *Soteria Bern* in Bern, Switzerland, housing eight acute psychosis guests with nurses and lay companions in an unlocked townhouse using low-dose medication only by negotiation.
+- 1985 CE: Ronald C. Simons and Charles C. Hughes edit *The Culture-Bound Syndromes: Folk Illnesses of Psychiatric and Anthropological Interest* in Dordrecht, cataloging *ataques de nervios*, *amok*, *pibloktoq*, and *taijin kyofusho*.
+- 1985 CE: Steve de Shazer publishes *Keys to Solution in Brief Therapy* in New York City, detailing the *Formula First Session Task* asking clients to note what they want to keep happening.
+- 1985 CE: Aaron T. Beck, Gary Emery, and Ruth L. Greenberg publish *Anxiety Disorders and Phobias: A Cognitive Perspective* in New York City, pairing behavioral experiments with threat-reappraisal sheets.
+- 1985 CE: Paul M. Salkovskis publishes *Obsessional-Compulsive Problems: A Cognitive-Behavioural Analysis* in *Behaviour Research and Therapy*, distinguishing intrusive thoughts from inflated responsibility appraisals.
+- 1985 CE: G. Alan Marlatt and Judith R. Gordon publish *Relapse Prevention* in New York City, compiling coping-skills manuals for high-risk substance-use triggers.
+- 1985 CE: American psychologist Edna B. Foa begins developing *Prolonged Exposure* (*PE*) protocols for sexual-assault survivors at the Medical College of Pennsylvania in Philadelphia.
+- 1985 CE: American psychologist Francine Shapiro enrolls in doctoral psychology study in San Diego while organizing pilot tests of bilateral eye movements paired with distressing memories.
+- 1985 CE: Māori health leader Mason Durie publishes *A Māori Perspective of Health* in *Social Science & Medicine*, introducing the four-walled *Te Whare Tapa Whā* model uniting spiritual, mental, physical, and family well-being in clinical intake.
+- 1985 CE: Anthropologist Laurence J. Kirmayer opens transcultural consultation clinics at the Jewish General Hospital in Montreal using paid medical interpreters and family network interviews.
+- 1986 CE: Anthropologist Peter J. Guarnaccia begins clinical interviews in Puerto Rico and New York City mapping *ataques de nervios* trembling and shouting episodes distinct from panic disorder.
+- 1986 CE: Dutch psychiatrist Marius Romme and researcher Sandra Escher appear on Dutch television with voice-hearer Patsy Hage, inviting hundreds of non-patient voice hearers to share coping strategies without diagnosis.
+- 1986 CE: Edna B. Foa and Michael J. Kozak publish *Emotional Processing of Fear: Exposure to Corrective Information* in *Psychological Bulletin*, specifying fear-structure activation alongside incompatible safety learning.
+- 1986 CE: David M. Clark publishes *A Cognitive Approach to Panic* in *Behaviour Research and Therapy*, mapping the vicious circle linking benign bodily sensations to catastrophic misinterpretation.
+- 1986 CE: American psychologist Kenneth I. Howard, S. Mark Kopta, Merton S. Krause, and David E. Orlinsky publish *The Dose-Effect Relationship in Psychotherapy* in *American Psychologist*, reporting measurable improvement in fifty percent of outpatients by session eight.
+- 1986 CE: American psychologist Arthur M. Nezu publishes controlled trial findings in the *Journal of Consulting and Clinical Psychology* validating problem-solving therapy for unipolar depression.
+- 1986 CE: American psychologist James W. Pennebaker and Sandra K. Beall publish *Confronting a Traumatic Event* in the *Journal of Abnormal Psychology* from Southern Methodist University in Dallas, introducing fifteen-minute *expressive writing* sessions.
+- 1986 CE: American psychologist Leslie S. Greenberg and Jeremy D. Safran complete *Emotion in Psychotherapy* manuscripts in Toronto, distinguishing primary adaptive emotion from secondary reactive distress.
+- 1986 CE: American psychologist William R. Miller and R. Gayle Sovereign test the two-session *Drinker's Check-Up* in Albuquerque, pairing assessment feedback with empathetic non-coercive reflection.
+- 1986 CE: American psychologist Robert J. Kohlenberg and Mavis Tsai begin formalizing *Functional Analytic Psychotherapy* (*FAP*) in Seattle around reinforcing client improvements live inside the therapy room.
+- 1986 CE: British psychoanalyst Peter Fonagy begins clinical parent-infant attachment studies at the Anna Freud Centre in London informing *mentalization-based treatment*.
+- 1986 CE: American psychologist Neil S. Jacobson begins adding acceptance and emotional-empathy modules to behavioral marital therapy in Seattle after observing relapse in distressed couples.
+- 1986 CE: Ignacio Martín-Baró publishes *Hacia una psicología de la liberación* in San Salvador, urging therapists to *de-ideologize* everyday distress by naming war, poverty, and imperial intervention in sessions.
+- 1986 CE: Tobie Nathan publishes *La Folie des autres* in Paris, seating interpreters and cultural mediators in a circle with migrant families to invoke home-country healing etiologies during therapy.
+- 1987 CE: Francine Shapiro conducts her first controlled pilot trial of *Eye Movement Desensitization* (*EMD*) in California, guiding twenty-two trauma-exposed volunteers through saccadic eye sets while recalling target scenes.
+- 1987 CE: Norwegian psychiatrist Tom Andersen publishes *The Reflecting Team: Dialogue and Meta-Dialogue in Clinical Work* in *Family Process*, bringing behind-the-mirror systemic teams into the room to share tentative reflections aloud.
+- 1987 CE: Ivar Lovaas publishes *Behavioral Treatment and Normal Educational and Intellectual Functioning in Young Autistic Children* in the *Journal of Consulting and Clinical Psychology*, sparking decades of debate over intensive early behavioral intervention.
+- 1987 CE: Marsha M. Linehan publishes *Dialectical Behavior Therapy for Borderline Personality Disorder: Theory and Method* in the *Bulletin of the Menninger Clinic*, balancing radical acceptance with problem-solving change.
+- 1987 CE: American psychologist Leslie S. Greenberg and Jeremy D. Safran publish *Emotion in Psychotherapy: Affect, Cognition, and the Process of Change* in New York City.
+- 1987 CE: American psychologist Gerald R. Patterson and Thomas J. Dishion publish longitudinal coercion-model outcomes at the Oregon Social Learning Center validating parent management training.
+- 1987 CE: American psychologist Patricia A. Resick initiates structured cognitive-restructuring sessions for sexual-assault survivors in St. Louis, Missouri, forming *Cognitive Processing Therapy* (*CPT*).
+- 1987 CE: American psychologist Marsha M. Linehan separates *DBT* delivery into weekly individual therapy, skills-training group, between-session phone coaching, and therapist consultation team.
+- 1987 CE: American psychiatrist Daniel N. Stern begins microanalytic mother-infant video sessions in Geneva studying *moments of meeting* inside relational therapy.
+- 1987 CE: British psychologist David A. Shapiro launches the Second Sheffield Psychotherapy Project comparing eight-session and sixteen-session cognitive-behavioral versus psychodynamic-interpersonal therapy.
+- 1987 CE: Marius Romme and Sandra Escher convene the first *Hearing Voices* congress in Utrecht, Netherlands, launching peer-led groups where voice hearers dialogue with voices instead of suppressing them.
+- 1988 CE: British voice hearers and allies found the *Hearing Voices Network* in Manchester, England, opening community drop-in groups independent of National Health Service diagnosis.
+- 1988 CE: Steve de Shazer publishes *Clues: Investigating Solutions in Brief Therapy* in New York City, printing standardized *Miracle Question* and zero-to-ten scaling protocols.
+- 1988 CE: Leslie S. Greenberg and Susan M. Johnson publish *Emotionally Focused Therapy for Couples* in New York City, structuring nine steps across de-escalation, restructuring bond positions, and consolidation.
+- 1988 CE: Stephen A. Mitchell publishes *Relational Concepts in Psychoanalysis: An Integration* at Harvard University Press, shifting analytic technique toward co-constructed intersubjectivity.
+- 1988 CE: American psychologist David H. Barlow publishes *Anxiety and Its Disorders* in New York City, unifying panic, generalized anxiety, and obsessive-compulsive exposure protocols.
+- 1988 CE: American psychologist Edna B. Foa, Barbara Olasov Rothbaum, David S. Riggs, and Tamera B. Murdock launch randomized trials comparing *Prolonged Exposure*, stress inoculation training, and supportive counseling for rape-related PTSD in Philadelphia.
+- 1988 CE: American psychologist Aaron T. Beck, Norman Epstein, Gary Brown, and Robert A. Steer publish the twenty-one-item *Beck Anxiety Inventory* to track somatic anxiety shifts across therapy.
+- 1988 CE: American psychologist Philip C. Kendall launches randomized trials of the sixteen-session *Coping Cat* cognitive-behavioral manual for anxious children in Philadelphia.
+- 1988 CE: American psychologist Robert A. Neimeyer and Greg J. Neimeyer expand constructivist personal-construct therapy workshops in Memphis and Gainesville.
+- 1988 CE: American psychologist Christine A. Padesky and Kathleen A. Mooney establish the Center for Cognitive Therapy in Newport Beach, California, developing seven-column thought records and behavioral experiments.
+- 1988 CE: American psychologist Francine Shapiro completes her doctoral dissertation at the Professional School of Psychological Studies in San Diego reporting single-session trauma-memory desensitization outcomes.
+- 1988 CE: Lakota social worker and clinician Maria Yellow Horse Brave Heart begins formulating *historical trauma* and *historical unresolved grief* interventions in South Dakota for boarding-school survivors and descendants.
+- 1989 CE: Peruvian psychologist Maritza Montero circulates participatory community-therapy manuals in Caracas, Venezuela pairing collective memory workshops with distress relief.
+- 1989 CE: Francine Shapiro publishes *Efficacy of the Eye Movement Desensitization Procedure in the Treatment of Traumatic Memories* in the *Journal of Traumatic Stress*, introducing bilateral eye-movement desensitization into peer-reviewed literature.
+- 1989 CE: Irene Elkin, M. Tracie Shea, John T. Watkins, Stanley D. Imber, Stuart M. Sotsky, Joseph F. Collins, David R. Glass, Paul A. Pilkonis, William R. Leber, John P. Docherty, Susan J. Fiester, and Morris B. Parloff publish primary outcomes of the *NIMH Treatment of Depression Collaborative Research Program* in the *Archives of General Psychiatry*.
+- 1989 CE: Australian family therapist Michael White and New Zealand therapist David Epston publish *Literate Means to Therapeutic Ends* in Adelaide, introducing *externalizing conversations* and therapeutic letters.
+- 1989 CE: American psychologist Richard C. Schwartz publishes early clinical papers on *Internal Family Systems* (*IFS*) in Chicago after listening to bulimic clients describe conflicting inner *parts*.
+- 1989 CE: American psychologist Peter Levine begins teaching somatic trauma-release workshops in Boulder, Colorado (*Somatic Experiencing*) focused on tracking pendulation between constriction and calm body sensations.
+- 1989 CE: British psychologist Anthony Ryle publishes *Cognitive-Analytic Therapy: Active Participation in Change* drafts in London introducing *reciprocal role procedures* diagrams.
+- 1989 CE: American psychologist William R. Miller and Stephen Rollnick begin writing *Motivational Interviewing* during Miller's sabbatical in Bergen, Norway.
+- 1989 CE: Anthropologist Byron J. Good and Mary-Jo DelVecchio Good publish cross-cultural clinical interview studies at Harvard Medical School documenting how clinicians' diagnostic templates filter out patient suffering narratives.
+- 1989 CE: American psychologist Marsha M. Linehan publishes early suicidal-behavior reduction findings in Seattle demonstrating fewer parasuicidal episodes in DBT than treatment as usual.
+- 1989 CE: American psychologist Jeremy D. Safran and Zindel V. Segal complete *Interpersonal Process in Cognitive Therapy* manuscripts in Toronto integrating alliance-rupture repair into cognitive sessions.
+- 1989 CE: American psychologist Neil S. Jacobson and Andrew Christensen begin testing *Integrative Behavioral Couple Therapy* (*IBCT*) in Seattle adding *empathic joining* and *unified detachment*.
+- 1990 CE: Michael White and David Epston publish *Narrative Means to Therapeutic Ends* in New York City, establishing *narrative therapy* across family, community, and trauma clinics worldwide.
+- 1990 CE: Jeffrey E. Young publishes *Cognitive Therapy for Personality Disorders: A Schema-Focused Approach* in Sarasota, Florida, introducing eighteen *early maladaptive schemas* and experiential imagery rescripting.
+- 1990 CE: Francine Shapiro renames Eye Movement Desensitization to *Eye Movement Desensitization and Reprocessing* (*EMDR*) in California, adding positive belief installation and body-scan phases.
+- 1990 CE: Jeremy D. Safran and Zindel V. Segal publish *Interpersonal Process in Cognitive Therapy* in New York City, detailing step-by-step markers for detecting withdrawal and confrontation ruptures.
+- 1990 CE: Philip C. Kendall publishes the *Coping Cat* therapist manual and workbook in Ardmore, Pennsylvania, teaching anxious children the four-step *FEAR* plan.
+- 1990 CE: British psychiatrist Anthony Ryle publishes *Cognitive-Analytic Therapy: Active Participation in Change* in Chichester, formalizing sixteen-session CAT protocols across National Health Service clinics.
+- 1990 CE: American psychologist Robert J. Kohlenberg and Mavis Tsai complete *Functional Analytic Psychotherapy: Creating Intense and Curative Therapeutic Relationships* manuscripts in Seattle.
+- 1990 CE: American psychologist Thomas D. Borkovec and Ellen Costello launch randomized trials comparing applied relaxation, cognitive therapy, and nondirective therapy for generalized anxiety disorder at Pennsylvania State University.
+- 1990 CE: American psychologist Edna B. Foa, David S. Riggs, Constance V. Dancu, and Barbara Olasov Rothbaum complete the first controlled *Prolonged Exposure* trial demonstrating durable PTSD symptom drops in assault survivors.
+- 1990 CE: American psychologist Jon Kabat-Zinn publishes *Full Catastrophe Living* in New York City, printing the complete eight-week *Mindfulness-Based Stress Reduction* workbook for clinics worldwide.
+- 1990 CE: American psychologist William R. Miller and Reid K. Hester publish controlled comparisons in Albuquerque showing brief empathetic motivational sessions match costly inpatient alcohol rehabilitation.
+- 1990 CE: American psychologist Howard Liddle launches randomized trials of *Multidimensional Family Therapy* (*MDFT*) in Philadelphia and Miami combining adolescent individual sessions with parent coaching.
+- 1990 CE: American psychologist Scott W. Henggeler publishes manualized *Multisystemic Therapy* clinical protocols in Charleston, South Carolina sending therapists directly into families' homes and schools.
+- 1990 CE: British psychologist Paul Gilbert begins developing *Compassion Focused Therapy* (*CFT*) concepts in Derby, England after noticing self-critical patients understood cognitive logic without feeling reassured.
+- 1990 CE: British psychologist Adrian Wells begins metacognitive-therapy studies in Oxford and Manchester targeting worry beliefs rather than disputing individual worry thoughts.
+- 1990 CE: American psychologist Bruce E. Wampold initiates statistical analyses at the University of Wisconsin–Madison examining therapist effects inside randomized psychotherapy trials.
+- 1990 CE: American psychologist Michael J. Lambert begins designing session-by-session client outcome tracking sheets (*Outcome Questionnaire-45* precursors) at Brigham Young University in Provo, Utah.
+- 1990 CE: American psychologist Scott D. Miller and Barry L. Duncan begin testing brief client-rated alliance feedback scales at the Brief Family Therapy Center in Milwaukee, Wisconsin.
+- 1990 CE: American psychologist Charles D. Spielberger and colleagues expand anger-expression counseling manuals (*STAXI*) separating anger suppression from outward venting.
+- 1990 CE: American psychologist James O. Prochaska and Carlo C. DiClemente refine *Transtheoretical Model* stage-matched counseling guidelines across precontemplation, contemplation, preparation, action, and maintenance.
+- 1990 CE: American psychiatrist Judith Lewis Herman completes manuscript drafts of *Trauma and Recovery* in Cambridge, Massachusetts structuring treatment into safety, remembrance and mourning, and reconnection.
+- 1990 CE: American psychologist Mary Main and Erik Hesse introduce coding links between unresolved loss in the *Adult Attachment Interview* and frightened caregiving during parent-infant therapy in Berkeley, California.
+- 1990 CE: American psychologist Alicia F. Lieberman and Jeree H. Pawl expand *Child-Parent Psychotherapy* (*CPP*) home visits at San Francisco General Hospital for trauma-exposed infants and toddlers.
+- 1990 CE: American psychologist Karlen Lyons-Ruth conducts longitudinal attachment-repair coaching sessions with high-risk mother-infant dyads at Cambridge Hospital in Massachusetts.
+- 1990 CE: American psychologist Beatrice Beebe films split-screen mother-infant face-to-face timing in New York City to train adult relational analysts in micro-affective tracking.
+- 1990 CE: American psychologist Jessica Benjamin expands intersubjective recognition supervision seminars at New York University's Postdoctoral Program in Psychotherapy and Psychoanalysis.
+- 1990 CE: American psychologist Lewis Aron organizes relational-technique courses at New York University examining mutual asymmetry between analyst and patient.
+- 1990 CE: American psychologist Philip M. Bromberg begins publishing clinical essays in New York City on *standing in the spaces* between dissociated self-states during therapy.
+- 1990 CE: American psychologist Donnel B. Stern refines *unformulated experience* listening guidelines at the William Alanson White Institute in New York City.
+- 1990 CE: American psychologist Owen Renik begins critiquing analyst anonymity in San Francisco, advocating candid disclosure of clinical reasoning when helpful to patients.
+- 1990 CE: American psychologist Guillermo Bernal begins formulating the *Ecological Validity Model* at the University of Puerto Rico in Río Piedras to adapt psychotherapy manuals across language, metaphors, and cultural values.
+- 1990 CE: American psychologist Stanley Sue publishes ethnic-match outcome analyses at UCLA examining retention gains when minority clients see culturally responsive therapists.
+- 1990 CE: American psychologist Lillian Comas-Díaz expands ethnocultural psychotherapy supervision clinics in Washington, D.C. addressing racism-related stress inside clinical dialogue.
+- 1990 CE: Danish and international clinicians at the Rehabilitation and Research Centre for Torture Victims in Copenhagen refine multidisciplinary narrative and somatic therapy for asylum seekers.
+- 1990 CE: German psychologist Frank Neuner and Maggie Schauer begin field trauma-counseling research at the University of Konstanz informing *Narrative Exposure Therapy* (*NET*) for war refugees.
+- 1990 CE: British psychologist Anke Ehlers begins cognitive-model PTSD research in Marburg and Oxford linking fragmented trauma memory and negative appraisals to persistent threat sense.
+- 1990 CE: Australian psychologist Ronald M. Rapee launches family-inclusive cognitive-behavioral anxiety groups (*Cool Kids* precursors) in Sydney for school-age children.
+- 1990 CE: Dutch psychologist Arnoud Arntz begins controlled imagery-rescripting trials at Maastricht University modifying distressing childhood memories in personality disorders.
+- 1990 CE: Swedish psychologist Gerhard Andersson begins audiocassette and self-guided cognitive-behavioral therapy trials at Uppsala University preceding internet-delivered CBT.
+- 1990 CE: Japanese psychologist Haruhiko Shimoyama establishes clinical-psychology training clinics at the University of Tokyo integrating behavioral, systemic, and client-centered supervision.
+- 1990 CE: Charles Waldegrave publishes *Just Therapy* in *Dulwich Centre Newsletter* in Adelaide, Australia, requiring therapists to audit gender, class, and colonial culture before interpreting family conflict.
+- 1991 CE: Palestinian psychiatrist Eyad El-Sarraj founds the *Gaza Community Mental Health Programme* in Gaza City, training local counselors to treat displacement and siege distress outside Western individualist framing.
+- 1991 CE: National Institute of Mental Health convenes the *Culture and Diagnosis Group* chaired by Juan E. Mezzich, Arthur Kleinman, Horacio Fabrega, and Byron J. Good to draft cultural assessment rules for *DSM-IV*.
+- 1991 CE: William R. Miller and Stephen Rollnick publish *Motivational Interviewing: Preparing People to Change Addictive Behavior* in New York City, codifying expressing empathy, developing discrepancy, rolling with resistance, and supporting self-efficacy.
+- 1991 CE: Marsha M. Linehan, Hubert E. Armstrong, Alejandra Suarez, Douglas Allmon, and Heidi L. Heard publish the first randomized trial of *Dialectical Behavior Therapy* in the *Archives of General Psychiatry*, demonstrating sharp drops in parasuicidal acts and hospital days.
+- 1991 CE: Robert J. Kohlenberg and Mavis Tsai publish *Functional Analytic Psychotherapy: Creating Intense and Curative Therapeutic Relationships* in New York City, detailing five rules for reinforcing live in-session improvements.
+- 1991 CE: Peter Fonagy, Miriam Steele, Howard Steele, George S. Moran, and Anna C. Higgitt publish reflective-functioning findings in the *Infant Mental Health Journal* in London linking caregiver mentalizing to infant security.
+- 1991 CE: American psychologist Francine Shapiro founds the *EMDR Institute* in Pacific Grove, California to standardize eight-phase clinician training workshops.
+- 1991 CE: American psychologist Edna B. Foa, David S. Riggs, Constance V. Dancu, and Barbara Olasov Rothbaum publish their controlled assault-survivor PTSD trial in the *Journal of Consulting and Clinical Psychology* comparing *Prolonged Exposure* against stress inoculation training.
+- 1991 CE: American psychologist Paul M. Emmelkamp and colleagues publish home-based partner-assisted exposure trials for agoraphobia and obsessive-compulsive rituals in Groningen, Netherlands.
+- 1991 CE: American psychologist David H. Barlow and Michelle G. Craske publish *Mastery of Your Anxiety and Panic* therapist and client guides in Albany, New York pairing interoceptive exposure with breathing retraining.
+- 1991 CE: American psychologist Lynne Henderson and Philip G. Zimbardo launch the *Shyness Clinic* in Palo Alto, California combining social-fitness exposure drills with cognitive restructuring.
+- 1991 CE: British psychologist Glenys Parry and David A. Shapiro publish service-delivery evaluations in Sheffield benchmarking brief sixteen-session NHS psychotherapy contracts.
+- 1992 CE: Judith Lewis Herman publishes *Trauma and Recovery* in New York City, defining *Complex PTSD* and organizing clinical care across safety, remembrance and mourning, and reconnection.
+- 1992 CE: Patricia A. Resick and Monica K. Schnicke publish *Cognitive Processing Therapy for Sexual Assault Victims* in the *Journal of Consulting and Clinical Psychology*, introducing written impact statements and stuck-point worksheets.
+- 1992 CE: Italian ethnopsychiatrist Roberto Beneduce founds the *Frantz Fanon Centre* in Turin, Italy, pairing clinical psychologists with paid cultural mediators from Nigeria, Senegal, and Morocco for asylum seekers.
+- 1992 CE: American psychologist Leslie S. Greenberg, Laura North Rice, and Robert Elliott complete *Facilitating Emotional Change* manuscripts in Toronto uniting person-centered empathy with Gestalt chair tasks.
+- 1992 CE: American psychologist John D. Teasdale, Zindel V. Segal, and J. Mark G. Williams begin collaborative planning in Oxford, Toronto, and Bangor to merge cognitive therapy with *MBSR* into *Mindfulness-Based Cognitive Therapy*.
+- 1992 CE: American psychologist Francine Shapiro relocates *EMDR* training operations to Watsonville, California while launching controlled veteran and civilian trauma trials.
+- 1992 CE: American psychologist Stephen W. Porges begins presenting autonomic vagal-tone research at the University of Maryland informing *polyvagal* regulation concepts in trauma therapy.
+- 1992 CE: American psychologist Bruce E. Wampold and colleagues begin multilevel statistical modeling at the University of Wisconsin–Madison isolating variance attributable to individual therapists.
+- 1992 CE: American psychologist Scott D. Miller and Insoo Kim Berg publish *Working with the Problem Drinker: A Solution-Focused Approach* in New York City, replacing confrontation with scaling and exception questions.
+- 1992 CE: American psychologist Arthur M. Nezu, Christine Maguth Nezu, and Michael G. Perri publish *Problem-Solving Therapy for Depression* training protocols in Philadelphia.
+- 1992 CE: British psychologist David M. Clark and Adrian Wells begin designing the cognitive maintenance model of social phobia at the University of Oxford around self-focused attention and safety behaviors.
+- 1992 CE: Australian Aboriginal health workers and Dulwich Centre narrative therapists begin co-designing *Reclaiming Our Stories* community gatherings in Adelaide replacing diagnostic questioning with collective witness.
+- 1993 CE: Marius Romme and Sandra Escher publish *Accepting Voices* in London, detailing structured interview prompts (*Maastricht Interview*) mapping when voices began and what life events they represent.
+- 1993 CE: Tobie Nathan founds the *Centre Georges Devereux* at Paris 8 University in Saint-Denis, training clinicians in group ethnopsychiatric consultations with African and Caribbean diaspora families.
+- 1993 CE: Marsha M. Linehan publishes *Cognitive-Behavioral Treatment of Borderline Personality Disorder* alongside *Skills Training Manual for Treating Borderline Personality Disorder* in New York City, releasing mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness handouts.
+- 1993 CE: Leslie S. Greenberg, Laura North Rice, and Robert Elliott publish *Facilitating Emotional Change: The Moment-by-Moment Process* in New York City, formalizing *Process-Experiential* (*Emotion-Focused*) therapy.
+- 1993 CE: American Psychological Association Division 12 appoints a Task Force on Promotion and Dissemination of Psychological Procedures chaired by Dianne L. Chambless to compile lists of empirically validated psychotherapies.
+- 1993 CE: Patricia A. Resick and Monica K. Schnicke publish *Cognitive Processing Therapy for Rape Victims: A Treatment Manual* in Newbury Park, California.
+- 1993 CE: American psychologist Steven C. Hayes and Kelly G. Wilson publish relational-frame and experiential-avoidance papers at the University of Nevada, Reno shaping *Acceptance and Commitment Therapy* exercises.
+- 1993 CE: American psychologist Neil S. Jacobson and Andrew Christensen conduct randomized couples-outcome recruitment in Seattle comparing *Integrative Behavioral Couple Therapy* against traditional behavioral couple therapy.
+- 1993 CE: American psychologist Judith A. Cohen and Anthony P. Mannarino publish preschool sexual-abuse outcome findings in Pittsburgh demonstrating parent-child gains under *TF-CBT*.
+- 1993 CE: American psychologist Christine A. Padesky publishes *Socratic Questioning: Changing Minds or Guiding Discovery?* at the European Congress of Behavioural and Cognitive Therapies in London.
+- 1993 CE: American psychologist Robert A. Neimeyer publishes *An Appraisal of Constructivist Psychotherapies* in the *Journal of Consulting and Clinical Psychology*, distinguishing meaning reconstruction from rationalist disputation.
+- 1993 CE: British psychologist Paul Gilbert opens compassion-focused group therapy pilots in Derby, England using warm vocal imagery to counter shame-based self-attack.
+- 1994 CE: Stephen W. Porges introduces *polyvagal theory* in his presidential address to the Society for Psychophysiological Research in Atlanta, Georgia, distinguishing ventral vagal social engagement from dorsal shutdown during trauma talks.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C. containing Appendix I (*Outline for Cultural Formulation*), instructing clinicians to evaluate cultural identity, illness explanations, and psychosocial stressors.
+- 1994 CE: American psychologists Barbara Olasov Rothbaum, Larry F. Hodges, Rob Kooper, Dan Opdyke, James S. Williford, and Max North conduct the first controlled *virtual reality exposure therapy* trial for acrophobia at Emory University and Georgia Tech in Atlanta.
+- 1994 CE: Adrian Wells and Gerald Matthews publish *Attention and Emotion: A Clinical Perspective* in Hove, England, introducing the *Self-Regulatory Executive Function* model behind *Metacognitive Therapy*.
+- 1994 CE: Guillermo Bernal, Janet Bonilla, and Carmen Bellido publish the *Ecological Validity Model* framework in the *Journal of Abnormal Child Psychology* covering eight cultural adaptation dimensions for psychotherapy manuals.
+- 1994 CE: American psychologist Susan M. Johnson and Leslie S. Greenberg publish *The Heart of the Matter: Perspectives on Emotion in Marital Therapy* in New York City, expanding attachment-focused couple interventions.
+- 1994 CE: American psychologist Michael J. Lambert and colleagues publish the forty-five-item *Outcome Questionnaire* (*OQ-45*) in Salt Lake City and Provo, Utah for weekly session-by-session progress tracking.
+- 1994 CE: American psychologist Howard Liddle and Cynthia Rowe publish adolescent drug-abuse trial outcomes in Philadelphia validating *Multidimensional Family Therapy*.
+- 1994 CE: American psychologist Terence M. Keane and colleagues launch multi-site Veterans Affairs psychotherapy training workshops in Boston covering imaginal exposure for combat PTSD.
+- 1994 CE: American psychologist Daniel J. Siegel begins interpersonal-neurobiology teaching seminars at UCLA connecting attachment narrative coherence to emotion regulation.
+- 1994 CE: British psychologist Gillian Butler and Freda McManus expand behavioral-experiment worksheets at the Warneford Hospital in Oxford testing catastrophic social predictions outside the office.
+- 1994 CE: Ignacio Martín-Baró's posthumous English collection *Writings for a Liberation Psychology* appears at Harvard University Press, introducing Salvadoran liberation-therapy essays to North American clinicians.
+- 1995 CE: Maria Yellow Horse Brave Heart conducts the four-day *Takini Network* historical-trauma healing retreat in the Black Hills of South Dakota combining grief testimony with Lakota ceremony.
+- 1995 CE: Judith S. Beck publishes *Cognitive Therapy: Basics and Beyond* in New York City, establishing the standard agenda-setting, mood-check, and thought-record textbook for CBT trainees worldwide.
+- 1995 CE: Richard C. Schwartz publishes *Internal Family Systems Therapy* in New York City, formalizing dialogue with *managers*, *firefighters*, and *exiles* led by a calm *Self*.
+- 1995 CE: David M. Clark and Adrian Wells publish *A Cognitive Model of Social Phobia* in New York City, guiding therapists to replace inward monitoring with video feedback and dropped safety behaviors.
+- 1995 CE: Francine Shapiro publishes *Eye Movement Desensitization and Reprocessing: Basic Principles, Protocols, and Procedures* in New York City, releasing the complete eight-phase clinical manual.
+- 1995 CE: Dennis Greenberger and Christine A. Padesky publish *Mind Over Mood* in New York City, distributing seven-column cognitive thought-record workbooks directly to therapy clients.
+- 1995 CE: Dianne L. Chambless and Division 12 publish the inaugural task-force report *Training in and Dissemination of Empirically-Validated Psychological Treatments* in *The Clinical Psychologist*.
+- 1995 CE: American psychologist Edna B. Foa, Gail Steketee, and Barbara Olasov Rothbaum expand therapist certification institutes in Philadelphia for *Prolonged Exposure* and *ERP*.
+- 1995 CE: American psychologist Martin E. P. Seligman publishes the *Consumer Reports* psychotherapy survey analysis in *American Psychologist*, reporting high client-rated benefit in longer real-world therapy.
+- 1995 CE: American psychologist Kenneth I. Howard, Karla Moras, Peter L. Brill, Zoran Martinovich, and Wolfgang Lutz publish the *phase model* of psychotherapy tracking remoralization, remediation, and rehabilitation.
+- 1995 CE: British psychologist John D. Teasdale, Zindel V. Segal, and J. Mark G. Williams publish *How Does Cognitive Therapy Prevent Depressive Relapse and Why Should Attentional Control (Mindfulness) Training Help?* in *Behaviour Research and Therapy*.
+- 1995 CE: Native American psychologists Eduardo Duran and Bonnie Duran publish *Native American Postcolonial Psychology* in Albany, New York, introducing the *soul wound* concept and treating alcohol distress as colonial grief.
+- 1995 CE: Jaakko Seikkula, Birgitta Alakare, and Jukka Aaltonen publish outcome evaluations from Finnish Western Lapland showing *Open Dialogue* network meetings lowered neuroleptic exposure and hospital days in first-episode psychosis.
+- 1996 CE: Australian and Canadian peer activists launch *Mad Pride* street events and community art nights reclaiming madness outside psychiatric pathology.
+- 1996 CE: American peer specialist Shery Mead begins designing *Intentional Peer Support* (*IPS*) in New Hampshire, replacing helper-helpee hierarchy with mutual learning and shared risk negotiation.
+- 1996 CE: Māori nurse educator Irihapeti Ramsden formalizes *cultural safety* (*kawa whakaruruhau*) standards in Wellington, New Zealand, shifting clinical evaluation from learning exotic facts to examining the practitioner's own colonial power.
+- 1996 CE: Neil S. Jacobson, Keith S. Dobson, Paula A. Truax, Michael E. Addis, Kelly Koerner, Jackie K. Gollan, Eric Gortner, and Stacey E. Prince publish their component analysis of cognitive therapy in the *Journal of Consulting and Clinical Psychology*, finding *behavioral activation* alone matched the full package for depression.
+- 1996 CE: Aaron T. Beck, Robert A. Steer, and Gregory K. Brown publish the revised *Beck Depression Inventory-II* (*BDI-II*) in San Antonio, Texas aligned with *DSM-IV* criteria for weekly session scoring.
+- 1996 CE: Steven C. Hayes, Kelly G. Wilson, Elizabeth V. Gifford, Victoria M. Follette, and Kirk Strosahl publish *Experiential Avoidance and Behavioral Disorders* in the *Journal of Consulting and Clinical Psychology*, unifying functional therapy targets across diagnoses.
+- 1996 CE: Neil S. Jacobson and Andrew Christensen publish *Integrative Couple Therapy: Promoting Acceptance and Change* in New York City, introducing *empathic joining*, *unified detachment*, and *tolerance building*.
+- 1996 CE: American psychologist Peter Fonagy and Mary Target publish *Playing with Reality* papers in the *International Journal of Psycho-Analysis* contrasting *psychic equivalence* and *pretend mode* inside therapy hours.
+- 1996 CE: American psychologist Bessel van der Kolk, Alexander C. McFarlane, and Lars Weisaeth edit *Traumatic Stress: The Effects of Overwhelming Experience on Mind, Body, and Society* in New York City, integrating somatic and narrative trauma care.
+- 1996 CE: American psychologist Robert L. Leahy publishes *Cognitive Therapy: Basic Principles and Applications* in Northvale, New Jersey detailing emotional-schema validation alongside thought testing.
+- 1996 CE: American psychologist Edward R. Watkins begins rumination-focused cognitive-behavioral research at the University of Cambridge distinguishing concrete how-questions from abstract why-brooding.
+- 1996 CE: American psychologist Christopher R. Martell joins Neil S. Jacobson in Seattle to manualize standalone ten-session *Behavioral Activation* (*BA*) around avoidance traps.
+- 1996 CE: British psychologist Anthony Bateman and Peter Fonagy launch randomized outpatient and partial-hospitalization trials of *Mentalization-Based Treatment* (*MBT*) at St Ann's Hospital in London for borderline personality disorder.
+- 1997 CE: Peter A. Levine and Ann Frederick publish *Waking the Tiger: Healing Trauma* in Berkeley, California, introducing body-sensation tracking (*felt sense*, *titration*, and *pendulation*) for trauma discharge.
+- 1997 CE: Project MATCH Research Group publishes primary multi-site trial outcomes in the *Journal of Studies on Alcohol* showing comparable drinking reductions across *Motivational Enhancement Therapy*, *Cognitive Behavioral Coping Skills*, and *Twelve-Step Facilitation*.
+- 1997 CE: Bruce E. Wampold, Gregory W. Mondin, Marcia Moody, Frederick Stich, Kurt Benson, and Hyun-nie Ahn publish *A Meta-Analysis of Outcome Studies Comparing Bona Fide Psychotherapies* in *Psychological Bulletin*, reporting near-zero differences among intended treatments.
+- 1997 CE: American psychologist Francine Shapiro and Margot Silk Forrest publish *EMDR: The Breakthrough Therapy for Overcoming Anxiety, Stress, and Trauma* in New York City.
+- 1997 CE: American psychologist William R. Miller and Gary S. Rose initiate coding systems (*MISC*) at the University of New Mexico tracking therapist empathy and client *change talk* in taped sessions.
+- 1997 CE: American psychologist Jeffrey E. Young opens the *Cognitive Therapy Center of New York* and *Schema Therapy Institute* in Manhattan training clinicians in schema-mode dialogues.
+- 1997 CE: American psychologist Edna B. Foa and Barbara Olasov Rothbaum publish *Treating the Trauma of Rape: Cognitive-Behavioral Therapy for PTSD* in New York City, releasing the full *Prolonged Exposure* manual.
+- 1997 CE: American psychologist Michael J. Lambert begins feeding weekly *OQ-45* progress graphs back to therapists mid-treatment in Provo, Utah (*Routine Outcome Monitoring*) to flag deteriorating clients early.
+- 1997 CE: Swedish psychologist Gerhard Andersson and Per Carlbring launch early guided internet-delivered self-help cognitive-behavioral trials at Uppsala University for tinnitus and panic.
+- 1997 CE: British psychologist Mick Cooper and John McLeod begin developing *pluralistic counseling* frameworks in Scotland tailoring therapy tasks explicitly to client preferences.
+- 1997 CE: South African clinical psychologists Pumla Gobodo-Madikizela and Nomfundo Walaza document community testimony counseling during Truth and Reconciliation Commission hearings across Cape Town and Johannesburg.
+- 1997 CE: Laurence J. Kirmayer establishes the *Cultural Consultation Service* at McGill University in Montreal, pairing clinicians, medical anthropologists, and culture brokers to prevent misdiagnosis in immigrants and refugees.
+- 1998 CE: Shery Mead opens *Stepping Stone* peer-run crisis respite in Claremont, New Hampshire, offering unlocked short-stay guest bedrooms staffed entirely by people with lived psychiatric experience.
+- 1998 CE: Maria Yellow Horse Brave Heart and Lemyra M. DeBruyn publish *The American Indian Holocaust: Healing Historical Unresolved Grief* in *American Indian and Alaska Native Mental Health Research*.
+- 1998 CE: American psychologist Martin E. P. Seligman delivers his presidential address at the American Psychological Association convention in San Francisco, launching positive-psychology interventions including gratitude visits and character-strength exercises.
+- 1998 CE: American psychologist Barbara Olasov Rothbaum and Edna B. Foa initiate randomized trials testing virtual-reality Vietnam helicopter and jungle scenes for combat veterans in Atlanta.
+- 1998 CE: American psychologist Edna B. Foa, Michael J. Kozak, Gail S. Steketee, and Paul R. McCarthy begin multi-site trials in Philadelphia and Boston comparing *Exposure and Response Prevention*, clomipramine, and combined care for OCD.
+- 1998 CE: American psychologist Dianne L. Chambless and Steven D. Hollon publish *Defining Empirically Supported Therapies* in the *Journal of Consulting and Clinical Psychology*, renaming validated lists to *empirically supported therapies* (*ESTs*).
+- 1998 CE: American psychologist Philip M. Bromberg publishes *Standing in the Spaces: Essays on Clinical Process, Trauma, and Dissociation* in Hillsdale, New Jersey.
+- 1998 CE: American psychologist Daniel J. Siegel and Boston Change Process Study Group members (including Daniel N. Stern, Louis W. Sander, Jeremy P. Nahum, Alexandra M. Harrison, Karlen Lyons-Ruth, Alec C. Morgan, and Nadia Bruschweiler-Stern) publish *Non-Interpretive Mechanisms in Psychoanalytic Therapy* in the *International Journal of Psycho-Analysis*.
+- 1998 CE: American psychologist Clara E. Hill and Karen M. O'Brien complete *Helping Skills: Facilitating Exploration, Insight, and Action* manuscripts at the University of Maryland integrating humanistic, psychodynamic, and behavioral stages.
+- 1998 CE: Australian psychologist Tony Attwood publishes *Asperger's Syndrome: A Guide for Parents and Professionals* in London, adapting visual emotion thermometers inside cognitive-behavioral counseling for autistic youth.
+- 1998 CE: German psychologist Klaus Grawe publishes *Psychologische Therapie* in Göttingen, synthesizing empirical process research around resource activation, problem actualization, motivational clarification, and mastery.
+- 1998 CE: British psychologist David M. Clark and Anke Ehlers establish the Oxford Centre for Anxiety Disorders and Trauma developing cognitive therapy for PTSD focused on updating *hotspots* inside trauma memories.
+- 1999 CE: Steven C. Hayes, Kirk D. Strosahl, and Kelly G. Wilson publish *Acceptance and Commitment Therapy: An Experiential Approach to Behavior Change* in New York City, introducing the six-process *hexaflex* model of psychological flexibility.
+- 1999 CE: Anthony Bateman and Peter Fonagy publish *Effectiveness of Partial Hospitalization in the Treatment of Borderline Personality Disorder* in the *American Journal of Psychiatry*, validating *Mentalization-Based Treatment* against standard psychiatric care.
+- 1999 CE: American psychologist Pat Ogden begins publishing *Sensorimotor Psychotherapy* clinical papers in Boulder, Colorado integrating upright posture, boundary gestures, and micro-movement tracking into trauma sessions.
+- 1999 CE: American psychologist Clara E. Hill publishes *Helping Skills: Facilitating Exploration, Insight, and Action* in Washington, D.C., structuring undergraduate and graduate counselor training across three stages.
+- 1999 CE: American psychologist David H. Barlow begins designing a single transdiagnostic emotion-regulation protocol at Boston University later released as the *Unified Protocol*.
+- 1999 CE: American psychologist Leslie S. Greenberg and Sandra C. Paivio publish *Working with Emotions in Psychotherapy* in New York City, detailing chair-work resolution of unfinished anger and grief.
+- 1999 CE: American psychologist Robert D. Stolorow, George E. Atwood, and Donna M. Orange expand *intersubjective systems theory* training workshops in Los Angeles examining emotional dwelling during trauma therapy.
+- 1999 CE: American psychologist Christine A. Padesky and Kathleen A. Mooney expand behavioral-experiment manuals training therapists to test core beliefs via real-world surveys.
+- 1999 CE: British psychologist Gillian Hardy, Michael Barkham, and David A. Shapiro publish *CORE-OM* (*Clinical Outcomes in Routine Evaluation*) thirty-four-item outcome sheets in Leeds and Sheffield for NHS counseling clinics.
+- 1999 CE: American psychologist Scott D. Miller, Barry L. Duncan, and Mark A. Hubble begin piloting the four-item *Outcome Rating Scale* (*ORS*) and *Session Rating Scale* (*SRS*) in Chicago for rapid client feedback.
+- 1999 CE: Chilean psychologists Elizabeth Lira and María Isabel Castillo publish clinical manuals in Santiago detailing testimony therapy for survivors of dictatorship torture and disappearances.
+- 1999 CE: Italian psychiatrist Giuseppe Dell'Acqua expands twenty-four-hour unlocked *Centri di Salute Mentale* in Trieste, Italy, keeping six to eight guest beds inside neighborhood houses instead of locked wards.
+- 2000 CE: Sandra Escher and Marius Romme publish *Making Sense of Voices* in London, providing workbook sheets for voice hearers to negotiate boundaries and timing with distressing voices.
+- 2000 CE: Lillian Comas-Díaz publishes *An Ethnopolitical Approach to Working with People of Color* in *American Psychologist*, coaching therapists to validate anger at imperial and racial subordination as healthy awareness.
+- 2000 CE: Anke Ehlers and David M. Clark publish *A Cognitive Model of Posttraumatic Stress Disorder* in *Behaviour Research and Therapy*, detailing trauma-memory elaboration, *then-versus-now* stimulus discrimination, and hotspot updating.
+- 2000 CE: John D. Teasdale, Zindel V. Segal, J. Mark G. Williams, Valerie A. Ridgeway, Judith M. Soulsby, and Mark A. Lau publish the first randomized trial of *Mindfulness-Based Cognitive Therapy* (*MBCT*) in the *Journal of Consulting and Clinical Psychology*, halving relapse in patients with three or more prior depressive episodes.
+- 2000 CE: Jeremy D. Safran and J. Christopher Muran publish *Negotiating the Therapeutic Alliance: A Relational Treatment Guide* in New York City, detailing metacommunication strategies for repairing alliance ruptures.
+- 2000 CE: American psychologist Paul Gilbert publishes *Social Mentalities: Internal "Social" Conflict and the Role of Inner Warmth and Compassion in Cognitive Therapy* in Hove, England, introducing compassionate letter writing and soothing rhythm breathing.
+- 2000 CE: American psychologist Adrian Wells publishes *Emotional Disorders and Metacognition* in Chichester, England, introducing *attention training technique* and *detached mindfulness* exercises.
+- 2000 CE: American psychologist Francine Shapiro and Louise Maxfield expand humanitarian *EMDR Humanitarian Assistance Programs* delivering trauma-reprocessing trainings after earthquakes and conflict in Turkey and Northern Ireland.
+- 2000 CE: American psychologist John C. Norcross chairs the American Psychological Association Division 29 Task Force on *Empirically Supported Therapy Relationships* linking alliance, empathy, and goal consensus directly to outcome.
+- 2000 CE: American psychologist Marsha M. Linehan initiates randomized dismantling trials in Seattle separating *DBT* skills-training groups from individual sessions.
+- 2000 CE: American psychologist Judith S. Beck establishes training fellowships at the *Beck Institute for Cognitive Therapy and Research* in Bala Cynwyd, Pennsylvania certifying international clinicians via recorded-session scoring.
+- 2000 CE: German psychologist Frank Neuner, Maggie Schauer, and Thomas Elbert begin field trials of *Narrative Exposure Therapy* (*NET*) inside Ugandan refugee settlements using a physical rope, stones, and flowers to lay out each survivor's lifeline.
+- 2001 CE: Christopher R. Martell, Michael E. Addis, and Neil S. Jacobson publish *Depression in Context: Strategies for Guided Action* in New York City, releasing the standalone *Behavioral Activation* manual targeting avoidance traps.
+- 2001 CE: Bruce E. Wampold publishes *The Great Psychotherapy Debate: Models, Methods, and Findings* in Mahwah, New Jersey, arguing from multilevel meta-analyses that contextual alliance factors outweigh specific manual ingredients.
+- 2001 CE: Paul Bolton, Judith Bass, Richard Neugebauer, Helen Verdeli, Kathleen F. Clougherty, Priya Wickramaratne, Liesbeth Speelman, Lincoln Ndogoni, and Myrna M. Weissman initiate cluster-randomized trials of group *Interpersonal Psychotherapy* in rural Masaka and Rakai districts of Uganda.
+- 2001 CE: American psychologist Kristin Neff begins empirical self-compassion scale and practice research at the University of Texas at Austin dividing self-kindness, common humanity, and mindfulness.
+- 2001 CE: American psychologist Barbara L. Fredrickson publishes the *broaden-and-build* theory of positive emotions in *American Psychologist*, informing savoring and loving-kindness exercises in counseling.
+- 2001 CE: American psychologist Richard C. Schwartz establishes the *Center for Self Leadership* in Oak Park, Illinois to train clinicians in *Internal Family Systems* parts-mapping protocols.
+- 2001 CE: American psychologist Edna B. Foa and Jonathan D. Huppert launch dissemination studies training community rape-crisis counselors in Philadelphia to deliver *Prolonged Exposure* with fidelity matching academic specialists.
+- 2001 CE: British psychologist Chris R. Brewin publishes *A Cognitive Neuroscience Account of Posttraumatic Stress Disorder and Its Treatment* in *Behaviour Research and Therapy*, distinguishing verbally accessible from situationally accessible trauma memories.
+- 2001 CE: American psychologist Stephen R. Shirk and Marc S. Karver initiate youth therapy-alliance meta-analyses at the University of Denver tracking child-therapist bond effects on externalizing and internalizing outcomes.
+- 2001 CE: German psychologist Ulrich Schnyder and Anke Ehlers organize European trauma-therapy training networks refining cognitive updating of peritraumatic hotspot appraisals.
+- 2001 CE: Kiwi Tamasese, Charles Waldegrave, Flora Tuhaka, and Wully Campbell publish *Ole Taeao Afua: The New Morning* in Auckland, outlining the Samoan *Fa'afaletui* collective-dialogue model for mental-health care.
+- 2001 CE: American survivor-led organizers launch *Freedom Center* in Northampton, Massachusetts under Will Hall and Oryx Cohen, hosting peer support circles and publishing harm-reduction guides for psychiatric drug tapering.
+- 2002 CE: French ethnopsychiatrist Marie Rose Moro opens the *Maison de Solenn* transcultural adolescent clinic at Cochin Hospital in Paris, seating parents, interpreters, and therapists together around multilingual family histories.
+- 2002 CE: Australian Aboriginal psychologist Pat Dudgeon leads Indigenous psychology curriculum reforms in Perth, Western Australia critiquing Western diagnostic manuals applied to Stolen Generations survivors.
+- 2002 CE: Zindel V. Segal, J. Mark G. Williams, and John D. Teasdale publish *Mindfulness-Based Cognitive Therapy for Depression: A New Approach to Preventing Relapse* in New York City, releasing the eight-week group manual.
+- 2002 CE: John C. Norcross edits *Psychotherapy Relationships That Work* at Oxford University Press in New York City, synthesizing Division 29 empirical reviews on empathy, alliance, and goal consensus.
+- 2002 CE: American psychologist Leslie S. Greenberg publishes *Emotion-Focused Therapy: Coaching Clients to Work Through Their Feelings* in Washington, D.C., detailing marker-guided chair and empathic-evocation tasks.
+- 2002 CE: American psychologist Robert L. Leahy publishes *A Model of Emotional Schemas* in *Cognitive and Behavioral Practice*, guiding therapists to address beliefs that painful emotions are shameful or permanent.
+- 2002 CE: American psychologist Thomas R. Lynch begins testing *Radically Open Dialectical Behavior Therapy* (*RO DBT*) adaptations at Duke University in Durham, North Carolina for overcontrolled chronic depression and anorexia.
+- 2002 CE: American psychologist Katherine Shear launches randomized clinical trials of *Complicated Grief Treatment* in Pittsburgh combining imaginal revisiting of the death notification with restorative life-goal planning.
+- 2002 CE: American psychologist Gregory E. Simon and Evette Ludman begin telephone-delivered cognitive-behavioral therapy trials at Group Health Cooperative in Seattle for primary-care depression.
+- 2002 CE: British psychologist Roz Shafran, Zafra Cooper, and Christopher G. Fairburn publish *Clinical Perfectionism* formulations in *Behaviour Research and Therapy*, guiding behavioral experiments against rigid self-standards.
+- 2002 CE: Swedish psychologist Per Carlbring and Gerhard Andersson publish randomized internet-guided panic-therapy trial results in Uppsala comparing email-supported self-help against live office sessions.
+- 2002 CE: Australian psychologist Tony Attwood and Kate Sofronoff launch controlled cognitive-behavioral anger-and-anxiety workshops for autistic children in Brisbane.
+- 2003 CE: Jeffrey E. Young, Janet S. Klosko, and Marjorie E. Weishaar publish *Schema Therapy: A Practitioner's Guide* in New York City, codifying limited reparenting, chair mode work, and imagery rescripting.
+- 2003 CE: Paul Bolton, Judith Bass, Richard Neugebauer, Helen Verdeli, Kathleen F. Clougherty, Priya Wickramaratne, Liesbeth Speelman, Lincoln Ndogoni, and Myrna M. Weissman publish in *JAMA* that sixteen weeks of local lay-led group *Interpersonal Psychotherapy* sharply reduced depression in rural Uganda.
+- 2003 CE: American psychologist Michael E. Addis and James R. Mahalik publish *Men, Masculinity, and the Contexts of Help Seeking* in *American Psychologist*, guiding male-friendly collaborative therapy framing.
+- 2003 CE: British psychologist David M. Clark, Anke Ehlers, Freda McManus, Ann Hackmann, Melanie Fennell, Helen Campbell, Teresa Flower, Clare Davenport, and Breda Louis publish Oxford trial findings showing cognitive therapy outperformed fluoxetine plus self-exposure in social phobia.
+- 2003 CE: American psychologist Scott D. Miller, Barry L. Duncan, Jeb Brown, Jacqueline A. Sparks, and David A. Claud publish validation data for the four-item *Outcome Rating Scale* used at the start of every therapy hour.
+- 2003 CE: American psychologist Andrew Christensen and Neil S. Jacobson's Seattle and Los Angeles teams publish acute outcome results in the *Journal of Consulting and Clinical Psychology* comparing *Integrative Behavioral Couple Therapy* with traditional behavioral couple therapy.
+- 2003 CE: American psychologist Bruce F. Chorpita begins modularizing youth anxiety, depression, and conduct manuals in Honolulu into flexible decision-tree practice elements (*MATCH-ADTC* precursors).
+- 2003 CE: British psychologist Anthony Bateman and Peter Fonagy publish *Psychotherapy for Borderline Personality Disorder: Mentalization-Based Treatment* drafts in London detailing the inquisitive not-knowing therapist stance.
+- 2003 CE: American psychologist Barbara Olasov Rothbaum and Kerry J. Ressler begin testing D-cycloserine paired with virtual-reality acrophobia exposure sessions at Emory University in Atlanta to accelerate fear-extinction learning.
+- 2003 CE: Dutch psychologist Arnoud Arntz and Josephine Giesen-Bloo launch a multi-site Netherlands randomized trial comparing three years of *Schema Therapy* against *Transference-Focused Psychotherapy* for borderline personality disorder.
+- 2003 CE: Charles Waldegrave, Kiwi Tamasese, Flora Tuhaka, and Wully Campbell publish *Just Therapy: A Journey* in Adelaide, documenting accountability structures where cultural caucuses hold veto power over clinical policy.
+- 2003 CE: American psychologist Kenneth V. Hardy and Tracey A. Laszloffy publish family-therapy training guides addressing internalized racial devaluation and colonial colorism inside couples sessions.
+- 2003 CE: Laurence J. Kirmayer, Danielle Groleau, Jaswant Guzder, Caminee Blake, and Eric Jarvis publish *Cultural Consultation: A Model of Mental Health Service for Multicultural Societies* in the *Canadian Journal of Psychiatry*.
+- 2004 CE: Peer advocates open *Rose House* in Milton, New York as the first Medicaid-funded peer-run crisis respite residence in New York State, barring involuntary admission and physical restraint.
+- 2004 CE: Steven C. Hayes publishes *Acceptance and Commitment Therapy, Relational Frame Theory, and the Third Wave of Behavioral and Cognitive Therapies* in *Behavior Therapy*, coining *third wave* for acceptance- and mindfulness-based behavior therapies.
+- 2004 CE: Susan M. Johnson publishes *The Practice of Emotionally Focused Couple Therapy: Creating Connection* in New York City, releasing the updated nine-step attachment-repair manual.
+- 2004 CE: Frank Neuner, Maggie Schauer, Christine Klaschik, Unni Karunakara, and Thomas Elbert publish randomized refugee-camp trial findings in the *Journal of Consulting and Clinical Psychology* proving four sessions of *Narrative Exposure Therapy* reduced PTSD in Sudanese refugees in Uganda.
+- 2004 CE: American psychologist Judith A. Cohen, Esther Deblinger, Anthony P. Mannarino, and Robert A. Steer publish their multi-site randomized trial in the *Journal of the American Academy of Child & Adolescent Psychiatry* confirming *TF-CBT* outperformed child-centered therapy for sexually abused youth.
+- 2004 CE: American psychologist John R. Weisz begins community-clinic effectiveness trials in Boston testing modular youth CBT against usual outpatient care.
+- 2004 CE: American psychologist Arthur M. Nezu and Christine Maguth Nezu expand *Problem-Solving Therapy* protocols for cancer patients and caregivers in Philadelphia.
+- 2004 CE: American psychologist Albert Rizzo builds *Virtual Iraq* head-mounted exposure environments at the University of Southern California Institute for Creative Technologies for returning combat veterans.
+- 2004 CE: British psychologist Paul Gilbert and Chris Irons publish compassionate-mind training pilot outcomes in Derby, England for high-shame self-critical adults.
+- 2004 CE: American psychologist Marsha M. Linehan and colleagues complete follow-up data collection in Seattle comparing *DBT* against treatment by community psychotherapy experts selected for suicidal patients.
+- 2004 CE: Clinicians and contextual behavioral scientists organize the *Association for Contextual Behavioral Science* (*ACBS*) to share open-access *ACT* protocols and metaphors without trademark fees.
+- 2004 CE: Palestinian clinician Samah Jabr begins publishing clinical essays from East Jerusalem and Ramallah critiquing Western *PTSD* criteria as ill-suited to ongoing military occupation without a *post* phase.
+- 2005 CE: British psychologist Nimisha Patel establishes clinical guidelines at the Medical Foundation for the Care of Victims of Torture in London rejecting neutral apolitical posture when treating asylum seekers.
+- 2005 CE: Steven C. Hayes and Spencer Smith publish *Get Out of Your Mind and Into Your Life* in Oakland, California, bringing *Acceptance and Commitment Therapy* defusion and values worksheets to general readers.
+- 2005 CE: Katherine Shear, Ellen Frank, Patricia R. Houck, and Charles F. Reynolds III publish their randomized trial in *JAMA* proving sixteen-session *Complicated Grief Treatment* outperformed standard *Interpersonal Psychotherapy*.
+- 2005 CE: British economist Richard Layard and psychologist David M. Clark circulate policy proposals in London calling for state-funded training of thousands of cognitive-behavioral therapists across England.
+- 2005 CE: Maggie Schauer, Frank Neuner, and Thomas Elbert publish *Narrative Exposure Therapy: A Short-Term Intervention for Traumatic Stress Disorders After War, Terror, or Torture* in Göttingen, Germany.
+- 2005 CE: American psychologist Sona Dimidjian, Steven D. Hollon, Keith S. Dobson, Karen B. Schmaling, Robert J. Kohlenberg, Michael E. Addis, Robert Gallop, Joseph B. McGlinchey, David K. Markley, Jackie K. Gollan, David C. Atkins, David L. Dunner, and Neil S. Jacobson complete their Seattle depression trial showing *Behavioral Activation* outperformed cognitive therapy and matched paroxetine in severely depressed adults.
+- 2005 CE: British psychiatrist Joanna Moncrieff and Critical Psychiatry Network colleagues publish clinical analyses in London challenging the *chemical imbalance* rationale used to justify indefinite neuroleptic detention.
+- 2005 CE: Roberto Beneduce and Pompeo Martelli publish ethnopsychiatry case studies from Turin in *Transcultural Psychiatry* examining how West African witchcraft idioms articulate migrant labor exploitation.
+- 2005 CE: American psychologist Martin E. P. Seligman, Tracy A. Steen, Nansook Park, and Christopher Peterson publish *Positive Psychology Progress* in *American Psychologist*, reporting six-month mood gains from writing three good things nightly and making gratitude visits.
+- 2005 CE: American psychologist Michael J. Lambert, Cory Harmon, Karstin Slade, Jason L. Whipple, and Eric J. Hawkins publish meta-analytic findings in the *Journal of Clinical Psychology* showing clinical support tools cut deterioration rates in at-risk therapy clients.
+- 2005 CE: American psychologist Edna B. Foa, Martin E. Franklin, and Norah C. Feeny launch multi-site training initiatives introducing *Prolonged Exposure* across U.S. Department of Veterans Affairs hospitals.
+- 2005 CE: American psychologist Richard G. Heimberg and Robert E. Becker expand group cognitive-behavioral therapy manuals for social anxiety disorder at Temple University in Philadelphia.
+- 2005 CE: American psychologist Jonathan Shedler begins compiling effect-size comparisons of psychodynamic psychotherapy at the University of Colorado Denver.
+- 2006 CE: Eduardo Duran publishes *Healing the Soul Wound: Counseling with American Indians and Other Native Peoples* in New York City, integrating ceremony, dream sharing, and naming colonial trauma in session
+- 2006 CE: Pat Ogden, Kekuni Minton, and Clare Pain publish *Trauma and the Body: A Sensorimotor Approach to Psychotherapy* in New York City, detailing bottom-up tracking of breath, posture, and defensive pushing movements.
+- 2006 CE: American Psychological Association Presidential Task Force on Evidence-Based Practice publishes its policy statement in *American Psychologist*, integrating best research evidence, clinical expertise, and patient characteristics, culture, and preferences.
+- 2006 CE: Josephine Giesen-Bloo, Richard van Dyck, Philip Spinhoven, Willem van Tilburg, Carmen Dirksen, Thea van Asselt, Ismay Kremers, Marjon Nadort, and Arnoud Arntz publish in the *Archives of General Psychiatry* that three years of *Schema Therapy* achieved higher recovery and lower dropout than *Transference-Focused Psychotherapy* in borderline personality disorder.
+- 2006 CE: Marsha M. Linehan, Katherine Anne Comtois, Angela M. Murray, Milton Z. Brown, Robert J. Gallop, Heidi L. Heard, Kathryn E. Korslund, Darren A. Tutek, Sarah K. Reynolds, and Nechama Lindenboim publish in the *Archives of General Psychiatry* that *DBT* halved suicide attempts compared with community experts.
+- 2006 CE: Judith A. Cohen, Anthony P. Mannarino, and Esther Deblinger publish *Treating Trauma and Traumatic Grief in Children and Adolescents* in New York City, releasing the *PRACTICE* component manual for *TF-CBT*.
+- 2006 CE: American psychologist Candice M. Monson, Paula P. Schnurr, Patricia A. Resick, Matthew J. Friedman, Yinong Young-Xu, and Susan P. Stevens publish in the *Journal of Consulting and Clinical Psychology* that *Cognitive Processing Therapy* reduced chronic military-related PTSD in veterans.
+- 2006 CE: American psychologist Frank E. Yeomans, John F. Clarkin, and Otto F. Kernberg publish *Psychotherapy for Borderline Personality: Focusing on Object Relations* in Washington, D.C., codifying *Transference-Focused Psychotherapy* (*TFP*).
+- 2006 CE: British Department of Health launches demonstration pilot sites in Doncaster and Newham testing stepped-care low-intensity and high-intensity CBT access ahead of nationwide rollout.
+- 2006 CE: Australian psychologist Russ Harris publishes *The Happiness Trap* precursors and clinician workshops in Melbourne simplifying *Acceptance and Commitment Therapy* into plain-language choice-point exercises.
+- 2006 CE: American psychologist Steven C. Hayes, Jason B. Luoma, Frank W. Bond, Akihiko Masuda, and Jason Lillis publish *Acceptance and Commitment Therapy: Model, Processes and Outcomes* in *Behaviour Research and Therapy*.
+- 2006 CE: Zimbabwean narrative therapist Ncazelo Ncube and David Denborough develop the *Tree of Life* collective narrative methodology in southern Africa for orphaned children affected by HIV and colonial poverty.
+- 2006 CE: Jaakko Seikkula and Mary E. Olson publish *The Open Dialogue Approach to Acute Psychosis* in *Family Process*, codifying tolerating uncertainty, dialogism, and immediate twenty-four-hour network meetings.
+- 2007 CE: Will Hall and the *Icarus Project* and *Freedom Center* publish the *Harm Reduction Guide to Coming Off Psychiatric Drugs* in Northampton, Massachusetts, offering peer-reviewed tapering checklists and sleep-protection plans.
+- 2007 CE: Shery Mead and Cheryl MacNeil publish *Peer Support: What Makes It Unique?* in the *International Journal of Psychosocial Rehabilitation*, separating mutual relational curiosity from clinical risk management.
+- 2007 CE: American psychologist Robert T. Carter publishes *Racism and Psychological and Emotional Injury* in *The Counseling Psychologist*, defining *race-based traumatic stress* as non-pathological injury rather than mental disorder.
+- 2007 CE: U.S. Department of Veterans Affairs initiates nationwide clinician training rollouts in *Prolonged Exposure* and *Cognitive Processing Therapy* across VA medical centers serving Iraq and Afghanistan veterans.
+- 2007 CE: Edna B. Foa, Elizabeth A. Hembree, and Barbara Olasov Rothbaum publish *Prolonged Exposure Therapy for PTSD: Emotional Processing of Traumatic Experiences* at Oxford University Press in New York City.
+- 2007 CE: American psychologist Robert A. Neimeyer, Laurie A. Burke, Michael M. Mackay, and Jessica G. van Dyke Stringer expand meaning-reconstruction grief-therapy trainings in Memphis using directed journaling and empty-chair conversations with the deceased.
+- 2007 CE: American psychologist Vikram Patel and Sangath clinicians in Goa, India design lay health-counselor trials (*MANAS*) pairing behavioral activation and interpersonal problem-solving inside primary-care clinics.
+- 2008 CE: Michelle G. Craske, Katharina Kircanski, Moriel Zelikowsky, Jayson Mystkowski, Najwa Chowdhury, and Aaron Baker publish *Optimizing Inhibitory Learning During Exposure Therapy* in *Behaviour Research and Therapy*, shifting exposure goals from within-session fear drop to expectancy violation.
+- 2008 CE: Christopher G. Fairburn publishes *Cognitive Behavior Therapy and Eating Disorders* in New York City, releasing transdiagnostic *CBT-E* covering anorexia, bulimia, and binge eating.
+- 2008 CE: English National Health Service launches the nationwide *Improving Access to Psychological Therapies* (*IAPT*) program championed by David M. Clark and Richard Layard, tracking session-by-session PHQ-9 and GAD-7 scores.
+- 2008 CE: Adrian Wells publishes *Metacognitive Therapy for Anxiety and Depression* in New York City, releasing structured protocols for detached mindfulness and worry postponement.
+- 2008 CE: American psychologist Candice M. Monson and Steffany J. Fredman launch clinical trials of *Cognitive-Behavioral Conjoint Therapy for PTSD* in Toronto and Boston treating trauma survivors alongside intimate partners.
+- 2008 CE: American psychologist W. Edward Craighead, David J. Miklowitz, and Linda W. Craighead edit *Psychopathology: History, Diagnosis, and Empirical Foundations* pairing *Family-Focused Therapy* protocols for bipolar disorder.
+- 2008 CE: Mary Watkins and Helene Shulman publish *Toward Psychologies of Liberation* in Basingstoke and New York City, cataloging participatory theater, public dialogue, and witness circles across post-colonial regions.
+- 2008 CE: David Denborough publishes *Collective Narrative Practice: Responding to Individuals, Groups, and Communities Who Have Experienced Trauma* in Adelaide, replacing individual symptom inventories with community song and letter exchanges.
+- 2008 CE: German hospital networks expand *Weddinger Modell* unlocked ward reforms in Berlin under Lieselotte Mahler, seating patients inside their own treatment-plan rounds alongside nurses and doctors.
+- 2009 CE: Devon E. Hinton and Roberto Lewis-Fernández publish clinical studies of *khyâl* wind attacks among Cambodian refugees in Lowell, Massachusetts, adapting interoceptive exposure directly to neck-soreness and tinnitus fears.
+- 2009 CE: Peer organizers open *Afiya House* in Northampton, Massachusetts under the Wildflower Alliance as an unlocked three-bedroom peer respite serving adults in extreme states without clinical staff.
+- 2009 CE: American psychologist Joseph P. Gone publishes *A Community-Based Treatment for Native American Historical Trauma* in the *Journal of Consulting and Clinical Psychology* from Crystal Cree Lodge in Montana, centering Blackfeet cultural reclamation as therapy.
+- 2009 CE: British psychologist Suman Fernando expands clinical critiques in London exposing institutional racism and colonial diagnostic categories inside British psychiatric assessments.
+- 2009 CE: Colombian and Mexican community therapists convene Latin American liberation-psychology congresses adapting Ignacio Martín-Baró's testimony circles for displaced rural families.
+- 2009 CE: Paul Gilbert publishes *Introducing Compassion-Focused Therapy* in *Advances in Psychiatric Treatment*, integrating threat, drive, and soothing emotion-regulation systems into clinical formulation.
+- 2009 CE: Russ Harris publishes *ACT Made Simple* in Oakland, California, offering clinicians plain-language transcripts for defusion, acceptance, and values action.
+- 2009 CE: Zimbabwean psychiatrist Dixon Chibanda expands the *Friendship Bench* program in Mbare, Harare, training older community grandmothers (*ambuya utano*) to deliver six problem-solving therapy sessions on wooden park benches.
+- 2009 CE: American psychologist Steven D. Hollon and Robert J. DeRubeis publish long-term follow-up findings from Philadelphia and Nashville showing prior cognitive therapy protected depressed patients against relapse after stopping treatment better than withdrawn medication.
+- 2009 CE: American psychologist Bruce F. Chorpita and Eric L. Daleiden publish *Mapping Evidence-Based Treatments for Children and Adolescents* in the *Journal of Consulting and Clinical Psychology*, distilling 322 youth trials into reusable clinical elements.
+- 2009 CE: British psychologist Gerhard Andersson and Pim Cuijpers publish meta-analytic findings in *Cognitive Behaviour Therapy* confirming therapist-guided internet CBT matched face-to-face CBT effect sizes for adult depression.
+- 2009 CE: American psychologist T. Byram Karasu and Glen O. Gabbard expand supportive-expressive supervision manuals separating insight-oriented interpretation from stabilizing ego support.
+- 2009 CE: American psychologist Diana Fosha expands *Accelerated Experiential Dynamic Psychotherapy* (*AEDP*) training workshops in New York City centered on undoing aloneness and metaprocessing positive relational shifts.
+- 2009 CE: American psychologist Bruce Ecker and Laurel Hulley publish *Coherence Therapy* case studies in Oakland, California using memory-reconsolidation juxtaposition experiences to dissolve implicit emotional learnings.
+- 2009 CE: American psychologist Sue Johnson publishes *Hold Me Tight* in New York City, translating *Emotionally Focused Therapy* attachment conversations into structured couple workshops.
+- 2010 CE: Jonathan Shedler publishes *The Efficacy of Psychodynamic Psychotherapy* in *American Psychologist*, reporting meta-analytic effect sizes comparable to CBT alongside continuing post-termination gains.
+- 2010 CE: David H. Barlow, Kristen K. Ellard, Christopher P. Fairholme, Todd J. Farchione, Christina L. Boisseau, Laura B. Allen, and Jill T. Ehrenreich-May publish *Unified Protocol for Transdiagnostic Treatment of Emotional Disorders* at Oxford University Press in New York City.
+- 2010 CE: Vikram Patel, Helen A. Weiss, Neerja Chowdhary, Smita Naik, Sulochana Pednekar, Sudipto Chatterjee, Mary J. De Silva, Bhargav Bhat, Ricardo Araya, Michael King, Gregory Simon, Helena Verdeli, and Betty R. Kirkwood publish the *MANAS* cluster-randomized trial in *The Lancet*, proving lay health counselors improved depression and anxiety recovery across public primary clinics in Goa, India.
+- 2010 CE: American psychologist Andrew Christensen, David C. Atkins, Brian Baucom, and Jean Yi publish five-year follow-up results in the *Journal of Consulting and Clinical Psychology* showing durable relationship gains under *Integrative Behavioral Couple Therapy*.
+- 2010 CE: American psychologist Marylene Cloitre, Karestan C. Koenen, Lisa R. Cohen, and Hyemee Han publish randomized trial results in the *American Journal of Psychiatry* showing skills training in affective and interpersonal regulation (*STAIR*) followed by narrative processing outperformed either element alone for childhood-abuse PTSD.
+- 2010 CE: American psychologist Robert L. Leahy, Dennis Tirch, and Lisa A. Napolitano complete *Emotion Regulation in Psychotherapy* manuscripts in New York City combining emotional-schema validation with mindful acceptance.
+- 2010 CE: British psychologist Peter Fonagy and Anthony Bateman publish eight-year follow-up outcomes from St Ann's Hospital in London confirming lasting reductions in suicide attempts and hospital use after *Mentalization-Based Treatment*.
+- 2010 CE: American psychologist Edward R. Watkins launches randomized trials of *Rumination-Focused Cognitive-Behavioral Therapy* (*RFCBT*) at the University of Exeter coaching depressed adults to shift from abstract brooding to concrete action steps.
+- 2010 CE: American psychologist David C. Mohr initiates smartphone-assisted behavioral activation coaching trials at Northwestern University in Chicago linking brief phone check-ins to mood logs.
+- 2010 CE: World Health Organization releases the first *mhGAP Intervention Guide* in Geneva, embedding brief problem-solving, behavioral activation, and interpersonal counseling guides for non-specialist health workers worldwide.
+- 2010 CE: American psychologist J. Christopher Muran and Jacques P. Barber edit *The Therapeutic Alliance: An Evidence-Based Guide to Practice* in New York City, compiling rupture-resolution protocols across psychodynamic, CBT, and humanistic modalities.
+- 2010 CE: American psychologist Joshua N. Hook, Don E. Davis, Everett L. Worthington Jr., and Shawn O. Utsey begin developing *cultural humility* measurement scales in Denton and Richmond assessing therapist openness during cross-cultural sessions.
+- 2010 CE: American psychologist Laura S. Brown publishes *Feminist Therapy* in Washington, D.C., codifying egalitarian consent, cultural power mapping, and trauma-informed framing.
+- 2010 CE: American psychologist William R. Miller and Gary S. Rose publish *Toward a Theory of Motivational Interviewing* in *American Psychologist*, linking therapist empathy directly to client change talk and reduced sustain talk.
+- 2010 CE: American psychologist Kelly Koerner publishes *Doing Dialectical Behavior Therapy* drafts in Seattle guiding community clinicians through validation levels and dialectical chain analysis.
+- 2010 CE: American psychologist Deb Dana begins translating Stephen W. Porges's autonomic hierarchy into clinical *polyvagal* mapping worksheets in Portland, Maine for trauma clients.
+- 2010 CE: British psychologist Mick Cooper and John McLeod publish *Pluralistic Counselling and Psychotherapy* in London, introducing shared menu cards so clients select session pace and method.
+- 2010 CE: Australian psychologist Nickolas Titov and Gavin Andrews launch the *MindSpot* precursor therapist-guided internet CBT trials at Macquarie University in Sydney for anxiety and depression.
+- 2010 CE: American psychologist Pim Cuijpers, Annemieke van Straten, Gerhard Andersson, and Patricia van Oppen publish comparative meta-analyses in Amsterdam demonstrating equivalent acute efficacy across seven major adult depression psychotherapies.
+- 2010 CE: American psychologist Aaron T. Beck and Paul M. Grant publish *Recovery-Oriented Cognitive Therapy* (*CT-R*) pilot outcomes from Philadelphia state hospitals activating aspirational values in individuals with long-term psychosis.
+- 2010 CE: Pat Dudgeon, Helen Milroy, and Roz Walker edit the first edition of *Working Together: Aboriginal and Torres Strait Islander Mental Health and Wellbeing Principles and Practice* in Canberra, centering connection to Country, kin, and ancestors.
+- 2010 CE: Bonnie N. Kaiser, Brandon A. Kohrt, and Devon E. Hinton expand systematic reviews of *cultural concepts of distress*—separating syndromes, idioms of distress, and perceived causes—for global clinical intake.
+- 2010 CE: Norwegian health authorities fund *medication-free treatment* (*medisinfri behandling*) planning committees following demands from five national psychiatric user organizations.
+- 2011 CE: Eleanor Longden, Dirk Corstens, and Marius Romme publish clinical accounts of voice dialogue in *Psychosis*, demonstrating recovery through asking voices what protective role they serve.
+- 2011 CE: Peer-run *Warm Lines* across California, Massachusetts, and New York expand toll-free non-crisis evening listening lines staffed by trained peers without caller tracing or police dispatch.
+- 2011 CE: American psychologist Thema Bryant-Davis and Carlota Ocampo publish clinical protocols in *The Counseling Psychologist* adapting trauma recovery steps to colonial and racist injury.
+- 2011 CE: Jeremy D. Safran, J. Christopher Muran, and Catherine Eubanks-Carter publish *Repairing Alliance Ruptures* in *Psychotherapy*, reporting positive meta-analytic links between rupture resolution and treatment outcome.
+- 2011 CE: American psychologist Kristin Neff and Christopher K. Germer begin piloting the eight-week *Mindful Self-Compassion* (*MSC*) group curriculum in Austin and Boston pairing affectionate breathing with self-compassion breaks.
+- 2011 CE: American psychologist John R. Weisz, Bruce F. Chorpita, Lawrence A. Palinkas, Sonja K. Schoenwald, Jeanne Miranda, Sarah Kate Bearman, Eric L. Daleiden, Ana M. Ugueto, Anya Ho, Jacqueline Martin, Jane Gray, Alisha Alleyne, David A. Langer, Michael A. Southam-Gerow, and Robert D. Gibbons publish *Testing Standard and Modular Designs for Psychotherapy Treating Depression, Anxiety, and Conduct Problems in Youth* in the *Archives of General Psychiatry*, validating *MATCH-ADTC* over standard single-disorder manuals.
+- 2011 CE: American psychiatrist Michael Mithoefer, Mark T. Wagner, Ann T. Mithoefer, Lisa Jerome, and Rick Doblin publish the first randomized pilot trial of *MDMA-assisted psychotherapy* for treatment-resistant PTSD in the *Journal of Psychopharmacology* in Charleston, South Carolina.
+- 2012 CE: Steven C. Hayes, Kirk D. Strosahl, and Kelly G. Wilson publish the revised second edition of *Acceptance and Commitment Therapy: The Process and Practice of Mindful Change* in New York City, refining the six core flexibility processes.
+- 2012 CE: Candice M. Monson, Steffany J. Fredman, Alexandra Macdonald, Nicole D. Pukay-Martin, Patricia A. Resick, and Paula P. Schnurr publish randomized trial findings in *JAMA* showing *Cognitive-Behavioral Conjoint Therapy for PTSD* reduced PTSD severity and raised partner relationship satisfaction.
+- 2012 CE: American psychologist Kelly Koerner publishes *Doing Dialectical Behavior Therapy: A Practical Guide* in New York City, translating six validation levels and missing-links analysis for community therapists.
+- 2012 CE: American psychologist William R. Miller and Stephen Rollnick publish the third edition of *Motivational Interviewing: Helping People Change* in New York City, organizing sessions around engaging, focusing, evoking, and planning.
+- 2012 CE: American psychologist Jacqueline B. Persons publishes case-formulation-driven CBT supervision benchmarks in Oakland, California anchoring weekly treatment decisions in individualized hypothesis testing.
+- 2012 CE: Laysha Ostrow and Bevin Croft launch multi-state evaluations of peer-run crisis respites across the United States, documenting lower inpatient psychiatric admissions among respite guests compared with matched controls.
+- 2012 CE: Australian clinicians launch the government-funded *MindSpot Clinic* at Macquarie University in Sydney offering free therapist-guided internet cognitive-behavioral therapy nationwide.
+- 2012 CE: South African psychologists Kopano Ratele, Norman Duncan, and Derek Hook publish *Fanonian* and postcolonial clinical-psychology readers in Cape Town examining apartheid's ongoing imprint on therapy rooms.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C. containing the sixteen-question *Cultural Formulation Interview* (*CFI*), replacing older appendix notes with a direct semi-structured clinical interview.
+- 2013 CE: Joseph P. Gone publishes *Redressing First Nations Historical Trauma: Theorizing Mechanisms for Indigenous Culture as Mental Health Treatment* in *Transcultural Psychiatry*, evaluating culture-as-treatment outcomes.
+- 2013 CE: Palestinian psychiatrist Samah Jabr and Elizabeth Berger publish *Sumud* clinical reflections in *Intervention*, analyzing steadfastness and communal dignity as local resilience concepts outside Western resilience scales.
+- 2013 CE: Joshua N. Hook, Don E. Davis, Everett L. Worthington Jr., and Shawn O. Utsey publish *Cultural Humility: Measuring Openness to Culturally Diverse Clients* in the *Journal of Counseling Psychology*, linking therapist humility directly to stronger working alliances.
+- 2013 CE: British psychiatrist Julian Leff, Geoffrey Williams, Mark Huckvale, Maurice Arbuthnot, and Alex P. Leff publish *Computer-Assisted Therapy for Medication-Resistant Auditory Hallucinations* in the *British Journal of Psychiatry*, testing *AVATAR therapy* where patients talk back to a digital face mimicking their persecutory voice.
+- 2013 CE: Kristin Neff and Christopher K. Germer publish the first randomized controlled trial of *Mindful Self-Compassion* in the *Journal of Clinical Psychology*, documenting durable gains in self-compassion, mindfulness, and mood.
+- 2013 CE: American psychologist Marylene Cloitre, Donn W. Garvert, Chris R. Brewin, Richard A. Bryant, and Andreas Maercker publish latent-profile evidence in the *European Journal of Psychotraumatology* separating *ICD-11* Complex PTSD targets—affect dysregulation, negative self-concept, and relational disturbance—for phase-based therapy.
+- 2013 CE: American psychologist Edna B. Foa, David A. Yusko, Carmen P. McLean, Michael K. Suvak, Donald A. Bux Jr., David Oslin, Charles P. O'Brien, Peter Imms, David S. Riggs, and Joseph Volpicelli publish in *JAMA* that *Prolonged Exposure* reduced PTSD without worsening drinking in comorbid alcohol dependence.
+- 2013 CE: World Health Organization publishes *Guidelines for the Management of Conditions Specifically Related to Stress* in Geneva, recommending individual or group CBT with a trauma focus and *EMDR* for adults and children with PTSD.
+- 2013 CE: American psychologist Glenn Waller begins auditing *therapist drift* in London eating-disorder clinics, documenting clinicians omitting weighing and exposure steps out of personal anxiety.
+- 2013 CE: American psychologist David Tolin publishes *Is Cognitive-Behavioral Therapy More Effective Than Other Therapies?* in *Clinical Psychology Review*, testing disorder-specific effect sizes across anxiety and mood trials.
+- 2013 CE: American psychologist Michelle G. Craske, Michael Treanor, Christopher C. Conway, Tomislav Zbozinek, and Bram Vervliet refine clinical inhibitory-learning exposure rules in Los Angeles prioritizing varied contexts and removal of safety signals.
+- 2013 CE: American psychologist Stefan G. Hofmann begins collaborating with Steven C. Hayes at Boston University and Reno to replace rigid protocol packages with individualized *process-based* change procedures.
+- 2013 CE: Neil Thomas, Mark Hayward, Emmanuelle Peters, Mark van der Gaag, Richard P. Bentall, Jennifer Jenner, Clara Strauss, Iris E. Sommer, Louise C. Johns, Filippo Varese, José Manuel García-Montes, Flavie Waters, Guy Dodgson, and Simon McCarthy-Jones expand *International Consortium on Hallucination Research* working groups validating peer Hearing Voices methods.
+- 2014 CE: Neil K. Aggarwal, Roberto Lewis-Fernández, and multi-site field-trial teams across the United States, Canada, Kenya, Peru, India, and the Netherlands publish *Cultural Formulation Interview* feasibility findings in *Psychiatric Services*.
+- 2014 CE: White Bird Clinic's *CAHOOTS* mobile crisis teams in Eugene, Oregon expand unarmed medic-and-crisis-worker van dispatches diverting behavioral-health 911 calls away from armed police.
+- 2014 CE: Bessel van der Kolk publishes *The Body Keeps the Score* in New York City, bringing somatic regulation, neurofeedback, EMDR, yoga, and theater exercises into mainstream trauma-therapy discussions.
+- 2014 CE: Michelle G. Craske, Michael Treanor, Christopher C. Conway, Tomislav Zbozinek, and Bram Vervliet publish *Maximizing Exposure Therapy: An Inhibitory Learning Approach* in *Behaviour Research and Therapy*, detailing eight practical exposure rules including affect labeling and deepened extinction.
+- 2014 CE: British clinical psychologists Nimisha Patel and Amanda Williams critique torture-rehabilitation manuals in London that isolate symptom reduction from legal asylum advocacy and state accountability.
+- 2014 CE: Puerto Rican psychologist Nelson Varas-Díaz and colleagues publish clinical-stigma and colonial-dependency studies in San Juan examining how U.S. federal funding rules shape island therapy access.
+- 2014 CE: American psychologist Leslie A. Morland, Margaret-Anne Mackintosh, Carolyn J. Greene, Craig S. Rosen, Kathleen M. Chard, Patricia Resick, and B. Christopher Frueh publish in the *Journal of Clinical Psychiatry* that home-and-clinic videoconference *Cognitive Processing Therapy* matched in-person delivery for rural veterans.
+- 2014 CE: American psychologist Ron Acierno, Daniel F. Gros, Kenneth J. Ruggiero, Melba A. Hernandez-Tejada, Robert G. Knapp, Carl W. Lejuez, Wendy Muzzy, B. Christopher Frueh, Leonard E. Egede, and Peter W. Tuerk expand home-based telehealth *Behavioral Activation* and *Prolonged Exposure* trials in Charleston, South Carolina.
+- 2014 CE: British psychologist Daniel Freeman begins testing automated virtual-reality cognitive therapy at the University of Oxford encouraging patients with persecutory beliefs to drop defensive habits inside simulated subway cars and elevators.
+- 2014 CE: American psychologist Katherine Shear, Yuanjia Wang, Natalia Skritskaya, Naihua Duan, Christine Mauro, and Angela Ghesquiere publish in *JAMA Psychiatry* that *Complicated Grief Treatment* outperformed *Interpersonal Psychotherapy* in bereaved older adults.
+- 2014 CE: American psychologist J. Christopher Muran, Jeremy D. Safran, and Catherine Eubanks publish alliance-focused training protocols in New York City using video replay of tense session moments to coach therapist non-defensiveness.
+- 2014 CE: American psychologist Pim Cuijpers, Eirini Karyotaki, Erica Weitz, Gerhard Andersson, Steven D. Hollon, and Annemieke van Straten publish individual-patient meta-analyses in Amsterdam comparing CBT, interpersonal therapy, and pharmacotherapy across depression severity levels.
+- 2014 CE: American psychologist Judith S. Beck and Robert Hindman launch online recorded-tape competency scoring at the Beck Institute in Bala Cynwyd using the *Cognitive Therapy Rating Scale*.
+- 2014 CE: American psychologist Steven D. Hollon, Robert J. DeRubeis, Jan Fawcett, Jay D. Amsterdam, Richard C. Shelton, John Zajecka, Paula R. Young, and Robert Gallop publish in *JAMA Psychiatry* that adding cognitive therapy to antidepressant medication raised recovery rates in chronic and severe depression.
+- 2015 CE: Marsha M. Linehan, Kathryn E. Korslund, Melanie S. Harned, Robert J. Gallop, Anita Lungu, Andrada D. Neacsiu, Joshua McDavid, Katherine Anne Comtois, and Angela M. Murray publish the component-analysis trial of *Dialectical Behavior Therapy* in *JAMA Psychiatry*, showing *DBT* skills training drove steeper drops in non-suicidal self-injury and depression than individual therapy without skills.
+- 2015 CE: Canadian Truth and Reconciliation Commission publishes Calls to Action in Ottawa urging health ministries and counseling bodies to recognize Indigenous healing practices alongside biomedical care.
+- 2015 CE: British clinical psychologist Guilaine Kinouani begins writing *Race Reflections* clinical essays in London examining white fragility and colonial silencing inside psychodynamic supervision.
+- 2015 CE: American psychologist Hector Y. Adames and Nayeli Y. Chavez-Dueñas develop the *HEART* (*Healing Ethno and Racial Trauma*) framework in Chicago integrating liberation psychology with trauma coping skills for Latinx immigrants
+- 2015 CE: Willem Kuyken, Rachel Hayes, Barbara Barrett, Richard Byng, Tim Dalgleish, David Kessler, Glyn Lewis, Edward Watkins, Claire Brejcha, Jessica Cardy, Aaron Causley, Suzanne Cowderoy, Alison Evans, Felix Gradinger, Surinder Kaur, Paul Lanham, Nicola Morant, Jemma Richards, Pooja Shah, Harry Sutton, Rachael Vicary, Alice Weaver, Jenny Wilks, Matthew Williams, Rod S. Taylor, and Sarah Byford publish the *PREVENT* trial in *The Lancet*, showing *Mindfulness-Based Cognitive Therapy* with tapered medication matched maintenance antidepressants over two years.
+- 2015 CE: American psychologist Vikram Patel, Benedict Weobong, Helen A. Weiss, Anand Anand, Bhargav Bhat, Basavraj Katti, Sona Dimidjian, Ricardo Araya, Steven D. Hollon, Michael King, Lakshmi Vijayakumar, A-La Park, David McDaid, Terry Wilson, Richard Velleman, Betty R. Kirkwood, and Christopher G. Fairburn launch the *Healthy Activity Program* trial in Goa, India delivering six-to-eight lay-counselor *Behavioral Activation* sessions.
+- 2015 CE: World Health Organization releases *Problem Management Plus* (*PM+*) field-test manuals in Geneva training non-specialist community helpers in five sessions of slow breathing, problem management, behavioral activation, and social-support strengthening.
+- 2015 CE: American psychologist Jessica L. Schleider and John R. Weisz initiate single-session online growth-mindset intervention trials at Harvard University targeting adolescent internalizing symptoms.
+- 2015 CE: American psychologist David A. Jobes publishes the revised second edition of *Managing Suicidal Risk: A Collaborative Approach* in New York City, standardizing the *Collaborative Assessment and Management of Suicidality* (*CAMS*) Stabilization Plan.
+- 2015 CE: American psychologist Barbara Stanley and Gregory K. Brown expand dissemination of the six-step *Safety Planning Intervention* across U.S. Veterans Affairs emergency rooms and outpatient clinics.
+- 2015 CE: American psychologist Thomas R. Lynch, Roelie J. Hempel, and Kirsten E. Gilbert complete recruitment for the multi-site British *REFRAMED* randomized trial evaluating *Radically Open Dialectical Behavior Therapy* for refractory depression.
+- 2015 CE: American psychologist Edward R. Watkins publishes *Rumination-Focused Cognitive-Behavioral Therapy for Depression* manuals in Exeter, England using functional analysis to replace abstract brooding with concrete action.
+- 2015 CE: American psychologist Pim Cuijpers, Clara Miguel, and colleagues establish the *Metapsy* living database project in Amsterdam to harmonize randomized psychotherapy trial outcomes worldwide.
+- 2015 CE: Bevin Croft and Nilüfer İsvan publish matched comparison outcomes in *Psychiatric Services* showing guests at peer-run crisis respites used seventy percent fewer inpatient and emergency-room hours than non-guests.
+- 2015 CE: Norwegian Ministry of Health orders all four regional health authorities in Norway to open dedicated *medication-free inpatient units* giving psychosis patients the legal right to choose talk and milieu care without neuroleptics.
+- 2016 CE: Roberto Lewis-Fernández, Neil K. Aggarwal, Ladson Hinton, Devon E. Hinton, and Laurence J. Kirmayer publish the *DSM-5 Handbook on the Cultural Formulation Interview* in Arlington, Virginia with twelve supplementary modules for refugees, elders, and youth.
+- 2016 CE: University Hospital of North Norway opens its six-bed *medication-free ward* in Tromsø offering network meetings, physical training, art therapy, and tapered withdrawal support.
+- 2016 CE: Dirk Corstens, Eleanor Longden, and Rufus May publish *Talking with Voices* facilitator guides in England detailing safe dialogue protocols between a voice hearer, a facilitator, and spoken voices.
+- 2016 CE: David A. Richards, David Ekers, Dean McMillan, Rod S. Taylor, Sarah Byford, Fiona C. Warren, Barbara Barrett, Paul A. Farrand, Simon Gilbody, Willem Kuyken, Ed Watkins, Kim A. Wright, Steven D. Hollon, Nigel Reed, Sarah Rhodes, Emily Fletcher, and Katie Finning publish the *COBRA* trial in *The Lancet*, proving junior mental-health workers delivering *Behavioral Activation* matched senior therapists delivering CBT for adult depression.
+- 2016 CE: Dixon Chibanda, Helen A. Weiss, Ruth Verhey, Ethel Simms, Ricardo Araya, Melanie Abas, Crick Lund, and Vikram Patel publish the *Friendship Bench* cluster-randomized trial in *JAMA*, showing six grandmother-led problem-solving therapy sessions sharply reduced common mental-disorder symptoms in Harare, Zimbabwe.
+- 2016 CE: Roland R. Griffiths, Matthew W. Johnson, Michael A. Carducci, Annie Umbricht, William A. Richards, Brian D. Richards, Mary P. Cosimano, and Margaret A. Klinedinst publish in the *Journal of Psychopharmacology* that psilocybin paired with structured psychological preparation and integration sessions reduced existential depression and anxiety in life-threatening cancer.
+- 2016 CE: Stephen Ross, Anthony Bossis, Jeffrey Guss, Gabrielle Agin-Liebes, Tara Malone, Barry Cohen, Sarah E. Mennenga, Alexander Belser, Krystallia Kalliontzi, James Babb, Zhe Su, Patricia Corby, and Brian L. Schmidt publish complementary NYU trial outcomes in the *Journal of Psychopharmacology* pairing guided psilocybin sessions with supportive psychotherapy.
+- 2016 CE: Patricia A. Resick, Candice M. Monson, and Kathleen M. Chard publish *Cognitive Processing Therapy for PTSD: A Comprehensive Manual* in New York City, releasing variable-length session sheets and stuck-point logs.
+- 2016 CE: American psychologist Tony Rousmaniere, Rodney K. Goodyear, Scott D. Miller, and Bruce E. Wampold edit *The Cycle of Excellence: Using Deliberate Practice to Improve Supervision and Training* in Chichester, England, introducing recorded micro-skill rehearsal for therapists.
+- 2016 CE: American psychologist Pim Cuijpers, Ioana A. Cristea, Eirini Karyotaki, Mirjam Reijnders, and Marcus J. H. Huibers publish meta-analytic adjustments in *World Psychiatry* showing publication bias and control-group choice narrow apparent psychotherapy effect sizes.
+- 2016 CE: British psychologist David M. Clark and colleagues publish national *IAPT* service audits in England tracking session-by-session recovery across more than half a million annual referrals.
+- 2016 CE: American psychologist Edna B. Foa, Carmen P. McLean, Yael Zang, David Rosenfield, Elna Yadin, Jeffrey S. Yarvis, Jim Mintz, Stacey Young-McCaughan, Elisa V. Borah, Katherine A. Dondanville, Brooke A. Fina, Brittany N. Hall-Clark, Willie J. Hale, Brett T. Litz, and Alan L. Peterson run the *STRONG STAR* active-duty trial in Fort Hood, Texas comparing spaced and massed *Prolonged Exposure*.
+- 2016 CE: American psychologist Aaron T. Beck and Paul M. Grant expand *Recovery-Oriented Cognitive Therapy* training teams in Philadelphia replacing symptom-reduction checklists with daily aspiration mapping.
+- 2016 CE: China Mills and Suman Fernando publish critiques of the *Movement for Global Mental Health* in *Transcultural Psychiatry*, arguing that exporting Western CBT and diagnostic checklists replicates psychiatric colonialism.
+- 2016 CE: Lillian Comas-Díaz publishes *Racial Trauma Recovery: A Race-Informed Therapeutic Approach to Healing Wounds of Racism* in Washington, D.C., pairing witness testimony with cultural grounding.
+- 2017 CE: British psychologist Lucy Johnstone and Mary Boyle draft the *Power Threat Meaning Framework* for the British Psychological Society Division of Clinical Psychology, asking what happened and how power operated instead of assigning diagnoses.
+- 2017 CE: Vikram Patel, Benedict Weobong, Helen A. Weiss, Anand Anand, Bhargav Bhat, Basavraj Katti, Sona Dimidjian, Ricardo Araya, Steven D. Hollon, Michael King, Lakshmi Vijayakumar, A-La Park, David McDaid, Terry Wilson, Richard Velleman, Betty R. Kirkwood, and Christopher G. Fairburn publish *Healthy Activity Program* outcomes in *The Lancet*, demonstrating sustained depression remission from lay-counselor *Behavioral Activation* in Goa, India.
+- 2017 CE: American Psychological Association adopts its *Clinical Practice Guideline for the Treatment of Posttraumatic Stress Disorder (PTSD) in Adults* in Washington, D.C., strongly recommending *CBT*, *Cognitive Processing Therapy*, *Cognitive Therapy*, and *Prolonged Exposure*.
+- 2017 CE: Alison Darcy, Kathleen Kara Fitzpatrick, and Molly Vierhile publish the first randomized trial of the automated conversational agent *Woebot* in *JMIR Mental Health* at Stanford University, delivering brief daily CBT thought-checking messages over mobile chat.
+- 2017 CE: British psychiatrist Tom Craig, Mar Rus-Calafell, Thomas Ward, Julian P. Leff, Mark Huckvale, Elizabeth Howarth, Richard Emsley, and Philippa A. Garety publish the randomized *AVATAR* trial in *The Lancet Psychiatry*, confirming digital voice-dialogue therapy cut auditory hallucination frequency and distress.
+- 2017 CE: American psychologist Bruce E. Wampold and Zac E. Imel publish the second edition of *The Great Psychotherapy Debate* in New York City, updating the contextual model of real relationship, expectations, and healthy actions.
+- 2017 CE: American psychologist Eirini Karyotaki, Heleen Riper, Jos Twisk, Adriaan Hoogendoorn, Annet Kleiboer, Adriana Mira, Andrew Mackinnon, Björn Meyer, Cristina Botella, Elizabeth Littlewood, Gerhard Andersson, Helen Christensen, Jan Philipp Klein, Johanna Schröder, Juana Bretón-López, Justine Scheider, Kathy Griffiths, Louise Farrer, Marcus J. H. Huibers, Rachel Phillips, Simon Gilbody, Steffen Moritz, Thomas Berger, Victor Pop, Viola Spek, and Pim Cuijpers publish individual-participant meta-analyses in *JAMA Psychiatry* confirming self-guided internet CBT reduced depression severity.
+- 2017 CE: American psychologist Jonathan Shedler and Enrico Gnaulati publish critiques of short-term manualized outcome metrics in *The American Journal of Psychoanalysis* and *Psychotherapy*.
+- 2017 CE: American psychologist Tony Rousmaniere publishes *Deliberate Practice for Psychotherapists* in New York City, introducing solo video-prompt rehearsal loops scored on difficulty and emotional arousal.
+- 2017 CE: American psychologist Marsha M. Linehan receives the Grawemeyer Award precursor recognition while university clinics in twenty countries run certified *DBT* adherence coding.
+- 2017 CE: American psychologist Deb Dana completes *The Polyvagal Theory in Therapy* manuscripts in Portland, Maine introducing autonomic ladder diagrams for session check-ins.
+- 2017 CE: World Health Organization launches *QualityRights* training and facility-assessment toolkits in Geneva grounded in the UN Convention on the Rights of Persons with Disabilities to eliminate seclusion, restraint, and involuntary detention.
+- 2018 CE: German psychiatrist Martin Voss and Berlin clinicians publish controlled outcome comparisons of the *Weddinger Modell* confirming sharp drops in mechanical restraint and forced medication on acute psychiatric wards.
+- 2018 CE: European ethnopsychiatrists in Paris, Turin, Lausanne, and Ghent publish joint clinical protocols pairing narrative testimony with culturally specific protective rituals for unaccompanied migrant minors.
+- 2018 CE: Steven C. Hayes and Stefan G. Hofmann edit *Process-Based CBT: The Science and Core Clinical Competencies of Cognitive Behavioral Therapy* in Oakland, California, shifting training from syndrome-specific protocols to individualized biopsychosocial change processes.
+- 2018 CE: Thomas R. Lynch, Roelie J. Hempel, Ben Whalley, Sarah Byford, Rampaul Chamba, Paul Clarke, Susan Clarke, David Kingdon, Heather O'Mahen, Ian T. Russell, Maggie Shepstone, and Bob Remington publish *REFRAMED* trial outcomes in *The Lancet Psychiatry* evaluating *Radically Open Dialectical Behavior Therapy* for refractory depression.
+- 2018 CE: John C. Norcross and Michael J. Lambert publish the third edition of *Psychotherapy Relationships That Work* at Oxford University Press, upgrading alliance, empathy, collaboration, goal consensus, and collecting client feedback to demonstrably effective elements.
+- 2018 CE: Deb Dana publishes *The Polyvagal Theory in Therapy: Engaging the Rhythm of Regulation* in New York City, releasing ventral, sympathetic, and dorsal mapping worksheets for trauma therapists.
+- 2018 CE: Barbara Stanley, Gregory K. Brown, Lisa A. Brenner, Hanga C. Galfalvy, Glenn W. Currier, Kerry L. Knox, Sadia R. Chaudhury, Ashley L. Bush, and Kelly L. Green publish in *JAMA Psychiatry* that the *Safety Planning Intervention* paired with structured follow-up phone calls halved suicidal behavior after emergency-department discharge.
+- 2018 CE: American psychologist Catherine Eubanks, J. Christopher Muran, and Jeremy D. Safran publish updated meta-analytic evidence in *Psychotherapy* across 148 studies confirming rupture-repair training improves client outcomes.
+- 2018 CE: American psychologist David M. Clark, Lizelle Canvin, John Green, Richard Layard, Stephen Pilling, and Magdalena Janecka publish in *Behaviour Research and Therapy* identifying organizational predictors of higher recovery across English *IAPT* clinics.
+- 2018 CE: American psychologist Edna B. Foa, Carmen P. McLean, Yael Zang, David Rosenfield, Elna Yadin, Jeffrey S. Yarvis, Jim Mintz, Stacey Young-McCaughan, Elisa V. Borah, Katherine A. Dondanville, Brooke A. Fina, Brittany N. Hall-Clark, Willie J. Hale, Brett T. Litz, and Alan L. Peterson publish in *JAMA* showing two-week *massed Prolonged Exposure* (ten sessions) matched ten-week delivery with lower dropout.
+- 2018 CE: American psychologist Clara E. Hill, Sarah Knox, and Nicholas Ladany update *Helping Skills* and supervision coding manuals at the University of Maryland tracking therapist immediacy statements.
+- 2018 CE: World Health Organization publishes *ICD-11* diagnostic definitions in Geneva including *Complex PTSD*, prompting international trauma clinics to add emotion-regulation and self-concept modules alongside memory processing.
+- 2018 CE: Lucy Johnstone and Mary Boyle publish *The Power Threat Meaning Framework* in Leicester, England, providing non-diagnostic narrative templates incorporating colonial and economic oppression.
+- 2018 CE: American psychologist Jennifer Mullan launches *Decolonizing Therapy* workshops in Newark, New Jersey auditing how licensing fees, diagnostic labels, and neutrality norms uphold colonial hierarchy.
+- 2018 CE: American psychologist Eduardo Duran issues the revised second edition of *Healing the Soul Wound* in New York City, expanding clinical guidance on ancestral grief and land disconnection.
+- 2019 CE: Nayeli Y. Chavez-Dueñas, Hector Y. Adames, Jessica G. Perez-Chavez, and Silvia P. Salas publish the *HEART* framework in *American Psychologist*, structuring four phases from sanctuary creation to liberation action.
+- 2019 CE: Lillian Comas-Díaz, Gordon Nagayama Hall, and Helen A. Neville edit the special issue *Racial Trauma: Theory, Research, and Healing* in *American Psychologist*, consolidating decolonial trauma interventions.
+- 2019 CE: South African clinical psychologist Wahbie Long publishes *Nation on the Couch* analyses in Cape Town examining class alienation and colonial legacy inside South African psychotherapy training.
+- 2019 CE: Hawaiian Native practitioners and psychologists expand *hoʻoponopono* family conflict-resolution circles inside community health clinics across Oʻahu and Hawaiʻi Island.
+- 2019 CE: Denise M. Sloan, Brian P. Marx, Daniel J. Lee, and Patricia A. Resick publish *Written Exposure Therapy for PTSD: A Brief Treatment Approach for Mental Health Professionals* in Washington, D.C., releasing the five-session structured trauma-writing manual validated as non-inferior to twelve-session *Cognitive Processing Therapy*.
+- 2019 CE: Steven C. Hayes, Stefan G. Hofmann, Cory E. Stanton, Joseph K. Carpenter, Brandon T. Sanford, Joshua E. Curtiss, and Joseph Ciarrochi publish *The Role of the Individual in the Coming Era of Process-Based Therapy* in *Behaviour Research and Therapy*, organizing therapy targets across affect, cognition, attention, self, motivation, and overt behavior.
+- 2019 CE: American psychologist Pim Cuijpers, Eirini Karyotaki, Mirjam Reijnders, and David D. Ebert publish umbrella meta-analyses in *World Psychiatry* evaluating effect sizes across psychotherapies for adult mental disorders.
+- 2019 CE: American psychologist Richard C. Schwartz and Martha Sweezy publish the revised second edition of *Internal Family Systems Therapy* in New York City, detailing unburdening protocols for exiled emotional memories.
+- 2019 CE: British psychologist Daniel Freeman, Polly Waite, Rowan Diamond, Bao S. Lambe, A. Rosebrock, and Sinéad Lambe expand automated virtual-reality cognitive therapy (*gameChange*) trials across NHS psychosis services in England.
+- 2019 CE: American psychologist Marylene Cloitre, Christie Jackson, and Joseph A. Schmidt publish *STAIR Narrative Therapy* telehealth and web-based modular guides for interpersonal trauma survivors.
+- 2019 CE: American psychologist Alexandre Vaz and Tony Rousmaniere launch deliberate-practice clinical-skills book series pairing live role-play transcripts with graded difficulty prompts across ACT, CBT, EFT, and psychodynamic therapy.
+- 2019 CE: American psychologist Jessica L. Schleider, Mallory L. Dobias, Jenna Y. Sung, and Michael C. Mullarkey open the *Lab for Scalable Mental Health* at Stony Brook University releasing free online thirty-minute behavioral-activation and growth-mindset interventions (*Project YES*).
+- 2019 CE: American psychologist Steffany J. Fredman, Candice M. Monson, and Alexandra Macdonald expand abbreviated eight-session *Cognitive-Behavioral Conjoint Therapy for PTSD* protocols for trauma-affected couples.
+- 2019 CE: English National Health Service expands *IAPT* (later renamed *NHS Talking Therapies*) past one million annual referrals completing structured outcome measures.
+- 2019 CE: World Health Organization releases *QualityRights* core guidance modules in Geneva training peer advocates to operate community crisis homes without coercive legal orders.
+- 2019 CE: San Francisco, Denver, and Olympia pilot unarmed mobile crisis response teams modeled on Eugene's *CAHOOTS* program, dispatching peer specialists and paramedics to street distress calls.
+- 2020 CE: Denver launches the *Support Team Assisted Response* (*STAR*) pilot van sending a paramedic and behavioral-health clinician to non-violent distress calls without police accompaniment.
+- 2020 CE: Peer-support networks including the *Wildflower Alliance* and *Hearing Voices Network USA* launch free daily online voice-hearer and extreme-state circles accessible without diagnosis or insurance.
+- 2020 CE: Swiss, German, and Israeli *Soteria* teams publish pooled systematic-review findings showing equal or better symptom recovery with substantially lower cumulative antipsychotic doses than locked wards.
+- 2020 CE: Anthropologists and clinicians in Montreal and London publish telehealth *Cultural Formulation Interview* protocols integrating remote video interpreters into refugee intake evaluations.
+- 2020 CE: Italian mental-health centers in Trieste and Emilia-Romagna maintain open-door crisis hospitality and personal healthcare budgets (*budget di salute*) funding housing and cooperative jobs instead of hospital beds.
+- 2020 CE: Outpatient psychotherapists across North America, Europe, Asia, and Australia transition live individual, couple, and group sessions onto encrypted videoconferencing platforms within weeks of March lockdown orders.
+- 2020 CE: Steven C. Hayes, Stefan G. Hofmann, and Joseph Ciarrochi publish the *Extended Evolutionary Meta-Model* (*EEMM*) in *Clinical Psychology Review*, crossing six psychological dimensions with variation, selection, retention, and context sensitivity.
+- 2020 CE: Aaron T. Beck, Paul M. Grant, Ellen Inverso, Aaron P. Brinen, and Dimitri Perivoliotis publish *Recovery-Oriented Cognitive Therapy for Serious Mental Health Conditions* in New York City, detailing values-driven action planning for individuals labeled with chronic psychosis.
+- 2020 CE: American psychologist Alan K. Davis, Frederick S. Barrett, Darrick G. May, Mary P. Cosimano, Nathan D. Sepeda, Matthew W. Johnson, Patrick H. Finan, and Roland R. Griffiths publish in *JAMA Psychiatry* that two psilocybin sessions paired with supportive psychotherapy produced rapid reductions in major depressive disorder.
+- 2020 CE: American psychologist Judith S. Beck publishes the revised third edition of *Cognitive Behavior Therapy: Basics and Beyond* in New York City, shifting traditional problem-focused CBT toward strengths, aspirations, and recovery orientation.
+- 2020 CE: American psychologist Pim Cuijpers, Hisashi Noma, Eirini Karyotaki, Annemieke van Straten, and Toshi A. Furukawa publish network meta-analyses in *World Psychiatry* comparing individual, group, telephone, and guided self-help formats for adult depression.
+- 2020 CE: American psychologist Susan M. Johnson and T. Leanne Campbell publish *A Primer for Emotionally Focused Individual Therapy* (*EFIT*) in New York City, adapting attachment-repair tango moves to one-on-one sessions.
+- 2020 CE: American psychologist Edna B. Foa, Elna Yadin, and Tracey K. Lichner publish updated *Exposure and Response Prevention* therapist guides in New York City incorporating video-call home exposure walks targeting contamination and checking triggers directly inside clients' kitchens.
+- 2020 CE: American psychologist Patricia A. Resick, Stefanie T. LoSavio, Jennifer Schuster Wachen, Katherine A. Dondanville, Kristi E. Pruiksma, Jeffrey S. Yarvis, Alan L. Peterson, and Jim Mintz publish variable-length *Cognitive Processing Therapy* findings confirming patients reach good end-state recovery in fewer or more than twelve sessions depending on stuck-point resolution.
+- 2020 CE: American psychologist John C. Norcross and Bruce E. Wampold publish telehealth relationship adaptation recommendations guiding clinicians to negotiate camera framing, privacy checks, and rupture check-ins over video.
+- 2020 CE: British psychologist Anke Ehlers, Jennifer Wild, Emma Warnock-Parkes, Nick Grey, Hannah Murray, Alice Kerr, Alexander Rozental, Thalia Thew, Richard Stott, Ann Hackmann, Freda McManus, and David M. Clark publish internet-delivered *Cognitive Therapy for PTSD* (*iCT-PTSD*) pilot outcomes in Oxford matching face-to-face session recovery with reduced therapist contact hours.
+- 2020 CE: American psychologist Joseph Ciarrochi, Baljinder K. Sahdra, Stefan G. Hofmann, and Steven C. Hayes initiate idiographic experience-sampling smartphone diaries tracking within-person symptom networks across therapy weeks.
+- 2020 CE: American psychologist Carmen P. McLean, Edna B. Foa, and Veterans Affairs trainers release remote telehealth delivery guidelines for *Prolonged Exposure* replacing cassette tapes with smartphone voice-memo recordings of imaginal exposures.
+- 2020 CE: American psychologist Marsha M. Linehan publishes her memoir *Building a Life Worth Living* in New York City, recounting her own inpatient confinement at the Institute of Living in Hartford that shaped radical acceptance in *DBT*.
+- 2020 CE: American psychologist Melanie S. Harned expands integrated *DBT Prolonged Exposure* (*DBT PE*) protocols in Seattle allowing suicidal PTSD clients to begin trauma exposure once life-threatening behaviors stabilize.
+- 2020 CE: American psychologist Helen Verdeli, Kathleen F. Clougherty, and Myrna M. Weissman adapt remote telephone and WhatsApp *Interpersonal Psychotherapy* supervision for community counselors in Lebanon, Uganda, and Peru.
+- 2020 CE: Australian psychologist Nickolas Titov, Blake F. Dear, Olav Nielssen, Lauren Staples, Heather Hadjistavropoulos, Marcie Nugent, Kelly Adlam, Tandy Byatt, and Gavin Andrews document surging patient demand across routine digital CBT clinics in Australia and Canada.
+- 2020 CE: American psychologist Kenneth S. Pope, Melba J. T. Vasquez, Nayeli Y. Chavez-Dueñas, and Hector Y. Adames publish updated telepsychology consent and crisis-jurisdiction ethics checklists for cross-state video sessions.
+- 2020 CE: German psychologist Steffen Moritz, Brooke C. Schneider, and Lena Jelinek expand free multilingual *Metacognitive Training* (*MCT*) slide modules in Hamburg helping psychosis patients spot jumping-to-conclusions reasoning biases in group sessions.
+- 2020 CE: American psychologist Guillermo Bernal and Melanie M. Domenech Rodríguez publish updated cultural-adaptation meta-analyses confirming culturally adapted psychotherapies yield stronger symptom drops than unadapted manuals across minority populations.
+- 2020 CE: American psychologists Della V. Mosley, Candice N. Hargons, Carolyn Meiller, Blanka Angyal, Paris Wheeler, Candice Davis, and Danelle Stevens-Watkins publish the *Critical Consciousness of Anti-Black Racism* healing model in the *Journal of Counseling Psychology*.
+- 2020 CE: American counseling psychologist Helen A. Neville and colleagues release *Radical Healing* group protocols (*French et al.*) in *The Counseling Psychologist* combining collectivism, critical consciousness, radical hope, and cultural authenticity.
+- 10-06-2021: World Health Organization publishes *Guidance on Community Mental Health Services: Promoting Person-Centred and Rights-Based Approaches* in Geneva, spotlighting Trieste, *Soteria*, *Hearing Voices*, *Open Dialogue*, and peer respites as global models.
+- 2021 CE: Guilaine Kinouani publishes *Living While Black* in London, translating psychodynamic and Fanonian analysis of racial exhaustion into self-guided reflective exercises.
+- 2021 CE: American Psychological Association issues its formal apology in Washington, D.C. acknowledging how diagnostic testing, deficit theories, and Eurocentric therapy standards harmed communities of color.
+- 2021 CE: Canadian Psychological Association and Indigenous task forces expand mandatory Indigenous cultural-safety coursework inside accredited doctoral therapy programs across Canada.
+- 2021 CE: Australian Indigenous Psychology Education Project embeds decolonizing case formulations and Country-based wellbeing frameworks into accredited university psychology degrees across Australia.
+- 2021 CE: Jennifer M. Mitchell, Michael Bogenschutz, Alia Lilienstein, Charlotte Harrison, Sarah Kleiman, Kelly Parker-Guilbert, Marcela Ot'alora G., Wael Garas, Casey Paleos, Ingmar Gorman, Christopher Nicholas, Michael Mithoefer, Shannon Carlin, Bruce Poulter, Ann Mithoefer, Sylvestre Quevedo, Gregory Wells, Sukhpreet S. Klaire, Bessel van der Kolk, Keren Tzarfaty, Revital Amiaz, Ray Worthy, Scott Shannon, Joshua D. Woolley, Cole Marta, Yevgeniy Gelfand, Emma Hapke, Simon Amar, Yair Wallach, Randall Brown, Scott Hamilton, Julie B. Wang, Allison Coker, Rebecca Matthews, Alberdina de Boer, Berra Yazar-Klosinski, Amy Emerson, and Rick Doblin publish the *MAPP1* Phase 3 trial in *Nature Medicine*, reporting significant PTSD reductions after three manualized *MDMA-assisted therapy* sessions.
+- 2021 CE: Stefan G. Hofmann, Steven C. Hayes, and David N. Lorscheid publish *Learning Process-Based Therapy: A Skills Training Manual for Targeting the Core Processes of Psychological Change in Clinical Practice* in Oakland, California, replacing diagnosis checklists with dynamic network diagrams.
+- 2021 CE: Robin Carhart-Harris, Bruna Giribaldi, Rosalind Watts, Michelle Baker-Jones, Ashleigh Murphy-Beiner, Roberta Murphy, Jonny Martell, Allan Blemings, David Erritzoe, and David J. Nutt publish in *The New England Journal of Medicine* comparing two psilocybin-assisted psychological support sessions against daily escitalopram for major depression.
+- 2021 CE: Arnoud Arntz, Gitta A. Jacob, Christopher W. Lee, Odette M. Brand-de Wilde, Eva Fassbinder, Rita P. Harper, Joan M. Lavender, Joan M. Lockwood, Ida A. Shaw, and Joan Farrell complete multi-country *Group Schema Therapy* trial data collection across Germany, Australia, the Netherlands, the United Kingdom, and the United States for borderline personality disorder.
+- 2021 CE: Jessica L. Schleider, Michael C. Mullarkey, Kathryn R. Fox, Mallory L. Dobias, Akash Shroff, Erica A. Hart, and Chantelle A. Roulston conduct a nationwide randomized trial of thirty-minute online single-session interventions during pandemic lockdowns, reducing adolescent depressive symptoms three months later.
+- 2021 CE: Melanie S. Harned publishes *Treating Trauma in Dialectical Behavior Therapy: The DBT Prolonged Exposure Protocol (DBT PE)* in New York City, releasing stage-integrated exposure sheets for high-risk suicidal clients.
+- 2021 CE: Psychology Interjurisdictional Compact (*PSYPACT*) expands past twenty participating U.S. states, authorizing licensed psychologists to conduct cross-border video psychotherapy without separate state licenses.
+- 2021 CE: Yoni K. Ashar, Alan Gordon, Howard Schubiner, Christie Uipi, Karen Knight, Zachary Anderson, Judith Carlisle, Laurie Polisky, Stephan Geuter, Thomas F. Flood, Philip A. Kragel, Sona Dimidjian, Mark A. Lumley, and Tor D. Wager publish the Boulder trial of *Pain Reprocessing Therapy* in *JAMA Psychiatry*, shifting chronic primary back pain through somatic safety reappraisal.
+- 2021 CE: Leslie S. Greenberg publishes *Changing Emotion with Emotion: A Practitioner's Guide* in Washington, D.C., detailing how clinicians activate adaptive anger and grief to transform maladaptive shame.
+- 2021 CE: American psychologist Pim Cuijpers, Clara Miguel, Mathias Harrer, Constantin Yves Plessen, Marketa Ciharova, David Ebert, and Eirini Karyotaki expand open-access *Metapsy* meta-analytic datasets in Amsterdam tracking psychotherapies across age groups.
+- 2021 CE: Devon E. Hinton and Anushka Patel publish updated *Culturally Adapted CBT* manuals incorporating *khyâl* wind-attack, *ataques de nervios*, and *susto* somatic idioms directly into exposure and breathing scripts.
+- 2022 CE: Thomas Dee and Jaymes Pyne publish quasi-experimental evaluation findings in *Science Advances* showing Denver's unarmed *STAR* program reduced targeted low-level offenses by thirty-four percent with zero arrests during dispatched calls.
+- 2022 CE: American Psychiatric Association publishes *DSM-5-TR* in Washington, D.C., updating cultural concepts of distress terminology and adding prolonged-grief cultural variation notes.
+- 2022 CE: University College London and NHS trusts complete recruitment for the multi-site *ODDESSI* cluster-randomized trial evaluating *Open Dialogue* network meetings against standard community mental-health teams in England.
+- 2022 CE: Norwegian researchers publish patient-experience studies from Tromsø's medication-free ward documenting stronger personal agency and collaborative alliance during unmedicated crisis stays.
+- 2022 CE: American psychologist Joseph P. Gone publishes *Re-imagining Mental Health Services for American Indian Communities* in *Annual Review of Clinical Psychology*, contrasting Western evidence-based manuals with Indigenous healing traditions.
+- 2022 CE: Samah Jabr publishes collected clinical essays from Palestine examining how diagnosing occupation grief as individual disorder depoliticizes colonial violence.
+- 2022 CE: Brazilian psychologists and *quilombola* community health workers expand *rodas de conversa* collective listening circles in Bahia and Minas Gerais adapting Paulo Freire and liberation psychology to public clinics.
+- 2022 CE: British psychoanalyst Fakhry Davids publishes updated editions of *Internal Racism: A Psychoanalytic Approach to Race and Difference* in London, mapping defensive racial organizations emerging inside analytic transference.
+- 2022 CE: Daniel Freeman, Sinéad Lambe, Thomas Kabir, Ariane Petit, Laina Rosebrock, Ly-Mee Yu, Robert Dudley, Kate Chapman, Anthony Morrison, Eileen O'Regan, Charlotte Aynsworth, Julia Jones, Elizabeth Murphy, Rosie Powling, Ushma Galal, John Grabey, Aitor Rovira, Ushma Patel, and Polly Waite publish the *gameChange* trial in *The Lancet Psychiatry*, validating automated virtual-reality cognitive coaching for agoraphobic avoidance in psychosis.
+- 2022 CE: Arnoud Arntz, Gitta A. Jacob, Christopher W. Lee, Odette M. Brand-de Wilde, Eva Fassbinder, Rita P. Harper, Joan M. Lavender, Joan M. Lockwood, Ida A. Shaw, and Joan Farrell publish *Effectiveness of Predominantly Group Schema Therapy and Combined Individual and Group Schema Therapy for Borderline Personality Disorder* in *JAMA Psychiatry*, showing combined individual-and-group delivery outperformed treatment as usual.
+- 2022 CE: Guy M. Goodwin, Scott T. Aaronson, Oscar Alvarez, Peter C. Arden, Annie Baker, James C. Bennett, Catherine Bird, Roberta E. Blom, Christine Brennan, Donna Brusch, Liam Burke, K模态 Campbell-Coker, Robin Carhart-Harris, Joseph Catt, Ashley Daniel, C. DeBattista, Boadie W. Dunlop, Katherine Eisen, David Feifel, MacKenzie K. Forbes, Hannah M. Haumann, David J. Hellerstein, Atul I. Hoppe, Muhammad I. Husain, Nusrat J. Jelen, James J. Kelly, and Ekaterina Malievskaia publish Phase 2b trial findings in *The New England Journal of Medicine* pairing synthetic psilocybin (*COMP360*) with manualized psychological support sessions.
+- 2022 CE: Denise M. Sloan, Brian P. Marx, Patricia A. Resick, Stacey Young-McCaughan, Katherine A. Dondanville, Kristi E. Pruiksma, Jennifer Schuster Wachen, Willie J. Hale, Jim Mintz, and Alan L. Peterson publish in *JAMA Network Open* confirming five-session *Written Exposure Therapy* remained non-inferior to *Cognitive Processing Therapy* across active-duty military personnel.
+- 2022 CE: American psychologist Steven C. Hayes, Joseph Ciarrochi, Stefan G. Hofmann, Fredrick Chin, and Baljinder Sahdra publish *Evolving an Idionomic Approach to Processes of Change* in *Behaviour Research and Therapy*, advocating individual time-series network analysis before group aggregation.
+- 2022 CE: American psychologist John M. Gottman and Julie Schwartz Gottman publish *The Love Prescription* and updated *Gottman Method* clinical assessment manuals in Seattle codifying repair attempts and turning-toward bids.
+- 2022 CE: American psychologist Sue Johnson, T. Leanne Campbell, and Kenneth Sanderfer publish *Emotionally Focused Family Therapy* (*EFFT*) clinician guides in New York City adapting attachment-repair conversations to parent-adolescent conflict.
+- 2022 CE: World Health Organization publishes *World Mental Health Report: Transforming Mental Health for All* in Geneva, prioritizing task-shared brief psychological interventions delivered by community peers and nurses.
+- 2022 CE: British psychologist Anke Ehlers, Emma Warnock-Parkes, Jennifer Wild, Alice Kerr, Richard Stott, Nick Grey, Hannah Murray, Alexander Rozental, Thalia Thew, Ann Hackmann, Freda McManus, and David M. Clark publish randomized trial outcomes in *The Lancet Psychiatry* confirming therapist-assisted internet *Cognitive Therapy for PTSD* matched face-to-face delivery.
+- 2022 CE: American psychologist Kelly Koerner and Marsha M. Linehan's Seattle dissemination networks launch online asynchronous *DBT* foundational training cohorts expanding rural clinic staffing.
+- 2023 CE: English National Health Service rebrands *Improving Access to Psychological Therapies* (*IAPT*) as *NHS Talking Therapies, for anxiety and depression*, integrating CBT, interpersonal therapy, couples therapy for depression, and dynamic interpersonal therapy under routine session scoring.
+- 2023 CE: Jennifer M. Mitchell, Marcela Ot'alora G., Bessel van der Kolk, Scott Shannon, Michael Bogenschutz, Yevgeniy Gelfand, Casey Paleos, Christopher R. Nicholas, Sylvestre Quevedo, Berra Yazar-Klosinski, Allison Coker, Rebecca Matthews, Alberdina de Boer, Amy Emerson, and Rick Doblin publish the confirmatory *MAPP2* Phase 3 trial in *Nature Medicine* evaluating *MDMA-assisted therapy* in a more ethnoracially diverse PTSD cohort.
+- 2023 CE: World Health Organization and Office of the United Nations High Commissioner for Human Rights jointly publish *Mental Health, Human Rights and Legislation: Guidance and Practice* in Geneva calling on states to phase out involuntary commitment and forced treatment.
+- 2023 CE: Ethnopsychiatry outpatient units in Paris, Bobigny, and Turin publish multi-family mediation protocols resolving intergenerational conflicts between migrant parents and European-born adolescents.
+- 2023 CE: Peer-respite directories across the United States document more than forty unlocked peer-operated crisis houses offering stays of three to fourteen days without police transport.
+- 2023 CE: Eleanor Longden, Dirk Corstens, and British NHS researchers publish pilot trial outcomes of *Talking with Voices* showing reduced voice-related distress and improved sense of agency in psychosis.
+- 2023 CE: William R. Miller and Stephen Rollnick publish the fourth edition of *Motivational Interviewing: Helping People Change and Grow* in New York City, replacing technical jargon with accessible coaching language across healthcare and counseling settings.
+- 2023 CE: American psychologist Pim Cuijpers, Clara Miguel, Mathias Harrer, Constantin Yves Plessen, Marketa Ciharova, David D. Ebert, and Eirini Karyotaki publish *Cognitive Behavior Therapy vs. Control Conditions, Other Psychotherapies, Pharmacotherapies and Combined Treatment for Depression* in *World Psychiatry*, synthesizing 409 randomized trials.
+- 2023 CE: American psychologist Aaron P. Brinen and Paul M. Grant publish clinical training workbooks expanding *Recovery-Oriented Cognitive Therapy* (*CT-R*) across U.S. assertive community treatment teams.
+- 2023 CE: American psychologist Catherine F. Eubanks, J. Christopher Muran, and Jeremy D. Safran publish *Rupture Resolution Therapy* training manuals in Washington, D.C. structuring live role-play rehearsal of awkward therapeutic disagreements.
+- 2023 CE: American psychologist Alan Gordon and Alon Ziv expand *Pain Reprocessing Therapy* clinician certification programs in Los Angeles training physical therapists and psychotherapists in somatic tracking.
+- 2023 CE: Australian psychologist Louise Hayes, Joseph Ciarrochi, and Ann Bailey publish expanded *DNA-V* youth *Acceptance and Commitment Therapy* manuals in Melbourne helping adolescents navigate Discoverer, Noticer, Advisor, and Values roles.
+- 2023 CE: American psychologist J. Mark G. Williams, Zindel V. Segal, and John D. Teasdale issue updated *Mindfulness-Based Cognitive Therapy* trauma-sensitive adaptation guidance in Oxford and Toronto modifying prolonged body scans for dissociation-prone clients.
+- 2023 CE: American Psychological Association publishes updated *Guidelines for the Practice of Telepsychology* revisions addressing audio-only equity, privacy in shared housing, and cross-jurisdiction crisis plans.
+- 2023 CE: Jennifer Mullan publishes *Decolonizing Therapy: Oppression, Historical Trauma, and Politicizing Your Practice* in New York City, detailing sliding-scale reparations, rage validation, and ancestral grieving exercises.
+- 2023 CE: British and Global South clinicians launch *Mad Studies* and decolonial psychotherapy anthologies critiquing WHO *mhGAP* task-sharing when local healing cosmologies are subordinated to Western screening checklists.
+- 2023 CE: Māori and Pasifika clinical supervisors in Aotearoa New Zealand expand dual-supervision mandates pairing clinical licensure review with cultural-safety accountability panels.
+- 2023 CE: Palestinian and diaspora clinicians run remote peer-support and narrative witness circles during Gaza bombardment, rejecting premature *post-traumatic* terminology amid ongoing displacement.
+- 2024 CE: American psychologist Thema Bryant publishes clinical workshops and *Matters of Justice* training modules integrating womanist liberation theology with trauma recovery.
+- 2024 CE: South African university clinics in Cape Town, Stellenbosch, and Johannesburg integrate isiXhosa and isiZulu idioms of distress into intake interviews alongside *Power Threat Meaning Framework* narratives.
+- 2024 CE: Puerto Rican and Caribbean diaspora therapists publish bilingual liberation-therapy workbooks addressing debt crisis, hurricane displacement, and colonial political status inside outpatient sessions.
+- 2024 CE: Indian community mental-health organizations including Bapu Trust in Pune expand *Seher* peer-support circles centering non-diagnostic social inclusion and local healing arts outside biomedical psychiatry.
+- 2024 CE: European ethnopsychiatry clinics in Paris, Brussels, and Milan train cultural mediators as co-therapists compensated on parity with licensed psychologists during migrant family consultations.
+- 2024 CE: Canadian First Nations health authorities operate land-based trauma-healing camps in British Columbia and Ontario combining cedar brushing, drumming, and voluntary counseling.
+- 2024 CE: U.S. Food and Drug Administration declines Lykos Therapeutics's new drug application for midomafetamine (*MDMA*) paired with psychological intervention in Silver Spring, Maryland, citing functional unblinding, trial-design flaws, and therapist misconduct concerns and requesting an additional Phase 3 trial.
+- 2024 CE: Philippa A. Garety, Thomas Ward, Richard Emsley, Kathryn Greenwood, Daniel Freeman, David Fowler, Elizabeth Kuipers, Paul Bebbington, Mar Rus-Calafell, Andrew Gumley, Hamish J. McLeod, Gillian Haddock, Sandra Bucci, Miriam Fornells-Ambrojo, Mark Huckvale, and Tom K. J. Craig publish the multi-site *AVATAR2* trial in *Nature Medicine*, showing extended voice-dialogue therapy reduced voice-related distress and frequency in psychosis.
+- 2024 CE: American psychologist Falk Leichsenring, Allan Abbass, Nikolas Heim, John R. Keefe, Svenja Taubner, Patrick Luyten, Sven Rabung, and Christiane Steinert publish umbrella reviews in *World Psychiatry* confirming psychodynamic therapy achieved clinically meaningful gains comparable to other active psychotherapies across common mental disorders.
+- 2024 CE: American psychologist Patricia A. Resick, Candice M. Monson, and Kathleen M. Chard release the revised second edition of *Cognitive Processing Therapy for PTSD: A Comprehensive Manual* in New York City, updating stuck-point worksheets for moral injury and telehealth delivery.
+- 2024 CE: American psychologist Jessica L. Schleider publishes *Little Treatments, Big Effects: How to Build Meaningful Moments of Change in Mental Health Care* in New York City, codifying open-access single-session interventions for clinic waitlists.
+- 2024 CE: American psychologist Richard C. Schwartz and Martha Sweezy release updated *Internal Family Systems* clinical training guides addressing cultural legacies and therapist self-energy during trauma unburdening.
+- 2024 CE: British psychologist David M. Clark and NHS Talking Therapies analysts publish national audit benchmarks tracking digital triage and ethnic equity across more than one million annual referrals in England.
+- 2024 CE: American psychologist Barbara Olasov Rothbaum, Sheila A. M. Rauch, and Emory Healthcare Veterans Program teams publish two-week intensive outpatient *Prolonged Exposure* outcomes in Atlanta demonstrating sustained PTSD drops across combat and military sexual trauma survivors.
+- 2024 CE: American psychologist Stefan G. Hofmann and Steven C. Hayes expand multi-center *Process-Based Therapy* idionomic network trials tracking daily smartphone items to guide session-to-session intervention selection.
+- 2024 CE: Zimbabwean psychiatrist Dixon Chibanda scales *Friendship Bench* grandmother-led problem-solving circles across Zimbabwe, Malawi, Kenya, and pilot community sites in New York City and London.
+- 2024 CE: Mark Horowitz and David Taylor publish *The Maudsley Deprescribing Guidelines* in Hoboken, New Jersey, providing hyperbolic dose-reduction schedules supporting patients tapering off antidepressants, benzodiazepines, and gabapentinoids collaboratively.
+- 2024 CE: Public hospital trusts in England, Germany, and the Netherlands open dedicated hyperbolic-tapering outpatient consultations pairing peer support workers with prescribing clinicians.
+- 2024 CE: *Cultural Formulation Interview* training modules become required intake exercises inside psychiatry and clinical-psychology residency programs across Canada, Sweden, Norway, and the Netherlands.
+- 2024 CE: Municipal health departments in Portland, Albuquerque, Durham, and Madison operate unarmed mobile crisis response divisions handling tens of thousands of distress calls annually without armed officers.
+- 2024 CE: Ethnopsychiatric clinics in Milan, Marseille, and Geneva integrate traditional West African and Maghrebi naming and reconciliation consultations alongside trauma narrative work for asylum-seeking families.
+- 2025 CE: University College London investigators publish primary outcomes of the *ODDESSI* trial in England comparing *Open Dialogue* family-network teams against standard NHS crisis services on relapse and service satisfaction.
+- 2025 CE: State Medicaid agencies in Massachusetts, New York, Wisconsin, and Oregon authorize direct per-diem reimbursement for unlocked peer-run crisis respites as alternatives to psychiatric emergency departments.
+- 2025 CE: *Hearing Voices Network* chapters across thirty-five countries publish multilingual facilitator handbooks supporting non-diagnostic voice-hearing groups inside prisons, libraries, and community centers.
+- 2025 CE: Transcultural psychiatry teams at McGill University and Harvard Medical School publish open-access interpreter co-therapy standards banning family children from translating during psychiatric intakes.
+- 2025 CE: Italian regional health authorities in Friuli-Venezia Giulia defend Trieste's unlocked community-center network and *budget di salute* housing cooperatives against privatization proposals.
+- 2025 CE: Michael V. Heinz, Daniel M. Mackin, Brianna M. Trudeau, Sukanya Bhattacharya, Yinzhou Wang, Haley A. Banta, Abi D. Jewett, Abigail J. Salzhauer, Tess Z. Griffin, and Nicholas C. Jacobson publish the first randomized controlled trial of a generative-AI therapy chatbot (*Therabot*) in *NEJM AI* at Dartmouth College, reporting symptom reductions across major depression, generalized anxiety, and eating-disorder risk.
+- 2025 CE: Illinois, Nevada, and Utah enact state statutes restricting standalone AI chatbots from advertising or practicing licensed psychotherapy without human clinician oversight.
+- 2025 CE: American Psychological Association issues federal advisory testimony and practice guidance in Washington, D.C. warning against unregulated general-purpose chatbots presenting themselves as therapists during suicidal crises.
+- 2025 CE: U.S. Food and Drug Administration Digital Health Advisory Committee convenes public hearings in Silver Spring, Maryland evaluating safety guardrails, hallucination risks, and clinical validation standards for generative-AI mental-health devices.
+- 2025 CE: American psychologist Edna B. Foa, Carmen P. McLean, and Veterans Affairs dissemination teams publish multi-year implementation audits comparing massed and weekly *Prolonged Exposure* retention across outpatient PTSD clinics.
+- 2025 CE: American psychologist Pim Cuijpers, Clara Miguel, Eirini Karyotaki, and *Metapsy* collaborators publish updated network meta-analyses in *World Psychiatry* evaluating guided digital, group, and individual psychotherapies side by side.
+- 2025 CE: British psychologist Anthony Bateman, Peter Fonagy, Patrick Luyten, and Chloe Campbell issue updated *Mentalization-Based Treatment* clinician guides integrating *epistemic trust* repair for patients alienated from helping systems.
+- 2025 CE: American psychologist Candice M. Monson and Steffany J. Fredman publish expanded multi-couple group formats of *Cognitive-Behavioral Conjoint Therapy for PTSD* serving veteran and first-responder families.
+- 2025 CE: World Health Organization publishes updated operational field guides for *Problem Management Plus* (*PM+*) and *Step-by-Step* guided digital counseling deployed across displaced populations in Ukraine, Sudan, and Lebanon.
+- 2025 CE: American psychologist Tony Rousmaniere and Alexandre Vaz expand university practicum adoption of deliberate-practice video-prompt exercises across clinical and counseling psychology doctoral programs.
+- 2025 CE: Jessica L. Schleider and multi-site pediatric clinic networks deploy free self-guided single-session behavioral-activation and self-kindness modules directly inside outpatient intake portals for waitlisted youths.
+- 2025 CE: Compass Pathways reports Phase 3 topline readout data for synthetic psilocybin (*COMP360*) paired with standardized psychological support sessions in treatment-resistant depression.
+- 2025 CE: Clinical ethics boards in Switzerland, Australia, and Canada publish revised therapist-boundary and two-clinician chaperone standards governing authorized MDMA and psilocybin sessions following boundary-violation reviews.
+- 2025 CE: American psychologist Zindel V. Segal, Sona Dimidjian, and *Mindful Mood Balance* research teams publish pragmatic healthcare-system outcomes delivering web-based *Mindfulness-Based Cognitive Therapy* to adults with residual depressive symptoms.
+- 2025 CE: American psychologist Michelle G. Craske and inhibitory-learning collaborators publish clinical pocket guides translating expectancy violation, occasional reinforced extinction, and retrieval cues into routine exposure worksheets.
+- 2025 CE: American psychologist Judith S. Beck and Beck Institute trainers integrate AI-assisted session-transcript feedback tools into *Cognitive Therapy Rating Scale* supervision alongside human reviewers.
+- 2025 CE: American psychologist Robert A. Neimeyer and Portland Institute for Loss and Transition expand online certification cohorts training grief counselors in meaning-reconstruction and continuing-bonds dialogues.
+- 2025 CE: British psychologist Paul Gilbert and Compassionate Mind Foundation teams publish group *Compassion Focused Therapy* trial evaluations across forensic and psychosis rehabilitation wards in England.
+- 2025 CE: American psychologist Marsha M. Linehan's *DBT* dissemination boards certify expanded adolescent *DBT-A* multi-family skills groups inside public high schools across North America and Europe.
+- 2025 CE: American psychologist David H. Barlow and Todd J. Farchione publish modular telehealth workbooks adapting the *Unified Protocol* for co-occurring anxiety, depression, and substance-use outpatient clinics.
+- 2025 CE: Counseling and clinical psychology doctoral programs in Canada, New Zealand, and Australia require supervised cultural-safety case logs evaluating how trainees name colonial power inside intake formulations.
+- 2025 CE: *Radical Healing* and *HEART* group therapy protocols enter community health centers across Chicago, Atlanta, Oakland, and Los Angeles serving Black, Indigenous, and immigrant adults.
+- 2025 CE: Global South mental-health researchers publish multi-country critiques in *Transcultural Psychiatry* requiring international trial funders to co-design outcome metrics with local healers rather than importing PHQ-9 cutoffs alone.
+- 2025 CE: *Just Therapy* training workshops in Wellington, Melbourne, and London certify agency leadership teams in separate cultural-caucus governance reviews.
+- 2025 CE: Native Hawaiian and Pacific Islander behavioral-health clinics integrate *hoʻoponopono* and *Fa'afaletui* family sessions into Medicaid-reimbursable outpatient care plans.
+- 2026 CE: Psychotherapy training institutes in London, Toronto, and New York assign Frantz Fanon's *Peau noire, masques blancs* and Ignacio Martín-Baró's liberation essays inside core technique seminars.
+- 2026 CE: Community-based trauma collectives in Puerto Rico, Colombia, Kenya, and the Philippines publish open-access Spanish, Swahili, and Tagalog witness-circle guides outside proprietary licensing.
+- 2026 CE: Public health trusts in England and Scotland pilot *Power Threat Meaning Framework* non-diagnostic formulation letters alongside standard talking-therapy intake sheets.
+- 2026 CE: Indigenous health boards in Alaska, Montana, Saskatchewan, and Western Australia fund elder-led language and ceremony sessions directly as reimbursable behavioral-health services.
+- 2026 CE: Diaspora ethnopsychiatry consultations in Paris, Geneva, and Montreal pair licensed clinicians, paid interpreters, and family elders in multi-chair circle sessions for refugee households.
+- 2026 CE: State licensing boards across California, New York, Illinois, Nevada, and Utah enforce disclosure and supervision rules requiring digital mental-health apps to distinguish automated coaching prompts from licensed human psychotherapy.
+- 2026 CE: Academic psychotherapy training clinics in the United States, Canada, the United Kingdom, and Germany pilot privacy-redacted transcript analytics that flag alliance ruptures and missed open questions for human supervisors.
+- 2026 CE: *PSYPACT* participating jurisdictions connect over forty U.S. states and territories under shared telepsychology practice credentials and complaint tracking.
+- 2026 CE: English *NHS Talking Therapies* services pair automated pre-appointment questionnaire screening with stepped-care routing into guided digital CBT, group *MBCT*, *IPT*, or high-intensity trauma therapy.
+- 2026 CE: U.S. Department of Veterans Affairs PTSD clinics standardize patient choice menus offering *Written Exposure Therapy*, massed *Prolonged Exposure*, and *Cognitive Processing Therapy* across in-person and home video slots.
+- 2026 CE: Health ministries in Spain, Portugal, Norway, and Germany cite WHO *QualityRights* benchmarks in statutory reforms expanding advance psychiatric directives and open-door acute wards.
+- 2026 CE: Ethnopsychiatry centers in Paris, Turin, Montreal, and Brussels run multi-chair family consultations seating licensed clinicians, paid cultural mediators, and community elders on equal speaking footing.
+- 2026 CE: Peer-run crisis respites across North America, Europe, Australia, and New Zealand share open-source house-agreement templates built on mutual safety negotiation rather than contraband searches or locked doors.
+- 2026 CE: Unarmed mobile crisis teams in Eugene, Denver, Albuquerque, San Francisco, and Durham publish joint dispatch protocols routing behavioral-health calls directly to peer-and-medic vans without police staging.
+- 2026 CE: Community clinics in Lowell, Minneapolis, Toronto, and London embed *khyâl*, *ataques de nervios*, *susto*, and *brain fag* idioms directly inside bilingual intake sheets alongside *Cultural Formulation Interview* prompts.
+- 2026 CE: *Talking with Voices* peer-and-clinician facilitator teams operate outpatient groups inside NHS trusts in Manchester, Sheffield, and London treating voices as meaningful relational messengers.
+- 2026 CE: *Soteria* townhouses in Bern, Berlin, Munich, Jerusalem, and Vermont publish annual resident-stay logs documenting acute psychosis accompaniment with minimal medication and zero mechanical restraints.
+- 2026 CE: Hyperbolic deprescribing clinics in Britain, the Netherlands, Australia, and the United States pair liquid-taper pharmacy compounding with peer-led withdrawal check-in groups.
+- 2026 CE: *Open Dialogue* network teams in Finnish Western Lapland, Norway, Britain, Italy, and Massachusetts convene twenty-four-hour home meetings keeping family and friend networks inside care decisions from day one.
+- 2026 CE: Global *Mad Studies* and survivor-led coalitions audit national mental-health budgets to track funding shifted out of locked forensic and involuntary beds into unlocked community hospitality.
+- 2026 CE: Australian *MindSpot* and Canadian *Online Therapy Unit* clinics publish routine-care outcome benchmarks tracking guided internet CBT completion across rural and Indigenous communities.
+- 2026 CE: German and Dutch outpatient clinics integrate idiographic daily smartphone check-ins into *Process-Based Therapy* case formulations to adjust weekly session targets dynamically.
+- 2026 CE: International *Friendship Bench* training hubs certify community grandmother counselors in peer-led problem-solving circles integrated with primary-care clinics across sub-Saharan Africa and urban diaspora neighborhoods.
+- 2026 CE: Trauma-focused clinics in Europe and North America pair *ICD-11* Complex PTSD assessments with sequenced emotion-regulation, relational-safety, and memory-processing modules.
+- 2026 CE: Eating-disorder clinics in Britain, Australia, and North America deploy brief ten-session *CBT-T* protocols alongside enhanced *CBT-E* to shorten outpatient waiting times.
+- 2026 CE: Community counseling centers across Latin America, South Asia, and East Africa deploy culturally adapted *PM+*, *Healthy Activity Program*, and group *IPT* manuals translated with local idioms of distress.
+- 2026 CE: Couples clinics across North America and Europe combine *Emotionally Focused Therapy* attachment conversations with *Integrative Behavioral Couple Therapy* acceptance exercises for high-conflict partners.
+- 2026 CE: Relational and psychodynamic training institutes in New York, London, and Toronto incorporate video-recorded rupture-repair deliberate practice alongside traditional process notes.
+- 2026 CE: *Internal Family Systems* training cohorts publish controlled pilot evaluations testing parts-dialogue protocols for chronic pain, shame, and trauma-related dissociation.
+- 2026 CE: *Pain Reprocessing Therapy* and emotional-awareness expression therapy clinics operate inside multidisciplinary hospital pain centers in Colorado, Michigan, and California for nociplastic back and pelvic pain.
+- 2026 CE: *AVATAR* digital voice-dialogue systems enter expanded NHS early-implementation sites in England and Scotland for patients experiencing distressing auditory hallucinations.
+- 2026 CE: Pediatric primary-care practices embed free twenty-to-thirty-minute online single-session interventions into adolescent checkups to address subclinical anxiety and low mood before referral backlogs form.
+- 2026 CE: Suicide-prevention programs across emergency departments pair the six-step *Safety Planning Intervention* with structured caring-contact text messages and *CAMS* stabilization worksheets.
+- 2026 CE: Indigenous healing initiatives in Canada, New Zealand, Australia, and the United States pair land-based ceremony and elder talking circles with voluntary trauma-informed counseling.
+- 2026 CE: Peer-run crisis respite houses in Massachusetts, New York, Berlin, and Melbourne operate unlocked short-stay guest homes modeled on non-coercive accompaniment rather than involuntary ward admission.
+- 2026 CE: *Metapsy* living systematic-review portals publish continuously updated effect-size benchmarks comparing face-to-face, video, telephone, and guided digital psychotherapies across diagnoses.
+- 2026 CE: Informed-consent templates issued by U.S. and European psychotherapy associations add explicit clauses prohibiting therapists from uploading raw session audio or client notes into unapproved consumer AI models.
+- 2026 CE: University counseling centers adopt flexible stepped-care triage routing students among single-session consultations, drop-in skills workshops, peer groups, and ongoing individual therapy.
+- 2026 CE: Clinical trial registries require psychedelic-assisted psychotherapy protocols to separate drug-administration facilitators from independent integration therapists and log boundary-safety audits.
+- 2026 CE: Perinatal mental-health clinics integrate brief home-visited *Behavioral Activation* and *Interpersonal Psychotherapy* led by midwives and community health workers for postpartum depression.
+- 2026 CE: Refugee-resettlement clinics in Uganda, Jordan, Germany, and Canada deliver five-to-ten-session *Narrative Exposure Therapy* lifeline protocols through trained bilingual lay counselors.
+- 2026 CE: Geriatric outpatient services expand problem-solving therapy and *Complicated Grief Treatment* video groups tailored for homebound older adults experiencing bereavement and isolation.
+- 2026 CE: Substance-use outpatient clinics combine *Motivational Interviewing*, *Community Reinforcement Approach* vouchers, and contingency management inside harm-reduction drop-in centers.
+- 2026 CE: Neurodiversity-affirming counseling practices revise social-skills and anxiety manuals with autistic co-authors to drop eye-contact compliance goals in favor of sensory pacing and burnout recovery.
+- 2026 CE: Training directors at *APA*- and *BPS*-accredited doctoral programs pair measurement-based session feedback graphs with weekly cultural-humility supervision check-ins.
+- 2026 CE: Outpatient psychotherapy practices in North America maintain hybrid schedules combining in-person office hours for somatic, play, and exposure work with encrypted video sessions for commuting clients.
+- 2026 CE: *Association for Contextual Behavioral Science* chapters publish open-access multilingual *ACT* and process-based worksheets distributed free of licensing royalties to public clinics.
+- 2026 CE: *Beck Institute* certification reviewers score recorded cognitive-therapy sessions using recovery-oriented aspiration checklists alongside traditional automatic-thought restructuring items.
+- 2026 CE: *EMDR International Association* training providers publish updated telehealth bilateral-stimulation protocols standardizing visual light-bar and self-tapping safety checks during remote reprocessing.
+- 2026 CE: *International Centre for Excellence in Emotionally Focused Therapy* certifies clinicians across individual (*EFIT*), couple (*EFCT*), and family (*EFFT*) attachment-repair tracks.
+- 2026 CE: Public hospital trusts in England and Wales publish annual *NHS Talking Therapies* recovery and dropout breakdowns disaggregated by deprivation index, ethnicity, and age bracket.
+- 2026 CE: *Soteria*-inspired residential houses in Switzerland, Germany, Israel, and the United States publish resident-reported outcome logs tracking acute psychosis recovery with minimal neuroleptic dosing.
+- 12-02-2026 CE: Open Dialogue co-developer Jaakko Seikkula delivered his keynote address during the Social Work Research Days held at the University of Eastern Finland
+- 2026 CE: Open Dialogue crisis teams in Finnish Western Lapland, Norway, Britain, and Massachusetts hold network meetings uniting distressed individuals, relatives, and clinicians within twenty-four hours of referral.
+- 2026 CE: *Cochrane* and *Metapsy* editorial boards enforce mandatory allegiance-bias and waitlist-control reporting tags on newly indexed psychotherapy randomized trials.
+- 2026 CE: Licensing boards in the United States, Canada, Britain, and Australia publish annual disciplinary bulletins enforcing bans on sexual misconduct, conversion practices, and undisclosed AI therapy bots.

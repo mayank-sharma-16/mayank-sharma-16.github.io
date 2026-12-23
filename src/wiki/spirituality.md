@@ -1,13 +1,1077 @@
 ---
-title: Spirituality
+title: Religion & Spirituality
 ---
+
+There are supposedly over 8,000 distinct religious traditions around the world, with each tradition constantly evolving and adapting to the circumstances of the people preserving them through lived practice. This page attempts to cover as many of them as possible, accounting for up to 75% of the world's population. The remaining 25% identify as atheists, agnostics, spiritual but not religious, secular, unregistered practitioners who have not been surveyed or recorded, and niche movements with minimal written footprints.
+
+# List
+
+## American
+
+### Haudenosaunee (Iroquois) religion
+- Longhouse Religion (Code of Handsome Lake)
+- Condolence Council ritual lineage
+
+### Plains Peyotism
+- Native American Church
+  - Half Moon fireplace
+  - Cross Fire fireplace
+
+### Ghost Dance
+- 1870 Ghost Dance (Wodziwob)
+- 1890 Ghost Dance (Wovoka)
+
+### Lakota religion
+- Seven Sacred Rites lineage
+  - Inipi (purification lodge)
+  - Hanbleceya (vision quest)
+  - Wiwanyang Wacipi (Sun Dance)
+
+### Navajo (Diné) religion
+- Hataałii (singer/chanter ceremonial lineages)
+  - Blessingway
+  - Enemyway
+  - Nightway
+
+### Pueblo religion
+- Kiva ceremonial societies
+  - Katsina traditions (Hopi, Zuni)
+  - Medicine societies (Rio Grande Pueblos)
+
+### Pacific Northwest Coast traditions
+- Winter Ceremonial (Hamatsa and secret dance societies)
+- First Salmon rites
+
+### Inuit religion
+- Angakkuq (shamanic healing lineage)
+- Sedna and sea-mammal appeasement rites
+
+### Nahua (Aztec) religion
+- State temple priesthoods (Tenochtitlan)
+- Mexicayotl (modern revival)
+
+### Maya religion
+- Classic and Postclassic priestly calendars
+- Ajq'ij (highland daykeeper lineages)
+
+### Inca religion
+- Inti state priesthood (Cusco)
+- Andean Paqo lineages
+  - Altomesayoq
+  - Pampamesayoq
+
+### Mapuche religion
+- Machi (healing and ceremonial leadership)
+- Nguillatun congregational rites
+
+### Guaraní religion
+- Opy (prayer-house tradition)
+- Karaí and Ñanderu prophetic lineages
+
+### Abrahamic
+- Christianity
+  - Restorationism
+    - Latter Day Saint movement
+      - The Church of Jesus Christ of Latter-day Saints
+      - Community of Christ
+      - Fundamentalist Church of Jesus Christ of Latter-Day Saints
+    - Stone-Campbell Movement
+      - Christian Church (Disciples of Christ)
+      - Churches of Christ
+      - Independent Christian Churches
+    - Adventist movement
+      - Seventh-day Adventist Church
+      - Advent Christian Church
+    - Bible Student movement
+      - Jehovah's Witnesses
+  - Holiness and Pentecostal movements
+    - Church of the Nazarene
+    - Azusa Street Revival lineages
+      - Church of God in Christ
+      - Assemblies of God
+      - United Pentecostal Church International
+  - Protestantism (American branches)
+    - Baptists
+      - Southern Baptist Convention
+      - National Baptist Convention, USA
+      - American Baptist Churches USA
+    - Methodists
+      - United Methodist Church
+      - African Methodist Episcopal Church
+      - African Methodist Episcopal Zion Church
+    - Presbyterians
+      - Presbyterian Church (USA)
+      - Presbyterian Church in America
+    - Congregationalists
+      - United Church of Christ
+    - Episcopal Church
+    - Shakers (United Society of Believers)
+- Islam
+  - Nation of Islam
+    - Warith Deen Mohammed (Sunni transition)
+    - Nation of Islam (Louis Farrakhan)
+  - Moorish Science Temple of America
+  - Five-Percent Nation (Nation of Gods and Earths)
+- Judaism
+  - Conservative Judaism (United Synagogue of Conservative Judaism)
+  - Reconstructionist Judaism
+  - Jewish Renewal
+
+### New Thought and Esoteric Movements
+- Christian Science
+- Unity Church
+- Religious Science (Science of Mind)
+- Scientology
+- Eckankar
+- Church of Satan
+  - Temple of Set
+
+## Central and South African
+
+### Yoruba (Isese)
+- Santería (Lukumi)
+  - La Regla de Ocha
+  - Lukumi Ifá
+- Candomblé Ketu
+- Oyotunji Village
+
+### West African Vodun
+- Candomblé Jeje
+- Haitian Vodou
+  - Rada
+  - Nago
+  - Petwo
+- Louisiana Voodoo
+
+### Odinani (Igbo)
+- Nri priestly tradition
+- Arochukwu (Ibini Ukpabi oracle tradition)
+
+### Akan religion
+- Obeah
+- Winti
+
+### Bukongo (Kongo)
+- Palo
+  - Palo Monte (Palo Mayombe)
+  - Palo Briyumba
+  - Palo Kimbisa
+- Candomblé Angola
+- Kumina
+
+### Byeri
+- Bwiti
+  - Dissumba
+  - Fang Bwiti
+    - Ndea Narizanga
+    - Assumega Ening
+
+### Zulu traditional religion
+- Sangoma (diviner-healer lineage)
+- Inyanga (herbalist lineage)
+
+### Xhosa traditional religion
+- Amagqirha (diviner-healer lineage)
+- Amaxhwele (herbalist lineage)
+
+### Shona traditional religion
+- Mwari oracle tradition (Matobo Hills)
+- Mhondoro (territorial spirit-medium lineage)
+- N'anga (diviner-healer lineage)
+
+### Waaqeffanna
+- Qaalluu priestly institution
+  - Abbaa Muudaa pilgrimage lineage
+
+### Ancient Egyptian religion
+- Atenism
+- Kushite (Meroitic) religion
+- Ptolemaic Greco-Egyptian cults
+
+### Pre-Islamic Amazigh religion
+- Punic-Amazigh cults
+- Amazigh-Islamic marabout lineages
+
+### Dinka traditional religion
+- Bany Bith (spear-master priestly clans)
+
+### Nuer traditional religion
+- Kuar Kwac (leopard-skin priestly lineage)
+
+### Maasai traditional religion
+- Laibon (prophetic-diviner lineage)
+
+### San traditional religion
+- Juǀʼhoansi
+- ǀXam
+- Naro
+
+### Malagasy traditional religion
+- Merina ancestral tradition
+- Sakalava royal spirit-medium tradition (Tromba)
+
+### Abrahamic
+- Christianity
+  - Oriental Orthodox
+    - Coptic Orthodox Church of Alexandria
+    - Ethiopian Orthodox Tewahedo Church
+    - Eritrean Orthodox Tewahedo Church
+  - African-Initiated Churches
+    - Aladura
+      - Cherubim and Seraphim
+      - Christ Apostolic Church
+      - Celestial Church of Christ
+    - Zionist and Apostolic
+      - Zion Christian Church
+      - Nazareth Baptist Church (Shembe)
+      - Johane Marange Apostolic Church
+    - Kimbanguism
+    - Kenyan Independent
+      - Legio Maria
+      - Akorino
+- Islam
+  - Sunni
+    - Sufi orders
+      - Qadiriyya
+      - Tijaniyyah
+        - Niassene
+      - Muridiyya
+      - Layene
+      - Khatmiyya
+- Judaism
+  - Beta Israel (Haymanot)
+  - Abayudaya
+  - Lemba
+
+
+## Central Asian
+
+### Islam
+- Sunni
+  - Hanafi school (Transoxiana and steppe traditions)
+    - Maturidi theology (Samarkand lineage)
+    - Jadidism (19th–20th century reform movement)
+  - Sufi orders
+    - Naqshbandiyya (Bukhara lineage)
+      - Mujaddidiyya
+      - Khalidiyya
+    - Yasawiyya (Turkestan lineage)
+    - Kubrawiyya (Khwarazm lineage)
+    - Qadiriyya
+- Shia
+  - Ismaili
+    - Nizari (Pamiri communities in Badakhshan)
+  - Twelver (Ithna Ashari, Hazara and Iranian-border communities)
+
+### Tengrism
+- Göktürk and Old Turkic sky-cult (Tengri, Umay, Erlik)
+- Mongol state Tengrism (Möngke Tengri)
+- Modern Tengrist revivals
+  - Tengri Ordo (Kyrgyzstan)
+  - Kazakh and Yakut-Turkic revivalist lineages
+
+### Inner Asian Shamanism
+- Mongolian shamanism (Böö mörgöl)
+  - Darkhad lineage
+  - Buryat shamanism (White and Black shamans)
+- Siberian and Altai shamanism
+  - Burkhanism (Ak Jang, Altai)
+  - Tuvan shamanism
+  - Sakha (Yakut) Aar Aiyy faith
+- Kazakh and Kyrgyz bakhsy healing-shamanic lineages
+
+### Buddhism
+- Tibetan Buddhism (Vajrayana)
+  - Gelug (Mongolia, Buryatia, Tuva, Inner Mongolia)
+  - Nyingma
+  - Kagyu
+  - Sakya
+- Silk Road Buddhism (historical)
+  - Sarvastivada (Kashmir, Bactria, Tarim Basin)
+  - Dharmaguptaka (Gandhara and oasis states)
+  - Tocharian and Uyghur monastic lineages (Turpan, Dunhuang)
+
+### Bon
+- Yungdrung Bon (Tibetan plateau)
+- Zhangzhung pre-Buddhist ritual traditions (historical)
+
+### Zoroastrianism (historical Central Asian)
+- Sogdian Zoroastrianism (Samarkand and Panjakent)
+- Khwarazmian Zoroastrianism
+- Bactrian fire and Oxus temple cults
+
+### Manichaeism (historical Central Asian)
+- Uyghur Khaganate state Manichaeism (Kocho)
+- Sogdian Manichaean monastic communities
+
+### Christianity
+- Church of the East (historical Silk Road)
+  - Sogdian, Uyghur, Kerait, and Naiman metropolitanates
+- Russian Orthodox Church
+  - Metropolitan District of Kazakhstan
+  - Central Asian Metropolitan District (Tashkent, Bishkek, Dushanbe)
+- Armenian Apostolic Church (diaspora parishes)
+
+### Judaism
+- Bukharan Jews (Samarkand, Bukhara, Tashkent)
+- Ashkenazi Jews (Soviet-era evacuated and urban communities)
+
+
+## East Asian
+
+### Daoism
+- Way of the Celestial Masters (Tianshi Dao)
+  - Zhengyi (Orthodox Unity)
+- Shangqing (Highest Clarity)
+- Lingbao (Numinous Treasure)
+- Quanzhen (Complete Perfection)
+  - Longmen (Dragon Gate)
+
+### Confucianism
+- Classical Confucianism
+  - Mencian lineage
+  - Xunzian lineage
+- Han New Text and Old Text schools
+- Neo-Confucianism
+  - Cheng-Zhu school (School of Principle)
+  - Lu-Wang school (School of Mind)
+- Joseon Korean Neo-Confucianism
+  - Toegye (Yi Hwang) school
+  - Yulgok (Yi I) school
+- New Confucianism
+
+### Chinese Folk Religion
+- Ancestral hall and lineage rites
+- Local deity temple networks (Mazu, Guan Yu, City Gods)
+- Red-head and black-head vernacular Daoist ritual masters
+- Redemptive societies
+  - Xiantiandao
+    - Yiguandao (I-Kuan Tao)
+  - Daoyuan (Red Swastika Society)
+  - Zailijiao
+- Falun Gong
+
+### East Asian Buddhism
+- Chinese Buddhism
+  - Tiantai
+  - Huayan
+  - Sanlun (East Asian Madhyamaka)
+  - Faxiang (East Asian Yogacara)
+  - Pure Land (Jingtu)
+  - Chan
+    - Linji
+    - Caodong
+- Korean Buddhism
+  - Jogye Order (Seon)
+  - Taego Order
+  - Cheontae Order
+  - Jingak Order (esoteric)
+  - Won Buddhism
+- Japanese Buddhism
+  - Nara schools
+    - Hosso
+    - Kegon
+    - Ritsu
+  - Tendai
+  - Shingon
+    - Kogi Shingon (Koyasan)
+    - Shingi Shingon (Chizan, Buzan)
+  - Pure Land (Jodo)
+    - Jodo-shu
+    - Jodo Shinshu
+      - Hongwanji-ha (Nishi Hongwanji)
+      - Otani-ha (Higashi Hongwanji)
+    - Ji-shu
+  - Zen
+    - Rinzai
+    - Soto
+    - Obaku
+  - Nichiren
+    - Nichiren-shu
+    - Nichiren Shoshu
+      - Soka Gakkai
+    - Rissho Kosei-kai
+    - Reiyukai
+
+### Shinto
+- Shrine Shinto (Jinja Shinto)
+- Imperial Household Shinto (Koshitsu Shinto)
+- Folk Shinto (Minzoku Shinto)
+- Sect Shinto (Kyoha Shinto)
+  - Kurozumikyo
+  - Konkokyo
+  - Ontakekyo
+  - Fusokyo
+  - Taisha-kyo
+- Shinto-derived new religions
+  - Tenrikyo
+  - Oomoto
+    - Sekai Kyusei Kyo
+    - Seicho-no-Ie
+
+### Ryukyuan religion
+- Noro (state and village priestess lineages)
+- Yuta (spirit-medium diviner lineages)
+
+### Korean Shamanism (Muism)
+- Kangshinmu (spirit-descended shamans)
+- Sesummu (hereditary shamans)
+
+### Donghak lineage
+- Cheondoism (Chondogyo)
+- Suwunism
+
+### Jeungsanism
+- Daesoon Jinrihoe
+- Jeung San Do
+
+### Ainu religion
+- Kamuy ritual and sending-back ceremonies (Iyomante)
+
+### Abrahamic (East Asian Branches)
+- Christianity
+  - Church of the East in China (Jingjiao)
+  - Chinese Patriotic Catholic Association
+  - Three-Self Patriotic Movement
+  - True Jesus Church
+  - Local Churches (Watchman Nee / Witness Lee)
+  - Nonchurch Movement (Mukyokai, Japan)
+  - Yoido Full Gospel Church (South Korea)
+- Islam
+  - Hui Sunni (Gedimu)
+  - Yihewani (Ikhwan)
+  - Chinese Sufi orders (Menhuan)
+    - Khufiyya
+    - Jahriyya
+    - Qadiriyya
+    - Kubrawiyya
+
+## Eastern European
+
+### Christianity
+- Eastern Orthodox Church
+  - Ecumenical Patriarchate of Constantinople
+    - Mount Athos monastic communities
+    - Orthodox Church of Finland
+    - Estonian Apostolic Orthodox Church
+  - Russian Orthodox Church (Moscow Patriarchate)
+    - Russian Orthodox Church Outside of Russia (ROCOR)
+    - Ukrainian Orthodox Church
+  - Orthodox Church of Ukraine
+  - Serbian Orthodox Church
+  - Romanian Orthodox Church
+  - Bulgarian Orthodox Church
+  - Georgian Orthodox Church
+  - Church of Greece
+  - Polish Orthodox Church
+  - Orthodox Church of the Czech Lands and Slovakia
+  - Macedonian Orthodox Church (Ohrid Archbishopric)
+  - Orthodox Autocephalous Church of Albania
+- Old Believers (Raskol schism)
+  - Popovtsy (priestly)
+    - Belokrinitskaya Hierarchy
+    - Russian Orthodox Old-Rite Church
+  - Bezpopovtsy (priestless)
+    - Pomorian Old-Orthodox Church
+    - Fedoseevtsy
+- Spiritual Christianity (Russian dissenters)
+  - Doukhobors
+  - Molokans
+  - Khlysty
+  - Skoptsy (historical)
+- Eastern Catholic Churches
+  - Ukrainian Greek Catholic Church
+  - Ruthenian Greek Catholic Church
+  - Romanian Greek Catholic Church
+  - Slovak Greek Catholic Church
+  - Hungarian Greek Catholic Church
+  - Belarusian Greek Catholic Church
+- Roman Catholic Church (Central and Eastern European)
+  - Polish Catholic Church (Latin rite)
+  - Mariavite Church (Old Catholic offshoot, Poland)
+- Protestantism (Eastern and Central European)
+  - Hussitism (Bohemia)
+    - Unity of the Brethren (Unitas Fratrum)
+  - Unitarian Church of Transylvania
+  - Reformed Church in Hungary
+  - Evangelical Church of the Augsburg Confession in Poland
+- Historical Christian heterodox movements
+  - Bogomilism (Bulgaria and Balkans)
+  - Bosnian Church
+
+### Judaism
+- Ashkenazi (Polish-Lithuanian and Eastern European)
+  - Hasidism
+    - Chabad-Lubavitch
+    - Breslov
+    - Satmar
+    - Ger
+    - Belz
+    - Vizhnitz
+  - Misnagdim (Litvish yeshiva lineage)
+- Mountain Jews (Juhuro, Caucasus)
+- Georgian Jews (Gurjim)
+- Krymchaks (Crimea)
+- Crimean Karaites
+
+### Islam (Eastern European and Caucasus)
+- Sunni (Hanafi and Shafi'i)
+  - Volga Tatar and Bashkir Islam (Jadidism)
+  - Crimean Tatar Islam
+  - Bosniak and Albanian Islam
+  - North Caucasus Sufi orders
+    - Naqshbandiyya
+    - Qadiriyya (Kunta-Haji lineage)
+- Bektashi Order (Albania and Balkans)
+
+### Pre-Christian and Indigenous Traditions
+- Slavic polytheism (Perun, Veles, Mokosh)
+- Baltic polytheism (Perkūnas, Dievas, Laima)
+- Finno-Ugric indigenous traditions
+  - Mari Native Religion (Chimarii)
+  - Udmurt Vos
+  - Mordvin (Erzya and Moksha) indigenous rites
+  - Sámi shamanism (Noaidi)
+- Caucasian indigenous traditions
+  - Uatsdin (Ossetian)
+  - Adyghe Habze (Circassian)
+  - Vainakh pre-Islamic traditions (Chechen and Ingush)
+- Kalmyk Buddhism (Tibetan Gelug lineage in European Russia)
+
+### Modern Paganism (Neopaganism)
+- Rodnovery (Slavic Native Faith)
+  - Union of Slavic Native Belief Communities (Russia)
+  - Native Polish Church (Rodzimy Kościół Polski)
+  - RUNVira (Ukraine)
+- Romuva (Lithuania)
+- Dievturība (Latvia)
+- Maausk and Taarausk (Estonia)
+- Ynglism (Russia)
+
+### Esoteric Movements
+- Theosophy (Helena Blavatsky lineage)
+- Fourth Way (George Gurdjieff)
+- Agni Yoga (Nicholas and Helena Roerich)
+
+
+
+
+## Latin American and Caribbean
+
+### Afro-American and Syncretic Traditions
+- Umbanda
+- Quimbanda
+- Tambor de Mina
+- Xangô (Recife)
+- Rastafari
+  - Nyabinghi
+  - Bobo Ashanti
+  - Twelve Tribes of Israel
+- Revival Zion (Jamaica)
+- Spiritual Baptist (Shouter Baptist, Trinidad and Tobago)
+- Santo Daime
+- União do Vegetal (UDV)
+
+### Spiritism
+- Brazilian Kardecist Spiritism (Espiritismo)
+- Puerto Rican and Cuban Espiritismo (Espiritismo Cruzado)
+
+### Abrahamic
+- Christianity
+  - Roman Catholic Church (Latin American and Caribbean)
+    - Liberation theology base ecclesial communities (CEBs)
+  - Latin American Pentecostalism
+    - Assemblies of God in Brazil (Assembleia de Deus)
+    - Christian Congregation in Brazil
+    - Universal Church of the Kingdom of God (IURD)
+    - Methodist Pentecostal Church of Chile
+  - La Luz del Mundo (Mexico)
+- Judaism
+  - Sephardi and Mizrahi communities (Argentina, Brazil, Mexico, Panama)
+  - Ashkenazi communities (Argentina, Brazil, Uruguay)
+
+## Middle Eastern
+
+### Islam
+- Sunni
+  - Legal schools (madhhabs)
+    - Hanafi
+    - Shafi'i
+    - Maliki
+    - Hanbali
+  - Salafi and Wahhabi movements
+  - Sufi orders
+    - Qadiriyya
+    - Naqshbandiyya
+    - Mevlevi
+    - Rifaiyya
+    - Shadhiliyya
+    - Khalwatiyya
+- Shia
+  - Twelver (Ithna Ashari)
+    - Usuli
+    - Akhbari
+    - Shaykhi
+  - Ismaili
+    - Nizari
+    - Musta'li
+  - Zaydi (Fiver)
+  - Alawite (Nusayri)
+  - Alevi (Anatolian)
+    - Bektashi
+- Ibadi (Oman)
+
+### Christianity
+- Eastern Orthodox
+  - Greek Orthodox Patriarchate of Antioch
+  - Greek Orthodox Patriarchate of Jerusalem
+- Oriental Orthodox
+  - Syriac Orthodox Church
+  - Armenian Apostolic Church
+    - Mother See of Holy Etchmiadzin
+    - Holy See of Cilicia
+    - Armenian Patriarchate of Jerusalem
+    - Armenian Patriarchate of Constantinople
+- Church of the East
+  - Assyrian Church of the East
+  - Ancient Church of the East
+- Eastern Catholic
+  - Maronite Church
+  - Melkite Greek Catholic Church
+  - Chaldean Catholic Church
+  - Syriac Catholic Church
+  - Armenian Catholic Church
+
+### Judaism
+- Mizrahi (Babylonian, Persian, Yemenite, Syrian, Kurdish)
+- Sephardi (Ottoman and Levantine communities)
+- Karaite Judaism
+- Haredi (Jerusalem and Old Yishuv communities)
+- Religious Zionism
+
+### Samaritanism
+- Mount Gerizim priestly lineage
+
+### Druze
+- Uqqal (initiated elders)
+- Juhhal (uninitiated laity)
+
+### Babism and Baháʼí Faith
+- Babism
+  - Azali
+- Baháʼí Faith
+
+### Mandaeism
+- Ganzibra (head priest) and Tarmida (priest) lineages
+
+### Yazidism
+- Pir, Sheikh, and Murid hereditary castes
+
+### Yarsanism (Ahl-e Haqq)
+- Khandan (sacred family lineages)
+
+### Shabakism
+- Pir and Murid lineages
+
+### Zoroastrianism
+- Iranian Zoroastrianism (Yazd and Kerman)
+- Zurvanism (historical)
+- Mazdakism (historical)
+
+### Manichaeism (historical)
+- Elect and Hearer orders
+
+### Ancient Near Eastern religions (historical)
+- Mesopotamian
+  - Sumerian temple cults
+  - Babylonian Marduk priesthood
+  - Assyrian Ashur priesthood
+- Canaanite and Phoenician
+  - Ugaritic Baal and El cults
+  - Punic Tanit and Baal Hammon cults
+- Hittite and Hurrian state cults
+- Pre-Islamic Arabian polytheism
+  - Meccan Hubal and Kaaba cults
+  - Nabataean Dushara and Al-Uzza cults
+- Mithraism (Roman-Iranian mystery cult)
+
+
+## North African
+
+### Islam
+- Sunni (Maliki school)
+  - Maghrebi Sufi orders
+    - Shadhiliyya
+      - Darqawiyya
+      - Alawiyya
+    - Tijaniyyah
+    - Qadiriyya
+    - Issawa
+    - Hamadsha
+    - Rahmaniyya
+- Ibadi
+  - Mzab Valley (Algeria)
+  - Djerba (Tunisia)
+  - Nafusa Mountains (Libya)
+
+### Judaism
+- North African Sephardi and Toshavim communities (Morocco, Tunisia, Algeria, Libya)
+- Djerba (El Ghriba community)
+
+## Oceanian
+
+### Australian Aboriginal traditions
+- Dreaming (Tjukurpa / Altjira) songline lineages
+- Arnhem Land ceremonial cycles (Kunapipi, Djungguwan)
+- Tiwi Pukamani mortuary rites
+
+### Torres Strait Islander traditions
+- Malo-Bomai cult (Mer / Murray Island)
+- Waiet and Kwod ceremonial lineages
+
+### Polynesian religions
+- Hawaiian religion
+  - Kahuna priestly orders (Ku, Lono, Kane, Kanaloa)
+  - Kapu sacred-law system
+- Māori religion (Te Ao Māori)
+  - Tohunga priestly lineages
+  - Ringatū (Te Kooti)
+  - Rātana Church (T. W. Rātana)
+- Tahitian and Society Islands Arioi and marae temple orders
+- Samoan and Tongan ancestral and high-chief ritual systems
+
+### Melanesian religions
+- Kastom ancestral and grade-taking societies (Vanuatu, Solomon Islands)
+- Tambaran men's spirit-house cults (Sepik River, Papua New Guinea)
+- Cargo movements
+  - John Frum movement (Tanna, Vanuatu)
+  - Prince Philip movement (Yaohnanen, Vanuatu)
+  - Vailala Madness (historical, Papua New Guinea)
+
+### Micronesian religions
+- Navigator and ancestor shrine traditions (Caroline Islands)
+- Chamorro ancestral spirit veneration (Taotaomo'na)
+- Modekngei (Palau)
+
+### Christianity (Oceanian Independent Churches)
+- Christian Fellowship Church (Solomon Islands)
+- Free Wesleyan Church of Tonga
+- Congregational Christian Church Samoa
+
+
+
+## South Asian
+
+### Hinduism
+- Vaishnavism
+  - Sri Sampradaya (Ramanuja)
+    - Vadakalai
+    - Tenkalai
+  - Brahma Sampradaya (Madhva)
+    - Gaudiya Vaishnavism
+      - ISKCON
+      - Gaudiya Math
+  - Rudra Sampradaya (Vallabha / Pushtimarg)
+  - Kumara Sampradaya (Nimbarka)
+  - Ramanandi Sampradaya
+  - Swaminarayan Sampradaya
+    - BAPS
+- Shaivism
+  - Shaiva Siddhanta
+  - Kashmir Shaivism (Trika)
+  - Pashupata
+  - Lingayatism (Veerashaivism)
+  - Nath Sampradaya
+- Shaktism
+  - Srikula (Sri Vidya)
+  - Kalikula
+- Smartism
+  - Advaita Vedanta (Dashanami monastic orders)
+- Modern reform movements
+  - Brahmo Samaj
+    - Adi Brahmo Samaj
+    - Sadharan Brahmo Samaj
+  - Arya Samaj
+  - Ramakrishna Mission
+
+### Buddhism
+- Theravada
+  - Sri Lankan monastic fraternities
+    - Siam Nikaya
+    - Amarapura Nikaya
+    - Ramanna Nikaya
+- Mahayana
+  - Madhyamaka
+  - Yogacara
+  - Newar Buddhism (Nepal)
+- Vajrayana (Indo-Tibetan lineages in the Himalayas)
+  - Nyingma
+  - Kagyu
+  - Sakya
+  - Gelug
+- Navayana (Ambedkarite Buddhism)
+
+### Jainism
+- Digambara
+  - Mula Sangha
+  - Terapanth (Digambara)
+  - Bispanth
+- Svetambara
+  - Murtipujaka (Deravasi)
+  - Sthanakavasi
+  - Svetambara Terapanth
+
+### Sikhism
+- Khalsa mainstream (SGPC / Akal Takht)
+- Udasi
+- Nirmala
+- Namdhari (Kuka)
+- Nirankari
+
+### Sant Mat and Bhakti-derived lineages
+- Kabir Panth
+- Dadu Panth
+- Ravidassia
+- Radhasoami
+  - Beas
+  - Dayalbagh
+
+### Ayyavazhi
+- Nizhal Thangal congregational lineage
+- Pathi temple lineage
+
+### Indigenous South Asian traditions
+- Sarnaism (Munda, Oraon, Ho, Santal)
+- Donyi-Polo (Tani peoples, Arunachal Pradesh)
+- Sanamahism (Meitei, Manipur)
+- Kirat Mundhum (Rai, Limbu, Sunuwar, Yakkha)
+- Niamtre and Ka Niam Khasi (Meghalaya)
+
+### Zoroastrianism (South Asian)
+- Parsi
+  - Shahenshahi
+  - Kadmi
+  - Fasli
+- Irani
+
+### Abrahamic (South Asian Branches)
+- Islam
+  - Sunni
+    - Barelvi
+    - Deobandi
+      - Tablighi Jamaat
+    - Ahl-i Hadith
+    - Sufi orders
+      - Chishti
+        - Nizami
+        - Sabiri
+      - Suhrawardiyya
+      - Qadiriyya
+      - Naqshbandiyya
+  - Shia
+    - Twelver (Ithna Ashari)
+    - Ismaili
+      - Nizari (Aga Khan)
+      - Musta'li
+        - Dawoodi Bohra
+        - Sulaymani Bohra
+  - Ahmadiyya
+    - Ahmadiyya Muslim Community
+    - Lahore Ahmadiyya Movement
+- Christianity
+  - Saint Thomas Christians
+    - Syro-Malabar Church
+    - Syro-Malankara Catholic Church
+    - Malankara Orthodox Syrian Church
+    - Jacobite Syrian Christian Church
+    - Mar Thoma Syrian Church
+    - Church of the East (Chaldean Syrian Church)
+  - Protestant united churches
+    - Church of South India
+    - Church of North India
+- Judaism
+  - Cochin Jews
+  - Bene Israel
+  - Baghdadi Jews
+  - Bnei Menashe
+
+
+
+
+
+## Southeast Asian
+
+### Buddhism
+- Theravada
+  - Thai monastic orders
+    - Maha Nikaya
+    - Dhammayuttika Nikaya
+      - Thai Forest Tradition
+  - Burmese monastic orders
+    - Thudhamma Nikaya
+    - Shwegyin Nikaya
+    - Dwara Nikaya
+  - Cambodian monastic orders
+    - Maha Nikaya
+    - Dhammayuttika Nikaya
+  - Lao monastic orders
+- Mahayana
+  - Vietnamese Buddhism
+    - Thien (Truc Lam, Lam Te, Tao Dong)
+    - Pure Land (Tinh Do)
+- Esoteric and syncretic traditions
+  - Balinese Agama Hindu Dharma (Shaiva-Buddhist synthesis)
+  - Javanese Siwa-Buddha (historical)
+
+### Indigenous and Folk Traditions
+- Burmese Nat worship (Thirty-Seven Nats lineage)
+- Thai and Lao Phi spirit traditions (Baci / Su Khwan)
+- Vietnamese Dao Mau (Four Palaces spirit-mediumship)
+- Indonesian indigenous religions (Aliran Kepercayaan)
+  - Kejawen (Javanese)
+  - Sunda Wiwitan (Sundanese)
+  - Kaharingan (Dayak)
+  - Aluk Todolo (Toraja)
+  - Marapu (Sumba)
+  - Parmalim (Batak)
+- Philippine pre-colonial and indigenous traditions (Anitism)
+  - Babaylan and Katalonan priestly lineages
+  - Mumbaki (Ifugao)
+- Hmong shamanism (Ua Neeb / Txiv Neeb)
+
+### Vietnamese New Religions
+- Caodaism
+  - Tay Ninh Holy See
+  - Ben Tre (Ban Chinh Dao)
+- Hoa Hao Buddhism
+
+### Islam
+- Sunni (Shafi'i)
+  - Indonesian traditionalist and modernist streams
+    - Nahdlatul Ulama (pesantren lineage)
+    - Muhammadiyah
+  - Abangan (Javanese syncretic Islam)
+  - Cham Bani (Vietnam and Cambodia)
+
+### Christianity
+- Roman Catholic Church (Philippines, Timor-Leste, Vietnam)
+- Philippine Independent Church (Aglipayan)
+- Iglesia ni Cristo
+- Batak Christian Protestant Church (HKBP, Indonesia)
+
+## Southern European
+
+### Ancient Greek religion (historical)
+- Civic polis cults (Athenian, Delphic, Olympian)
+- Mystery cults
+  - Eleusinian Mysteries
+  - Orphism
+  - Samothracian Mysteries
+
+### Modern Paganism (Neopaganism)
+- Hellenism (Hellenic Polytheism)
+  - Supreme Council of Ethnikoi Hellenes (YSEE)
+
+## Western European
+
+### Christianity
+- Roman Catholic Church
+  - Latin Church
+    - Monastic and religious orders
+      - Benedictines
+      - Cistercians
+        - Trappists
+      - Franciscans
+      - Dominicans
+      - Jesuits (Society of Jesus)
+      - Carmelites
+  - Old Catholic Church (Union of Utrecht)
+- Protestantism
+  - Lutheranism
+    - Evangelical Church in Germany (EKD)
+    - Church of Sweden
+    - Evangelical Lutheran Church of Denmark
+    - Church of Norway
+    - Evangelical Lutheran Church of Finland
+  - Reformed (Calvinist)
+    - Swiss Reformed Church
+    - Protestant Church in the Netherlands
+    - Church of Scotland (Presbyterian)
+    - Reformed Church of France (Huguenot lineage)
+  - Anglicanism
+    - Church of England
+    - Church in Wales
+    - Scottish Episcopal Church
+    - Church of Ireland
+  - Anabaptism
+    - Mennonites
+    - Amish
+    - Hutterites
+  - Radical Reformation and Dissenters
+    - Baptists (English General and Particular Baptists)
+    - Quakers (Religious Society of Friends)
+    - Moravian Church (Unitas Fratrum)
+    - Waldensians
+  - Methodism
+    - Methodist Church of Great Britain
+  - Salvation Army
+- Historical Christian heterodox movements
+  - Catharism (Albigensian)
+  - Lollardy
+
+### Judaism
+- Ashkenazi (Rhineland and Franco-German lineages)
+  - Orthodox (United Kingdom, France, Germany)
+  - Reform and Liberal Judaism (Wissenschaft des Judentums lineage)
+  - Masorti (Conservative)
+- Western Sephardi (Portuguese and Spanish communities in Amsterdam, London, Bordeaux)
+
+### Pre-Christian European religions (historical)
+- Celtic polytheism
+  - Gaulish temple and druidic traditions
+  - Insular Celtic (Irish and Brythonic)
+- Germanic and Norse polytheism
+  - Continental Germanic
+  - Anglo-Saxon
+  - Old Norse
+- Roman state religion
+  - Civic priestly colleges (Pontifices, Augures, Vestals)
+  - Imperial cult
+- Basque pre-Christian mythology and household traditions
+
+### Modern Paganism (Neopaganism)
+- Wicca
+  - Gardnerian
+  - Alexandrian
+- Modern Druidry
+  - Order of Bards, Ovates and Druids (OBOD)
+  - British Druid Order
+- Heathenry (Ásatrú and Forn Siðr)
+- Religio Romana (modern reconstructionism)
+
+### Western Esotericism and Occult Lineages
+- Rosicrucianism
+  - AMORC
+  - Lectorium Rosicrucianum
+- Hermetic Order of the Golden Dawn
+  - Ordo Templi Orientis (Thelema)
+- Anthroposophy (Rudolf Steiner)
+- Martinism
+- Kardecist Spiritism (Allan Kardec, France)
+
+### Islam (Western European)
+- Sunni (Maliki, Hanafi, Shafi'i diaspora communities)
+- Shia (Twelver and Ismaili communities)
+- Ahmadiyya Muslim Community (Western European missions)
+
+
 
 # Historical Context
 
 ## Timeline
 - 400000 BCE: Deep inside the Sima de los Huesos ("Pit of Bones") shaft at Atapuerca in northern Spain, *Homo heidelbergensis* groups deposit at least 28 corpses alongside a single pristine red quartzite handaxe ("Excalibur"), representing the earliest suspected ritual deposition of the dead.
 
-- 175000 BCE: Deep inside Bruniquel Cave in southwestern France, over 330 meters from natural daylight, Neanderthals break and arrange ~400 stalagmite pieces into two large ring structures bearing traces of controlled fire, demonstrating non-utilitarian subterranean ceremonial architecture.
+- 175000 BCE: Deep inside Bruniquel Cave in southwestern France, over 330 meters from natural daylight, Neanderthals break and arrange ~400 stalagmite pieces into two large ring structures bearing traces of controlled fire, demonstrating ceremonial architecture.
 
 - 100000 BCE: Excavations at Qafzeh Cave and Skhul Cave in northern Israel uncover intentional burials of early *Homo sapiens* sprinkled with red ochre pigment and accompanied by perforated marine shells and deer antlers, indicating symbolic preparation for an afterlife.
 
