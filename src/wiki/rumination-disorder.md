@@ -1,0 +1,87 @@
+---
+title: Rumination Disorder
+---
+
+# History
+
+## Timeline
+- 350 BCE: Greek philosopher Aristotle describes cud-chewing in horned animals inside *Historia Animalium*, supplying the comparison later applied to effortless human food regurgitation.
+- 1618 CE: Italian anatomist Girolamo Fabricius ab Aquapendente publishes the first clinical description of human rumination in Padua after examining two patients who brought swallowed food back to the mouth without nausea.
+- 1687 CE: Swiss physician Johann Conrad Peyer publishes *Merycologia* in Basel, cataloging human *merycism* cases and debating whether sufferers possessed divided stomachs.
+- 1785 CE: Scottish physician William Cullen groups effortless post-meal regurgitation inside gastric neuroses in Edinburgh, separating it from violent vomiting.
+- 1812 CE: French physiologist François Magendie observes abdominal-wall compression during regurgitation experiments in Paris, challenging claims that the stomach alone expelled food upward.
+- 1846 CE: French physician Charles-Édouard Brown-Séquard records self-observation notes on effortless postprandial regurgitation in Paris without sour retching.
+- 1882 CE: German physician Wilhelm Leube describes adult *Rumination* in Erlangen, noting patients frequently re-chewed and re-swallowed recognizable food within minutes of eating.
+- 1895 CE: German physician Ismar Boas documents intact esophageal anatomy in adult ruminators in Berlin, confirming functional coordination rather than pouch obstruction.
+- 1907 CE: German pediatrician M. Maas publishes early infant-rumination hospital reports in Berlin describing malnourished babies who arched their backs and rhythmically sucked fingers to trigger regurgitation.
+- 1911 CE: American pediatrician Charles Gilmore Kerley describes infant rumination in New York City wards, documenting severe dehydration and weight loss before thickened cereal feeds were tried.
+- 1919 CE: Pediatricians in Boston and Vienna note that prolonged social isolation inside hospital cribs worsened repetitive infant regurgitation.
+- 1924 CE: Pediatrician Julius H. Hess introduces thickened farina feedings and upright holding after meals in Chicago to reduce effortless infant regurgitation.
+- 1952 CE: American Psychiatric Association publishes *DSM-I* in Washington, D.C. without a standalone rumination disorder diagnosis, folding infant regurgitation into supplementary feeding terms.
+- 1955 CE: Pediatric psychiatrists Julius B. Richmond, Evelyn Eddy, and Morris Green publish *Rumination: A Psychosomatic Syndrome of Infancy* in *Pediatrics*, linking infant regurgitation to disrupted caregiver holding.
+- 1959 CE: Pediatricians in Baltimore report rapid cessation of infant rumination when dedicated nurses held and played warmly with hospitalized infants before and after meals.
+- 1965 CE: Behavior analysts Peter J. Lang and Barbara G. Melamed publish *Avoidance Conditioning Therapy of an Infant with Chronic Ruminative Vomiting* in the *Journal of Abnormal Psychology*, reporting rapid weight gain in a life-threatening nine-month-old case.
+- 1968 CE: American Psychiatric Association publishes *DSM-II* in Washington, D.C., listing *rumination* under *feeding disturbance* within *special symptoms*.
+- 1968 CE: Behavior analysts John C. Wright and colleagues test social attention and holding schedules in infant wards to replace aversive shock protocols.
+- 1971 CE: American psychologist Thomas R. Linscheid and colleagues test lemon-juice squirts as a milder deterrent for life-threatening infant rumination before non-aversive satiation methods replaced them.
+- 1974 CE: Behavior analysts Edward G. Carr and colleagues evaluate satiation feeding—offering generous meal portions until fullness—to reduce post-meal regurgitation in institutionalized adults.
+- 1975 CE: World Health Organization publishes *ICD-9* in Geneva listing *rumination* inside *special symptoms or syndromes not elsewhere classified*.
+- 1976 CE: Gastroenterologist Sidney Cohen and colleagues record esophageal pressure waves in Philadelphia showing absence of classic retching patterns during effortless regurgitation.
+- 1977 CE: *DSM-III* Task Force members draft infant diagnostic criteria requiring repeated regurgitation without nausea or gastrointestinal illness for at least one month following normal functioning.
+- 1978 CE: Behavior analysts Robert G. Rast, James M. Johnston, and colleagues confirm at the University of Florida that unrestricted high-volume meals sharply reduced chronic rumination in institutionalized residents.
+- 1979 CE: Pediatricians publish clinical guidelines separating benign infant gastroesophageal reflux from active tongue-thrusting rumination behavior.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., formally establishing *Rumination Disorder of Infancy* under *Eating Disorders* within disorders first evident in infancy, childhood, or adolescence.
+- 1981 CE: James M. Johnston and Robert G. Rast publish controlled satiation-feeding analyses in the *Journal of Applied Behavior Analysis*, showing oral-esophageal fullness cues lowered post-meal regurgitation.
+- 1982 CE: Gastroenterologists William J. Ravich and Thomas R. Hendrix document intact lower esophageal sphincter relaxation during voluntary regurgitation at Johns Hopkins Hospital in Baltimore.
+- 1984 CE: Gastroenterologist Michael Camilleri and Mayo Clinic colleagues begin studying adult patients misdiagnosed with refractory vomiting or gastroparesis who actually exhibit postprandial rumination.
+- 1985 CE: Psychologist Joel E. Richter and colleagues record simultaneous gastric pressure spikes preceding effortless food return in adults.
+- 1986 CE: Gastroenterologists W. M. Amarnath, T. L. Abell, and Juan-R. Malagelada publish *The Rumination Syndrome in Adults: A Recognizable Entity* in *Annals of Internal Medicine*, demonstrating characteristic manometric *R-waves*.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., retaining *Rumination Disorder of Infancy* with weight loss or failure to make expected weight gain required.
+- 1988 CE: Psychologist Anthony R. Cancellaro and behavior therapists test peanut-butter and chewy-food satiation alongside post-meal activity redirection in residential clinics.
+- 1989 CE: Mayo Clinic clinicians begin teaching adult rumination patients slow diaphragmatic breathing during and after meals to block involuntary abdominal-wall contraction.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, grouping *rumination* inside *Feeding disorder of infancy and childhood* without a separate adult code.
+- 1991 CE: Gastroenterologists note that adult rumination patients frequently chew and swallow regurgitated food discreetly in public while spitting it out only when alone.
+- 1991 CE: Clinical reviewers document dental enamel erosion, halitosis, and unexplained weight loss as common physical clues in unrecognized adolescent and adult rumination.
+- 1992 CE: Psychologists and gastroenterologists collaborate on biofeedback protocols displaying abdominal-wall muscle tension live on screen during test meals.
+- 1993 CE: Pediatric gastroenterologist Paul E. Hyman begins publishing adolescent rumination case series separating postprandial effortless return from cyclic vomiting syndrome.
+- 1993 CE: Behavioral medicine teams adapt Nathan H. Azrin's *habit reversal* framework to rumination by pairing awareness of epigastric fullness with competing diaphragmatic breathing.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C., shortening the category name from *Rumination Disorder of Infancy* to *Rumination Disorder* while keeping it inside childhood feeding disorders.
+- 1995 CE: Mayo Clinic gastroenterologists Thomas J. O'Brien, Michael D. Crowell, and Michael Camilleri publish outcome data showing diaphragmatic breathing habit reversal resolved or improved regurgitation in most adult patients.
+- 1997 CE: Pediatric gastroenterologists establish inpatient intensive rehabilitation teams combining diaphragmatic breathing, biofeedback, and progressive meal volume expansion for tube-fed adolescents with rumination.
+- 1999 CE: Rome II multinational gastroenterology committees publish formal adult and pediatric diagnostic criteria for *rumination syndrome* centered on effortless regurgitation within minutes of starting a meal.
+- 2000 CE: American Psychiatric Association publishes *DSM-IV-TR* in Washington, D.C., keeping *Rumination Disorder* inside *Feeding and Eating Disorders of Infancy or Early Childhood*.
+- 2001 CE: Gastroenterologist Ray E. Clouse and colleagues apply high-resolution esophageal manometry to map synchronized abdominal-wall contraction and upper esophageal sphincter opening.
+- 2003 CE: Mayo Clinic clinicians led by Amy E. Foxx-Orenstein and Michael Camilleri publish long-term outcomes confirming diaphragmatic breathing remains the cornerstone first-line treatment for rumination syndrome.
+- 2004 CE: Eating-disorder researchers document overlap between rumination disorder, bulimia nervosa, and anorexia nervosa, noting some patients use effortless regurgitation to avoid calorie retention.
+- 2006 CE: Rome III committees refine pediatric and adult *rumination syndrome* criteria, removing the requirement that regurgitation occur exclusively during wakefulness only after confirming absence during sleep.
+- 2007 CE: Belgian gastroenterologists Jan Tack, Ricard Farré, and Daniel Sifrim combine *high-resolution manometry with impedance* (*HRM-I*) in Leuven to capture retrograde bolus movement alongside gastric pressure spikes.
+- 2008 CE: Psychologist B. U. K. Li and pediatric motility teams publish clinical algorithms separating rumination syndrome from gastroparesis, achalasia, and cyclic vomiting syndrome.
+- 2009 CE: Dutch and Belgian researchers led by Albert J. Bredenoord and André J. P. M. Smout define objective *HRM-I* diagnostic thresholds distinguishing rumination episodes from supragastric belching.
+- 2010 CE: Psychologist Jennifer J. Thomas and Kamryn T. Eddy begin developing unified outpatient assessment interviews covering *Pica*, *ARFID*, and *Rumination Disorder* at Massachusetts General Hospital in Boston.
+- 2011 CE: Gastroenterologist Laurie Keefer and behavioral medicine teams at Northwestern University in Chicago publish step-by-step diaphragmatic breathing scripts tailored for postprandial fullness cues.
+- 2012 CE: *DSM-5* Eating Disorders Work Group recommends moving *Rumination Disorder* into a lifespan feeding and eating chapter and dropping the mandatory weight-loss criterion so normal-weight adults qualify.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C., placing *Rumination Disorder* inside *Feeding and Eating Disorders* across all ages, requiring repeated regurgitation for at least one month.
+- 2014 CE: Elizabeth Halland, Michael Camilleri, and Mayo Clinic investigators publish electromyography-guided biofeedback trials demonstrating patients learn to relax abdominal oblique muscles during meals.
+- 2015 CE: Jennifer J. Thomas and Helen B. Murray publish *Cognitive-Behavioral Therapy for Rumination Disorder* (*CBT-RD*) case protocols combining habit-reversal diaphragmatic breathing with exposure to fullness sensations.
+- 2016 CE: Rome IV committees update adult and pediatric *rumination syndrome* criteria, dropping mandatory cessation of regurgitation as a prerequisite for diagnosis and highlighting post-meal timing.
+- 2017 CE: Population screening studies in adults and adolescents report rumination syndrome prevalence near 0.8 to 3.1 percent, revealing widespread under-recognition in general clinics.
+- 2018 CE: World Health Organization releases *ICD-11* diagnostic definitions assigning *Rumination-regurgitation disorder* lifespan code *6B85* under *Feeding or eating disorders*.
+- 2018 CE: Helen B. Murray, Braden Kuo, Kamryn T. Eddy, and Jennifer J. Thomas publish *Cognitive-Behavioral Therapy for Rumination Disorder* outcomes in *Behavior Therapy* showing sharp drops in daily regurgitation frequency.
+- 2019 CE: Rachel Bryant-Waugh, Nadia Micali, Lucy Cooke, Elizabeth A. Lawson, Kamryn T. Eddy, and Jennifer J. Thomas publish validation data for the *Pica, ARFID, and Rumination Disorder Interview* (*PARDI*).
+- 2020 CE: Neurogastroenterology and behavioral clinics shift diaphragmatic breathing coaching and paced test-meal supervision onto home videoconference sessions during pandemic clinic closures.
+- 2021 CE: Elizabeth Halland, Yuri A. Saito, and Mayo Clinic teams publish randomized controlled trial results in *Clinical Gastroenterology and Hepatology* confirming EMG biofeedback outperforms sham feedback in reducing rumination events.
+- 2021 CE: Pediatric motility centers publish multidisciplinary protocols weaning adolescents off nasogastric tubes by pairing desensitization to gastric stretch with diaphragmatic breathing.
+- 2022 CE: American Psychiatric Association publishes *DSM-5-TR* in Washington, D.C., retaining *Rumination Disorder* criteria while clarifying differential boundaries against gastroesophageal reflux, gastroparesis, and purging in bulimia nervosa.
+- 2022 CE: World Health Organization brings *ICD-11* coding into official international use, aligning hospital coding of *6B85 Rumination-regurgitation disorder* with Rome IV motility clinics.
+- 2022 CE: Anja Hilbert, Ricarda Schmidt, and Leipzig researchers publish population epidemiology confirming *Rumination Disorder* occurs across children, adolescents, and adults with frequent co-occurring anxiety.
+- 2023 CE: Helen B. Murray, Jennifer J. Thomas, and Boston neurogastroenterology teams publish randomized feasibility data validating brief five-to-eight-session *CBT-RD* delivered via telehealth.
+- 2023 CE: European and North American motility guidelines recommend postprandial high-resolution impedance manometry when bedside history leaves rumination unclear, avoiding unnecessary anti-reflux surgery.
+- 2024 CE: Clinical consensus reviews warn against performing Nissen fundoplication on unrecognized rumination syndrome patients because abdominal straining disrupts surgical wraps and worsens gas-bloat pain.
+- 2024 CE: Wearable abdominal-band breathing sensors enter pilot outpatient trials giving patients gentle vibration cues to maintain slow diaphragmatic breaths during the first thirty minutes after eating.
+- 2024 CE: Eating-disorder assessment teams add direct questions about effortless re-chewing and re-swallowing to routine intakes so patients are not misclassified as hiding self-induced vomiting.
+- 2025 CE: Integrated psychogastroenterology clinics pair gastroenterologists, registered dietitians, and behavioral therapists to deliver *CBT-RD* alongside dental enamel protection guidance.
+- 2025 CE: Pediatric feeding clinics combine caregiver-paced meal routines, texture progression, and playful pinwheel or bubble breathing for school-age children with rumination disorder.
+- 2025 CE: Cross-cultural validation studies of *PARDI* confirm reliable separation of *Rumination Disorder* from *ARFID* and *Pica* across English, German, Spanish, and Dutch cohorts.
+- 2026 CE: Specialty neurogastroenterology and eating-disorder programs map *DSM-5-TR* *Rumination Disorder* directly onto *ICD-11* *6B85*, using diaphragmatic breathing habit reversal as universal first-line care.
+- 2026 CE: Pre-surgical reflux workups in academic medical centers routinely screen for postprandial abdominal-wall contraction and effortless regurgitation before approving esophageal procedures.
+- 2026 CE: Digital post-meal coaching apps guide patients through fifteen-minute paced diaphragmatic breathing timers and fullness-tolerance logs immediately after breakfast, lunch, and dinner.

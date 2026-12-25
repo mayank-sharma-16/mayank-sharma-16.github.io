@@ -1,5 +1,5 @@
 ---
-title: Asteroids — Behavioral & RL Telemetry
+title: Asteroids
 description: Playable Asteroids arcade game with wraparound physics, multi-size splitting asteroids, toggleable experimenter telemetry, session history, meta-scores, and charts.
 tags:
   - tools

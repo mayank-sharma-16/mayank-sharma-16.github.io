@@ -1,0 +1,133 @@
+---
+title: Subjects
+---
+
+- Biology
+  - Optogenetics
+
+- Economics
+  - Picoeconomics
+
+- Medicine
+  - Oncology
+
+- Psychology
+  - [[behaviorism|Behaviorism]]
+  - Behavioral Genetics
+  - Cognitivism
+  - [[epigenetics|epigenetics]]
+  - Existential
+  - Humanistic
+  - Industrial-Organizational (I-O) Psychology
+  - [[neuropsychology|Psychoneurology]]
+  - [[psychogastroenterology|Psychogastroenterology]]
+  - Psychoanalysis
+  - Psychodynamism
+  - Psychobiology
+    - Psychophysiology
+        - Psychoneurology
+        - [[psychoneuroendocrinology|Psychoneuroendocrinology]]
+        - Psychopharmacology
+            - [[psychoneuropharmacology|Psychoneuropharmacology]]
+                - Psychoreceptorology
+                - Psychotransmitterology
+                - Psychocircuitry Pharmacology
+            - Psychopharmacokinetics
+                - Psychoabsorption
+                - Psychodistribution
+                - Psychometabolism
+                - Psychoexcretion
+            - Psychopharmacodynamics
+                - Psychodose-Response
+                - Psychotolerance
+                - Psychowithdrawal
+            - Psychopharmacogenomics
+                - Psychopharmacogenetics
+                - Psychopharmacoepigenetics
+            - Clinical Psychopharmacology
+                - Psychotherapeutics (Pharmacological)
+                - Psychotoxicology
+                - Psychopolypharmacy
+            - Behavioral Psychopharmacology
+                - Psychodependence
+                - Psychoreinforcement Pharmacology
+            - Ethnopsychopharmacology
+            - Developmental Psychopharmacology
+                - Pediatric Psychopharmacology
+                - Geriatric Psychopharmacology
+        - [[psychoneuroimmunology|Psychoneuroimmunology]]
+            - Psychomicrobiology
+                - Psychobacteriology
+                    - [[psychogastroenterology|Psychogastroenterology]]
+                    - Psychoenterology
+                    - Psychohepatology
+                    - Psychooral Microbiology
+                    - Psychodermatological Microbiology
+                - Psychovirology
+                    - Psychoneurovirology
+                    - Psychoretrovirology
+                - Psychoparasitology
+                    - Psychoprotozoology
+                    - Psychohelminthology
+                - Psychomycology
+                    - Psychomycobiome Studies
+                - Psychobiotics
+                    - Psychoprobiotics
+                    - Psychoprebiotics
+                    - Psychosynbiotics
+                    - Psychopostbiotics
+                - Psychometabolomics (Microbial)
+                    - Psychoshort-Chain Fatty Acid Signaling
+                    - Psychotryptophan-Kynurenine Signaling
+                    - Psychoneuromicrobial Endotoxins
+                - Psychovagal Signaling
+                    - Psychoafferent Vagal Pathways
+                    - Psychoefferent Vagal Pathways
+                - Developmental Psychomicrobiology
+                    - Perinatal Psychomicrobiology
+                    - Geriatric Psychomicrobiology
+    - Psychocardiology
+    - Psychodermatology
+    - Psycho-oncology
+    - Psychonephrology
+    - Psychopulmonology
+    - Psychoevolution
+        - Psychoethology
+        - Psychogenetics
+        - Psychoepigenetics
+    - Psychodevelopment
+        - Psychogeriatrics
+    - Psychocognition
+    - Psycholinguistics
+    - Psychomathematics
+        - Psychometrics
+        - Psychocomputation
+        - Cyberpsychology
+    - Psychosociology
+    - Psychoculturology
+    - Psychoepidemiology
+    - Psychoecology
+        - Psychoarchitecture
+    - Psychoeconomics
+    - Psychopolitics
+    - Psycholegal Studies
+    - Psychopathology
+    - Psychodiagnostics
+    - Psychosomatic Medicine
+    - Psychotherapy
+
+- Religion, Spirituality, & Philosophy
+  - Buddhism
+  - Existentialism
+    - [[absurdism|Absurdism]]
+  - Hinduism
+    - Shaivism
+    - Shaktism
+  - Perennialism
+  - Phenomenology
+  - Pluralism
+  - Positivism
+  - Pragmatism
+  - Reductionism
+  - Sikhism
+  - Stoicism

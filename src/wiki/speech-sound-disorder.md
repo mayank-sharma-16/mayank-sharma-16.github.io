@@ -1,0 +1,87 @@
+---
+title: Speech Sound Disorder
+---
+
+# History
+
+## Timeline
+- 384 BCE: Greek physician Aristotle notes in *Problemata* that young children mispronounce *r* and *l* sounds because the tongue tip has not yet gained steady control.
+- 1653 CE: English mathematician John Wallis publishes *Grammatica Linguae Anglicanae* in Oxford, classifying English consonants by lip, tooth, and palate contact points to guide speech correction.
+- 1827 CE: German physician Philipp Karl Hartmann and Viennese clinicians use *dyslalia* to separate faulty articulation of speech sounds from stammering and tongue paralysis.
+- 1877 CE: German physician Adolf Kussmaul catalogs childhood sound substitutions and omissions (*Stammeln*) in Freiburg, distinguishing articulatory errors from aphasia.
+- 1886 CE: Paul Passy and fellow language teachers found the *International Phonetic Association* in Paris, creating symbols later adapted to transcribe atypical child speech.
+- 1891 CE: British physician W. B. Hadden introduces *idioglossia* in London to describe children whose systematic sound substitutions make their speech intelligible only to close siblings.
+- 1914 CE: Speech teacher Margaret Gray Blanton and Smiley Blanton establish early university speech-correction classes at the University of Wisconsin in Madison targeting lisps and consonant substitutions.
+- 1925 CE: Speech clinicians found the *American Academy of Speech Correction* (later *American Speech-Language-Hearing Association*) in New York City to standardize articulation clinic training.
+- 1931 CE: Psychologist Irene Poole begins longitudinal articulation testing at the University of Michigan in Ann Arbor, charting the typical age order in which English consonants stabilize.
+- 1937 CE: American neuropsychiatrist Samuel Torrey Orton describes childhood motor speech clumsiness (*developmental apraxia*) in New York City apart from muscle weakness.
+- 1939 CE: Charles Van Riper publishes *Speech Correction: Principles and Methods* in New York City, establishing ear training, isolation, syllable, word, and sentence drills for articulation therapy.
+- 1947 CE: Speech scientist Mildred Templin begins large-scale articulation norm testing at the University of Minnesota in Minneapolis across children aged three through eight.
+- 1952 CE: Roman Jakobson, C. Gunnar M. Fant, and Morris Halle publish *Preliminaries to Speech Analysis* in Cambridge, Massachusetts, defining binary *distinctive features* later applied to child sound errors.
+- 1952 CE: American Psychiatric Association publishes *DSM-I* in Washington, D.C. without a dedicated articulation disorder entry, placing childhood lisps under *special symptom reactions*.
+- 1954 CE: British neurologist C. Worster-Drought and colleagues describe congenital suprabulbar paresis in London, separating neuromuscular dysarthria from non-paretic speech errors.
+- 1957 CE: Mildred Templin publishes *Certain Language Skills in Children* at the University of Minnesota Press, supplying standard articulation mastery norms used across U.S. schools.
+- 1959 CE: Speech pathologist Eugene T. McDonald introduces sensory-motor *deep testing* in State College, Pennsylvania to check whether a child produces a target consonant accurately in specific neighboring-sound contexts.
+- 1962 CE: Speech clinician Nancy E. Wood and Muriel E. Morley publish clinical descriptions of *developmental articulatory dyspraxia* in Newcastle upon Tyne, noting inconsistent groping across repeated words.
+- 1968 CE: Noam Chomsky and Morris Halle publish *The Sound Pattern of English* in New York City, supplying generative phonological rule notation adopted by speech-language researchers.
+- 1968 CE: American Psychiatric Association publishes *DSM-II* in Washington, D.C., grouping childhood pronunciation errors under *speech disturbance* within special symptoms.
+- 1969 CE: Linguist David Stampe introduces *natural phonology* at the Chicago Linguistic Society meeting, framing child simplifications such as fronting and cluster reduction as innate processes children learn to suppress.
+- 1970 CE: Ronald Goldman and Macalyne Fristoe publish the *Goldman-Fristoe Test of Articulation* in Circle Pines, Minnesota, standardizing picture-naming elicitation of English consonants.
+- 1971 CE: Speech scientist Paula Menyuk and colleagues apply distinctive-feature matrices in Boston to show a single feature shift often explains multiple consonant substitutions at once.
+- 1971 CE: American clinicians Leija V. McReynolds and Kay Huston publish *A Distinctive Feature Analysis of Children's Misarticulations* in the *Journal of Speech and Hearing Disorders*, guiding clinicians to target shared features rather than one sound at a time.
+- 1972 CE: Speech pathologist Harris Winitz and Betty Bellerose publish auditory-discrimination experiments in Kansas City showing targeted listening contrasts speed sound correction.
+- 1973 CE: Speech pathologist Arthur H. Compton publishes generative phonological-rule analyses of child speech in *Journal of Speech and Hearing Disorders*, demonstrating rule-governed consistency behind seemingly garbled words.
+- 1974 CE: Speech clinicians Donald A. Rosenbek, Margaret L. Lemme, Margery B. Ahern, Elizabeth H. Harris, and Robert T. Wertz publish *integral stimulation* (*watch me, listen to me, say it with me*) cueing hierarchies in Madison, Wisconsin.
+- 1974 CE: Speech pathologist Barbara Williams Hodson begins testing pattern-focused phonological remediation in Illinois with highly unintelligible preschoolers.
+- 1975 CE: World Health Organization publishes *ICD-9* in Geneva coding childhood pronunciation impairments under *specific delays in development*.
+- 29-11-1975: U.S. President Gerald Ford signs the *Education for All Handicapped Children Act* (*Public Law 94-142*), funding public-school speech therapy for articulation and phonological impairments.
+- 1976 CE: Linguist David Ingram publishes *Phonological Disability in Children* in London, separating phonetic motor execution errors from rule-based phonemic organization deficits.
+- 1977 CE: Speech scientist Frederick F. Weiner and colleagues test *minimal pair* contrast therapy, showing children correct homonym collisions such as *tea* for *key* when listeners act confused.
+- 1977 CE: Speech pathologist Lawrence D. Shriberg begins acoustic and transcription studies at the University of Wisconsin–Madison classifying child speech errors into diagnostic subtypes.
+- 1978 CE: Speech scientist Mary Louise Edwards and Lawrence D. Shriberg expand clinical *narrow phonetic transcription* symbols in Madison to capture dentalized sibilants and nasal emission.
+- 1978 CE: Linguist Marlys A. Macken and David Barton measure voice-onset time acoustically in young children at Stanford University, revealing *covert contrasts* where adults hear identical stops.
+- 1979 CE: Frederick F. Weiner publishes *Phonological Process Analysis* in Baltimore, supplying picture probes targeting stopping, gliding, fronting, and final-consonant deletion.
+- 1979 CE: British speech therapists Pamela Grunwell and colleagues develop clinical phonological profiling charts in Leicester to map a child's consonant system against adult targets.
+- 1979 CE: Speech scientist Judith A. Gierut begins doctoral research with Daniel A. Dinnsen at Indiana University in Bloomington probing how implicational sound laws predict generalization.
+- 1979 CE: Speech clinicians in Toronto and Boston introduce electropalatography sensors embedded in custom dental plates to show tongue-palate contact live during stubborn *s* and *r* therapy.
+- 1979 CE: School speech-language pathologists adopt stimulability probes before therapy placement to separate sounds emerging spontaneously from patterns requiring direct instruction.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., establishing *Developmental Articulation Disorder* as a formal diagnosis under specific developmental disorders.
+- 1981 CE: Frederick F. Weiner publishes *Treatment of Phonological Disability Using the Method of Meaningful Minimal Contrast* in the *Journal of Speech and Hearing Disorders*, demonstrating rapid generalization across word positions.
+- 1982 CE: Lawrence D. Shriberg and Joan Kwiatkowski publish *Phonological Disorders III: A Procedure for Assessing Severity of Involvement* in the *Journal of Speech and Hearing Disorders*, introducing *Percentage of Consonants Correct* (*PCC*).
+- 1983 CE: Barbara Williams Hodson and Elaine Pagel Paden publish *Targeting Intelligible Speech* in San Diego, introducing the *cycles approach* rotating phonological patterns every few hours without waiting for mastery.
+- 1985 CE: British speech therapist Pamela Grunwell publishes *Phonological Assessment of Child Speech* (*PACS*) in Windsor, England, standardizing clinical system and process worksheets.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., retaining *Developmental Articulation Disorder* while noting frequent overlap with expressive language delay.
+- 1987 CE: Judith A. Gierut, Mary Elbert, and Daniel A. Dinnsen publish implicational-learning trials in the *Journal of Speech and Hearing Research*, showing teaching less-known sounds triggers broader system change.
+- 1989 CE: Judith A. Gierut publishes *Maximal Opposition Approach to Phonological Treatment* in the *Journal of Speech and Hearing Disorders*, pairing two unknown sounds differing across multiple features to spark system-wide reorganization.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, listing *Specific speech articulation disorder* under specific developmental disorders of speech and language.
+- 1991 CE: Speech scientist Ann Bosma Smit, Linda Hand, J. Joseph Freilinger, John E. Bernthal, and Ann Bird publish the Iowa–Nebraska articulation norms in the *Journal of Speech and Hearing Research* across nearly one thousand children.
+- 1992 CE: Judith A. Gierut publishes *The Conditions and Course of Clinically Induced Phonological Change* in the *Journal of Speech and Hearing Research*, showing empty-set maximal contrasts outperform minimal pairs in select children.
+- 1993 CE: Lawrence D. Shriberg introduces the *Speech Disorders Classification System* (*SDCS*) in Madison, separating speech delay, residual errors, motor speech disorders, and childhood apraxia of speech.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C., renaming *Developmental Articulation Disorder* to *Phonological Disorder*.
+- 1995 CE: Edythe A. Strand begins formalizing *Dynamic Temporal and Tactile Cueing* (*DTTC*) at the Mayo Clinic in Rochester, Minnesota for severe childhood apraxia of speech using simultaneous shaping and faded cues.
+- 1996 CE: Judith A. Gierut, Michele L. Morrisette, Jessica A. Hughes, and Stacie Rowland demonstrate in the *Journal of Speech and Hearing Research* that targeting later-acquired consonant clusters yields wider generalization than early singletons.
+- 1997 CE: Lawrence D. Shriberg, Dorothy Aram, and Joan Kwiatkowski publish foundational diagnostic markers for *developmental apraxia of speech* in the *Journal of Speech, Language, and Hearing Research*, highlighting inappropriate lexical stress.
+- 1998 CE: Speech scientist Caroline Bowen and Linda Cupples introduce *Parents and Children Together* (*PACT*) in Sydney, combining phonological contrast therapy with parent-delivered auditory bombardment.
+- 1999 CE: Lawrence D. Shriberg, J. Bruce Tomblin, and Jane L. McSweeny report 3.8 percent prevalence of speech delay in six-year-old U.S. children alongside elevated comorbidity with language impairment.
+- 2000 CE: Speech scientists Edwin Maas, Donald A. Robin, and Shannon N. Austermann Hula begin applying *principles of motor learning*—variable practice and delayed low-frequency feedback—to childhood apraxia of speech.
+- 2002 CE: Australian speech pathologist Barbara Dodd publishes differential-diagnosis subtypes in Brisbane splitting phonological delay, consistent atypical phonological disorder, inconsistent phonological disorder, and articulation disorder.
+- 2004 CE: Edythe A. Strand and Angela Decke publish clinical case outcomes confirming *Dynamic Temporal and Tactile Cueing* improves speech intelligibility in young children with severe apraxia.
+- 2005 CE: Barbara Dodd, Alison Holm, Zhu Hua, and Sharon Crosbie publish *Core Vocabulary* therapy trials in *International Journal of Language & Communication Disorders*, training consistent production of fifty functional words in inconsistent phonological disorder.
+- 2006 CE: Sharon Crosbie, Alison Holm, and Barbara Dodd demonstrate in randomized comparisons that matching core-vocabulary versus contrast therapy to diagnostic subtype outperforms mismatched treatment.
+- 2007 CE: American Speech-Language-Hearing Association issues its landmark technical report and position statement adopting *Childhood Apraxia of Speech* (*CAS*) and identifying inconsistent errors, lengthened coarticulatory transitions, and inappropriate prosody as core features.
+- 2008 CE: Edwin Maas, Donald A. Robin, Shannon N. Austermann Hula, Skott E. Freedman, Gabriele Wulf, Kirrie J. Ballard, and Raymond A. Schmidt publish motor-learning review benchmarks in the *American Journal of Speech-Language Pathology*.
+- 2009 CE: Speech scientist Tara McAllister Byun begins ultrasound visual biofeedback trials in New York City displaying real-time tongue-root shape on screen to remediate persistent *r* distortions.
+- 2010 CE: Sharynne McLeod and Elise Baker publish international survey and assessment benchmarks in Bathurst, Australia harmonizing cross-linguistic consonant acquisition across twenty-seven languages.
+- 2012 CE: Sharynne McLeod, Linda J. Harrison, and Jane McCormack validate the seven-item *Intelligibility in Context Scale* (*ICS*) to rate how well parents, teachers, and strangers understand a child's speech.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C., renaming *Phonological Disorder* to *Speech Sound Disorder* under *Communication Disorders* to cover both phonetic articulation and phonological organization deficits.
+- 2014 CE: Tara McAllister Byun, Elaine R. Hitchcock, and Michelle T. Swartz publish controlled trials demonstrating ultrasound tongue-shape biofeedback resolves treatment-resistant American English *r* errors.
+- 2015 CE: Patricia McCabe, Donna C. Thomas, and Elizabeth Murray publish the first randomized controlled trial in *Pediatrics* showing *Rapid Syllable Transition Treatment* (*ReST*) using multisyllabic nonwords improved speech accuracy and prosody in childhood apraxia of speech.
+- 2017 CE: Lawrence D. Shriberg, Edythe A. Strand, Marios Fourakis, Kathy J. Jakielski, Sheryl D. Hall, Heather B. Karlsson, Heather L. Mabie, Jane L. McSweeny, Christie M. Tilkens, and David L. Wilson validate the *Pause Marker* diagnostic index separating childhood apraxia of speech from speech delay.
+- 2018 CE: Sharynne McLeod and Kate Crowe publish a cross-linguistic review of sixty-four studies across twenty-seven languages in the *American Journal of Speech-Language Pathology* updating consonant acquisition milestones.
+- 2018 CE: World Health Organization releases *ICD-11* diagnostic rules introducing *Developmental speech sound disorder* aligned with *DSM-5* lifespan communication categories.
+- 2019 CE: Holly L. Storkel, Kelly A. Morrisette, and collaborators publish clinical dosing benchmarks for *complexity approach* cluster targets specifying optimal trial counts per session.
+- 2020 CE: Speech-language pathologists transition articulation, minimal-pair, and *ReST* drills onto telepractice platforms using shared digital card decks and acoustic feedback apps during school closures.
+- 2021 CE: Angela T. Morgan, Miya St John, and Melbourne genetics teams expand genome sequencing cohorts in severe childhood apraxia of speech, confirming monogenic variants across more than thirty neurodevelopmental genes.
+- 2022 CE: Tara McAllister, Elaine R. Hitchcock, and multi-site U.S. collaborators publish randomized trial findings comparing ultrasound visual biofeedback against traditional motor therapy for persistent *r* distortions (*Challenge R*).
+- 2024 CE: Speech-language assessment guidelines enforce dialect-contrastive scoring separating African American English, Spanish-influenced English, and regional phonological rules from true speech sound disorder.
+- 2026 CE: Pediatric speech clinics integrate ultrasound tongue biofeedback, *DTTC* and *ReST* motor protocols, maximal-opposition phonological cycles, and accent-audited acoustic screening tools under individualized speech plans.

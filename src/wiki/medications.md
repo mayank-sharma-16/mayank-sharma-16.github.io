@@ -4,9 +4,17 @@ title: Medications
 
 # List
 
-## Antidepressants
+## Concepts
+- [[activation-threshold|Activation Threshold]]
 
-### Atypical
+## Examples
+
+### Analgesics
+- [[acetanilide|Acetanilide]]
+
+### Antidepressants
+
+#### Atypical
 - Gepirone (Exxua)
 - Mirtazapine (Remeron)
 - Nefazodone (Serzone)
@@ -14,31 +22,31 @@ title: Medications
 - Vilazodone (Viibryd)
 - Vortioxetine (Trintellix)
 
-### Monoamine Oxidase Inhibitors (MAOIs)
+#### Monoamine Oxidase Inhibitors (MAOIs)
 - Isocarboxazid (Marplan)
 - Phenelzine (Nardil)
 - Selegiline transdermal (Emsam)
 - Tranylcypromine (Parnate)
 
-### NaSSAs 
+#### NaSSAs 
 - Mianserin
 - Mirtazapine (Remeron)
 
-### NDRIs
+#### NDRIs
 - Bupropion (Wellbutrin, Zyban)
 
-### Neurosteroid
+#### Neurosteroid
 - Brexanolone (Zulresso)
 - Dextromethorphan/bupropion (Auvelity)
 - Esketamine (Spravato)
 - Gepirone (Exxua)
 - Zuranolone (Zurzuvae)
 
-### SARIs
+#### SARIs
 - Nefazodone (Serzone)
 - Trazodone (Desyrel)
 
-### SSRIs
+#### SSRIs
 - Citalopram (Celexa)
 - Escitalopram (Lexapro)
 - Fluoxetine (Prozac)
@@ -46,14 +54,14 @@ title: Medications
 - Paroxetine (Paxil)
 - Sertraline (Zoloft)
 
-### SNRIs
+#### SNRIs
 - Desvenlafaxine (Pristiq)
 - Duloxetine (Cymbalta)
 - Levomilnacipran (Fetzima)
 - Milnacipran (Savella) 
 - Venlafaxine (Effexor XR)
 
-### TCAs & TeCAs (Tricyclic & Tetracyclic Antidepressants)
+#### TCAs & TeCAs (Tricyclic & Tetracyclic Antidepressants)
 - Amitriptyline (Elavil)
 - Amoxapine
 - Clomipramine (Anafranil)
@@ -67,9 +75,9 @@ title: Medications
 
 
 
-## Antipsychotics
+### Antipsychotics
 
-### First-Generation (Typical)
+#### First-Generation (Typical)
 - Chlorpromazine (Thorazine)
 - Fluphenazine (Prolixin)
 - Haloperidol (Haldol)
@@ -81,7 +89,7 @@ title: Medications
 - Thiothixene (Navane)
 - Trifluoperazine (Stelazine)
 
-### Second-Generation (Atypical)
+#### Second-Generation (Atypical)
 - Aripiprazole (Abilify)
 - Asenapine (Saphris, Secuado)
 - Brexpiprazole (Rexulti)
@@ -99,24 +107,24 @@ title: Medications
 - Xanomeline/trospium (Cobenfy)
 - Ziprasidone (Geodon)
 
-## Anxiolytics 
+### Anxiolytics 
 
-### Alpha-1 Adrenergic Agonists
+#### Alpha-1 Adrenergic Agonists
 - Doxazosin (Cardura)
 - Prazosin (Minpress)
 
-### Alpha-2 Adrenergic Agonists
+#### Alpha-2 Adrenergic Agonists
 - Clonidine (Catapres, Kapvay)
 - Guanfacine (Tenex, Intuniv)
 - Lofexidine (Lucemyra)
 
-### Antihistamines
+#### Antihistamines
 - Hydroxyzine (Vistaril, Atarax)
 
-### Azapirones
+#### Azapirones
 - Buspirone (BuSpar)
 
-### Benzodiazepines
+#### Benzodiazepines
 - Alprazolam (Xanax)
 - Chlordiazepoxide (Librium)
 - Clobazam (Onfi)
@@ -132,15 +140,15 @@ title: Medications
 - Temazepam (Restoril)
 - Triazolam (Halcion)
 
-### Beta-Adrenergic Antagonists (Beta-Blockers)
+#### Beta-Adrenergic Antagonists (Beta-Blockers)
 - Atenolol (Tenormin)
 - Metoprolol (Lopressor)
 - Propanolol (Inderal)
 
-### Gabapentinoids
+#### Gabapentinoids
 - Pregabalin (Lyrica)
 
-### Non-Benzodiazepines
+#### Non-Benzodiazepines
 - Buspirone (BuSpar)
 - Clonidine (Catapres)
 - Hydroxyzine (Vistaril, Atarax)
@@ -148,22 +156,22 @@ title: Medications
 - Pregabalin (Lyrica)
 - Propranolol (Inderal)
 
-## Cognitive Enhancers
-### Cholinesterase Inhibitors
+### Cognitive Enhancers
+#### Cholinesterase Inhibitors
 - Donepezil (Aricept)
 - Galantamine (Razadyne)
 - Rivastigmine (Exelon)
 
-### NMDA Receptor Antagonists
+#### NMDA Receptor Antagonists
 - Memantine (Namenda)
 
-## Mood Stabilizers 
+### Mood Stabilizers 
 
-### Lithium 
+#### Lithium 
 - Lithium carbonate (Lithobid)
 - Lithium citrate
 
-### Anticonvulsant
+#### Anticonvulsant
 - Carbamazepine (Tegretol, Equetro)
 - Divalproex sodium / Valproic acid (Depakote)
 - Gabapentin (Neurontin)
@@ -171,54 +179,54 @@ title: Medications
 - Oxcarbazepine (Trileptal)
 - Topiramate (Topamax)
 
-## Neuromuscular Agents
+### Neuromuscular Agents
 
-### Anticholinergics
+#### Anticholinergics
 - Benztropine (Cogentin)
 - Biperiden
 - Diphenhydramine (Benadryl)
 - Trihexyphenidyl (Artane)
 
-### VMAT2 Inhibitors
+#### VMAT2 Inhibitors
 - Deutetrabenazine (Austedo)
 - Tetrabenazine (Xenazine)
 - Valbenazine (Ingrezza)
 
-### Dopamine Agonists
+#### Dopamine Agonists
 - Amantadine (Gocovri)
 
-## Opioid and Nicotine Modulators
+### Opioid and Nicotine Modulators
 
-## Sedative-Hypnotics
+### Sedative-Hypnotics
 
-### Non-Benzodiazepines
+#### Non-Benzodiazepines
 - Eszopiclone (Lunesta)
 - Zaleplon (Sonata)
 - Zolpidem (Ambien, Edluar, Intermezzo)
 
-## Stimulants
+### Stimulants
 
-### Amphetamines
+#### Amphetamines
 - Amphetamine sulfate (Evekeo)
-- Amphetamine/dextroamphetamine (Adderall, Mydayis)
+- Amphetamine/dextroamphetamine ([[adderall|Adderall]], Mydayis)
 - Dexmethylphenidate (Focalin)
 - Dextroamphetamine (Dexedrine, Zenzedi)
 - Lisdexamfetamine (Vyvanse)
 - Methamphetamine (Desoxyn)
 
-### Phenidates
+#### Phenidates
 - Dexmethylphenidate (Focalin)
 - Methylphenidate (Ritalin, Concerta, Daytrana, Jornay PM, Quillivant)
 - Serdexmethylphenidate/dexmethylphenidate (Azstarys)
 
 
-## Wakefulness Agents
+### Wakefulness Agents
 
-### Non-Stimulant Norepinephrine Reuptake Inhibitors
+#### Non-Stimulant Norepinephrine Reuptake Inhibitors
 - Atmoxetine (Strattera)
 - Viloxazine (Qelbree)
 
-### Eugeroics
+#### Eugeroics
 - Armodafinil (Nuvigil)
 - Modafinil (Provigil)
 - Pitolisant (Wakix)
@@ -226,17 +234,17 @@ title: Medications
 - Solriamfetol (Sunosi)
 
 
-### Opioid Agonists
+#### Opioid Agonists
 - Buprenorphine (Subutex, Sublocade, Brixadi)
 - Buprenorphine/naloxone (Suboxone, Zubsolv)
 - Methadone (Dolophine, Methadose)
 
-### Opioid Antagonists
+#### Opioid Antagonists
 - Nalmefene (Selincro)
 - Naloxone (Narcan)
 - Naltrexone (ReVia, Vivitrol)
 
-### Nicotinic Acetylcholine Receptor Agonists
+#### Nicotinic Acetylcholine Receptor Agonists
 - Cytisine 
 - Nicotine (Nicorette, NicoDerm)
 - Varenicline (Chantix)

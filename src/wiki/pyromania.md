@@ -1,0 +1,87 @@
+---
+title: Pyromania
+---
+
+# History
+
+## Timeline
+- 1815 CE: German physician Ernst Platner introduces *amentia occulta* in Leipzig to argue that sudden, seemingly motiveless firesetting by young servants can stem from hidden mental disturbance.
+- 1824 CE: German physician Adolph Henke proposes a developmental *Feuerlust* (*fire-craving*) tied to delayed puberty in Bavarian legal-medicine treatises.
+- 1833 CE: French alienist Charles Chrétien Henri Marc coins *pyromanie* in the *Annales d'hygiène publique et de médecine légale* in Paris to describe an irresistible, motiveless urge to set fires.
+- 1838 CE: French alienist Jean-Étienne Dominique Esquirol includes *monomanie incendiaire* inside *Des maladies mentales* in Paris, separating impulsive firesetting from arson for profit or revenge.
+- 1844 CE: Prussian medical authorities revoke automatic puberty-based *Feuerlust* exemptions after physician Johann Ludwig Casper argues that young arsonists act from anger, homesickness, or grievance.
+- 1855 CE: American psychiatrist Isaac Ray cites *pyromania* inside *A Treatise on the Medical Jurisprudence of Insanity* in Boston, debating partial insanity before skeptical criminal courts.
+- 1861 CE: German psychiatrist Wilhelm Griesinger rejects standalone *pyromania* in Berlin, arguing that pathological firesetting arises inside melancholia, epilepsy, or intellectual disability.
+- 1884 CE: British psychiatrist Henry Maudsley notes in London that juries struggle to distinguish impulsive tension-relieving firesetting from concealed spite.
+- 1899 CE: German psychiatrist Emil Kraepelin classifies impulsive firesetting among *impulsive insanity* syndromes in Heidelberg rather than an independent disease entity.
+- 1905 CE: Sigmund Freud links fire fascination and childhood bedwetting to urethral ambition inside *Drei Abhandlungen zur Sexualtheorie* published in Leipzig and Vienna.
+- 1914 CE: Austrian analyst Wilhelm Stekel publishes clinical case interpretations in Vienna treating repetitive firesetting as symbolic discharge of thwarted sexual tension.
+- 1924 CE: German forensic psychiatrist Karl Jaspers reviews arson case files in Heidelberg, emphasizing careful biographical inquiry into pre-fire mood states rather than broad instinct labels.
+- 1932 CE: Sigmund Freud publishes *Zur Gewinnung des Feuers* (*The Acquisition of Power over Fire*), expanding psychoanalytic theories tying fire urges to instinctual renunciation.
+- 1940 CE: American psychiatrist Helen Yarnell publishes *Firesetting in Children* in the *American Journal of Orthopsychiatry*, reviewing sixty Bellevue Hospital cases and noting acute anxiety and family disruption.
+- 1951 CE: Psychiatrists Nolan D. C. Lewis and Helen Yarnell publish *Pathological Firesetting (Pyromania)* in New York City, reviewing over one thousand arson files and finding true motiveless pyromania rare.
+- 1952 CE: American Psychiatric Association publishes *DSM-I* in Washington, D.C. without a standalone pyromania entry, placing compulsive firesetting under *supplementary terms* within psychoneurotic reactions.
+- 1956 CE: British psychiatrist Denis Hill and forensic clinicians record electroencephalograms in London arson referrals to rule out temporal-lobe automatisms.
+- 1963 CE: American psychiatrist John M. Macdonald publishes *The Threat to Kill* in the *American Journal of Psychiatry*, proposing the later-disputed triad pairing childhood firesetting, enuresis, and animal cruelty.
+- 1966 CE: Psychiatrists Irving Kaufman, Lora W. Heims, and David E. Reiser report family-interview studies of juvenile firesetters in Boston separating anxious curiosity from angry retaliation.
+- 1968 CE: American Psychiatric Association publishes *DSM-II* in Washington, D.C., omitting pyromania as a separate disorder code.
+- 1971 CE: British psychiatrist Keith Soothill and T. C. N. Gibbens initiate twenty-year criminal-record follow-ups of convicted arsonists in England and Wales tracking recidivism rates.
+- 1973 CE: American behavior therapists test *covert sensitization* scripts pairing imagined match-striking urges with imagined smoke suffocation and arrest.
+- 1974 CE: Psychiatrist George A. Mavromatis and forensic reviewers in North America document that most referred firesetters act from anger, intoxication, or concealment rather than tension relief.
+- 1975 CE: World Health Organization publishes *ICD-9* in Geneva without a standalone pyromania category, grouping pathological firesetting under *other impulse disorders*.
+- 1976 CE: American psychologist Kenneth R. Fineman begins developing multi-factor firesetting assessment interviews in California linking historical crisis, immediate triggers, and fire reinforcement.
+- 1977 CE: *DSM-III* Task Force members draft strict exclusion rules barring *Pyromania* whenever fires are set for monetary gain, ideological protest, revenge, concealment of crime, or delusional command.
+- 1978 CE: Behavior therapists test *satiation* protocols in supervised clinics instructing juvenile firesetters to strike matches repeatedly under strict fatigue and boredom conditions until urges drop.
+- 1979 CE: Forensic psychiatrist Emanuel Tanay and colleagues publish courtroom guidelines distinguishing rare tension-driven pyromania from opportunistic insurance fraud.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., formally establishing *Pyromania* under *Disorders of Impulse Control Not Elsewhere Classified*.
+- 1980 CE: Psychologist Kenneth R. Fineman publishes *Firesetting in Childhood and Adolescence* in *Psychiatric Clinics of North America*, separating curiosity firesetters from crisis and delinquent firesetters.
+- 1982 CE: British forensic psychiatrist John M. Bradford publishes Canadian hospital evaluations of thirty-four arsonists confirming severe personality and substance comorbidity alongside rare pure pyromania.
+- 1984 CE: Psychologist David J. Kolko and Alan E. Kazdin launch structured firesetting assessment and fire-safety education studies at Western Psychiatric Institute and Clinic in Pittsburgh.
+- 1985 CE: David J. Kolko and Alan E. Kazdin publish *Aggression and Firesetting in Children and Adolescents* in the *Journal of Child Psychology and Psychiatry*, distinguishing curious experimentation from angry, repetitive firesetting.
+- 1986 CE: Psychologists Henry F. Jackson, Clive R. Hollin, and Susan Glass publish the *functional analysis model* of recidivistic arson in England, framing fire as a maladaptive tool for gaining attention, warmth, or relief when verbal coping fails.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., tightening *Pyromania* to require deliberate, purposeful firesetting on more than one occasion plus fascination with fire and its situational contexts.
+- 1989 CE: David J. Kolko and Alan E. Kazdin publish the *Firesetting Risk Interview* in Pittsburgh to quantify fire interest, match access, parental supervision, and anger triggers.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, establishing *Pathological fire-setting (pyromania)* as a standalone diagnosis under *Habit and impulse disorders*.
+- 1991 CE: David J. Kolko publishes controlled treatment comparisons in Pittsburgh showing structured fire-safety skills training and cognitive-behavioral coping outperformed brief home visits in young firesetters.
+- 1992 CE: World Health Organization implements *ICD-10* clinical coding across member states, defining pyromania around multiple motiveless fires paired with intense pre-act tension and fascination.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C., updating *Pyromania* phrasing to *pleasure, gratification, or relief* when setting fires or witnessing or participating in their aftermath.
+- 1995 CE: Kenneth R. Fineman publishes his expanded *Dynamic-Behavior Model* of firesetting in the *American Journal of Forensic Psychology*, mapping historical predisposition, environmental reinforcers, and cognitive fire scripts.
+- 1996 CE: Forensic psychiatrist Jeffrey L. Geller publishes clinical reviews in Worcester, Massachusetts documenting communicative firesetting among hospitalized psychiatric patients lacking verbal advocacy channels.
+- 1998 CE: Psychiatrists Susan L. McElroy and Paul E. Keck Jr. include pyromania inside affective and impulse-control spectrum reviews in Cincinnati, noting frequent co-occurring mood and substance disorders.
+- 1999 CE: Forensic researchers in Sweden and Finland publish national court-ordered psychiatric evaluations showing fewer than three percent of evaluated arsonists meet full *DSM-IV* criteria for pyromania.
+- 2000 CE: American Psychiatric Association publishes *DSM-IV-TR* in Washington, D.C., retaining all six *Pyromania* criteria unchanged while noting its rarity in forensic settings.
+- 2001 CE: David J. Kolko publishes randomized trial outcomes in *Behavior Therapy* showing cognitive-behavioral therapy and fire-safety education both lowered firesetting recidivism across a one-year follow-up.
+- 2002 CE: British forensic psychologist Theresa A. Gannon begins systematic research at the University of Kent examining implicit fire-related beliefs in adult firesetters.
+- 2004 CE: Psychiatrist Jon E. Grant and Suck Won Kim publish clinical evaluations of twenty-one adults meeting *DSM-IV* criteria for pyromania in the *Journal of Clinical Psychiatry*, documenting adolescent onset and frequent comorbid mood and impulse disorders.
+- 2006 CE: Forensic researchers test and debunk the predictive accuracy of the Macdonald triad in *Journal of the American Academy of Psychiatry and the Law*, finding firesetting and enuresis fail to predict adult homicide.
+- 2007 CE: Jon E. Grant and Brian L. Odlaug publish clinical case reports describing cognitive-behavioral urge surfing, graph-log self-monitoring, and naltrexone trials in adult pyromania.
+- 2008 CE: Jon E. Grant publishes *Impulse Control Disorders: A Clinician's Guide to Understanding and Treating Behavioral Addictions* in New York City, detailing structured assessment interviews for pyromania.
+- 2009 CE: Psychologists Katarina Fritzell, Niklas Långström, and Martin Grann publish Swedish population-registry analyses comparing arsonists against other violent offenders on psychiatric hospitalization rates.
+- 2010 CE: Theresa A. Gannon and Afroditi Pina publish *Firesetting: Pathology, Theory and Treatment* in *Aggression and Violent Behavior*, urging clinicians to treat deliberate firesetting broadly rather than restricting care to rare pure pyromania.
+- 2011 CE: Australian researchers Nichola Tyler and Theresa A. Gannon begin validating fire-specific psychometric scales measuring fire interest, identification with fire, and beliefs that fire is controllable.
+- 2012 CE: Theresa A. Gannon, Caoilte Ó Ciardha, Emma R. Doley, and Emma Alleyne publish the *Multi-Trajectory Theory of Adult Firesetting* (*M-TTAF*) in *Aggression and Violent Behavior*, defining five clinical pathways including antisocial, grievance, fire interest, emotionally expressive, and multifaceted trajectories.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C., relocating *Pyromania* into *Disruptive, Impulse-Control, and Conduct Disorders* while keeping its six diagnostic criteria intact.
+- 2013 CE: Theresa A. Gannon and UK prison and hospital teams launch the *Firesetting Intervention Programme for Prisoners* (*FIPP*) and *Firesetting Intervention Programme for Mentally Disordered Offenders* (*FIP-MO*).
+- 2014 CE: Nichola Tyler, Theresa A. Gannon, Magali Barnoux, and Caoilte Ó Ciardha publish qualitative offense-chain interviews in England mapping cognitive, emotional, and fire-script sequences preceding deliberate fires.
+- 2015 CE: Theresa A. Gannon, Emma Alleyne, Helen Butler, Helen Danby, Aparna Kapoor, Tamsin Lovell, Katarina Mozova, Elizabeth Spruin, Tracey Tostevin, Nichola Tyler, and Caoilte Ó Ciardha publish the first controlled evaluation of *FIPP* in *Behaviour Research and Therapy*, showing drops in fire interest and fire-supportive beliefs.
+- 2016 CE: Jon E. Grant and Samuel R. Chamberlain publish pharmacological and behavioral treatment reviews in *CNS Drugs*, noting the absence of large randomized drug trials in pyromania due to extreme rarity and legal concealment.
+- 2017 CE: Clinical and forensic teams in Australia, Britain, and North America adopt the *Four Factor Fire Scale* (*FFFS*) to score identification with fire, serious fire interest, perceived fire safety, and firesetting as normal.
+- 2018 CE: World Health Organization releases *ICD-11* diagnostic definitions in Geneva establishing *Pyromania* under code *6C70* within *Impulse control disorders*.
+- 2018 CE: U.S. fire-service and youth-counseling coalitions expand *Youth Firesetting Prevention and Intervention* programs pairing fire-marshal hazard education with mental-health screening rather than juvenile arrest.
+- 2019 CE: Forensic psychologists publish cross-national audits confirming that *DSM-5* pyromania accounts for a small fraction of deliberate firesetting cases while fire interest and emotion dysregulation remain common treatment targets.
+- 2020 CE: Outpatient forensic and youth firesetting programs shift cognitive-behavioral emotion-regulation sessions and caregiver safety checks onto video visits during pandemic lockdowns.
+- 2021 CE: Theresa A. Gannon, Nichola Tyler, Caoilte Ó Ciardha, and Emma Alleyne publish practitioner manuals in England detailing group and individual *M-TTAF* formulation worksheets.
+- 2022 CE: American Psychiatric Association publishes *DSM-5-TR* in Washington, D.C., retaining *Pyromania* criteria while clarifying differential exclusions for arson, conduct disorder, manic episodes, and impaired judgment.
+- 2022 CE: World Health Organization brings *ICD-11* coding into official international use, guiding clinicians to separate *6C70 Pyromania* from grievance-driven or profit-driven firesetting.
+- 2023 CE: Systematic reviews of deliberate firesetting interventions confirm that structured CBT targeting emotion regulation, communication, and fire-safety beliefs outperforms education-only lectures.
+- 2023 CE: Neuropsychology reviewers synthesize frontostriatal impulsivity and sensory-arousal models framing tension relief in pyromania alongside behavioral addictions and other impulse-control disorders.
+- 2024 CE: Youth diversion programs across the United States, Canada, Britain, and Australia pair locked ignition-source safety plans with *Firesetting Risk Interview* screening and caregiver supervision coaching.
+- 2024 CE: Forensic ethics protocols establish clear confidentiality disclosures during pyromania intakes so patients distinguish past adjudicated offenses from imminent fire-safety risks.
+- 2025 CE: Multi-disciplinary forensic hospitals in Britain, Germany, and the Netherlands combine *FIP-MO* fire-script restructuring with dialectical emotion-regulation skills for patients with repetitive firesetting.
+- 2025 CE: Wildfire-prone regions in California, Australia, and southern Europe pair juvenile fire-prevention education with rapid behavioral-health referrals when fascination with sirens, smoke, or embers appears.
+- 2025 CE: Clinical researchers validate shortened fire-interest screening items embedded inside adult impulse-control intakes to detect concealed pyromania urges alongside kleptomania and gambling.
+- 2026 CE: Specialty impulse-control clinics combine structured urge logs, imaginal desensitization, alternative sensory-arousal routines, and selective naltrexone trials for adults meeting *Pyromania* criteria.
+- 2026 CE: Forensic formulation reports map *DSM-5-TR* *Pyromania* directly to *ICD-11* *6C70* while evaluating all five *M-TTAF* pathways rather than relying on binary exclusion rules alone.
+- 2026 CE: Juvenile firesetting intervention teams coordinate fire-service safety audits, school counseling, and family problem-solving plans without relying on debunked triad checklists.
+- 2026 CE: Inpatient psychiatric units assess repetitive institutional firesetting through functional communication analysis to build verbal request skills before discharge.
+- 2026 CE: International forensic-psychology curricula teach Charles Chrétien Henri Marc's nineteenth-century *pyromanie* alongside modern *M-TTAF* functional assessment as a benchmark case in diagnostic narrowing.

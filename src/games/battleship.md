@@ -1,5 +1,5 @@
 ---
-title: Battleship — Behavioral & Search Telemetry
+title: Battleship
 description: Playable 10x10 Battleship against a hunt-and-target AI with fleet randomization, axis toggle, toggleable experimenter telemetry, session history, meta-scores, and charts.
 tags:
   - tools

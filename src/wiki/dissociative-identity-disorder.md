@@ -1,0 +1,87 @@
+---
+title: Dissociative Identity Disorder
+---
+
+# History
+
+## Timeline
+- 1646 CE: Swiss physician Paracelsus's followers and seventeenth-century European physicians record alternating pious and profane speech states debated between demonic possession and split memory.
+- 1816 CE: American physician Samuel Latham Mitchill publishes *A Double Consciousness, or a Duality of Person in the Same Individual* in the *Medical Repository* in New York City describing Mary Reynolds.
+- 1845 CE: French physician Despine publishes *De l'emploi du magnétisme animal* in Paris detailing sensory and motor shifts across alternating states in young Estelle.
+- 1860 CE: French clinician Eugène Azam begins recording alternating memory states in *Félida X.* in Bordeaux, tracking periods where her second state lasted longer than her first.
+- 1885 CE: French physicians Hippolyte Bourru and Pierre Burot document *Louis Vivet* in Rochefort, cataloging six distinct personality states tied to shifting paralysis and age memories.
+- 1888 CE: French philosopher Pierre Janet publishes case records of *Léonie* in Le Havre distinguishing *Léonie 1*, *Léonie 2*, and *Léonie 3* during hypnotic and waking interviews.
+- 1893 CE: German psychiatrist Richard von Krafft-Ebing notes rare alternating personality cases in Vienna while warning against inducing artificial states through repeated hypnosis.
+- 1901 CE: Swiss psychologist Théodore Flournoy publishes *Des Indes à la planète Mars* in Geneva examining Hélène Smith's alternating trance personas and cryptomnesia.
+- 1906 CE: American neurologist Morton Prince publishes *The Dissociation of a Personality* in New York City detailing integration work among *BI*, *BIV*, and *Sally* in Clara Norton Fowler.
+- 1915 CE: American psychiatrist Walter Franklin Prince publishes *The Doris Case of Multiple Personality* in the *Proceedings of the American Society for Psychical Research* documenting five states in Doris Fischer.
+- 1926 CE: American psychologist Morton Prince and William McDougall debate at Harvard whether co-conscious identity states reflect autonomous centers or habit bundles.
+- 1933 CE: American psychiatrist Harold D. Palmer and colleagues report rare inpatient alternating-identity cases in Philadelphia treated without coercive hypnosis.
+- 1944 CE: William S. Taylor and Mabel F. Martin publish *Multiple Personality* in the *Journal of Abnormal and Social Psychology*, cataloging seventy-six historical cases and noting declining diagnostic frequency.
+- 1952 CE: American Psychiatric Association publishes *DSM-I* in Washington, D.C. placing *multiple personality* inside *dissociative reaction* without operational diagnostic criteria.
+- 1954 CE: Corbett H. Thigpen and Hervey M. Cleckley publish clinical testing comparisons of *Eve White*, *Eve Black*, and *Jane* in Augusta, Georgia using inkblot and intelligence tests.
+- 1957 CE: Chris Costner Sizemore completes therapy after *The Three Faces of Eve* and later publishes her own memoir *I'm Eve* describing twenty-two states rather than three.
+- 1968 CE: American Psychiatric Association publishes *DSM-II* in Washington, D.C., grouping *multiple personality* inside *hysterical neurosis, dissociative type*.
+- 1973 CE: Publication of *Sybil* triggers a sharp rise in North American clinical referrals reporting multiple identity states alongside skepticism over barbiturate-assisted interviews.
+- 1975 CE: World Health Organization publishes *ICD-9* in Geneva without a separate multiple personality code, keeping it inside *hysterical neurosis*.
+- 1977 CE: Chris Costner Sizemore and Elen Sain Pittillo publish *I'm Eve* in Garden City, New York, emphasizing early childhood trauma and long-term integration.
+- 1979 CE: Psychiatrist Ralph B. Allison publishes clinical observations in Santa Cruz, California classifying identity states into protective, child, and inner-self-helper roles.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., establishing *Multiple Personality Disorder* (*MPD*) as an independent diagnosis requiring two or more distinct personalities each with its own enduring pattern of perceiving and relating.
+- 1981 CE: Psychiatrist Richard P. Kluft publishes *Varieties of Hypnotic Interventions in the Treatment of Multiple Personality* in the *American Journal of Clinical Hypnosis* cautioning against forceful fusion commands.
+- 1982 CE: American psychiatrist Cornelia B. Wilbur and Richard P. Kluft present multi-case clinical series linking severe, chronic early childhood maltreatment to identity fragmentation.
+- 1984 CE: Richard P. Kluft publishes *Treatment of Multiple Personality Disorder: A Study of 33 Cases* in *Psychiatric Clinics of North America*, reporting durable fusion in patients completing multi-year psychotherapy.
+- 1985 CE: Psychiatrist Frank W. Putnam, Eugene L. Bliss, and Richard P. Kluft launch multi-site reliability studies mapping headache, time loss, and voice-hearing overlap in *MPD*.
+- 1986 CE: Psychiatrist Philip M. Coons publishes *Treatment Progress in 20 Patients with Multiple Personality Disorder* in the *Journal of Nervous and Mental Disease*, documenting high rates of prior mood and borderline misdiagnosis.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., requiring at least two distinct personalities or personality states that recurrently take full control of the person's behavior.
+- 1988 CE: Psychiatrist Bennett G. Braun publishes the *BASK* model (*Behavior, Affect, Sensation, Knowledge*) in *Dissociation* to track split memory elements during trauma integration.
+- 1989 CE: Colin A. Ross, Sharon Heber, G. Ron Norton, and Geri Anderson publish reliability data for the *Dissociative Disorders Interview Schedule* (*DDIS*) separating *MPD* from schizophrenia.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, listing *Multiple personality disorder* under *Other dissociative (conversion) disorders* while noting skepticism about culture-bound frequency.
+- 1990 CE: Colin A. Ross, Scott D. Miller, Pamela Reagor, Lynda Bjornson, George A. Fraser, and Geri Anderson publish clinical profiles of 102 *MPD* patients across four North American centers in the *American Journal of Psychiatry*.
+- 1991 CE: Psychiatrist Richard J. Loewenstein publishes *An Office Mental Status Examination for Complex Chronic Dissociative Symptoms and Multiple Personality Disorder* in *Psychiatric Clinics of North America*.
+- 1992 CE: Psychiatrist Marlene Steinberg publishes reliability data for *SCID-D* demonstrating high specificity separating *MPD* from bipolar cycling and malingering.
+- 1992 CE: Psychiatrist Herbert Spiegel critiques *Sybil* interviews in taped lectures, arguing high hypnotizability and therapist expectations shaped named alter identities.
+- 1993 CE: International Society for the Study of Multiple Personality and Dissociation drafts its first consensus *Guidelines for Treating Dissociative Identity Disorder in Adults*.
+- 1993 CE: Richard P. Kluft and Catherine G. Fine edit *Clinical Perspectives on Multiple Personality Disorder* in Washington, D.C., detailing pacing rules to prevent premature trauma flooding.
+- 1993 CE: Psychologists Debate *recovered memory* lawsuits in North America, prompting dissociation societies to ban suggestive memory-recovery questioning.
+- 1993 CE: Cross-cultural psychiatrists in India, Singapore, and Sri Lanka report possession-trance presentations structurally paralleling Western identity-switching cases.
+- 1993 CE: *DSM-IV* work-group members led by David Spiegel vote to retire the label *Multiple Personality Disorder* because patients hold fragmented identity states rather than multiple separate whole personalities.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C., renaming *Multiple Personality Disorder* to *Dissociative Identity Disorder* (*DID*) and restoring recurrent inability to recall important personal information as Criterion C.
+- 1995 CE: Psychologist David H. Gleaves publishes *The Sociocognitive Model of Dissociative Identity Disorder: A Reexamination of the Evidence* in *Psychological Bulletin*, challenging claims that media exposure alone creates *DID*.
+- 1996 CE: Scott O. Lilienfeld, Steven Jay Lynn, Irving Kirsch, John F. Chaves, Theodore R. Sarbin, George K. Ganaway, and Robert A. Powell publish *Dissociative Identity Disorder and the Sociocognitive Model* in *Psychological Bulletin*.
+- 1997 CE: Psychiatrist Frank W. Putnam publishes *Dissociation in Children and Adolescents* in New York City, introducing the *discrete behavioral states* developmental model of *DID*.
+- 1998 CE: Psychologist Paul F. Dell begins developing the 218-item *Multidimensional Inventory of Dissociation* (*MID*) in Norfolk, Virginia to measure twenty-three dissociative phenomena alongside validity scales.
+- 1999 CE: Psychiatrists Vedat Şar, L. İ. Yargıç, and H. Tutkun publish clinical series in Istanbul demonstrating comparable *DID* symptom profiles in Turkey outside North American media exposure.
+- 2000 CE: American Psychiatric Association publishes *DSM-IV-TR* in Washington, D.C., retaining all four *DID* criteria while noting higher diagnostic rates in females in clinical samples.
+- 2001 CE: Neuroimaging researchers led by Guochuan E. Tsai and colleagues publish single-case hippocampal volume findings in *Biological Psychiatry* reporting reduced hippocampal size in *DID*.
+- 2003 CE: A. A. T. Simone Reinders, Ellert R. S. Nijenhuis, Anne M. J. Paans, Jakob Korf, Antoon T. M. Willemsen, and Johan A. den Boer publish the first positron-emission tomography study comparing neutral and trauma-related identity states in *NeuroImage*.
+- 2004 CE: Harald Merckelbach and Peter Muris publish experimental simulation reviews in Maastricht testing how fantasy proneness and cognitive failures relate to self-reported identity fragmentation.
+- 2005 CE: International Society for the Study of Trauma and Dissociation publishes revised adult treatment guidelines in *Journal of Trauma & Dissociation* affirming phase-oriented stabilization, trauma processing, and integration or cooperative resolution.
+- 2006 CE: Paul F. Dell publishes *The Multidimensional Inventory of Dissociation (MID): A Comprehensive Measure of Pathological Dissociation* in the *Journal of Trauma & Dissociation*.
+- 2006 CE: A. A. T. Simone Reinders, Ellert R. S. Nijenhuis, J. Quak, Jakob Korf, J. Haaksma, Anne M. J. Paans, Antoon T. M. Willemsen, and Johan A. den Boer publish in *Biological Psychiatry* showing distinct heart-rate, blood-pressure, and cerebral blood-flow responses across *DID* states.
+- 2007 CE: Vedat Şar, Gamze Akyüz, and Orhan Doğan publish epidemiological interview findings in Sivas, Turkey estimating 1.1 percent lifetime *DID* prevalence in women in the general population.
+- 2009 CE: Psychologist Martin J. Dorahy, Warwick Middleton, and colleagues publish comparative studies in Australia and Northern Ireland documenting internal voice-hearing patterns distinguishing *DID* from schizophrenia.
+- 2010 CE: Andrew Moskowitz and Dirk Corstens publish clinical comparisons showing voice hearers in *DID* more often report child-aged and commentating voices beginning in early childhood than psychotic controls.
+- 2011 CE: International Society for the Study of Trauma and Dissociation publishes its third revision of adult *DID* treatment guidelines emphasizing collaboration with all identity states without forcing unwanted fusion.
+- 2011 CE: Journalist Debbie Nathan publishes *Sybil Exposed* in New York City, drawing on Cornelia B. Wilbur's archived papers to argue drug-assisted sessions and financial contracts distorted Shirley Ardell Mason's case.
+- 2012 CE: A. A. T. Simone Reinders, Antoon T. M. Willemsen, Herry P. J. Vos, Johan A. den Boer, and Ellert R. S. Nijenhuis publish in *PLOS ONE* that high-fantasy-prone actors simulating *DID* failed to replicate the brain-activation patterns of diagnosed *DID* patients.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C., revising Criterion A of *DID* to include experience of possession in select cultures and allowing disruption of identity to be reported by the individual rather than solely observed by a clinician.
+- 2013 CE: *DSM-5* expands Criterion B of *DID* to cover everyday memory gaps for ordinary events and personal information rather than solely traumatic events.
+- 2014 CE: Martin J. Dorahy, Bethany L. Brand, Vedat Şar, Christa Krüger, Pam Stavropoulos, Alfonso Martínez-Taboas, Roberto Lewis-Fernández, and Warwick Middleton publish *Dissociative Identity Disorder: An Empirical Overview* in the *Australian & New Zealand Journal of Psychiatry*.
+- 2015 CE: Yolanda R. Schlumpf, A. A. T. Simone Reinders, Ellert R. S. Nijenhuis, Roger Luechinger, Matthijs J. P. van Osch, and Lutz Jäncke report resting-state functional MRI differences between *DID* patients and trained simulators in Zurich.
+- 2016 CE: Bethany L. Brand, Hugo J. Schielke, and Frank W. Putnam publish six-year prospective *TOP DD* follow-up outcomes showing reduced dissociation, PTSD, depression, self-harm, and inpatient admissions over phase-oriented therapy.
+- 2017 CE: Lauren A. M. Lebois, Cori A. Palermo, and McLean Hospital neuroimaging researchers launch functional connectivity studies mapping frontoparietal control networks in women with *DID*.
+- 2018 CE: World Health Organization releases *ICD-11* diagnostic definitions assigning *Dissociative identity disorder* code *6B64* and separating *Partial dissociative identity disorder* (*6B65*) when one dominant state remains in control while non-dominant states intrude.
+- 2019 CE: A. A. T. Simone Reinders, Andre F. Marquand, Yolanda R. Schlumpf, Sima Chalavi, Eline M. Vissia, Ellert R. S. Nijenhuis, Paola Dazzan, Lutz Jäncke, and Dick J. Veltman publish machine-learning structural MRI classification separating *DID* from healthy controls in the *British Journal of Psychiatry*.
+- 2020 CE: Short-form video platforms including TikTok see surging user posts displaying rapid alter switching and plural terminology, prompting clinicians to study online peer contagion alongside genuine unrecognized trauma.
+- 2021 CE: Lauren A. M. Lebois, Meng Li, Justin T. Baker, Joseph D. Wolff, Danhong Wang, Augustus M. Lambros, Emily Grinspoon, Sarah Winternitz, Boyu Ren, Avram J. Holmes, Kerry J. Ressler, Hesheng Liu, and Milissa L. Kaufman publish in the *American Journal of Psychiatry* linking *DID* severity to altered functional connectivity in frontoparietal and default-mode networks.
+- 2021 CE: Bethany L. Brand, Hugo J. Schielke, and international collaborators expand randomized trials of the online *Finding Solid Ground* curriculum enrolling diagnosed *DID* patients worldwide.
+- 2022 CE: American Psychiatric Association publishes *DSM-5-TR* in Washington, D.C., retaining *DID* criteria while clarifying differential boundaries against malingering, factitious presentations, and culturally normative spirit possession.
+- 2022 CE: World Health Organization brings *ICD-11* coding into official international use, enabling clinicians to record *6B65 Partial dissociative identity disorder* without requiring full executive switching.
+- 2022 CE: Clinical psychologists publish peer-reviewed evaluations of social-media-influenced *DID* presentations recommending non-shaming validation of underlying distress paired with longitudinal *SCID-D* and *MID* assessment.
+- 2023 CE: Bethany L. Brand, Francesca Schiavone, Hugo J. Schielke, and Ruth A. Lanius report randomized controlled trial outcomes confirming *Finding Solid Ground* reduced dissociation and improved emotion regulation in complex dissociative patients including *DID*.
+- 2023 CE: Neuroimaging teams at McLean Hospital and King's College London publish white-matter and subcortical volume comparisons distinguishing *DID* from borderline personality disorder and non-dissociative PTSD.
+- 2024 CE: Clinical guidance papers distinguish *functional multiplicity* (stable internal cooperation among identity states) from *final fusion* (unified single identity) as valid patient-chosen treatment goals in *DID*.
+- 2024 CE: Forensic and outpatient assessment manuals standardize multi-session diagnostic protocols checking amnesia consistency, developmental trauma history, sleep disruption, and suggestibility before confirming *DID*.
+- 2025 CE: Digital stabilization workbooks pair *Finding Solid Ground* pacing sheets with internal-meeting journals helping *DID* patients negotiate daily schedules, medication adherence, and safety plans across states.
+- 2025 CE: Cross-cultural psychiatric studies in Turkey, India, Brazil, South Africa, and North America document shared core amnesia and identity-disruption features across both possession-form and non-possession-form *DID*.
+- 2026 CE: Specialty trauma clinics align *DSM-5-TR* *Dissociative Identity Disorder* with *ICD-11* *6B64* and *6B65*, delivering phase-oriented stabilization, grounding skills, and paced memory integration tailored to each patient's chosen resolution goal.

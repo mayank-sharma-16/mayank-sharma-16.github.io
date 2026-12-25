@@ -6848,6 +6848,26 @@ var BlockStackerGame = /* @__PURE__ */ __name(() => {
 BlockStackerGame.afterDOMLoaded = block_stacker_inline_default;
 var BlockStackerGame_default = /* @__PURE__ */ __name((() => BlockStackerGame), "default");
 
+// quartz/components/scripts/cliffwalking.inline.ts
+var cliffwalking_inline_default = "";
+
+// quartz/components/CliffWalkingSim.tsx
+var CliffWalkingSim = /* @__PURE__ */ __name(() => {
+  return null;
+}, "CliffWalkingSim");
+CliffWalkingSim.afterDOMLoaded = cliffwalking_inline_default;
+var CliffWalkingSim_default = /* @__PURE__ */ __name((() => CliffWalkingSim), "default");
+
+// quartz/components/scripts/acrobot.inline.ts
+var acrobot_inline_default = "";
+
+// quartz/components/AcrobotSim.tsx
+var AcrobotSim = /* @__PURE__ */ __name(() => {
+  return null;
+}, "AcrobotSim");
+AcrobotSim.afterDOMLoaded = acrobot_inline_default;
+var AcrobotSim_default = /* @__PURE__ */ __name((() => AcrobotSim), "default");
+
 // quartz/components/scripts/game-of-life.inline.ts
 var game_of_life_inline_default = "";
 
@@ -6931,6 +6951,14 @@ var sharedPageComponents = {
     ConditionalRender_default({
       component: BlockStackerGame_default(),
       condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "games/block-stacker", "condition")
+    }),
+    ConditionalRender_default({
+      component: AcrobotSim_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "games/acrobot", "condition")
+    }),
+    ConditionalRender_default({
+      component: CliffWalkingSim_default(),
+      condition: /* @__PURE__ */ __name((page) => page.fileData.slug === "models/cliffwalking", "condition")
     }),
     ConditionalRender_default({
       component: SchellingSegregationSim_default(),

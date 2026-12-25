@@ -1,9 +1,10 @@
 ---
 title: A Star Is Born (1937)
+created: 1937
 ---
 
 # Overview
-*A Star Is Born* has been remade three times in 1954, 1976, and 2018, the latest of which is still in the memory of contemporary pop culture as a musical. The original was not a musical though, and instead was centrally inspired on a 1932 film called *What Price Hollywood?* that also featured a mentor in the show business industry whose decline from alcoholism coincides with a contrasting success from a young woman trying to break in as newfound talent. 
+*A Star Is Born* has been remade three times in 1954, 1976, and 2018, the latest of which is still in the memory of contemporary pop culture as a musical. The original was not a musical though, and instead was centrally inspired by a 1932 film called *What Price Hollywood?* that also featured a mentor in the show business industry whose decline from alcoholism coincides with a contrasting success from a young woman trying to break in as newfound talent. 
 
 # Commentary
 They say writers write what they know, which in the case of Hollywood results in an arguably narcissistic self-obsession with the revolving door of washed-up has-beens presiding over the ambition and naivety of fresh talent. 

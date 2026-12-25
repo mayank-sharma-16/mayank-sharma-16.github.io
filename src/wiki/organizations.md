@@ -4,7 +4,13 @@ title: Organizations
 
 # List
 
-## Aid & Advocacy 
+## Advocacy 
+
+### United Kingdom
+- [[adfam|Adfam]]
+
+### United States
+- [[advocates-for-opioid-recovery|Advocates for Opioid Recovery]]
 - American Association for the Treatment of Opioid Dependence (AATOD)
 - American Society of Addiction Medicine (ASAM)
 - Center on Addiction and Public Policy
@@ -32,36 +38,162 @@ title: Organizations
 - Treatment Advocacy Center (TAC)
 - VOCAL-US
 
+#### Alabama
+- [[addiction-prevention-coalition|Addiction Prevention Coalition]]
+
 ## Art & Entertainment
+- [[addiction-recovery-arts-network|Addiction Recovery Arts Network]]
 
 ### Comedy
 - Recovery Comedy
 - The London Alcohol-Free Comedy Club
 
-## Corporations & Industry
+## Corporations
 
-### Alcoholic Beverages
-- American Beverage Association (ABA)
-- Beer Institute
-- Brewers Association (BA)
-- Brewers of Europe
-- Consumer Brands Association (CBA)
-- Distilled Spirits Council of the United States (DISCUS)
-- FMI - The Food Industry Association
-- Kombucha Brewers International
-- National Association of Convenience Stores (NACS)
-- National Beer Wholesalers Association (NBWA)
-- National Restaurant Association (NRA)
-- Specialty Food Association (SFA)
-- spiritsEUROPE
-- Wine and Spirit Trade Association (WSTA)
-- Wine and Spirits Wholesalers of America (WSWA)
-- Wine Institute
+- The Walton Family
+  - Walton Enterprises LLC
+  - Walton Family Holdings Trust
+    - Sam's Club
+    - Walmart International
+    - Walmart U.S.
 
-### Tobacco Companies
+### Healthcare
+- Acadia Healthcare
+- UnitedHealth Group
+  - UnitedHealthcare
+    - John Deere Health Care
+    - Oxford Health Plans
+    - PacifiCare Health Systems
+    - Sierra Health Services
+  - Optum
+    - Optum Health
+      - Amedisys
+      - AppleCare Medical Management
+      - DaVita Medical Group
+      - Landmark Health
+      - LHC Group
+      - Surgical Care Affiliates
+    - Optum Insight
+      - Change Healthcare
+      - Equian
+      - naviHealth
+      - The Advisory Board Company
+    - Optum Rx
+      - Catamaran
+      - Diplomat Pharmacy
+      - Emisar Pharma Services
+      - Genoa Healthcare
+- CVS Health
+  - Accordant
+  - Aetna
+    - Aetna Life Insurance Company
+  - Coram
+    - Coram Clinical Trials
+  - CVS Caremark
+    - Cordavis
+    - Zinc Health Services
+  - CVS Pharmacy
+    - HealthHUB
+    - Longs Drugs
+    - MinuteClinic
+    - Navarro Discount Pharmacies
+  - Oak Street Health
+  - Omnicare
+    - CVS Cabot Holdings
+    - CVS Shaw Holdings
+  - Signify Health
+- The Cigna Group
+  - Cigna Healthcare
+  - Evernorth Health Services
+    - Accredo Specialty Pharmacy
+    - Ascent Health Services
+    - CuraScript SD
+    - Evernorth Behavioral Care Group
+    - Evernorth EnGuide Pharmacy
+    - eviCore by Evernorth
+    - Express Scripts
+      - Express Scripts Pharmacy
+    - MD Live by Evernorth
+    - Village Fertility Pharmacy
+    - VillageMD
+- Elevance Health
+  - Anthem Blue Cross
+  - Anthem Blue Cross and Blue Shield
+  - Carelon
+    - Carelon Behavioral Health
+    - Carelon Global Solutions
+    - Carelon Health
+    - CarelonRx
+      - BioPlus Specialty Pharmacy
+      - Paragon Healthcare
+    - National Government Services
+  - Freedom Health
+  - Optimum Healthcare
+  - UniCare
+  - Wellpoint
+    - Amerigroup
+- Centene
+  - Ambetter
+  - Fidelis Care
+  - Health Net
+  - Magellan Health
+  - WellCare
+- Humana
+  - CenterWell
+    - CenterWell Home Health
+    - CenterWell Pharmacy
+    - CenterWell Senior Primary Care
+    - Conviva Care Center
+- McKesson
+  - Biologics by McKesson
+  - CoverMyMeds
+  - Ontada
+  - U.S. Oncology Network
+- Cencora
+  - PharmaLex
+  - World Courier
+  - Xcenda
+- Cardinal Health
+  - Cardinal Health Specialty Pharmacy
+  - Navista
+  - OptiFreight
+  - Sonexus
+  - The Specialty Alliance
+- HCA Healthcare
+  - Sarah Cannon Research Institute
+  - TriStar Health
+- Tenet Healthcare
+  - Conifer Health Solutions
+  - United Surgical Partners International
+- Universal Health Services
+  - Foundations Recovery Network
+  - Turning Point Care Center
+- DaVita
+  - DaVita Kidney Care
+  - DaVita Venture Group
+
+
+### Alcohol
+
+### [[publisher|Publishers]]
+- Amber-Allen Publishing
+- Hazelden Foundation
+- Johnson Institute Books
+- Pengiun Random House
+- SUNY Press
+
+### Tobacco
 - Philip Morris International (PMI)
 
-### Pharmaceutical Companies
+### Payers
+- Centene
+- CVS Health
+- Elevance Health
+- Humana
+- The Cigna Group
+- UnitedHealth Group
+
+### Pharmaceuticals
 - AbbVie
 - Alkermes
 - Alza Corporation
@@ -96,12 +228,25 @@ title: Organizations
 - Takeda Pharmaceutical
 - Vertex Pharmaceuticals
 
+### Wholesalers
+- Cardinal Health
+- Cencora
+  - PharmaLex
+  - World Courier
+  - XCenda
+- McKesson
+  - Biologics
+  - CoverMyMeds
+  - Ontada
+  - U.S. Oncology Network
+
 ## Education and Research
+
+### Colleges
+- [[adept-educational-institute-of-new-england|ADEPT Educational Institute of New England]]
 - Association for Multidisciplinary Education and Research in Substance use and Addiction (AMERSA)
 - Association of Recovery in Higher Education (ARHE)
 - Association of Recovery Schools (ARS)
-
-### Colleges
 - Breining Institute 
 - Brown University - Center for Alcohol and Addiction Studies (CAAS)
 - Columbia University - Columbia Division on Substance Use Disorders
@@ -116,11 +261,16 @@ title: Organizations
 - Texas Tech University - Center for the Study of Addiction and Recovery (CSAR)
 - University at Buffalo - Clinical and Research Institute on Addictions (CRIA)
 - University of Maryland - Center for Substance Use, Addiction & Health Research (CESAR)
-- University of Michigan Medical School - U-M Addiction Center
+- [[addiction-center|University of Michigan Medical School - U-M Addiction Center]]
 - University of Southern California - Institute for Addiction Science (IAS)
-- University of Washington - Addictions, Drug & Alcohol Institute (ADAI)
+- [[addictions-drug-and-alcohol-institute|University of Washington - Addictions, Drug & Alcohol Institute (ADAI)]]
+
+### Consortiums
+- [Addiction Consortium on Research & Education Network (ACORN)](addiction-consortium-on-research-and-edu.md)
 
 ### Independent
+- [Addiction and the Family International Network (AFINet)](addiction-and-the-family-international-network-afinet.md)
+- [[addiction-education-society|Addiction Education Society (AES)]]
 - Alcohol Research Group (ARG)
 - American Institutes for Research - Center for Addiction Research and Effective Solutions (AIR CARES) 
 - Beckley Foundation
@@ -199,14 +349,10 @@ title: Organizations
 ## Healthcare & Wellness
 
 ### Peer Support
-- [[aa-agnostica|AA Agnostica]]
 - Active Minds
 - Addictions Victorious 
 - Adult Children of Alcoholics (ACA) 
-- Adult Children of Alcoholics & Dysfunctional Families (ACOA)
-- [[al-anon|Al-Anon]]
-- [[alateen|Alateen]]
-- [[alcoholics-anonymous|Alcoholics Anonymous]]
+- [Adult Children of Alcoholics & Dysfunctional Families (ACOA)](adult-children-of-alcoholics-and-dysfunctional-families.md)
 - All Addicts Anonymous (AAA)
 - Alliance of Hope for Suicide Loss Survivors
 - ALZConnected
@@ -223,7 +369,7 @@ title: Organizations
 - Caregiver Action Network
 - Celebrate Recovery
 - Centers for Independent Living (CILs)
-- Chemically Dependent Anonymous (CDA)
+- [[chemically-dependent-anonymous|Chemically Dependent Anonymous (CDA)]]
 - Children and Adults with Attention-Deficit/Hyperactivity Disorder
 - Chronic Pain Anonymous (CPA)
 - Clubhouse International
@@ -320,10 +466,21 @@ title: Organizations
 - Wounded Warrior Project
 - Young People in Recovery (YPR)
 
+#### Twelve Step
+- [[aa-agnostica|AA Agnostica]]
+- [[al-anon|Al-Anon]]
+- [[alateen|Alateen]]
+- [[alcoholics-anonymous|Alcoholics Anonymous]]
+  - [[aa-japan-general-service-office|A.A. Japan General Service Office]]
+
 ### Treatment Providers
 - Betty Ford Center
+- IAFF Center of Excellence for Behavioral Health Treatment and Recovery
 - Massachusetts General Hospital
 - Mayo Clinic
+
+#### Telehealth
+- [[affect-therapeutics|Affect]]
 
 ### Intervention Providers
 - Alcohol & Drug Interventionists
@@ -353,21 +510,53 @@ title: Organizations
 - Canadian Addiction Counsellors Certification Federation (CACCF)
 
 
+### Merchandise 
+- [[aa-medallion-store|A.A. Medallion Store]]
+
+### Nonprofits
+- [[police-assisted-addiction-and-recovery-initiative|Police-Assisted Addiction and Recovery Initiative (PAARI)]]
+
 ## Regulatory Agencies
+
+### Europe
 - European Union
   - European Medicines Agency (EMA)
     - Pharmacovigilance Risk Assessment Committee
+
+### International
 - International Narcotics Control Board (INCB)
 - World Health Organization (WHO)
+
+### United States
+- [[agency-for-healthcare-research-and-quality|Agency for Healthcare Research and Quality]]
+- National Medical Products Administration (NMPA)
+- Substance Abuse and Mental Health Services Administration (SAMHSA)
+  - [[addiction-technology-transfer-center-network|Addiction Technology Transfer Center (ATTC) Network]]
 - United States Food and Drug Administration (FDA)
 - Veterans Health Administration
-- National Medical Products Administration (NMPA)
 
+#### Oregon
+- Oregon Health Authority
 
 ## Trade and Industry
-- Council for Accreditation of Counseling and Related Educational Programs (CACREP)
-- International Certification & Reciprocity Consortium (IC&RC)
-- National Addiction Studies Accreditation Commission (NASAC)
+
+### Alcoholic Beverages
+- American Beverage Association (ABA)
+- Beer Institute
+- Brewers Association (BA)
+- Brewers of Europe
+- Consumer Brands Association (CBA)
+- Distilled Spirits Council of the United States (DISCUS)
+- FMI - The Food Industry Association
+- Kombucha Brewers International
+- National Association of Convenience Stores (NACS)
+- National Beer Wholesalers Association (NBWA)
+- National Restaurant Association (NRA)
+- Specialty Food Association (SFA)
+- spiritsEUROPE
+- Wine and Spirit Trade Association (WSTA)
+- Wine and Spirits Wholesalers of America (WSWA)
+- Wine Institute
 
 ### NA Beverages
 - Adult Non-Alcoholic Beverage Association (ANBA)
@@ -381,6 +570,9 @@ title: Organizations
 #### United States
 - American Academy of Addiction Psychiatry (AAAP)
 - American Counseling Association (ACA)
+- Council for Accreditation of Counseling and Related Educational Programs (CACREP)
+- International Certification & Reciprocity Consortium (IC&RC)
+- National Addiction Studies Accreditation Commission (NASAC)
 - National Association for Alcoholism and Drug Abuse Counselors (NAADAC)
 - National Association for Behavioral Healthcare (NABH)
 - National Association of Addiction Treatment Providers (NAATP)
@@ -388,6 +580,7 @@ title: Organizations
 - National Association of Social Workers (NASW)
 - National Association of State Alcohol and Drug Abuse Directors (NASADAD)
 - United States Bartenders' Guild (USBG)
+
 
 ##### California
 - California Association of Alcohol and Drug Program Executives (CAADPE)

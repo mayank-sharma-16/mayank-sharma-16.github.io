@@ -4,12 +4,22 @@ title: Television & Film
 
 # List
 
+## Documentaries
+- [[48-hours-on-crack-street-1986|48 Hours on Crack Street (1986)]]
+
 ## Movies
 - [[10-cloverfield-lane|10 Cloverfield Lane]]
-- [[21-jump-street-movie|21 Jump Street Movie]]
+- [[21-jump-street-movie|21 Jump Street]]
+- [[25th-hour|25th Hour]]
+- [[28-days|28 Days (2000)]]
+- [[a-prophet|A Prophet (2009)]]
+- [[a-scanner-darkly|A Scanner Darkly (2006)]]
+- [[a-star-is-born-1937|A Star Is Born (1937)]]
+- [[a-star-is-born-1954|A Star Is Born (1954)]]
+- [[a-star-is-born|A Star Is Born (2018)]]
 
 ## Shows
-- 21 Jump Street Show
+- [[21-jump-street-show|21 Jump Street]]
 
 # Timeline
 - 1891 CE: Thomas Edison and William Kennedy Laurie Dickson file U.S. patent applications for the Kinetograph camera and peephole Kinetoscope viewer in West Orange, New Jersey.

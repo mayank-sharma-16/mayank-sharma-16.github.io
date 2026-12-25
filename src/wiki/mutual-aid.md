@@ -823,7 +823,7 @@ Within recovery spaces, mutual aid networks play an incredibly large role. Tradi
 
 - 2024 CE: Amid ongoing conflict in Sudan, neighborhood Emergency Response Rooms (ERRs) operate communal kitchens, evacuation corridors, and field clinics across Khartoum and Darfur.
 
-- 2025 CE:  =Rank-and-file technologists affiliated with the Tech Workers Coalition launch What We Will, a worker center and tech cooperative providing "first 48 hours" layoff crisis support, mentorship, and $1,000 monthly mutual-aid basic income grants for workers displaced by AI automation.
+- 2025 CE: Rank-and-file technologists affiliated with the Tech Workers Coalition launch What We Will, a worker center and tech cooperative providing "first 48 hours" layoff crisis support, mentorship, and $1,000 monthly mutual-aid basic income grants for workers displaced by AI automation.
 
 - 2025 CE: Autonomous mutual aid pods and radical tenant unions (such as the Autonomous Tenants Union Network) expand eviction-blockade networks, community tool libraries, and solidarity fridges across major U.S. cities.
 

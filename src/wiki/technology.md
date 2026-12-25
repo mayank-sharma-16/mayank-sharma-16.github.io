@@ -5,10 +5,17 @@ title: Technology
 # List
 
 ## Platforms
-- 7 Cups
+- [[7-cups|7 Cups]]
+- [[discord|Discord]]
+- [[reddit|Reddit]]
+- [[substack|Substack]]
 
 ## Websites
+- AddictionCenter.com
 - AA Agnostica
+
+### Directories
+- [[addiction-center-rehab-directory|AddictionCenter Rehab Directory]]
 
 # Historical Context
 

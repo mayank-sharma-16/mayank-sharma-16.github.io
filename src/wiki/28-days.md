@@ -6,9 +6,7 @@ title: 28 Days
 28 Days (2000) is a comedy-drama movie about a columnist whose substance use and partying finally escalates until she's given the choice of going to prison or spending four weeks at a rehabilitation center. 
 
 # Actors
-
 - [[steve-buscemi|Steve Buscemi]]
-
 - [[loudon-wainwright-iii|Loudon Wainwright III]]
 
 # Substance Use Themes

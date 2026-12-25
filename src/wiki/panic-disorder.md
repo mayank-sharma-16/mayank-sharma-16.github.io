@@ -1,0 +1,109 @@
+---
+title: Panic Disorder
+---
+
+# Overview
+
+# Historical Context
+
+## Timeline
+- 400 BCE: Hippocratic physicians on Cos record Nicanor's sudden terror and racing pulse upon hearing flute girls at evening banquets, documenting an early case of situational panic.
+- 100 CE: Greek physician Aretaeus of Cappadocia describes acute episodes of choking tightness, trembling, and sudden fear of imminent death inside his clinical treatises on melancholia.
+- 1621 CE: English scholar Robert Burton catalogs sudden causeless dread, chest palpitations, and fear of open squares inside *The Anatomy of Melancholy* published in Oxford.
+- 1765 CE: Scottish physician Robert Whytt links abrupt heart pounding, shortness of breath, and faintness to irritable visceral nerves in his Edinburgh clinical observations.
+- 1844 CE: Danish philosopher Søren Kierkegaard publishes *The Concept of Anxiety* in Copenhagen, framing dizziness and sudden dread as vertigo experienced before open possibility.
+- 1866 CE: French physician Bénédict Morel introduces *délire émotif* in Paris to classify abrupt emotional terror attacks accompanied by flushing, vertigo, and sweating.
+- 1871 CE: American physician Jacob Mendes Da Costa publishes *On Irritable Heart* in the *American Journal of the Medical Sciences*, describing palpitations, chest pain, and breathlessness among Civil War soldiers.
+- 1871 CE: German neurologist Carl Westphal coins *Agoraphobie* in the *Archiv für Psychiatrie und Nervenkrankheiten* in Berlin after interviewing three men gripped by terror crossing open squares.
+- 1879 CE: French alienist Henri Legrand du Saulle publishes *Étude clinique sur la peur des espaces* in Paris, separating dread of crowded theaters and bridges from intellectual delusion.
+- 1895 CE: Sigmund Freud publishes *Über die Berechtigung, von der Neurasthenie einen bestimmten Symptomenkomplex als "Angstneurose" abzutrennen* in Leipzig, carving *anxiety neurosis* and sudden *Angstanfälle* out of neurasthenia.
+- 1903 CE: French clinician Pierre Janet describes sudden autonomic terror surges paired with feelings of unreality during outpatient consultations at the *Collège de France* in Paris.
+- 1917 CE: British cardiologist Thomas Lewis introduces *effort syndrome* at Hampstead Military Hospital in London to classify breathlessness, dizziness, and pounding pulse in distressed soldiers.
+- 1918 CE: American cardiologist Bernard S. Oppenheimer and Marcus A. Rothschild coin *neurocirculatory asthenia* in *JAMA* for patients presenting with cardiac panic symptoms and normal electrocardiograms.
+- 1937 CE: American physicians William J. Kerr, John W. Dalton, and Paul A. Gliebe describe *hyperventilation syndrome* in San Francisco, showing rapid overbreathing reproduces tingling fingers, dizziness, and doom.
+- 1941 CE: Cardiologist Paul Wood delivers the Goulstonian Lectures in London arguing that *Da Costa's syndrome* reflects emotional anxiety rather than myocardial disease.
+- 1948 CE: American internist Mandel E. Cohen and Paul Dudley White publish longitudinal cardiac follow-up studies in Boston confirming low cardiac mortality despite severe chest-pain attacks.
+- 1950 CE: Mandel E. Cohen and Paul Dudley White report familial clustering of *neurocirculatory asthenia* in *Psychosomatic Medicine*, documenting elevated attack rates among first-degree relatives.
+- 1952 CE: American Psychiatric Association publishes the first *Diagnostic and Statistical Manual of Mental Disorders* (*DSM-I*) in Washington, D.C., grouping acute panic episodes under *anxiety reaction*.
+- 1959 CE: American psychiatrist Donald F. Klein observes at Hillside Hospital in Glen Oaks, New York that imipramine blocks sudden terror surges in hospitalized patients while leaving anticipatory worry intact.
+- 1962 CE: Donald F. Klein and Max Fink publish *Psychiatric Reaction Patterns to Imipramine* in the *American Journal of Psychiatry*, proposing pharmacological dissection separating spontaneous panic from chronic anxiety.
+- 1964 CE: Donald F. Klein publishes *Delineation of Two Drug-Responsive Anxiety Syndromes* in *Psychopharmacologia*, arguing that agoraphobia develops as conditioned avoidance following unexpected panic attacks.
+- 1967 CE: Ferris N. Pitts Jr. and James N. McClure Jr. publish *Lactate Metabolism in Anxiety Neurosis* in *The New England Journal of Medicine*, triggering full panic attacks in susceptible adults through intravenous sodium lactate infusion.
+- 1968 CE: American Psychiatric Association issues *DSM-II* in Washington, D.C., keeping panic episodes folded inside *anxiety neurosis* without a standalone diagnostic category.
+- 1969 CE: British psychiatrist Isaac Marks and Malcolm Lader publish *Anxiety States (Anxiety Neurosis): A Review* in the *Journal of Nervous and Mental Disease*, estimating community prevalence and chronic course.
+- 1970 CE: British psychiatrist Isaac Marks introduces *flooding* exposure schedules at the Maudsley Hospital in London for agoraphobic patients avoiding buses and supermarkets after panic surges.
+- 1972 CE: Donald F. Klein and John M. Davis publish follow-up controlled imipramine trials confirming tricyclic blockade of spontaneous panic attacks independent of baseline depression.
+- 1974 CE: American researchers Raymond R. Crowe, David L. Pauls, and Russell Noyes Jr. begin Iowa family-pedigree interviews tracking elevated panic attack rates among siblings and parents.
+- 1975 CE: British psychologist Andrew M. Mathews, Michael G. Gelder, and Derek W. Johnston initiate home-based self-exposure manual trials in Oxford for agoraphobic adults.
+- 1976 CE: American psychiatrist Robert L. Spitzer chairs the *DSM-III* Task Force in New York City and adopts Donald F. Klein's proposal to split *panic disorder* from *generalized anxiety disorder*.
+- 1977 CE: World Health Organization publishes *ICD-9* in Geneva without a separate panic disorder code, retaining acute attacks inside *anxiety states*.
+- 1978 CE: American psychiatrist David V. Sheehan launches clinical trials in Boston testing phenelzine and imipramine against severe spontaneous panic attacks.
+- 1979 CE: American psychologist Dianne L. Chambless and Alan J. Goldstein coin *fear of fear* in *Behavior Therapy* to describe how racing heartbeats themselves become conditioned panic triggers.
+- 1980 CE: *DSM-III* formally establishes *panic disorder* as a distinct diagnosis requiring recurrent unexpected panic attacks with autonomic symptoms such as palpitations, dyspnea, and fear of dying.
+- 1981 CE: Andrew M. Mathews, Michael G. Gelder, and Derek W. Johnston publish *Agoraphobia: Nature and Treatment* in New York City, releasing partner-assisted programmed practice workbooks.
+- 1982 CE: American researcher Thomas W. Uhde and Robert M. Post initiate neuroendocrine challenge studies at the National Institute of Mental Health in Bethesda measuring noradrenergic spikes during panic.
+- 1983 CE: American researchers Raymond R. Crowe, Russell Noyes Jr., David L. Pauls, and Donald J. Slymen publish Iowa family-study findings in the *Archives of General Psychiatry* reporting elevated morbidity risk in relatives of panic patients.
+- 1983 CE: American psychiatrist David V. Sheehan publishes *The Anxiety Disease* in New York City, popularizing biological models of spontaneous panic attacks for general readers.
+- 1984 CE: Dianne L. Chambless, G. Craig Caputo, Priscilla Bright, and Richard Gallagher publish the *Body Sensations Questionnaire* and *Agoraphobic Cognitions Questionnaire* in the *Journal of Consulting and Clinical Psychology*.
+- 1984 CE: Marcel A. van den Hout and Eric Griez publish carbon-dioxide inhalation provocation experiments in Maastricht, Netherlands demonstrating that thirty-five percent CO2 breaths elicit acute panic symptoms.
+- 1984 CE: Upjohn launches the multi-site *Cross-National Collaborative Panic Study* testing alprazolam against imipramine and placebo across North America, Europe, and Latin America.
+- 1985 CE: Eric M. Reiman, Marcus E. Raichle, F. Kevin Butler, Peter Herscovitch, and Eli Robins publish positron-emission tomography findings in *Science* identifying parahippocampal blood-flow asymmetry in lactate-sensitive panic patients.
+- 1985 CE: Lars-Göran Öst introduces *applied relaxation* training at Uppsala University in Sweden, teaching panic patients rapid cue-controlled muscle release in twenty seconds.
+- 1986 CE: American psychiatrist Jack M. Gorman, Michael R. Liebowitz, Abby J. Fyer, and Donald F. Klein publish hyperventilation and CO2 sensitivity studies at Columbia University mapping brainstem respiratory alarm pathways.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., reorganizing diagnosis into *panic disorder without agoraphobia* and *panic disorder with agoraphobia*.
+- 1987 CE: Lars-Göran Öst publishes *Applied Relaxation: Description of a Coping Technique and Review of Controlled Studies* in *Behaviour Research and Therapy* documenting panic-free outcomes.
+- 1988 CE: Gerald L. Klerman publishes primary Phase 1 outcomes of the *Cross-National Collaborative Panic Study* in the *Archives of General Psychiatry*, reporting rapid alprazolam attack suppression alongside rebound anxiety upon taper.
+- 1989 CE: David H. Barlow, Michelle G. Craske, Jerome A. Cerny, and Janet S. Klosko publish their randomized trial in *Behavior Therapy* demonstrating *panic control treatment* outperformed applied relaxation and waitlist.
+- 1989 CE: Jack M. Gorman, Michael R. Liebowitz, Abby J. Fyer, and Jeff Stein publish *A Neuroanatomical Hypothesis for Panic Disorder* in the *American Journal of Psychiatry*, linking brainstem suffocation alarms, limbic anticipation, and prefrontal avoidance.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, introducing *panic disorder (episodic paroxysmal anxiety)* as an independent diagnostic code worldwide.
+- 1990 CE: American psychologist Richard J. McNally publishes Psychological Approaches to Panic Disorder: A Review in Psychological Bulletin, synthesizing anxiety sensitivity and interoceptive conditioning findings.
+- 1991 CE: American psychologist Steven Reiss publishes Expectancy Model of Fear, Anxiety, and Panic in Clinical Psychology Review, defining anxiety sensitivity as fear of arousal sensations based on beliefs of catastrophic harm.
+- 1992 CE: American psychiatrist Barbara Milrod begins manualizing twenty-four-session Panic-Focused Psychodynamic Psychotherapy (PFPP) at Cornell University Medical College in New York City linking attacks to separation conflicts.
+- 1992 CE: World Health Organization implements ICD-10 clinical coding across member states, separating episodic panic attacks from agoraphobia.
+- 1993 CE: Donald F. Klein publishes False Suffocation Alarms, Spontaneous Panics, and Related Conditions in the Archives of General Psychiatry, proposing an evolved CO2 suffocation monitor misfiring during panic.
+- 1993 CE: American researchers Kenneth S. Kendler, Michael C. Neale, Ronald C. Kessler, Andrew C. Heath, and Lindon J. Eaves publish Virginia twin-registry estimates attributing moderate heritability to panic disorder.
+- 1994 CE: American Psychiatric Association publishes DSM-IV in Washington, D.C., adding persistent worry about additional attacks or behavioral change for at least one month to diagnostic criteria.
+- 1994 CE: David M. Clark, Paul M. Salkovskis, Ann Hackmann, Hugh Middleton, Pavlos Anastasiades, and Michael Gelder publish Oxford trial results in the British Journal of Psychiatry showing cognitive therapy achieved higher panic-free rates than imipramine or applied relaxation.
+- 1995 CE: American psychologist Ronald C. Kessler and National Comorbidity Survey investigators report lifetime and twelve-month U.S. panic disorder prevalence and emergency-room utilization.
+- 1996 CE: U.S. Food and Drug Administration approves Pfizer's sertraline (Zoloft) supplemental indication path alongside paroxetine (Paxil) trials shifting first-line panic pharmacotherapy from benzodiazepines to SSRIs.
+- 1997 CE: Barbara Milrod, Frederic Busch, Arnold M. Cooper, and Theodore Shapiro publish Manual of Panic-Focused Psychodynamic Psychotherapy in Washington, D.C.
+- 1997 CE: M. Katherine Shear, Jack M. Gorman, and Scott W. Woods publish the seven-item Panic Disorder Severity Scale (PDSS) in the American Journal of Psychiatry to quantify attack frequency, distress, and avoidance.
+- 1998 CE: American Psychiatric Association publishes its inaugural Practice Guideline for the Treatment of Patients with Panic Disorder recommending cognitive-behavioral therapy and SSRI medication.
+- 1999 CE: David M. Clark, Paul M. Salkovskis, Ann Hackmann, Adrian Wells, John Ludgate, and Michael Gelder publish brief seven-session cognitive-therapy trial results in the Journal of Consulting and Clinical Psychology matching full-length panic therapy.
+- 2000 CE: David H. Barlow, Jack M. Gorman, M. Katherine Shear, and Scott W. Woods publish their landmark multi-site trial in JAMA comparing cognitive-behavioral therapy, imipramine, placebo, and combined care, showing superior post-taper durability for CBT alone.
+- 2000 CE: Jack M. Gorman, Justine M. Kent, Gregory M. Sullivan, and Jeremy D. Coplan publish Neuroanatomical Hypothesis of Panic Disorder, Revised in the American Journal of Psychiatry, centering a hypersensitive fear network anchored in the amygdala.
+- 2001 CE: Per Carlbring, Bengt E. Westling, Peter Ljungstrand, Lisa Ekselius, and Gerhard Andersson publish randomized trial results in Behavior Therapy demonstrating internet-delivered self-help CBT reduced panic frequency.
+- 2002 CE: U.S. Food and Drug Administration approves extended-release alprazolam (Xanax XR) for panic disorder with or without agoraphobia alongside SSRI labeling updates.
+- 2003 CE: American researchers Michael W. Otto, Mark H. Pollack, and Kristin Maki publish cost-effectiveness analyses showing group CBT lowered long-term panic healthcare costs relative to continuous pharmacotherapy.
+- 2004 CE: National Institute for Health and Clinical Excellence (NICE) issues clinical guidance in London recommending CBT as first-line intervention for panic disorder ahead of routine sedative prescribing.
+- 2005 CE: Per Carlbring, Elisabeth Nilsson-Ihrfelt, Johan Waara, Cecilia Kollenstam, Monica Buhrman, Viktor Kaldo, Marie Söderberg, Lisa Ekselius, and Gerhard Andersson publish in Behaviour Research and Therapy that guided internet CBT matched live office CBT for panic disorder.
+- 2006 CE: Ronald C. Kessler, Wai Tat Chiu, Robert Jin, Ayelet Meron Ruscio, Katherine Shear, and Ellen E. Walters publish The Epidemiology of Panic Attacks, Panic Disorder, and Agoraphobia in the Archives of General Psychiatry.
+- 2007 CE: Barbara Milrod, Andrew C. Leon, Frederic Busch, Marie Rudden, Michael Schwalberg, John Clarkin, Andrew Aronson, Meriam Singer, Wendy Turchin, E. Toby Klass, Elizabeth Graf, John J. Teres, and M. Katherine Shear publish in the American Journal of Psychiatry that Panic-Focused Psychodynamic Psychotherapy outperformed applied relaxation.
+- 2007 CE: Michelle G. Craske and David H. Barlow release the revised fourth edition of Mastery of Your Anxiety and Panic at Oxford University Press integrating chair-spinning, straw-breathing, and running-in-place interoceptive drills.
+- 2008 CE: Alicia E. Meuret, Frank H. Wilhelm, Thomas Ritz, and Walton T. Roth publish Feedback of End-Tidal pCO2 as a Therapeutic Approach for Panic Disorder in the Journal of Psychiatric Research, training patients via handheld capnometers to reverse chronic hypocapnia.
+- 2009 CE: American Psychiatric Association publishes its updated second edition Practice Guideline for the Treatment of Patients with Panic Disorder incorporating PFPP and combined care findings.
+- 2009 CE: Japanese and international genetic consortia publish genome-wide linkage and association scans probing TMEM132D and chromosome regions linked to panic susceptibility.
+- 2010 CE: Alicia E. Meuret, David Rosenfield, Anke Seidel, Lavanya Bhaskara, and Stefan G. Hofmann publish in the Journal of Consulting and Clinical Psychology showing capnometry-assisted respiratory training matched cognitive therapy in lowering panic severity.
+- 2011 CE: National Institute for Health and Clinical Excellence publishes updated guideline CG113 in London advising against benzodiazepines for panic disorder due to worse long-term outcomes.
+- 2012 CE: American researcher John A. Wemmie and Iowa neuroscientists publish acid-sensing ion channel (ASIC1a) studies demonstrating amygdala pH shifts drive CO2-evoked fear responses.
+- 2013 CE: DSM-5 uncouples panic disorder from agoraphobia as two separate diagnoses and adds a cross-diagnostic panic attack specifier applicable to any mental disorder.
+- 2013 CE: Colin P. Feinstein, Colin Buzza, Rene Hurlemann, Robin L. Follmer, Nader S. Dahdaleh, William H. Coryell, Michael J. Welsh, Daniel Tranel, and John A. Wemmie publish in Nature Neuroscience that patients with bilateral amygdala damage still experienced intense panic during CO2 inhalation, proving non-amygdala chemosensory pathways.
+- 2014 CE: Kirsten V. H. Gloster, Hans-Ulrich Wittchen, Franziska Einsle, Thomas Lang, Sylvia Helbig-Lang, Thomas Fydrich, Lydia Fehm, Alfons O. Hamm, Jan Richter, Georg W. Alpers, Alexander L. Gerlach, Andreas Ströhle, Tilo Kircher, Jürgen Deckert, Peter Zwanzger, Michael Höfler, and Volker Arolt publish multi-center German trial analyses showing therapist-accompanied exposure accelerated agoraphobic recovery.
+- 2015 CE: Barbara Milrod, Dianne L. Chambless, Robert J. Gallop, Frederic Busch, Michael Schwalberg, Kevin S. McCarthy, Cordelia Gross, Brian A. Sharpless, Andrew C. Leon, and Jacques P. Barber publish two-site trial outcomes comparing CBT, PFPP, and applied relaxation across New York and Philadelphia.
+- 2016 CE: Peter de Jonge, Annelieke M. Roest, Carmen C. W. Lim, Daphna Levinson, Kate M. Scott, Jordi Alonso, Laura Helena Andrade, Oye Gureje, Josep Maria Haro, Chiyi Hu, Elie G. Karam, Ronald C. Kessler, Jean-Pierre Lépine, Herbert Matschinger, Maria Elena Medina-Mora, Siobhan O'Neill, José Posada-Villa, Rajesh Sagar, Dan J. Stein, Hisateru Tachimori, Yolanda Torres, Maria Carmen Viana, and Evelyn J. Bromet publish World Mental Health Survey data across twenty-five countries.
+- 2017 CE: Norwegian psychologist Bjarne Hansen, Gerd Kvale, and Kristen Hagen pilot concentrated four-day Bergen 4-Day Treatment (B4DT) exposure cohorts for panic disorder alongside obsessive-compulsive disorder.
+- 2018 CE: World Health Organization releases ICD-11 diagnostic rules maintaining separate coding for panic disorder and agoraphobia with recurrent unexpected attacks as the defining anchor.
+- 2018 CE: Tine Nordgreen, Gerhard Andersson, and Nordic digital-health teams publish effectiveness outcomes showing routine clinic internet CBT sustained panic remission across primary care.
+- 2019 CE: International Psychiatric Genomics Consortium anxiety working groups publish large-scale genome-wide meta-analyses confirming polygenic overlap across panic disorder, generalized anxiety, and neuroticism.
+- 2019 CE: Kristin Hagen, Stian Solem, Bjarne Hansen, and Gerd Kvale publish open-label outcomes demonstrating rapid panic-symptom drops after concentrated four-day exposure groups in Bergen, Norway.
+- 2020 CE: Outpatient anxiety clinics shift interoceptive panic drills—hyperventilation, straw breathing, and chair spinning—onto home videoconference sessions during pandemic clinic closures.
+- 2021 CE: Davide Papola, Giovanni Ostuzzi, Federico Tedeschi, Chiara Gastaldon, Marianna Purgato, Cinzia Del Giovane, Alessandro Pompoli, Rachel Churchill, Toshi A. Furukawa, and Corrado Barbui publish a Cochrane component network meta-analysis in JAMA Psychiatry isolating face-to-face interoceptive exposure as a core active component in panic CBT.
+- 2022 CE: Michelle G. Craske, Michael Treanor, Tomislav Zbozinek, and Bram Vervliet publish updated inhibitory-learning clinical guides emphasizing running interoceptive spins in public settings without rescue water bottles or pulse checks.
+- 2022 CE: Thorsten E. Iversen, Kristen Hagen, Bjarne Hansen, and Gerd Kvale publish follow-up outcomes confirming durable panic remission one year after concentrated four-day B4DT exposure.
+- 2023 CE: World Federation of Societies of Biological Psychiatry publishes updated anxiety treatment guidelines retaining SSRIs, SNRIs, and cognitive-behavioral exposure as first-line options for panic disorder.
+- 2023 CE: Consumer smartwatch makers expand electrocardiogram and pulse-notification alerts while anxiety clinics publish protocols teaching panic patients to disable continuous heart-rate alarms that fuel checking loops.
+- 2024 CE: Pim Cuijpers, Clara Miguel, Mathias Harrer, Eirini Karyotaki, and Metapsy collaborators publish updated network meta-analyses comparing individual, group, guided digital, and self-guided CBT for panic disorder.
+- 2024 CE: Salk Institute neuroscientists led by Sung Han identify a lateral parabrachial PACAP-expressing brainstem circuit in mice mediating panic-like breathing, heart-rate spikes, and freezing independent of amygdala fear pathways.
+- 2025 CE: European and North American anxiety clinics integrate smartwatch-detox exercises directly into interoceptive exposure worksheets to break checking of resting pulse and blood-oxygen readings.
+- 2025 CE: Nordic and Dutch outpatient services adopt concentrated multi-day exposure formats alongside weekly guided internet CBT to shorten waiting lists for panic disorder.
+- 2026 CE: Primary-care and emergency-medicine pathways in Britain, Canada, Australia, and the United States pair rapid cardiac rule-out testing with warm handoffs into brief interoceptive exposure clinics rather than repeated emergency imaging.

@@ -1,0 +1,87 @@
+---
+title: Language Disorder
+---
+
+# History
+
+## Timeline
+- 400 BCE: Hippocratic physicians on Cos record sudden loss of speech (*aphonos*) following head blows and fever in patients who still nod and gesture to communicate.
+- 1825 CE: French physician Jean-Baptiste Bouillaud presents clinical cases to the Académie Royale de Médecine in Paris linking articulate speech loss to anterior cerebral lobe lesions.
+- 18-04-1861: French surgeon Paul Broca exhibits the brain of patient Louis Victor Leborgne in Paris, tying non-fluent expressive language loss to the posterior left inferior frontal gyrus.
+- 1864 CE: French neurologist Armand Trousseau coins *aphasie* in Paris lectures to replace *aphemia* for acquired impairment of language comprehension and expression.
+- 1874 CE: German neurologist Carl Wernicke publishes *Der aphasische Symptomenkomplex* in Breslau, describing fluent, uncomprehending speech after left posterior superior temporal gyrus injury.
+- 1885 CE: German physician Ludwig Lichtheim publishes his connectionist diagram in *Brain*, separating expressive, receptive, conduction, and transcortical language syndromes.
+- 1897 CE: British physician W. B. Hadden and London colleagues describe children with intact peripheral hearing who fail to understand spoken words from infancy.
+- 1908 CE: British physician A. F. Tredgold and colleagues document familial childhood speech-comprehension delay distinct from deafness or global intellectual disability.
+- 1929 CE: British physician C. Worster-Drought and I. M. Allen introduce *congenital auditory imperception* in the *Journal of Neurology and Psychopathology* for severe developmental receptive language failure.
+- 1930 CE: British educator Alexander W. G. Ewing publishes *Aphasia in Children* in London, using pure-tone audiometry to prove language-impaired children hear tones they cannot parse as speech.
+- 1937 CE: American neuropsychiatrist Samuel Torrey Orton describes *developmental word deafness* and *motor speech delay* in New York City inside his developmental language taxonomy.
+- 1945 CE: American speech pathologist Mildred A. McGinnis opens oral association-method classes at Central Institute for the Deaf in St. Louis pairing written symbols with phoneme drills for aphasic children.
+- 1954 CE: American educator Helmer R. Myklebust publishes *Auditory Disorders in Children* in New York City, separating peripheral deafness, aphasia, and emotional withdrawal during clinic evaluation.
+- 1957 CE: Linguist Noam Chomsky publishes *Syntactic Structures* in The Hague, equipping developmental clinicians with phrase-structure and grammatical-rule frameworks.
+- 1961 CE: Samuel A. Kirk and James J. McCarthy publish the *Illinois Test of Psycholinguistic Abilities* (*ITPA*) in Urbana, profiling auditory-vocal reception, association, and expression subtests.
+- 1964 CE: Neuropsychologist Arthur L. Benton publishes *Developmental Aphasia and Brain Damage* in *Cortex*, questioning presumed focal brain lesions in children with unexplained language delay.
+- 1965 CE: Speech scientist Paula Menyuk publishes syntactic comparisons in *Child Development* showing language-delayed preschoolers omit grammatical inflections rather than merely speaking like younger toddlers.
+- 1968 CE: American Psychiatric Association publishes *DSM-II* in Washington, D.C. without a standalone developmental language disorder category, folding childhood speech delay into *special symptoms*.
+- 1969 CE: Speech-language pathologist Laura L. Lee and Susan M. Canter introduce *Developmental Sentence Scoring* at Northwestern University to quantify grammatical complexity in spontaneous child transcripts.
+- 1971 CE: Linguist Lois Bloom and Margaret Lahey begin longitudinal child-language sampling in New York City organizing assessment across *form*, *content*, and *use*.
+- 1973 CE: Neuroscientist Paula Tallal and Malcolm Piercy publish in *Nature* that children with developmental dysphasia struggle to judge the order of rapidly presented tone pairs.
+- 1975 CE: World Health Organization publishes *ICD-9* in Geneva listing *developmental speech or language disorder* under specific delays in development.
+- 29-11-1975: U.S. President Gerald Ford signs the *Education for All Handicapped Children Act* (*Public Law 94-142*), establishing *speech or language impairment* as a federal school-service eligibility category.
+- 1978 CE: Margaret Lahey and Lois Bloom publish *Language Development and Language Disorders* in New York City, replacing isolated articulation drills with integrated semantic-syntactic goals.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., introducing *Developmental Language Disorder* split into expressive and receptive types.
+- 1981 CE: Speech scientist Laurence B. Leonard introduces *specific language impairment* (*SLI*) in clinical research at Purdue University to study language deficits occurring alongside nonverbal IQ in the normal range.
+- 1982 CE: British psychologist Dorothy V. M. Bishop publishes *Comprehension of Spoken, Written and Signed Sentences in Childhood Language Disorders* in the *Journal of Child Psychology and Psychiatry*, showing syntactic comprehension deficits persist even outside rapid auditory speech.
+- 1983 CE: Neurologist Isabelle Rapin and Doris A. Allen propose clinical subtypes of developmental language disorder in New York City separating phonological-syntactic, verbal auditory agnosia, and semantic-pragmatic profiles.
+- 1985 CE: Psycholinguist Myrna Gopnik begins interviewing three generations of the British *KE family* in London, documenting inherited difficulty inflecting English past tense and plural endings.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., retaining *Developmental Expressive Language Disorder* and *Developmental Receptive Language Disorder*.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, coding *Expressive language disorder* and *Receptive language disorder* separately under specific developmental disorders of speech and language.
+- 1990 CE: Myrna Gopnik publishes *Feature-Blind Grammar and Dysphasia* in *Nature* analyzing autosomal-dominant grammatical impairment across the *KE family* pedigree.
+- 1992 CE: Dorothy V. M. Bishop publishes *The Underlying Nature of Specific Language Impairment* in the *Journal of Child Psychology and Psychiatry*, reviewing auditory, memory, and grammatical accounts.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C., renaming the entries *Expressive Language Disorder* and *Mixed Receptive-Expressive Language Disorder*.
+- 1995 CE: Mabel L. Rice, Kenneth Wexler, and Patricia L. Cleave publish *Specific Language Impairment as a Period of Extended Optional Infinitive* in the *Journal of Speech and Hearing Research*, documenting prolonged omission of tense markers such as *-ed* and third-person *-s*.
+- 1996 CE: Susan E. Gathercole and Alan D. Baddeley's phonological-loop framework underpins nonword-repetition testing showing weak verbal short-term memory strongly predicts childhood language disorder.
+- 1997 CE: J. Bruce Tomblin, Nancy L. Records, Paula Buckwalter, Xuyang Zhang, Elaine Smith, and Marlea O'Brien publish Iowa epidemiological findings in the *Journal of Speech, Language, and Hearing Research*, estimating 7.4 percent kindergarten prevalence of *SLI*.
+- 1998 CE: Laurence B. Leonard publishes *Children with Specific Language Impairment* at MIT Press in Cambridge, Massachusetts, proposing the *surface hypothesis* linking English inflection loss to brief unstressed syllables.
+- 1998 CE: Dorothy V. M. Bishop publishes the *Children's Communication Checklist* (*CCC*) in Oxford to distinguish structural grammar deficits from pragmatic language difficulties.
+- 04-10-2001: Cecilia S. L. Lai, Simon E. Fisher, Jane A. Hurst, Faraneh Vargha-Khadem, and Anthony P. Monaco report in *Nature* that a point mutation in *FOXP2* on chromosome 7q31 causes the *KE family*'s severe speech and language disorder.
+- 2002 CE: SLI Consortium led by Anthony P. Monaco publishes the first genome-wide linkage scan for *SLI* in the *American Journal of Human Genetics*, implicating loci on chromosomes 16q and 19q.
+- 2003 CE: Gina Conti-Ramsden and Nicola Botting publish Manchester longitudinal follow-up studies showing adolescents with childhood language disorder face elevated peer victimization and literacy difficulties.
+- 2004 CE: Michael T. Ullman and Elizabeth I. Pierpont publish the *procedural deficit hypothesis* in *Cortex*, linking grammatical rule impairments in language disorder to basal-ganglia and frontal procedural memory circuits.
+- 2005 CE: Mabel L. Rice and Kenneth Wexler release the *Rice/Wexler Test of Early Grammatical Impairment* (*TEGI*) in San Antonio, Texas to screen tense and agreement omission in young children.
+- 2006 CE: Dorothy V. M. Bishop, Caroline V. Adams, and Courtenay Frazier Norbury publish twin analyses in *Genes, Brain and Behavior* showing high heritability for grammatical deficits alongside distinct genetic risk for auditory timing.
+- 2007 CE: Holly L. Storkel and Marc E. Fey publish word-learning and grammatical-recast intervention trials in Kansas demonstrating that high-variability conversational recasts accelerate morphosyntactic growth.
+- 06-11-2008: Sonja C. Vernes, Dianne F. Newbury, Brett S. Abrahams, Laura Winchester, Jérôme Nicod, Matthias Groszer, Maricela Alarcón, Peter L. Oliver, Kay E. Davies, Daniel H. Geschwind, Anthony P. Monaco, and Simon E. Fisher report in *The New England Journal of Medicine* that *FOXP2* regulates *CNTNAP2*, tying common *CNTNAP2* variants to nonword-repetition deficits in language disorder.
+- 2009 CE: Johanne Paradis, Martha B. Crago, and Fred Genesee publish bilingual assessment benchmarks in Montreal proving sequential bilingual children can temporarily omit tense markers without having language disorder.
+- 2010 CE: Courtenay Frazier Norbury and Kate Nation publish longitudinal adolescent cohort findings in London showing oral language comprehension predicts reading comprehension better than decoding alone.
+- 2011 CE: Karla K. McGregor, Allison Oleson, Alison Bahnsen, and Dawna Duff document sparse semantic networks in school-age children with language disorder at the University of Iowa, supporting deep vocabulary elaboration in therapy.
+- 2012 CE: Elena Plante and Rebecca Vance publish acoustic-variability grammar trials at the University of Arizona showing children learn grammatical endings faster when heard across twenty-four different target verbs per session.
+- 18-05-2013: American Psychiatric Association publishes DSM-5 in Washington, D.C., merging expressive and mixed receptive-expressive diagnoses into a single Language Disorder category under Communication Disorders and separating Social (Pragmatic) Communication Disorder.
+- 2014 CE: Dorothy V. M. Bishop launches the international CATALISE Delphi consensus study in Oxford after finding over one hundred conflicting labels obscuring childhood language disorders.
+- 2015 CE: Mabel L. Rice and Lesa Hoffman publish twenty-year growth-curve analyses in the Journal of Speech, Language, and Hearing Research demonstrating parallel vocabulary growth alongside persistent grammatical lag from childhood into adulthood.
+- 2016 CE: Dorothy V. M. Bishop, Margaret J. Snowling, Paul A. Thompson, Trisha Greenhalgh, and the CATALISE consortium publish Phase 1 diagnostic criteria in PLOS ONE, dropping strict nonverbal IQ discrepancy rules.
+- 2016 CE: Courtenay Frazier Norbury, Debbie Gooch, Charlotte Wray, Gillian Baird, Tony Charman, Emily Simonoff, George Vamvakas, and Andrew Pickles publish the Surrey SCALES population study in the Journal of Child Psychology and Psychiatry, estimating 7.58 percent prevalence of unexplained developmental language disorder.
+- 2017 CE: Dorothy V. M. Bishop, Margaret J. Snowling, Paul A. Thompson, Trisha Greenhalgh, and the CATALISE-2 consortium publish consensus terminology in the Journal of Child Psychology and Psychiatry, adopting Developmental Language Disorder (DLD) in place of specific language impairment.
+- 2017 CE: Researchers and speech-language pathologists launch the international Raising Awareness of Developmental Language Disorder (RADLD) campaign to improve classroom recognition of hidden comprehension difficulties.
+- 2018 CE: World Health Organization releases ICD-11 diagnostic definitions introducing Developmental language disorder with specifiers covering receptive and expressive language, pragmatic language, and persistent impairment.
+- 2018 CE: Sharon Armon-Lotem, Jan de Jong, and Natalia Meir publish LITMUS cross-linguistic sentence-repetition and nonword-repetition tasks developed under European COST Action IS0804 to separate bilingualism from DLD.
+- 2019 CE: Karla K. McGregor, Julie Goffman, Amanda Owen Van Horne, Tiffany P. Hogan, and Lizbeth H. Finestack publish advocacy analyses in Language, Speech, and Hearing Services in Schools documenting severe under-identification of DLD compared with dyslexia and autism.
+- 2020 CE: Speech-language pathologists adapt narrative-retell and conversational-recast therapy sessions onto telepractice video platforms during school closures while validating remote language sampling.
+- 2021 CE: Else Eising, Niamh Mirza-Schreiber, Ellen L. de Zeeuw, Carol A. Wang, Chin Yang Truong, Andrea G. Allegrini, Chin Yang Shapland, Georgios Zhu, and the GenLang consortium publish meta-analytic genome-wide association findings on spoken and reading language traits across tens of thousands of participants.
+- 2021 CE: Lisa M. D. Archibald and Susan E. Gathercole publish working-memory classroom guides coaching teachers to break multi-step spoken instructions into short visual chunks for pupils with DLD.
+- 2022 CE: American Psychiatric Association publishes DSM-5-TR in Washington, D.C., retaining Language Disorder while updating notes on bilingual language dominance and cultural variation in narrative structure.
+- 2022 CE: Else Eising and GenLang collaborators publish in Proceedings of the National Academy of Sciences identifying shared polygenic links across word reading, spelling, phoneme awareness, and nonword repetition.
+- 2022 CE: Suze Leitão, Mary Claessen, and Australian speech-pathology teams publish school-wide oral-narrative intervention outcomes showing explicit story-grammar icons improve spoken and written cohesion in early primary grades.
+- 2023 CE: Tiffany P. Hogan and speech-language researchers expand DLDandMe public screening portals helping caregivers spot late sentence combining, word-finding pauses, and missed classroom directions.
+- 2023 CE: Multi-center trials in Britain, Australia, and Canada confirm that pairing explicit vocabulary semantic-feature maps with high-variability grammatical recasts outperforms drill worksheets in school-age DLD.
+- 2023 CE: Clinical genetics consortia expand exome and genome sequencing panels in severe childhood apraxia and developmental language disorder, identifying rare pathogenic variants in GRIN2A, SETBP1, and CHD3 alongside FOXP2.
+- 2024 CE: Speech-language pathology software platforms deploy automated transcription and mean-length-of-utterance (MLU) counters to cut clinician language-sample analysis time, paired with manual review rules for African American English and bilingual dialects.
+- 2024 CE: Gina Conti-Ramsden, Umar Toseeb, and Manchester cohort researchers publish young-adult follow-up data linking persistent DLD to elevated anxiety and vocational barriers when secondary-school language supports end.
+- 2024 CE: Cross-linguistic studies across Spanish, Mandarin, Arabic, French, and English document how language-specific morphology shapes which grammatical markers drop earliest in children with DLD.
+- 2025 CE: Primary schools in England, Australia, and parts of the United States pilot universal reception-year oral-language screening using sentence-repetition and story-retell tasks alongside phonics checks.
+- 2025 CE: Bilingual speech-language assessment guidelines require testing across both heritage and majority languages using conceptual scoring so vocabulary split across two languages is never miscounted as deficit.
+- 2025 CE: Adolescent and adult DLD advocacy groups publish workplace and university accommodation guides featuring written meeting agendas, captioning, extra processing pauses, and plain-language exam stems.
+- 2025 CE: Neuroimaging consortia publish longitudinal white-matter tract analyses tracing arcuate fasciculus maturation across children with persistent versus resolving preschool language delay.
+- 2026 CE: Multidisciplinary diagnostic clinics align DSM-5 Language Disorder, ICD-11 Developmental language disorder, and CATALISE DLD criteria without nonverbal IQ cutoffs.
+- 2026 CE: School speech-language pathologists pair dialect-neutral LITMUS-style repetition probes with classroom visual scaffolds, explicit morphology lessons, and conversational recasts.
+- 2026 CE: Adult mental-health and vocational services screen incoming clients with unexplained academic or interpersonal frustration for unrecognized Developmental Language Disorder before assigning talk-heavy psychotherapy manuals.

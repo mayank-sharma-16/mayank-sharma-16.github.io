@@ -31,3 +31,8 @@ title: X-Files
     - Jeremiah Smith 31:19: And you give them happiness.
     - Cigarette-Smoking Man 31:22: We appease their conscience. Anyone who can appease a man's conscience can take his freedom away from him.
     - Jeremiah Smith 31:33: And if you can't appease their conscience, you kill them. But you can't kill them all. You can't kill their love, which is what makes them who they are
+
+- S4 E18
+  - 
+    - Dana Scully: I think you were actually kindred spirits in some deep, strange way... Men with Spartan lives, simple in their creature comforts if only to allow for the complexity of their passions
+    - Fox Mulder: Mmm, beans and weenies.

@@ -11,6 +11,10 @@ Others argue that disabilities are constructed socially through expectations. So
 
 Substance use disorders have recently begun to be considered disabilities, not just because someone is "disabled" from using substances like others, but because there are substantial changes to the brain's decision-making and reward pathways that permanently change how someone might process things. Many anthropologists and scientists have objected to reducing substance use patterns to a pathologized disorder, as many cultures have drinking patterns that might meet the criteria for substance use disorder by American medical standards but aren't pathologized. When substances are part of traditions and rituals, people might consume large quantities of them without the typical negative consequences associated with losing inhibition, and their time spent sober might be improved through their experiences intoxicated. In that sense, substance use disorders are substantially different than someone who has lost limbs and requires a wheelchair to restore mobility.
 
+# List
+
+- [[mutism|Mutism]]
+
 # Historical Context
 ## Timeline
 - 1770000 BCE: Skeletal remains of an adult male *Homo erectus* (specimen D3444/D3900) excavated at Dmanisi in Georgia exhibit near-total antemortem tooth loss with completely resorbed alveolar bone. This is the earliest potential fossil evidence of true social care, with proponents arguing it shows prolonged communal caregiving and soft-food preparation for a disabled individual

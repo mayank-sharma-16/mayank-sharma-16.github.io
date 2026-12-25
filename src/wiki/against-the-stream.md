@@ -1,5 +1,5 @@
 ---
-title: Against the Stream - Buddhist Meditation Society
+title: "Against the Stream: Buddhist Meditation Society"
 founded: 2007
 country: United States
 state: California

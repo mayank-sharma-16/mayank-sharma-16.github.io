@@ -8,23 +8,39 @@ title: MankNotes
 - [Games](/games)
   - [2048](/games/2048)
   - [akari](/games/akari)
+  - [arkanoid](/games/arkanoid)
+  - [asteroids](/games/asteroids)
+  - [backgammon](/games/backgammon)
+  - [battleship](/games/battleship)
+  - [block-stacker](/games/block-stacker)
+- [Models](/models)
+  - [Discounting](/models/discounting)
+  - [Schelling Segregation](/models/schelling-segregation)
+- [Simulations](/simulations)
+  - [Boids](/simulations/boids)
+  - [Conway's Game of Life](/simulations/conways-game-of-life)
 - [Tools](/tools)
-  - [Timeline](/tools/timeline)
+  - [Global Timeline](/tools/timeline)
+  - [Graph Explorer](/tools/graph)
   - [Worksheet Studio](/tools/studio)
 - [Wiki](/wiki)
   - [[disorder|Disorder]]
   - [[events|Events]]
   - [[literature|Literature]]
+  - [[medications|Medications]]
   - [[news|News]]
   - [[organizations|Organizations]]
-    - [[alcoholics-anonymous|Alcoholics Anonymous]]
-    - [[recovery-dharma|Recovery Dharma]]
-    - [[smart-recovery|SMART Recovery]]
   - [[people|People]]
+  - [[podcast|Podcasts]]
+  - [[policy|Policy]]
+  - [[public-policy|Public Policy]]
+  - [[quotes|Quotes]]
   - [[spirituality|Religion & Spirituality]]
+  - [[subjects|Subjects]]
   - [[technology|Technology]]
   - [[television-and-film|Television & Film]]
   - [[therapy|Therapy]]
+
 
 ## Recently Modified
 

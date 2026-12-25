@@ -2,9 +2,61 @@
 title: Literature
 ---
 
-
-
 # List
+
+## Books
+
+### Fiction
+- [[25th-hour-book|25th Hour]]
+
+### Non-Fiction
+
+#### Historical
+- [[a-history-of-agnostics-in-aa|A History of Agnostics in AA (2017)]]
+- [[aa-comes-of-age|A.A. Comes of Age (1957)]]
+
+##### Biographical
+- [[a-common-struggle|A Common Struggle: A Personal Journey Through the Past and Future of Mental Illness and Addiction (2015)]]
+
+#### Self-Help
+- [[90-days-to-wholeness|90 Days to Wholeness (2015)]]
+- [[aa-for-the-older-alcoholic|A.A. for the Older Alcoholic]]
+- [Addicts Who Survived: An Oral History of Narcotic Use in America, 1923-1965 (1989)](addicts-who-survived-an-oral-history-of-narcotic-use.md)
+
+##### Buddhism
+- [[against-the-stream-a-buddhist-manual|Against the Stream: A Buddhist Manual for Spiritual Revolutionaries]]
+
+##### Christian
+
+###### Evangelical
+- [Addiction and Virtue - Beyond the Models of Disease and Choice (Strategic Initiatives in Evangelical Theology)](addiction-and-virtue-beyond-the-models-o.md)
+
+#### Textbooks
+
+##### Systems Theory
+- [[a-theory-of-system-justification|A Theory of System Justification (2020)]]
+
+## Essay
+
+### Pamphlet
+- [A Delicate Diet for Daintiemouthde Droonkardes](a-delicate-diet-for-daintiemouthde-droon.md)
+- [[a-counterblaste-to-tobacco|A Counterblaste to Tobacco (1604)]]
+- [[a-defence-of-tabacco|A Defence of Tabacco (1602)]]
+- [A Friendly Admonition to the Drinkers of Gin, Brandy, and Other Distilled Spirituous Liquors (1734)](a-friendly-admonition-to-the-drinkers.md)
+- [A Philosophical and Statistical History of the Inventions and Customs of Ancient and Modern Nations in the Manufacture and Use of Inebriating Liquors (1838)](a-philosophical-and-statistical-history.md)
+- [A View of the Nervous Temperament (1808)](a-view-of-the-nervous-temperament-by-thomas-trotter-1808.md)
+
+## [[periodicals|Periodicals]]
+
+### Journals
+- [[addictology|Addictology]]
+
+### Magazines
+- [[advances-in-addiction-and-recovery|Advances in Addiction & Recovery]]
+- [[after|AFTER]]
+
+### Newsletters
+- [[aa-grapevine|A.A. Grapevine]]
 
 ## Religion & Mythology
 - El’s Drinking-Banquet
@@ -20,6 +72,10 @@ title: Literature
 - Edwin Smith Papyrus
 - Kahun Gynecological Papyrus
 - Papyrus of Ani
+
+## Studies
+- [[addiction-as-a-disorder-of-belief-2014|Addiction as a disorder of belief (2014)]]
+- [[addiction-is-a-brain-disease-and-it-matters|Addiction Is a Brain Disease, and It Matters]]
 
 ## Tablets
 - Šurpu ("Burning")

@@ -9,7 +9,7 @@ That originally came in the form of funding more professionals, facilitating tra
 
 Over time, the network also began focusing on supporting change in systems and organizations rather than just educating clinicians on the latest tools and protocols. A recurring theme in information-sharing projects is that simply presenting information doesn't actually lead to long-term changes in practice. Producing change in organizations is a field unto itself called Implementation Science that grew in popularity through the 90s. 
 
-*Wait, Mank, isn't your website just presenting information? That was already presented?*
+*Wait, Mank, isn't your website just presenting information that was already presented?*
 
 Shut up. This is different. Shut up. Moving on.
 

@@ -10,9 +10,12 @@ import AsteroidsGame from "./quartz/components/AsteroidsGame"
 import BackgammonGame from "./quartz/components/BackgammonGame"
 import BattleshipGame from "./quartz/components/BattleshipGame"
 import BlockStackerGame from "./quartz/components/BlockStackerGame"
+import CliffWalkingSim from "./quartz/components/CliffWalkingSim"
 
+import AcrobotSim from "./quartz/components/AcrobotSim"
 import GameOfLifeSim from "./quartz/components/GameOfLifeSim"
 import BoidsSim from "./quartz/components/BoidsSim"
+
 
 import SchellingSegregationSim from "./quartz/components/SchellingSegregationSim"
 import { h } from "preact"
@@ -72,6 +75,14 @@ export const sharedPageComponents: SharedLayout = {
     Component.ConditionalRender({
       component: BlockStackerGame(),
       condition: (page) => page.fileData.slug === "games/block-stacker",
+    }),
+    Component.ConditionalRender({
+      component: AcrobotSim(),
+      condition: (page) => page.fileData.slug === "games/acrobot",
+    }),
+    Component.ConditionalRender({
+      component: CliffWalkingSim(),
+      condition: (page) => page.fileData.slug === "models/cliffwalking",
     }),
     Component.ConditionalRender({
       component: SchellingSegregationSim(),

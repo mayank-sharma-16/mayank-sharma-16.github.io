@@ -1,5 +1,5 @@
 ---
-title: Arkanoid — Behavioral & RL Telemetry
+title: Arkanoid
 description: Playable Arkanoid brick-breaker with toggleable experimenter telemetry, session history, meta-scores, and longitudinal charts.
 tags:
   - tools

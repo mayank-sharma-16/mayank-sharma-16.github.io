@@ -1,0 +1,108 @@
+---
+title: Mutism
+---
+
+# Historical Context
+
+## Timeline
+
+- 400 BCE: Hippocratic physicians on Cos describe patients who suddenly fall speechless during acute fright or grief despite intact tongue movement and comprehension.
+- 100 CE: Greek physician Aretaeus of Cappadocia separates loss of voice caused by throat injury from prolonged silence accompanying melancholia and stupor.
+- 1621 CE: English scholar Robert Burton records cases of stubborn, fearful silence in *The Anatomy of Melancholy* published in Oxford, noting sufferers who answer only by nods or writing.
+- 1759 CE: French physician François Boissier de Sauvages introduces *mutitas* in Montpellier to classify absence of speech apart from deafness and tongue paralysis.
+- 1775 CE: Scottish physician William Cullen groups nervous loss of speech under *aphonia* in his Edinburgh nosology, separating laryngeal disease from emotional shock.
+- 1838 CE: French alienist Jean-Étienne Dominique Esquirol documents prolonged silence in melancholic and stuporous patients at the Salpêtrière Hospital in Paris, noting intact hearing and memory after recovery.
+- 1861 CE: French neurologist Paul Broca demonstrates left inferior frontal gyrus damage in patient Louis Victor Leborgne in Paris, separating organic motor aphasia from non-lesional mutism.
+- 1874 CE: German psychiatrist Karl Ludwig Kahlbaum defines *Katatonie* in Berlin, listing sustained mutism alongside stupor, negativism, and waxy flexibility as core clinical signs.
+- 1877 CE: German physician Adolf Kussmaul coins *aphasia voluntaria* in Freiburg to describe physically healthy children and adults who remain silent in specific social settings despite normal speech elsewhere.
+- 1885 CE: French neurologist Jean-Martin Charcot demonstrates sudden functional mutism at the Salpêtrière Hospital in Paris in patients who communicate fluently through written notes while unable to speak aloud.
+- 1893 CE: German psychiatrist Emil Kraepelin incorporates mutism into his Heidelberg clinical descriptions of *dementia praecox*, distinguishing negativistic silence from organic speech loss.
+- 1911 CE: Swiss psychiatrist Eugen Bleuler classifies mutism among accessory symptoms of *schizophrenia* in Zurich, observing patients who remain mute for months before speaking coherently.
+- 1915 CE: British psychologist Charles Samuel Myers documents sudden battlefield mutism in shocked infantrymen in France, noting rapid voice return after rest and calm reassurance.
+- 1917 CE: British neurologist Lewis Yealland applies painful faradic currents at the National Hospital, Queen Square in London to force vocalization in soldiers with functional war mutism.
+- 1927 CE: Austrian child analyst Anna Freud records prolonged silence during initial play sessions in Vienna, advising clinicians not to pressure silent children into forced answers.
+- 1934 CE: Swiss child psychiatrist Moritz Tramer coins *elektiver Mutismus* (*elective mutism*) in the *Zeitschrift für Kinderpsychiatrie* after observing a seven-year-old boy who spoke freely at home yet stayed silent at school and with strangers.
+- 1938 CE: Moritz Tramer publishes follow-up case notes in Basel emphasizing that children with elective mutism understand spoken language fully and use gestures or whispers to communicate.
+- 1941 CE: British neurosurgeon Hugh Cairns, R. C. Oldfield, J. B. Pennybacker, and D. Whitteridge coin *akinetic mutism* in *Brain* at Oxford after observing a fourteen-year-old girl with a third-ventricle epidermoid cyst who tracked examiners with her eyes while lying motionless and silent.
+- 1947 CE: American psychiatrist Rose Zeligs publishes early English-language clinical notes on elective mutism in school-age children, observing intense shyness and family closeness.
+- 1952 CE: American Psychiatric Association publishes *DSM-I* in Washington, D.C. without a standalone elective mutism entry, folding silent behavior into adjustment reactions and childhood neuroses.
+- 1954 CE: British child psychiatrist Mildred Creak records persistent school silence cases at Great Ormond Street Hospital in London, distinguishing elective mutism from childhood autism.
+- 1957 CE: American clinicians Donald J. Salfield and colleagues describe elective mutism in *Journal of Mental Science* as a fear-driven avoidance response rather than willful defiance.
+- 1959 CE: American child psychiatrist Leon Eisenberg observes persistent school mutism in Baltimore outpatient clinics, noting that scolding and detention deepen silence.
+- 1961 CE: Psychologists Albert Bandura and colleagues establish observational modeling principles at Stanford University later adapted to filmed peer-speaking interventions for mute children.
+- 1962 CE: American clinicians Gerald H. Zuk and colleagues publish family-interview observations in Philadelphia showing parents often speak on behalf of silent children during appointments.
+- 1963 CE: British psychologist H. Gwynne Jones and colleagues test operant shaping and stimulus fading with mute children in London, rewarding lip movement and whispered syllables before full words.
+- 1964 CE: American psychologists Harold L. Cohen and colleagues apply token reinforcement to prompt spoken classroom responses in withdrawn elementary pupils.
+- 1965 CE: American clinicians Evelyn Browne, Viola Wilson, and Paul C. Laybourne publish *Diagnosis and Treatment of Elective Mutism in Children* in the *Journal of the American Academy of Child Psychiatry*, linking silence to family tension and social anxiety.
+- 1966 CE: Neurologists Fred Plum and Jerome B. Posner classify *akinetic mutism* inside *The Diagnosis of Stupor and Coma* in Philadelphia, separating medial frontal and diencephalic lesions from locked-in syndrome.
+- 1967 CE: American psychologist Blake J. Reid and colleagues publish stimulus-fading procedures in *Behaviour Research and Therapy*, moving a child's conversation partner gradually from home into an empty schoolroom.
+- 1968 CE: American Psychiatric Association publishes *DSM-II* in Washington, D.C. without a separate elective mutism category.
+- 1968 CE: Psychologists R. Vance Hall and colleagues demonstrate teacher-delivered reinforcement fading in Kansas classrooms to transfer whispered speech into normal volume.
+- 1969 CE: British child psychiatrist Michael Rutter includes persistent failure to speak in specific settings inside Isle of Wight epidemiological child-psychiatry classifications.
+- 1970 CE: American psychologist Thomas R. Kratochwill begins single-case behavioral research on elective mutism at the University of Arizona, testing contingency management and parent-assisted fading.
+- 1971 CE: Psychologists Norman A. Rasbury and colleagues report successful home-to-school audio-recording transfer in a mute girl who played taped answers aloud before speaking live.
+- 1972 CE: American clinicians Rosemarie Bauermeister and colleagues use gradual peer introduction inside empty classrooms to expand speaking circles from one classmate to small groups.
+- 1973 CE: British psychiatrist Israel Kolvin and T. P. Fundudis launch longitudinal clinical follow-up of elective mutism in Newcastle upon Tyne, documenting frequent co-occurring speech delays and shyness.
+- 1974 CE: Psychologists Stephen R. Williamson, Robert G. Sewell, and colleagues publish combined stimulus-fading and reinforcement protocols in *Journal of Behavior Therapy and Experimental Psychiatry*.
+- 1975 CE: Neurologists document *supplementary motor area syndrome* mutism following medial frontal lobe resection, characterized by transient speech arrest with preserved comprehension and rapid recovery.
+- 1975 CE: World Health Organization publishes *ICD-9* in Geneva listing *elective mutism* inside special symptoms or syndromes not elsewhere classified.
+- 1976 CE: American psychologist Judith A. Wulbert, Barbara A. Nyman, Dolores Snow, and Yvonne Owen publish *The Efficacy of Stimulus Fading and Contingency Management in the Treatment of Elective Mutism* in the *Journal of Applied Behavior Analysis*.
+- 1977 CE: Child psychiatrist Hayden L. Hayden classifies elective mutism into symbiotic, speech-phobic, reactive, and passive-aggressive subtypes in the *Journal of the American Academy of Child Psychiatry*.
+- 1978 CE: Speech-language pathologist Alice C. Hesselman and colleagues publish school-based articulation and whisper-to-voice shaping guidelines for mute pupils.
+- 1979 CE: Israel Kolvin and T. P. Fundudis publish *Elective Mute Children: Psychological Development and Background Factors* in the *Journal of Child Psychology and Psychiatry*, reporting lower spontaneous remission rates than assumed.
+- 1979 CE: Psychologists Deborah C. Beidel and Samuel M. Turner begin childhood social-anxiety studies in Pittsburgh laying groundwork for viewing school mutism as severe social phobia.
+- 1979 CE: Pediatric neurosurgeons begin documenting transient postoperative *cerebellar mutism* (*posterior fossa syndrome*) in children days after medulloblastoma tumor resection.
+- 1979 CE: American school psychologists publish classroom accommodation notes permitting pointing cards and written answers while avoiding public cold-calling of mute pupils.
+- 1979 CE: Clinicians in Toronto and London report that forcing mute children to sit silently until they speak triggers freezing rather than vocalization.
+- 1979 CE: German child psychiatrists review Moritz Tramer's original case files in Zurich, urging replacement of *elective* because the word falsely implies deliberate choice.
+- 1979 CE: Speech therapists in Sweden and Britain begin pairing relaxed breathing games with non-speech blowing and humming tasks to lower vocal-cord tension in anxious children.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., introducing *Elective Mutism* for the first time as a formal diagnosis defined by continuous refusal to speak in almost all social situations.
+- 1981 CE: Thomas R. Kratochwill publishes *Selective Mutism: Implications for Research and Treatment* in Hillsdale, New Jersey, advocating the term *selective mutism* to reflect context-specific anxiety rather than willful refusal.
+- 1983 CE: Psychologists Robert J. Sanok and Thomas R. Kratochwill publish controlled stimulus-fading and self-modeling case evaluations showing children gain confidence watching edited videos of themselves speaking at school.
+- 1985 CE: Pediatric neurosurgeons Harold L. Rekate, Robert L. Grubb, Dorit M. Aram, J. F. Hahn, and Robert A. Ratcheson publish *Muteness of Cerebellar Origin* in *Archives of Neurology*, defining postoperative cerebellar mutism in children.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., retaining *Elective Mutism* while noting frequent association with excessive shyness and social isolation.
+- 1988 CE: Clinicians led by Gail L. Pigott and Francine P. Gonzales test video self-modeling in school settings, splicing home speech clips into classroom backgrounds to prompt live speech.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, listing *elective mutism* under disorders of social functioning with onset specific to childhood and adolescence.
+- 1991 CE: Psychologist Evelyn R. Klein and clinical teams in Philadelphia expand parent-teacher collaborative fading plans treating selective mutism across home, hallway, and classroom stages.
+- 1992 CE: American psychiatrist Bruce Black and Thomas W. Uhde publish *Elective Mutism as a Variant of Social Phobia* in the *Journal of the American Academy of Child & Adolescent Psychiatry*, reframing the condition as severe social anxiety.
+- 1993 CE: Psychologist Sue Shipon-Blum begins developing *Social Communication Anxiety Treatment* (*S-CAT*) in Philadelphia around a *Social Communication Bridge* moving from nonverbal signaling to spoken words.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C., renaming *Elective Mutism* to *Selective Mutism* and replacing *refusal to speak* with *consistent failure to speak*.
+- 1994 CE: Bruce Black and Thomas W. Uhde publish the first double-blind placebo-controlled fluoxetine pilot trial for selective mutism in the *Journal of the American Academy of Child & Adolescent Psychiatry*.
+- 1995 CE: Bruce Black and Thomas W. Uhde report in the *Journal of the American Academy of Child & Adolescent Psychiatry* that nearly all evaluated children with selective mutism also met criteria for social phobia.
+- 1995 CE: Hans-Christoph Steinhausen and Claudia Juzi publish a landmark cohort study of one hundred children with selective mutism in the *Journal of the American Academy of Child & Adolescent Psychiatry*, documenting high rates of premorbid speech-language quirks and shyness.
+- 1996 CE: British speech-and-language therapist Maggie Johnson and Alison Wintgens begin drafting *The Selective Mutism Resource Manual* in England around anxiety-free sliding-in protocols.
+- 1997 CE: Child psychiatrist Elise Dummit, Rachel G. Klein, N. K. Tancer, B. Asche, J. Martin, and M. B. Fairbanks publish clinical evaluations of fifty children with selective mutism in New York City confirming social anxiety in every case.
+- 1999 CE: American psychologist R. Lindsey Bergman, John Piacentini, and James T. McCracken develop the *Selective Mutism Questionnaire* (*SMQ*) at UCLA to quantify speaking frequency across school, home, and public settings.
+- 2000 CE: Parents and clinicians found the *Selective Mutism Group* (later *Selective Mutism Association*) in the United States to share school-accommodation templates and clinician directories.
+- 2001 CE: Maggie Johnson and Alison Wintgens publish *The Selective Mutism Resource Manual* in Bicester, England, establishing the staged *sliding-in* technique for introducing new listeners without pressure.
+- 2002 CE: R. Lindsey Bergman, John Piacentini, and James T. McCracken publish Los Angeles public-school prevalence data in the *Journal of the American Academy of Child & Adolescent Psychiatry*, estimating selective mutism affects roughly seven in one thousand young children.
+- 2003 CE: American psychologist Sharon L. Cohan, Denise A. Chavira, and Murray B. Stein publish multi-domain reviews at UC San Diego linking selective mutism to behavioral inhibition and subtle expressive-language vulnerability.
+- 2005 CE: Neuroimaging researchers begin measuring auditory efferent feedback and vocal-monitoring differences in children with selective mutism, investigating why hearing one's own voice feels aversive during high arousal.
+- 2006 CE: Hans-Christoph Steinhausen, Martina Wachter, Kurt Laimböck, and Christa Winkler Metzke publish long-term follow-up findings in Zurich showing selective mutism frequently improves in speech while social anxiety persists into adulthood.
+- 2007 CE: American psychologist Steven M. Kurtz begins adapting *Parent-Child Interaction Therapy* into *PCIT-SM* in New York City, coaching parents via earpiece in warm *PRIDE* skills and five-second brave-talking prompts.
+- 2008 CE: R. Lindsey Bergman, Keller, Piacentini, and Bergman publish validation data for the *Selective Mutism Questionnaire* (*SMQ*) in the *Journal of Clinical Child & Adolescent Psychology*.
+- 2009 CE: Steven M. Kurtz launches *Mighty Mouth Kids* intensive group camps in New York City simulating classrooms, stores, and ice-cream counters for graded brave-talking practice.
+- 2010 CE: American psychologist Jami M. Furr and Jonathan S. Comer expand *PCIT-SM* and intensive multi-day camp protocols at Florida International University in Miami.
+- 2011 CE: Murray B. Stein, Bao-Zhu Yang, Denise A. Chavira, Carla A. Hitchcock, Sharon C. Sung, Scott Shipon-Blum, and Joel Gelernter report in *Neuropsychopharmacology* that a *CNTNAP2* variant linked to language delay also increases risk for selective mutism.
+- 2012 CE: Norwegian researcher Hanne Kristensen and Beate Oerbeck launch randomized controlled trials in Oslo testing home- and school-based defocusing and graded exposure therapy for selective mutism.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C., moving *Selective Mutism* out of childhood disorders directly into *Anxiety Disorders*.
+- 2013 CE: R. Lindsey Bergman, Araceli Gonzalez, John Piacentini, and Margaret L. Keller publish the first randomized controlled trial of *Integrated Behavior Therapy for Selective Mutism* (*IBTSM*) in *Behaviour Research and Therapy*, demonstrating higher speaking gains than waitlist.
+- 2014 CE: Beate Oerbeck, Stein, Pripp, and Kristensen publish randomized trial results in *European Child & Adolescent Psychiatry* showing home-to-school psychosocial treatment increased classroom speaking across three months.
+- 2015 CE: British speech-and-language therapists and clinical psychologists establish national *Selective Mutism Information and Research Association* (*SMiRA*) training pathways across UK primary schools.
+- 2016 CE: Jonathan S. Comer, Jami M. Furr, Christine E. Cooper-Vince, Ryan J. Madigan, Candice Chow, Priscilla Chan, Fabio Idrobo, R. Meredith Chase, Caroline McNeil, and Sheila M. Eyberg pilot live videoconference *PCIT-SM* coaching inside families' homes.
+- 2017 CE: German researchers Angelika Schlarb, Christina M. Gensthaler, and colleagues publish diagnostic comparisons distinguishing selective mutism from autism spectrum social-communication differences while documenting frequent co-occurrence.
+- 2018 CE: World Health Organization releases *ICD-11* diagnostic rules relocating *Selective mutism* into *Anxiety or fear-related disorders* in alignment with *DSM-5*.
+- 2018 CE: Beate Oerbeck, Overgaard, Stein, Pripp, and Kristensen publish five-year follow-up outcomes in Oslo showing durable speech gains in most treated children alongside lingering social anxiety in a subset.
+- 2019 CE: Autistic self-advocates and speech therapists popularize *intermittent* and *situational mutism* terminology to describe involuntary shutdown loss of speech during sensory or cognitive overload rather than social fear alone.
+- 2020 CE: Remote pandemic classrooms allow many children with selective mutism to participate via chat boxes, recorded audio clips, and home-based video breakouts before transitioning back to in-person rooms.
+- 2021 CE: Dutch researchers Chaya Rodrigues Pereira, Maretha de Jonge, and Elisabeth Utens launch multi-site blended digital-and-school exposure trials (*Speaking in School*) in Amsterdam and Utrecht.
+- 2021 CE: Clinical teams publish consensus guidance separating *selective mutism* (anxiety-driven), *catatonic mutism* (lorazepam-responsive motor syndrome), *akinetic mutism* (medial frontal/subcortical network lesion), and *autistic speech shutdown*.
+- 2022 CE: Jami M. Furr, Delshad, and Florida International University colleagues publish intensive multi-day *Brave Buddies* group outcomes demonstrating rapid classroom vocalization gains within one week.
+- 2022 CE: Augmentative and alternative communication (*AAC*) specialists publish school protocols treating text-to-speech tablets, cards, and typing as valid stepping stones that lower arousal rather than crutches blocking speech.
+- 2023 CE: Systematic reviews and meta-analyses in *Clinical Child and Family Psychology Review* confirm behavioral and parent-coached graded exposure interventions outperform waitlist controls in selective mutism.
+- 2023 CE: Pediatric oncology and neurology teams publish standardized *posterior fossa syndrome* (*cerebellar mutism*) diagnostic scoring sheets tracking speech return, ataxia, and emotional lability after tumor surgery.
+- 2024 CE: Speech-language pathologists and neurodiversity-affirming therapists publish dual-profile assessment protocols addressing children who experience both anxiety-driven selective mutism and autistic sensory speech shutdown.
+- 2024 CE: School districts in Britain, Norway, Canada, and the United States adopt no-pressure communication ladders allowing mute pupils to answer attendance via gestures, cards, or whisper partners before speaking to teachers.
+- 2025 CE: European and North American clinical guidelines pair parent-coached stimulus fading (IBTSM and PCIT-SM) with teacher training that eliminates forced reading aloud and graded oral participation penalties.
+- 2025 CE: Adult selective-mutism peer networks publish workplace accommodation templates authorizing chat-based standups, written interview questions, and asynchronous voice notes.
+- 2026 CE: Multidisciplinary mutism clinics across pediatrics, psychiatry, neurology, and speech-language pathology integrate anxiety-focused graded exposure, catatonia screening, post-surgical cerebellar rehab, and AAC access under individualized communication plans.

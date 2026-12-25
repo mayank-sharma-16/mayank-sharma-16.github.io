@@ -1,5 +1,5 @@
 ---
-title: Schelling's Segregation Model — Micro-Motives & Macro-Patterns
+title: Schelling's Segregation Model
 description: Interactive Schelling segregation model with similarity threshold, occupancy and group-ratio controls, step/run controls, toggleable experimenter telemetry, session history, meta-scores, and charts.
 tags:
   - models

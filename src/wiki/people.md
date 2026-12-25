@@ -4,11 +4,9 @@ title: People
 
 # List
 
-## Clinicians
-
-### Physicians
-- Benjamin Rush
-- Thomas Trotter
+## Activists
+- [[ada-halbeirch|Ada Halbeirch]]
+- Bill W.
 
 ## Artists & Entertainers
 
@@ -54,17 +52,25 @@ title: People
 - Zac Efron
 
 ### Directors
-- Aaron Strand
+- [[aaron-strand|Aaron Strand]]
 
 ### Singers
 - Doechii
 - Elton John
 - Eminem
 
-## Writers & Researchers
+## Clinicians
+
+### Physicians
+- [[abraham-adolf-baer|Abraham Adolf Baer (1834-1908)]]
+- Benjamin Rush
+- Thomas Trotter
+
+
+## Researchers
 
 ### Cognitive Scientists
-- Aaron Bornstein
+- [[aaron-bornstein|Aaron Bornstein]]
 
 ### Chemists
 - Charles O'Brien
@@ -77,6 +83,9 @@ title: People
 - Mozes Lewenstein
 - Peter Wolf
 
+### Historians
+- Adela Gjuricova
+
 ### Neuroscientists
 - George Miller Beard
 - [[nora-d-volkow|Nora D. Volkow]]
@@ -84,8 +93,13 @@ title: People
 ### Philosophers
 - Hannah Pickard
 
+### Psychiatrists
+- [[abraham-wikler|Abraham Wikler]]
+
 ### Psychologists
 - [[alan-i-leshner|Alan I. Leshner]]
+- [[adela-maria-isvoranu|Adela Maria Isvoranu]]
+- [[adi-jaffe|Adi Jaffe]]
 
 ### Sociologists
 - Georg Simmel

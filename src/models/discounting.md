@@ -1,7 +1,6 @@
 ---
 title: Discounting Models Simulator
 ---
-
 Select any of the **32 discounting models** below to inspect its mathematical formulation, adjust model and Smaller-Sooner (SS) vs. Larger-Later (LL) parameters, compare subjective value curves across delay $D$ (and compute **AUC**, **Log-AUC**, and **Ordinal AUC** where applicable), and test choice/indifference behavior.
 
 <div id="idm-app" class="idm-root">

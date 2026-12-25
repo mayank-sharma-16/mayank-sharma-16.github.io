@@ -16,13 +16,12 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
 ### DSM-5-TR Mental Disorders
 - Anxiety Disorders
   - [[agoraphobia|Agoraphobia]]
-  - [[generalized-anxiety-disorder|Generalized anxiety disorder]]
-  - Panic disorder
-  - Specific learning disorder
-  - Selective mutism
-  - Separation anxiety disorder
-  - Specific phobia
-  - Social anxiety disorder (social phobia)
+  - [[generalized-anxiety-disorder|Generalized Anxiety Disorder (GAD)]]
+  - [[panic-disorder|Panic Disorder]]
+  - [[specific-learning-disorder|Specific Learning Disorder]]
+  - Selective [[mutism|mutism]]
+  - [[separation-anxiety|Separation anxiety]] disorder
+  - [[social-anxiety|Social anxiety]] disorder (social phobia)
   - Specific phobia
 - [[bipolar-disorder|Bipolar Disorders]]
   - Bipolar I disorder
@@ -31,25 +30,25 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
 - Communication Disorders
   - [[adult-onset-fluency-disorder|Adult-onset fluency disorder]]
   - [[childhood-onset-fluency-disorder|Childhood-onset fluency disorder (stuttering)]]
-  - Language disorder
+  - [[language-disorder|Language disorder]]
   - Social (pragmatic) communication disorder
-  - Speech sound disorder
+  - [[speech-sound-disorder|Speech sound disorder]]
 - [[depersonalization|Depersonalization]]/derealization disorder
 - Depressive Disorders
-  - Disruptive mood dysregulation disorder
+  - [[disruptive-mood-dysregulation-disorder|Disruptive mood dysregulation disorder]]
   - [[depression|Major depressive disorder]]
-  - Persistent depressive disorder (dysthymia)
+  - [[depression|Persistent depressive disorder (dysthymia)]]
   - Premenstrual dysphoric disorder
 - Disruptive, Impulse-Control, and Conduct Disorders
   - [[antisocial|Antisocial]] personality disorder
   - [[conduct-disorder|Conduct disorder]]
-  - Intermittent explosive disorder
-  - Kleptomania
-  - Oppositional defiant disorder
-  - Pyromania
-- Dissociative Disorders
-  - Dissociative amnesia
-  - Dissociative identity disorder
+  - [[intermittent-explosive-disorder|Intermittent Explosive Disorder]]
+  - [[kleptomania|Kleptomania]]
+  - [[oppositional-defiant-disorder|Oppositional defiant disorder]]
+  - [[pyromania|Pyromania]]
+- [[dissociation|Dissociative]] Disorders
+  - Dissociative [[amnesia|amnesia]]
+  - [[dissociative-identity-disorder|Dissociative identity disorder]]
 - Elimination Disorders
   - Encopresis
   - Enuresis
@@ -58,8 +57,8 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
   - [[avoidant-restrictive-food-intake-disorder|Avoidant/restrictive food intake disorder]]
   - [[bulimia-nervosa|Bulimia nervosa]]
   - [[binge-eating-disorder|Binge-eating disorder]]
-  - Pica
-  - Rumination disorder
+  - [[pica|Pica]]
+  - [[rumination-disorder|Rumination disorder]]
 - [[Gender|gender]] dysphoria
 - Neurocognitive Disorders
   - Major frontotemporal neurocognitive disorder
@@ -80,7 +79,7 @@ If you read the entry on [[disease|disease]], the two definitions sound essentia
   - [[body-dysmorphic-disorder|Body Dysmorphic Disorder]]
   - [[excoriation-disorder|Excoriation (skin-picking) disorder]]
   - Hoarding disorder
-  - Obsessive-Compulsive Disorders
+  - [[obsessive-compulsive-disorder|Obsessive-Compulsive Disorder]]
   - Trichotillomania (hair-pulling disorder)
 - Paraphilic Disorders
   - Exhibitionistic disorder

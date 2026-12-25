@@ -4,30 +4,39 @@ title: Therapy
 
 # List
 
-## Behavioral and Cognitive
+## Concepts
+- [[active-listening|Active Listening]]
+- [[adaptive-coping|Adaptive Coping]]
+- [[adaptive-treatment-strategy|Adaptive Treatment Strategy (ATS)]]
+- [[affect|Affect]]
+- [[affective-world|Affective World]]
 
-### Behavior Therapy (First Wave)
+## Types
+
+### Behavioral and Cognitive
+
+#### Behavior Therapy (First Wave)
 - [[classical-conditioning|Classical conditioning]]
-  - Systematic desensitization (Joseph Wolpe)
+  - Systematic desensitization
   - Flooding and implosive therapy
   - Aversion therapy
-- Operant conditioning lineages
+- [[operant-conditioning|Operant conditioning]]
   - Applied Behavior Analysis (ABA)
   - Contingency management
   - Token economy programs
   - Habit Reversal Training (HRT)
   - Comprehensive Behavioral Intervention for Tics (CBIT)
   - Functional Analytic Psychotherapy (FAP)
-- Exposure lineages
+- [[exposure-therapy|Exposure]]
   - Exposure and Response Prevention (ERP)
   - Prolonged Exposure (PE)
   - Interoceptive exposure
 - Behavioral Activation (BA)
   - Brief Behavioral Activation Treatment for Depression (BATD)
 
-### Cognitive and Cognitive-Behavioral Therapy (Second Wave)
-- Rational Emotive Behavior Therapy (REBT, Albert Ellis)
-- Beckian Cognitive Therapy (Aaron T. Beck)
+#### Cognitive and Cognitive-Behavioral Therapy (Second Wave)
+- Rational Emotive Behavior Therapy (REBT)
+- Beckian Cognitive Therapy
   - Standard Cognitive Behavioral Therapy (CBT)
   - Cognitive Therapy for Psychosis (CBTp)
   - Cognitive Behavioral Therapy for Insomnia (CBT-I)
@@ -35,186 +44,187 @@ title: Therapy
   - Trauma-Focused Cognitive Behavioral Therapy (TF-CBT)
 - Cognitive Processing Therapy (CPT)
 - Problem-Solving Therapy (PST)
-- Self-Instructional Training and Stress Inoculation Training (Donald Meichenbaum)
-- Schema Therapy (Jeffrey Young)
+- Self-Instructional Training and Stress Inoculation Training
+- Schema Therapy
 
-### Contextual Behavioral and Mindfulness-Based Therapies (Third Wave)
-- Acceptance and Commitment Therapy (ACT, Steven C. Hayes)
+#### Contextual Behavioral and Mindfulness-Based Therapies (Third Wave)
+- [[acceptance-and-committment-therapy|Acceptance and Commitment Therapy (ACT)]]
   - Focused Acceptance and Commitment Therapy (fACT)
 - Dialectical Behavior Therapy (DBT, Marsha Linehan)
-  - Radically Open Dialectical Behavior Therapy (RO-DBT, Thomas Lynch)
+  - Radically Open Dialectical Behavior Therapy (RO-DBT)
   - DBT for PTSD (DBT-PTSD)
 - Mindfulness-Based Interventions
-  - Mindfulness-Based Stress Reduction (MBSR, Jon Kabat-Zinn)
-  - Mindfulness-Based Cognitive Therapy (MBCT, Segal, Williams, Teasdale)
+  - Mindfulness-Based Stress Reduction (MBSR)
+  - Mindfulness-Based Cognitive Therapy (MBCT)
   - Mindfulness-Based Relapse Prevention (MBRP)
-- Metacognitive Therapy (MCT, Adrian Wells)
-- Compassion-Focused Therapy (CFT, Paul Gilbert)
+- Metacognitive Therapy (MCT)
+- Compassion-Focused Therapy (CFT)
 - Inference-Based Cognitive Behavioral Therapy (I-CBT)
 - Process-Based Therapy (PBT)
 
-## Body-Oriented, Somatic, and Neurobiological
+### Body-Oriented, Somatic, and Neurobiological
 
-### Reichian and Neo-Reichian Body Psychotherapy
-- Vegetotherapy and Orgonomy (Wilhelm Reich)
-- Bioenergetic Analysis (Alexander Lowen)
-- Biosynthesis (David Boadella)
-- Biodynamic Psychology (Gerda Boyesen)
-- Core Energetics (John Pierrakos)
-- Radix (Charles Kelley)
+#### Reichian and Neo-Reichian Body Psychotherapy
+- Vegetotherapy and Orgonomy 
+- Bioenergetic Analysis 
+- Biosynthesis
+- Biodynamic Psychology
+- Core Energetics
+- Radix 
 
-### Trauma-Focused Somatic Therapies
-- Somatic Experiencing (SE, Peter Levine)
-- Sensorimotor Psychotherapy (Pat Ogden)
-- Trauma Releasing Exercises (TRE, David Berceli)
-- NeuroAffective Relational Model (NARM, Laurence Heller)
+#### Trauma-Focused Somatic Therapies
+- Somatic Experiencing (SE)
+- Sensorimotor Psychotherapy 
+- Trauma Releasing Exercises (TRE)
+- NeuroAffective Relational Model (NARM)
 
-### Movement, Posture, and Interoceptive Modalities
-- Hakomi Method (Ron Kurtz)
+#### Movement, Posture, and Interoceptive Modalities
+- Hakomi Method
 - Dance/Movement Therapy (DMT)
 - Authentic Movement
-- Feldenkrais Method (Functional Integration and Awareness Through Movement)
+- Feldenkrais Method 
 - Alexander Technique
-- Rolfing (Structural Integration)
+- Rolfing
 
-### Bilateral, Neurofeedback, and Autonomic Regulation
-- Eye Movement Desensitization and Reprocessing (EMDR, Francine Shapiro)
-  - Attachment-Focused EMDR (Laurel Parnell)
-- Brainspotting (David Grand)
+#### Bilateral, Neurofeedback, and Autonomic Regulation
+- Eye Movement Desensitization and Reprocessing (EMDR)
+  - Attachment-Focused EMDR 
+- Brainspotting
 - Accelerated Resolution Therapy (ART)
-- Neurofeedback (EEG biofeedback)
+- Neurofeedback
   - Infra-Low Frequency (ILF) neurofeedback
   - Alpha-theta training
-- HRV Biofeedback and Polyvagal-informed clinical protocols (Safe and Sound Protocol)
+- HRV Biofeedback and Polyvagal-informed clinical protocols
 
-## Constructivist, Narrative, and Postmodern
+### Constructivist, Narrative, and Postmodern
 
-### Narrative Therapy
-- Re-authoring and externalizing conversations (Michael White and David Epston)
-- Collective narrative practice (Tree of Life, Team of Life)
+#### Narrative Therapy
+- Re-authoring and externalizing conversations
+- Collective narrative practice
 
-### Solution-Focused Brief Therapy (SFBT)
-- Milwaukee brief therapy lineage (Steve de Shazer and Insoo Kim Berg)
-- Solution-Oriented Therapy (Bill O'Hanlon)
+#### Solution-Focused Brief Therapy (SFBT)
+- Milwaukee brief therapy lineage
+- Solution-Oriented Therapy
 
-### Constructivist and Collaborative Therapies
-- Personal Construct Therapy (George Kelly)
-- Coherence Therapy (Bruce Ecker and Laurel Hulley)
-- Collaborative-Dialogic Therapy (Harlene Anderson and Harry Goolishian)
-- Open Dialogue (Jaakko Seikkula, Western Lapland)
-- Reflecting Team model (Tom Andersen)
+#### Constructivist and Collaborative Therapies
+- Personal Construct Therapy
+- Coherence Therapy
+- Collaborative-Dialogic Therapy 
+- Open Dialogue 
+- Reflecting Team model 
 
-## Contemplative and East Asian Clinical Lineages
+### Contemplative and East Asian Clinical Lineages
 
-### Japanese Clinical Therapies
-- Morita Therapy (Shoma Morita)
-- Naikan Therapy (Ishin Yoshimoto)
-- Dohsa-hou (Gosaku Naruse)
+#### Japanese Clinical Therapies
+- Morita Therapy
+- Naikan Therapy 
+- Dohsa-hou
 
-### Buddhist-Derived and Contemplative Clinical Systems
-- Contemplative Psychotherapy (Karuna Training / Naropa lineage)
-- Mindful Self-Compassion (MSC, Kristin Neff and Christopher Germer)
+#### Buddhist-Derived and Contemplative Clinical Systems
+- Contemplative Psychotherapy
+- Mindful Self-Compassion (MSC)
 - Internal Family Systems–informed contemplative protocols
 
-## Expressive and Creative Arts Therapies
+### Expressive and Creative Arts Therapies
 
-### Visual Art Therapy
-- Psychodynamic art therapy (Margaret Naumburg)
-- Art as therapy (Edith Kramer)
+#### Visual Art Therapy
+- Psychodynamic art therapy
+- Art as therapy
 - Expressive Therapies Continuum (ETC)
 
-### Music Therapy
-- Nordoff-Robbins Music Therapy (Creative Music Therapy)
-- Guided Imagery and Music (Bonny Method, GIM)
+#### Music Therapy
+- Nordoff-Robbins Music Therapy
+- Guided Imagery and Music (GIM)
 - Neurologic Music Therapy (NMT)
 
-### Drama and Action Therapies
-- Psychodrama (Jacob L. Moreno)
+#### Drama and Action Therapies
+- Psychodrama
   - Sociodrama
 - Drama Therapy
-  - Developmental Transformations (DvT, David Read Johnson)
-  - Role Method (Robert Landy)
+  - Developmental Transformations (DvT)
+  - Role Method
 - Playback Theatre
 
-### Bibliotherapy and Writing Therapies
-- Expressive Writing protocol (James Pennebaker)
+#### Bibliotherapy and Writing Therapies
+- Expressive Writing protocol
 - Poetry Therapy
 - Clinical bibliotherapy
 
-## Humanistic, Existential, and Experiential
+### Humanistic, Existential, and Experiential
 
-### Person-Centered Lineage
-- Person-Centered (Client-Centered) Therapy (Carl Rogers)
-- Focusing-Oriented Psychotherapy (Eugene Gendlin)
-- Pre-Therapy (Garry Prouty)
+#### Person-Centered Lineage
+- Person-Centered (Client-Centered) Therapy
+- Focusing-Oriented Psychotherapy
+- Pre-Therapy
 
-### Gestalt Lineage
-- Gestalt Therapy (Fritz Perls, Laura Perls, Paul Goodman)
+#### Gestalt Lineage
+- Gestalt Therapy 
   - Cleveland Institute relational Gestalt
   - Dialogic Gestalt
 
-### Emotion-Focused Lineage
-- Emotion-Focused Therapy (EFT, Leslie Greenberg and Robert Elliott)
-- Accelerated Experiential Dynamic Psychotherapy (AEDP, Diana Fosha)
+#### Emotion-Focused Lineage
+- Emotion-Focused Therapy (EFT)
+- Accelerated Experiential Dynamic Psychotherapy (AEDP)
 
-### Existential and Phenomenological Therapies
-- Daseinsanalysis (Ludwig Binswanger and Medard Boss)
-- Logotherapy (Viktor Frankl)
-- Existential-Humanistic Therapy (Rollo May and James Bugental)
-- British School of Existential Analysis (Emmy van Deurzen and Ernesto Spinelli)
+#### Existential and Phenomenological Therapies
+- Daseinsanalysis 
+- Logotherapy 
+- Existential-Humanistic Therapy 
+- British School of Existential Analysis 
 
-### Transpersonal and Psychedelic-Assisted Psychotherapies
-- Transpersonal Psychotherapy (Stanislav Grof and Anthony Sutich)
+#### Transpersonal and Psychedelic-Assisted Psychotherapies
+- Transpersonal Psychotherapy 
   - Holotropic Breathwork
-- Psychosynthesis (Roberto Assagioli)
+- Psychosynthesis 
 - Psychedelic-Assisted Therapy protocols
-  - MDMA-Assisted Therapy (MAPS protocol)
-  - Psilocybin-Assisted Therapy (Johns Hopkins and Imperial College protocols)
+  - MDMA-Assisted Therapy 
+  - Psilocybin-Assisted Therapy 
   - Ketamine-Assisted Psychotherapy (KAP)
 
-## Psychodynamic and Psychoanalytic
+### Psychodynamic and Psychoanalytic
 
-### Classical Drive and Ego Psychology
-- Freudian Psychoanalysis (Sigmund Freud)
-- Ego Psychology (Anna Freud, Heinz Hartmann, Erik Erikson)
-- Modern Psychoanalysis (Hyman Spotnitz)
+#### Classical Drive and Ego Psychology
+- Freudian Psychoanalysis 
+- Ego Psychology
+- Modern Psychoanalysis
 
-### Object Relations
+#### Object Relations
 - Kleinian Psychoanalysis (Melanie Klein)
   - Bionian field and container-contained lineage (Wilfred Bion)
 - British Independent Group (Donald Winnicott, W. R. D. Fairbairn, Michael Balint)
 - Transference-Focused Psychotherapy (TFP, Otto Kernberg)
 
-### Self Psychology and Relational Psychoanalysis
-- Self Psychology (Heinz Kohut)
-  - Intersubjective Systems Theory (Robert Stolorow and George Atwood)
-- Interpersonal Psychoanalysis (Harry Stack Sullivan, Clara Thompson, Erich Fromm)
-- Relational Psychoanalysis (Stephen Mitchell, Jessica Benjamin, Lewis Aron)
+#### Self Psychology and Relational Psychoanalysis
+- Self Psychology
+  - Intersubjective Systems Theory
+- Interpersonal Psychoanalysis 
+- Relational Psychoanalysis 
 
-### Structural and Post-Structural Psychoanalysis
+#### Structural and Post-Structural Psychoanalysis
 - Lacanian Psychoanalysis (Jacques Lacan)
   - École de la Cause freudienne
   - World Association of Psychoanalysis
 
-### Individual and Archetypal Depth Psychologies
+#### Individual and Archetypal Depth Psychologies
 - Adlerian Individual Psychology (Alfred Adler)
 - Jungian Analytical Psychology (Carl Jung)
   - Classical Zurich school
   - Developmental London school (Michael Fordham)
   - Archetypal Psychology (James Hillman)
 
-### Short-Term, Attachment, and Mentalization-Based Psychodynamic Therapies
-- Intensive Short-Term Dynamic Psychotherapy (ISTDP, Habib Davanloo)
-- Short-Term Anxiety-Provoking Psychotherapy (Peter Sifneos)
-- Time-Limited Dynamic Psychotherapy (TLDP, Hans Strupp and Jeffrey Binder)
-- Mentalization-Based Treatment (MBT, Peter Fonagy and Anthony Bateman)
+#### Short-Term, Attachment, and Mentalization-Based Psychodynamic Therapies
+- Adolescent-Focused Therapy (AFT)
+- Child-Parent Psychotherapy (CPP)
 - Dynamic Interpersonal Therapy (DIT)
+- Intensive Short-Term Dynamic Psychotherapy (ISTDP)
+- Mentalization-Based Treatment (MBT)
 - Panic-Focused Psychodynamic Psychotherapy (PFPP)
-- Child-Parent Psychotherapy (CPP, Alicia Lieberman)
+- Short-Term Anxiety-Provoking Psychotherapy
+- Time-Limited Dynamic Psychotherapy (TLDP)
 
-## Systemic, Family, and Couples
+### Systemic, Family, and Couples
 
-### First-Order Family Systems
+#### First-Order Family Systems
 - Bowen Family Systems Theory (Murray Bowen)
 - Structural Family Therapy (Salvador Minuchin)
 - Strategic Family Therapy
@@ -225,18 +235,18 @@ title: Therapy
   - Human Validation Process Model (Virginia Satir)
   - Symbolic-Experiential Family Therapy (Carl Whitaker)
 
-### Second-Order and Post-Milan Family Systems
+#### Second-Order and Post-Milan Family Systems
 - Milan Systemic Family Therapy (Mara Selvini Palazzoli, Luigi Boscolo, Gianfranco Cecchin, Giuliana Prata)
 - Internal Family Systems (IFS, Richard Schwartz)
 
-### Couples and Relational Systems
+#### Couples and Relational Systems
 - Emotionally Focused Couples Therapy (EFCT, Sue Johnson)
 - Gottman Method Couples Therapy (John and Julie Gottman)
 - Integrative Behavioral Couple Therapy (IBCT, Andrew Christensen and Neil Jacobson)
 - Imago Relationship Therapy (Harville Hendrix)
 - Psychobiological Approach to Couple Therapy (PACT, Stan Tatkin)
 
-### Ecological and Community Systems
+#### Ecological and Community Systems
 - Multisystemic Therapy (MST, Scott Henggeler)
 - Multidimensional Family Therapy (MDFT, Howard Liddle)
 - Functional Family Therapy (FFT, James Alexander)
@@ -245,7 +255,7 @@ title: Therapy
 
 # Historical Context
 
-## Timeline
+### Timeline
 - 1800 BCE: Babylonian *asipu* exorcist-healers in southern Mesopotamia copy cuneiform *Maqlu* and *Shurpu* incantation tablets treating dread, insomnia, and grief through confession, hearth fire, and washed-hands rites.
 - 1550 BCE: Egyptian scribes compile the *Ebers Papyrus* in Thebes, pairing herbal draughts with spoken spells inside its *Book of Hearts* section for heavy sorrow and trembling.
 - 1200 BCE: New Kingdom Egyptian shrine attendants at Deir el-Medina operate dream-incubation shelters beside Hathor chapels where distressed visitors sleep to receive restorative visions.

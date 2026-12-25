@@ -10,7 +10,7 @@ title: Periodicals
 - Addiction Biology
 - Addiction Research & Theory (formerly: Addiction Research)
 - Addiction Science & Clinical Practice
-- Addictology
+- [[addictology|Addictology]]
 - Alcohol
 - Alcohol and Alcoholism
 - Alcoholism Treatment Quarterly

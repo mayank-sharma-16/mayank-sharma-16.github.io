@@ -1,0 +1,1467 @@
+---
+title: Public Policy
+---
+
+
+# Lists
+
+## Examples
+
+### United Kingdom
+- [[act-for-the-repressing-of-the-odious-and|Act for the Repressing of the Odious and Loathsom Sin of Drunkenness (1606)]]
+
+### United States
+- [[21st-century-cures-act|21st Century Cures Act]]
+- [[affordable-and-safe-drug-im|Affordable and Safe Prescription Drug Importation Act of 2025]]
+
+#### California
+- [[[1887 California Scientific Temperance Instruction Law](1887-california-scientific-temperance-instruction-law.md)]]
+
+## Concepts
+- [[accessibility|accessibility]]
+- [[redlining|redlining]]
+
+# History
+
+## Timeline
+- 1300 CE: Mamluk *muhtasib* market inspectors in Cairo enforce *hisba* rules barring street beating of agitated residents and routing acute cases to endowed *bimaristan* wards.
+- 1301 CE: Municipal aldermen in Ghent authorize paid household stipends for relatives boarding mentally incapacitated townspeople inside private homes instead of town lockups.
+- 1302 CE: Yuan dynasty administrators in Dadu reorganize *Huimin Yaoju* public pharmacies to distribute free herbal sedatives and decoctions during famine and epidemic grief.
+- 1304 CE: Venetian Great Council enforces evening tavern curfews and dice-gambling fines across parishes to curb drunken brawls and household ruin.
+- 1305 CE: Florentine guild statutes under the *Arte dei Medici e Speziali* regulate apothecary sales of opium, henbane, and mandrake draughts prescribed for sleeplessness and frenzy.
+- 1307 CE: English royal chancery clerks issue writs *de idiota inquirendo* directing county sheriffs and twelve jurors to examine property holders suspected of lifelong incapacity.
+- 1309 CE: Knights Hospitaller establish infirmary rules on Rhodes assigning separate quiet rooms and attendants to distressed pilgrims and wounded brothers.
+- 1311 CE: Council of Vienne issues canon-law decrees auditing independent leper houses and pilgrim hospices across Latin Christendom to halt embezzlement of alms supporting destitute and distraught inmates.
+- 1312 CE: Marinid sultan Abu Sa'id Uthman II expands *waqf* charitable endowments in Fez funding hospital rooms, bathing pools, and attendants for residents with severe melancholia.
+- 1314 CE: City councilors in Bruges record municipal treasury payments reimbursing foster families and watchmen guarding agitated townspeople.
+- 1315 CE: Great Famine across northern Europe prompts municipal granary releases and parish alms rolls in Ypres and Louvain to keep starving and distraught families off winter roads.
+- 1317 CE: Canon-law decrees issued under Pope John XXII reaffirm that homicide or self-killing committed during verified loss of reason avoids felony forfeiture penalties.
+- 1319 CE: Yuan imperial censors audit provincial relief granaries across Henan and Shandong after officials divert famine stipends meant for destitute elders and widowed households.
+- 1321 CE: Municipal ordinances in Strasbourg ban public mocking and stone-throwing aimed at wandering impaired residents inside market squares.
+- 1324 CE: English Parliament records *Prerogativa Regis*, dividing Crown wardship between lifelong *idiots* (whose land profits went to the king after family upkeep) and episodic *lunatics* (whose estates stayed held in trust for recovery).
+- 1326 CE: Chancery examiners in London standardize jury questions testing whether a landholder can count twenty pence, name parents, and state the day of the week.
+- 1327 CE: Aragonese municipal charters in Barcelona require relatives of violent *furiós* residents to post surety bonds guaranteeing home supervision before release from town custody.
+- 1329 CE: Ilkhanid vizier Ghiyath al-Din Muhammad maintains endowed hospital wards in Tabriz supplying food, clothing, and music rooms for distressed urban residents.
+- 1331 CE: Mamluk sultan al-Nasir Muhammad audits *waqf* deeds at Cairo's Mansuri hospital to protect stipends for attendants, musicians, and ward supplies.
+- 1334 CE: City statutes in Siena assign civic watchmen to escort disoriented night wanderers to Santa Maria della Scala hospice rather than leaving them outside city gates.
+- 1336 CE: Ashikaga shogunate legal compilers in Kyoto issue the *Kemmu Shikimoku*, banning urban gambling dens and heavy drinking parties blamed for street violence and household collapse.
+- 1338 CE: Municipal courts in Leuven appoint sworn *momboirs* (civic guardians) to freeze property sales by prodigal, intoxicated, or incapacitated burghers.
+- 1341 CE: Delhi Sultanate court records under Muhammad ibn Tughluq note public alms kitchens and state stipends supporting destitute, blind, and impaired residents in Delhi.
+- 1344 CE: Florentine commune establishes public grain-office credit controls after bank failures trigger household bankruptcies, flight, and despair across Tuscany.
+- 1347 CE: Sicilian port magistrates in Messina bar arriving Genoese galleys from landing crews during Black Death panic, initiating early maritime contagion-control edicts.
+- 1348 CE: Castilian King Alfonso XI promulgates the *Ordenamiento de Alcalá*, confirming royal reception of the *Siete Partidas* rules barring *locos* and *desmemoriados* from binding contracts and criminal guilt.
+- 1348 CE: Florentine and Venetian civic councils outlaw mourning processions, tolling funeral bells, and public weeping gatherings during plague peaks to contain collective panic.
+- 18-06-1349: English King Edward III issues the *Ordinance of Labourers*, banning almsgiving to able-bodied beggars and sorting destitute wanderers into punishable vagrants versus impotent poor.
+- 1349 CE: Municipal councils across Basel, Strasbourg, and Mainz fail to restrain armed mobs burning Jewish communities amid plague scapegoating despite papal bulls issued by Clement VI condemning the massacres.
+- 09-02-1351: English Parliament enacts the *Statute of Labourers*, fixing pre-plague wages and ordering stocks and jail terms for wandering laborers refusing work.
+- 1351 CE: French King John II issues royal ordinances in Paris ordering idle beggars out of the city within three days while reserving hospice beds for infirm and distraught residents.
+- 1353 CE: Tughluq sultan Firuz Shah establishes the *Dar ul-Shifa* public hospital in Delhi funded by royal revenue grants, supplying free food, medicines, and quiet wards for distressed residents.
+- 1355 CE: Venetian Senate mandates public registration of guardians managing estates of incapacitated patricians and orphans across the lagoon.
+- 1356 CE: Emperor Charles IV promulgates the *Golden Bull* in Nuremberg and Metz, stabilizing imperial succession rules and restricting private feuds that displaced rural populations.
+- 1358 CE: Royal bailiffs in Normandy enforce curfews and assembly bans following the *Jacquerie* peasant uprising to suppress rural unrest and retaliatory raids.
+- 1360 CE: English justices of the peace receive expanded statutory authority to bind quarrelsome, threatening, or erratic neighbors over to keep the peace via surety pledges.
+- 1362 CE: Municipal councilors in Nuremberg adopt sworn guardianship audits requiring annual account books from relatives managing property of confused elders.
+- 1365 CE: Nasrid sultan Muhammad V begins building the *Maristan* of Granada in the Albaicín quarter as a civic endowed hospital serving both bodily illness and mental distress.
+- 1367 CE: Foundation inscription at Granada's *Maristan* dedicates its courtyard rooms, central lion fountain, and *waqf* revenues to caring for indigent and mentally afflicted residents of the city.
+- 1369 CE: Royal chancery records in Westminster distinguish temporary lucid intervals from continuous incapacity when restoring seized manors to recovered English landholders.
+- 1370 CE: Ming dynasty founder Emperor Hongwu orders local prefectures across China to restore *Huimin Yaoju* public dispensaries providing free herbal remedies to impoverished households.
+- 1372 CE: Emperor Hongwu decrees establishment of *Yangjiyuan* public relief houses in every Ming prefecture and county to shelter destitute elders, orphans, disabled residents, and incapacitated poor.
+- 1373 CE: City councilors in Zurich pass tavern-closing bells and wine-debt caps limiting credit extended to heavy drinkers in guild halls.
+- 1374 CE: Ming tax registers allocate fixed annual rice rations and winter cotton cloth from county granaries to registered *Yangjiyuan* residents.
+- 1375 CE: Municipal accounts in Cologne record city-funded straw, firewood, and iron locks for holding acutely violent townspeople until kin arrange guardianship.
+- 1376 CE: Hamburg town council constructs a dedicated wooden *Dorenkiste* (*Tollkiste*) holding cell beside the city wall to confine agitated residents separately from convicted thieves.
+- 27-07-1377: Great Council of Ragusa (Dubrovnik) enacts the first statutory maritime isolation law, holding travelers from plague-hit ports for thirty days (*trentino*) on offshore islands and Cavtat to curb panic and contagion.
+- 1377 CE: English royal officials seize the Priory of St Mary of Bethlehem (*Bethlem*) in Bishopsgate, London as alien priory property, initiating direct Crown oversight over a site shifting toward custody of distracted inmates.
+- 1378 CE: Florentine civic authorities suppress the *Ciompi* wool-workers' revolt and impose guild-hall assembly bans alongside grain subsidies to calm urban distress.
+- 1379 CE: Lübeck municipal magistrates maintain town-funded *Dorenkisten* cages and pay sworn keepers to deliver bread and water to confined agitated residents.
+- 1380 CE: Venetian health magistrates extend maritime isolation from thirty days to forty days (*quarantena*), establishing the administrative template for population-level epidemic isolation.
+- 1381 CE: English royal courts enforce emergency pardons and local surety bonds after the *Peasants' Revolt* to restore parish order without depopulating manors.
+- 1382 CE: French royal provosts in Paris enforce household weapon surrenders and night-watch patrols following the *Maillotins* tax riots.
+- 1384 CE: Parish confraternities in Florence and Bologna expand endowment payouts funding dowries, burial rites, and widow support to cushion sudden bereavement poverty.
+- 1385 CE: Municipal statutes in Frankfurt am Main authorize family petitions requesting temporary town-tower confinement for relatives threatening self-harm or arson.
+- 1386 CE: Marinid *waqf* administrators in Fez inspect *maristan* attendants' wages and water channels serving rooms for agitated urban residents.
+- 1387 CE: Castilian Cortes convened at Briviesca under King John I reaffirms municipal duties to protect orphan and incapacitated heirs against guardian land seizures.
+- 1388 CE: English Parliament enacts the *Statute of Cambridge*, creating the first statutory distinction across England between impotent poor allowed to remain in home parishes and wandering able-bodied beggars.
+- 1389 CE: English justices of the peace conduct guild and fraternity certificate returns across counties auditing charitable sick-pay and burial funds supporting distressed members.
+- 1390 CE: Joseon dynasty founders in Korea draft administrative codes preparing state *Hwalinseo* public relief clinics in Hanyang to treat epidemic and destitute urban residents.
+- 1391 CE: Castilian municipal councils in Seville and Valencia record anti-Jewish riot prosecutions after preaching campaigns spark mass violence and forced conversions across Iberian towns.
+- 1392 CE: Municipal aldermen in Ghent formalize annual household audits verifying that stipends paid to foster families caring for impaired residents cover food, clothing, and heat.
+- 1393 CE: Venetian Council of Ten bans masked nocturnal gatherings outside Carnival dates to deter anonymous threats, brawls, and panic rumors.
+- 1394 CE: Ming Board of Revenue updates *Yangjiyuan* inspection rules punishing county magistrates who under-measure rice rations owed to impaired and elderly inmates.
+- 1395 CE: City councilors in Strasbourg appoint dedicated hospital stewards auditing bed linen, broth rations, and quiet quarters for distraught pilgrims.
+- 1396 CE: English Chancery rolls record formal partition orders protecting dower lands of widows whose husbands were declared incapacitated under *Prerogativa Regis*.
+- 1397 CE: Ming dynasty promulgates the finalized *Da Ming Lu* (*Great Ming Code*), reducing or exempting capital penalties for offenders verified as severely mentally impaired or elderly while mandating family custody.
+- 1397 CE: Florentine commune charters public pawn-credit limits and orphan-ward magistracies (*Ufficiali dei Pupilli*) safeguarding estates of minor and incapacitated heirs.
+- 1398 CE: Civic ordinances in Nuremberg authorize boatmen and wagoners paid by the town treasury to escort non-resident distraught wanderers back to their home parishes.
+- 1398 CE: Mamluk *waqf* deeds in Cairo and Damascus renew dedicated endowments funding fountain maintenance, reed mats, and daily bread inside *bimaristan* mental wards.
+- 1399 CE: Municipal courts in Bruges codify public interdiction notices posted at town halls barring tavernkeepers and lenders from extending credit to declared prodigals.
+- 1399 CE: Scottish Parliament at Perth instructs sheriffs to enforce peace-surety pledges against feuding kin groups terrorizing rural parishes.
+- 1399 CE: Aragonese bailiffs in Valencia record alms stipends paid to lay brothers sheltering wandering distraught residents ahead of formal hospice incorporation.
+- 1399 CE: Swiss confederate town councils in Bern and Lucerne ratify *Sempacherbrief* wartime rules forbidding looting of churches, mills, and civilian households sheltering women and infirm residents.
+- 1400 CE: Crown commissioners in London prepare formal inspection inventories of *Bethlem* Hospital's locks, chains, bedding, and inmate rolls documenting six men held there for mental affliction.
+- 1400 CE: Joseon court officials in Hanyang maintain state *Dongseo Daebiwon* east and west relief houses supplying gruel, shelter, and herbal decoctions to homeless and distraught residents.
+- 1400 CE: Nasrid treasury stewards in Granada continue funding courtyard waterworks and attendant rations at the Albaicín *Maristan* serving indigent residents without family guardians.
+- 1400 CE: Flemish town treasuries in Ghent, Bruges, and Ypres maintain parallel budgets combining home-foster family allowances with town-gate lockups for violent crises.
+- 1400 CE: Hanseatic port councils in Hamburg and Lübeck enforce standing harbor-watch and *Dorenkiste* custody ordinances separating agitated residents from felony prisoners.
+- 1400 CE: English county sheriffs and Chancery clerks execute standardized *Prerogativa Regis* estate inquiries across shires, balancing family maintenance allowances with Crown revenue claims.
+- 1401 CE: Ming dynasty administrators under the Jianwen Emperor audit county *Yangjiyuan* relief rolls across Jiangnan to restore rice rations owed to elderly, blind, and incapacitated poor residents.
+- 1402 CE: Venetian Senate appoints sworn *Giudici di Petizion* inspectors to audit family estates held in trust for incapacitated patricians and widowed dependents.
+- 1403 CE: English royal commissioners compile an inventory at *Bethlem* Hospital in Bishopsgate, London, recording six mentally afflicted male inmates alongside iron locks, manacles, and chains.
+- 1404 CE: Ming Emperor Yongle orders provincial governors in Beijing and Nanjing to expand *Huimin Yaoju* public pharmacies supplying free sedative and fever decoctions to indigent households.
+- 1405 CE: Florentine commune updates statutes governing the *Ufficiali dei Pupilli*, barring guardians from selling land belonging to confused or minor wards without magistrate signatures.
+- 1406 CE: Joseon King Taejong establishes *Hwalinseo* public relief clinics in Hanyang (Seoul) to shelter destitute, epidemic-stricken, and distraught urban residents with state grain and herbal medicines.
+- 1407 CE: Municipal councilors in Bruges tighten town-hall interdiction notices barring wine sellers and moneychangers from extending credit to declared prodigals and heavy drinkers.
+- 1408 CE: Mamluk *waqf* supervisors in Cairo audit ward stipends at the Mansuri hospital to protect daily bread, reed mats, and music-hall wages serving agitated inmates.
+- 24-02-1409: Mercedarian friar Joan Gilabert Jofré and ten burghers receive royal approval from King Martin I of Aragon to charter the *Hospital dels Ignocents, Folls i Orats* in Valencia, Spain, removing mentally distressed residents from street mocking.
+- 1410 CE: Valencia's municipal council grants annual wheat subsidies and tax exemptions to the *Hospital dels Ignocents*, setting a civic funding template across the Crown of Aragon.
+- 1412 CE: English Chancery clerks standardize jury returns under *Prerogativa Regis* separating temporary recovery intervals from permanent incapacity when restoring seized manors.
+- 1414 CE: English Parliament enacts the *Statute of Leicester*, empowering royal commissioners to audit endowed hospitals and almshouses suspected of diverting alms away from poor and distracted inmates.
+- 1415 CE: Joseon administrative officials expand *Dongseo Daebiwon* east and west relief houses outside Hanyang's walls, dividing shelter quarters by sex and acute distress.
+- 1417 CE: City councilors in Nuremberg pay sworn gatekeepers to escort non-resident distraught wanderers back to their home villages while boarding local cases with relatives.
+- 1419 CE: Florentine Silk Guild inaugurates the *Ospedale degli Innocenti* in Florence, establishing civic infant-abandonment care designed to reduce infanticide and maternal despair.
+- 1421 CE: Municipal aldermen in Ghent cap annual household foster allowances paid to families boarding mentally incapacitated townspeople inside private parish homes.
+- 1423 CE: Venetian Senate establishes the permanent *Lazzaretto Vecchio* isolation island in the Venetian Lagoon, institutionalizing state-run maritime quarantine to contain plague panic and contagion.
+- 1425 CE: King Alfonso V of Aragon charters the *Hospital Real y General de Nuestra Señora de Gracia* in Zaragoza, mandating daily garden, vineyard, and kitchen work for recovering distressed inmates.
+- 1427 CE: Florentine commune launches the *Catasto* household wealth census, granting tax deductions for dependent elders and incapacitated relatives supported inside the home.
+- 1429 CE: Municipal magistrates in Frankfurt am Main expand tavern-closing bells and dice bans aimed at curbing drunken brawls and household debt ruin.
+- 1431 CE: English royal courts hear petitions protecting dower shares of wives whose husbands were placed under Crown wardship for episodic loss of reason.
+- 1433 CE: Florentine commune charters the *Monte delle Doti* public dowry fund, stabilizing household marriage prospects to prevent family destitution and despair.
+- 1435 CE: Castilian Cortes at Madrid petitions King John II to curb royal favorites seizing estates of incapacitated nobles without municipal witness panels.
+- 1436 CE: Hospital governors in Seville charter the *Hospital de los Inocentes* (San Marcos), bringing Valencian civic custody and nursing rules into Andalusia.
+- 1438 CE: Inca ruler Pachacuti expands imperial *qullqa* storehouses and *mitma* resettlement administration across the Andes, pairing state grain insurance during drought with tight household surveillance.
+- 1440 CE: Municipal councilors in Basel construct timber *Narrenhäuslein* holding booths beside town gates to detain disruptive or intoxicated night wanderers until morning hearings.
+- 1442 CE: King Alfonso V of Aragon confirms royal protection and alms-collection privileges for Barcelona's *Hospital de la Santa Creu* rooms housing agitated residents.
+- 1445 CE: Florentine commune opens the *Ospedale di San Matteo* and consolidates smaller parish hospices under civic boards auditing food rations and ward bedding.
+- 1446 CE: Joseon King Sejong promulgates *Hunminjeongeum*, commissioning vernacular medical and relief notices so commoners can read famine-aid and public-health postings.
+- 1447 CE: City councilors in Strasbourg appoint paid hospital inspectors to check iron shackles, straw ticks, and broth portions inside civic custody rooms.
+- 1448 CE: Venetian Council of Ten creates standing health-office deputies auditing *Lazzaretto* guards against extortion of quarantined travelers and bereaved families.
+- 1450 CE: Townsfolk and churchwardens around Saint Dymphna's shrine in Geel, Brabant codify parish boarding rules placing distressed pilgrims with screened peasant households after nine-day shrine stays.
+- 1451 CE: Ming Board of Revenue updates *Yangjiyuan* registers across northern prefectures following harvest failures, releasing emergency millet rations to impaired and widowed inmates.
+- 1452 CE: Pope Nicholas V grants indulgences supporting alms boxes across Iberian towns funding inpatient rooms at Valencia's *Hospital dels Ignocents*.
+- 1453 CE: Ottoman Sultan Mehmed II orders *waqf* surveys in newly conquered Constantinople reserving imperial endowment lands for public soup kitchens (*imaret*) and hospital wards.
+- 1454 CE: Municipal courts in Leuven formalize public bell-ringing proclamations announcing interdiction of prodigal spenders and heavy drinkers.
+- 1455 CE: Aragonese bailiffs in Palma de Mallorca charter dedicated rooms inside the *Hospital General* sheltering indigent and distraught islanders.
+- 1456 CE: Duke Francesco Sforza charters the *Ospedale Maggiore* (*Ca' Granda*) in Milan, unifying scattered medieval hospices under a single civic board with ventilated courtyard wards.
+- 1458 CE: Joseon court officials compile regional relief-clinic inspections verifying winter charcoal and gruel distributions for destitute residents in provincial capitals.
+- 1459 CE: City councilors in Zurich pass sumptuary and tavern-debt statutes voiding drinking tabs run up by heads of household flagged for habitual drunkenness.
+- 1461 CE: French King Louis XI confirms municipal hospital charters in Lyon and Paris separating violent felony prisoners from distraught residents held in hospice cells.
+- 1462 CE: Franciscan friars and municipal magistrates in Perugia establish the first public *Monte di Pietà* low-interest pawn bank to shield poor families from debt bondage and ruin.
+- 1464 CE: Florentine commune restricts private moneylending interest and expands *Monte di Pietà* debates aimed at curbing urban poverty and despair.
+- 1466 CE: Ottoman Sultan Mehmed II begins constructing the *Fatih Külliyesi* complex in Istanbul, endowing a seventy-room *darüşşifa* hospital with dedicated attendants and quiet chambers for agitated patients.
+- 1468 CE: Venetian Senate charters the *Lazzaretto Nuovo* island as a preventive observation station separating healthy travelers from sick detainees to reduce panic during outbreaks.
+- 1470 CE: Ottoman *Fatih Darüşşifa* opens in Istanbul under royal *waqf* deeds allocating fixed daily stipends for physicians, syrup makers, cooks, and night watchmen.
+- 1471 CE: Joseon dynasty completes the *Gyeongguk Daejeon* (*National Code*), fixing statutory exemptions from corvée labor and corporal punishment for severely impaired, elderly, and destitute subjects.
+- 1473 CE: Municipal magistrates in Nuremberg issue updated police ordinances banning public baiting of confused townspeople and ordering tavernkeepers to halt service to visibly raving patrons.
+- 1475 CE: Castilian monarchs Isabella I and Ferdinand II audit municipal hospice endowments across Toledo and Valladolid to halt diversion of charitable rents by noble patrons.
+- 1477 CE: City councilors in Lübeck renew annual treasury budgets maintaining town-gate *Dorenkisten* cages alongside family home-care stipends.
+- 1479 CE: Venetian Senate converts its plague commissioners into the permanent *Provveditori alla Sanità*, creating Europe's earliest standing municipal public-health magistracy.
+- 1481 CE: Municipal councilors in Bern tighten parish settlement rules requiring rural villages to support their own indigent, elderly, and distraught residents rather than sending them to town gates.
+- 1483 CE: Hospital administrators in Toledo charter the *Hospital del Nuncio*, endowing dedicated inpatient cells and nursing stipends for mentally afflicted Castilians.
+- 1484 CE: Ottoman Sultan Bayezid II signs *waqf* foundation plans in Edirne allocating imperial revenues to a domed *darüşşifa* featuring fountain acoustics and ten salaried *makam* musicians for agitated patients.
+- 05-12-1484: Pope Innocent VIII issues the papal bull Summis desiderantes affectibus, authorizing inquisitors Heinrich Kramer and Jacob Sprenger to prosecute suspected witches across German territories and framing melancholic or erratic conduct as diabolical pact.
+- 1485 CE: Joseon Gyeongguk Daejeon finalized promulgation locks in state grain loans and Hwalinseo relief duties across all eight Korean provinces.
+- 1486 CE: Heinrich Kramer prints Malleus Maleficarum in Speyer, supplying municipal and ecclesiastical courts with interrogation rules that criminalized distressed, isolated, and eccentric women.
+- 1487 CE: Ming dynasty administrators under the Hongzhi Emperor inspect provincial Yangjiyuan relief houses and punish local clerks falsifying inmate death rolls to pocket rice stipends.
+- 1488 CE: Ottoman Bayezid II Külliyesi hospital complex opens in Edirne under salaried waqf governance supplying free food, medicines, heated rooms, and scheduled music sessions without patient fees.
+- 1489 CE: Castilian Crown charters royal hospice rooms in Granada following siege campaigns, pairing military infirmaries with custody spaces for distraught captives and civilians.
+- 1490 CE: City councilors in Cologne reject routine witch-hunting petitions from inquisitors while keeping violent or suicidal residents under municipal tower watch and kin surety bonds.
+- 1491 CE: Florentine commune reorganizes public pawn lending to cushion artisan households during textile-trade downturns.
+- 1492 CE: Spanish monarchs Isabella I and Ferdinand II issue the Alhambra Decree expelling practicing Jews from Castile and Aragon, triggering mass displacement, bereavement, and trauma across Mediterranean ports.
+- 1493 CE: Valencia's municipal council unites the Hospital dels Ignocents with neighboring infirmaries into the consolidated Hospital General board, keeping dedicated ward budgets for mentally distressed inmates.
+- 1494 CE: Dominican friar Girolamo Savonarola backs establishment of Florence's civic Monte di Pietà alongside strict public bans on gambling tables, taverns, and Carnival revelry.
+- 1495 CE: English Parliament enacts the Vagabonds and Beggars Act, ordering able-bodied wanderers into stocks for three days while permitting impotent, aged, and impaired poor to beg inside home hundreds.
+- 1496 CE: Venetian Provveditori alla Sanità begin issuing printed health passes (fedi di sanità) to travelers, regulating movement and rumor panic across Adriatic ports.
+- 1497 CE: King Manuel I of Portugal orders forced conversion and expulsion decrees targeting Jewish residents in Lisbon, compounding displacement distress across Iberian diaspora communities.
+- 1497 CE: Imperial Diet at Lindau and Freiburg debates German police ordinances curbing excessive banquet drinking (Zutrinken) linked to tavern homicides and household insolvency.
+- 1498 CE: Municipal councilors in Augsburg establish civic almshouse registers sorting destitute residents into deserving sick or impaired households versus expelled foreign vagrants.
+- 1498 CE: Ming censors audit Beijing Huimin Yaoju pharmacies after complaints that apothecaries diluted sedative herbal powders issued to poor families.
+- 1499 CE: Royal Chancery in Westminster updates Prerogativa Regis wardship fees while confirming maintenance allowances deducted from seized estates for incapacitated heirs and their spouses.
+- 1499 CE: Municipal courts in Bruges and Ghent coordinate cross-town registries tracking interdicted prodigals so banned drinkers cannot borrow across parish lines.
+- 1500 CE: Ottoman waqf auditors in Istanbul and Edirne confirm unbroken salary payouts to physicians, bath attendants, and makam musicians inside the Fatih and Bayezid II hospitals.
+- 1500 CE: Iberian civic boards in Valencia, Zaragoza, Seville, and Toledo operate Europe's largest network of dedicated inpatient rooms funded by municipal grain taxes and alms boxes for mentally distressed residents.
+- 1500 CE: Parish churchwardens in Geel, Brabant maintain standing household boarding contracts supervising distressed pilgrims living and working alongside local farm families.
+- 1500 CE: Joseon provincial magistrates administer Hwalinseo clinics and Gyeongguk Daejeon punishment exemptions separating severely impaired subjects from penal flogging.
+- 1500 CE: Inca provincial inspectors audit qullqa storehouse allocations across Andean valleys, distributing maize and chuño reserves to widowed, elderly, and incapacitated households.
+- 1500 CE: German free imperial cities including Nuremberg, Hamburg, Lübeck, and Frankfurt maintain dual municipal systems pairing kin-supervised home custody with town-gate holding cells for acute crises.
+- 1500 CE: English justices of the peace enforce the Vagabonds and Beggars Act alongside Chancery Prerogativa Regis inquests, splitting poor-relief policing from propertied estate wardship.
+- 1501 CE: Imperial Diet at Nuremberg passes sumptuary and *Zutrinken* ordinances instructing princes to fine heavy banquet toasting linked to tavern brawls and household ruin.
+- 1503 CE: English Parliament amends the *Vagabonds and Beggars Act*, shortening stocks detention from three days to one day and night while keeping home-hundred limits for impotent and impaired poor.
+- 1506 CE: Venetian *Provveditori alla Sanità* standardize printed port health passes and lazaretto ration books across Adriatic colonies to curb rumor panic during plague scares.
+- 1508 CE: Castilian municipal councils in Valladolid and Burgos audit royal hospital endowments to preserve inpatient beds for destitute and distraught townspeople.
+- 1512 CE: Imperial Diet at Trier and Cologne adopts nationwide bans on *Zutrinken* drinking pledges, ordering lords to dismiss drunken retainers from court service.
+- 1515 CE: Safavid administrators in Tabriz and Herat allocate royal endowment rents to infirmaries supplying rosewater baths, metered poetry, and quiet chambers for agitated residents.
+- 1516 CE: Thomas More publishes *Utopia* in Leuven, proposing state-funded public hospitals outside city walls and criticizing harsh vagrancy hangings that drive desperate poor into theft.
+- 1517 CE: Ottoman Sultan Selim I confirms existing Mamluk *waqf* deeds in Cairo and Damascus, preserving endowed ward budgets and attendant wages at the Mansuri and Nur al-Din hospitals.
+- 1519 CE: Municipal councilors in Augsburg establish the *Fuggerei* endowed social-housing quarter funded by Jakob Fugger, charging nominal annual rent to keep working families from destitution and despair.
+- 1521 CE: Spanish conquistador forces and colonial magistrates in Tenochtitlan begin chartering *Hospital de la Purísima Concepción* (later *Hospital de Jesús*), setting early Iberian infirmary jurisdiction in New Spain.
+- 1522 CE: City councilors in Nuremberg enact the *Armenordnung* (*Poor Ordinance*), banning street begging, centralizing parish alms into a single *Gemeiner Kasten* (common chest), and paying home stipends to sick and impaired burghers.
+- 1523 CE: Municipal magistrates in Strasbourg reorganize church endowments into a centralized civic poor chest funding home care for confused elders and destitute widows.
+- 1524 CE: City councilors in Zurich abolish monastic begging rules and route confiscated abbey rents into public grain stipends and hospital beds for indigent and distraught residents.
+- 1525 CE: Municipal aldermen in Ypres enact a comprehensive poor-relief code banning street begging while funding physician visits, food baskets, and household foster stipends for impaired townspeople.
+- 1526 CE: Spanish humanist Juan Luis Vives prints *De Subventione Pauperum* in Bruges, urging city magistrates to register every indigent and mentally afflicted resident and assign calm custody, work, and gentle speech.
+- 1527 CE: King Henry VIII's Chancery updates *Prerogativa Regis* wardship schedules in Westminster, auditing land revenues collected from estates of incapacitated heirs.
+- 1529 CE: Ming dynasty officials under the Jiajing Emperor inspect provincial *Yangjiyuan* relief houses across Zhejiang and Fujian after complaints that clerks sold winter cotton rations meant for impaired inmates.
+- 1530 CE: Emperor Charles V promulgates the *Reichspolizeiordnung* at the Imperial Diet of Augsburg, ordering every town to feed its own impotent and impaired poor while punishing heavy drinking and blasphemy.
+- 1531 CE: English Parliament enacts the *Vagabonds Act*, licensing aged, impotent, and impaired poor to beg inside assigned hundreds while ordering able-bodied wanderers whipped at the cart's tail.
+- 1531 CE: Municipal councilors in Lyon establish the *Aumône Générale* civic relief board after famine riots, pooling church and merchant funds to feed destitute households and board distraught residents.
+- 1532 CE: Emperor Charles V promulgates the *Constitutio Criminalis Carolina* at Regensburg, directing judges to consult legal experts before punishing homicide or arson committed by offenders lacking reason.
+- 1534 CE: French King Francis I issues royal ordinances in Paris tightening tavern-closing hours and ordering vagrant beggars expelled while keeping hospital beds for infirm residents.
+- 1536 CE: English Parliament passes the *Act for Punishment of Sturdy Vagabonds and Beggars*, ordering parishes to collect voluntary alms so impotent and impaired neighbors do not starve.
+- 1536 CE: Dissolution of the lesser monasteries in England closes monastic infirmaries and guest houses, shifting destitute and mentally afflicted residents onto parish charity and Crown custody.
+- 1538 CE: Spanish Viceroy Antonio de Mendoza and Archbishop Juan de Zumárraga back founding of the *Hospital del Amor de Dios* in Mexico City under colonial royal patronage for indigent and contagious patients.
+- 1539 CE: Ottoman Sultan Suleiman I endows the *Haseki Sultan Külliyesi* complex in Istanbul in honor of Hürrem Sultan, funding an octagonal *darüşşifa* hospital with dedicated attendants for agitated patients.
+- 1540 CE: English Parliament creates the *Court of Wards and Liveries*, centralizing royal administration and profit collection over estates of minor heirs and persons found *idiots* or *lunatics*.
+- 1542 CE: English Parliament enacts the *Witchcraft Act*, making conjuration and harmful sorcery capital felonies and drawing eccentric, isolated, and distressed villagers into criminal trials.
+- 1543 CE: Spanish royal officials in Lima charter early infirmary wards that consolidate into the *Hospital Real de San Andrés*, later reserving separate cells for distraught colonial residents.
+- 1544 CE: French King Francis I establishes the *Grand Bureau des Pauvres* in Paris, levying mandatory parish poor taxes to fund home relief and hospice care for destitute and impaired citizens.
+- 1545 CE: Venetian Senate updates *Provveditori alla Sanità* ordinances requiring tavernkeepers and ferrymen to report disoriented strangers arriving without parish ties.
+- 1547 CE: King Henry VIII grants custody of *Bethlem* Hospital in Bishopsgate to the City of London shortly before his death, placing England's primary custodial house for distracted inmates under civic aldermen.
+- 1547 CE: English Parliament enacts the short-lived *Vagabonds Act*, imposing two years of slavery on able-bodied wanderers while exempting impotent, blind, and impaired poor.
+- 1548 CE: Imperial Diet at Augsburg reissues the *Reichspolizeiordnung*, reinforcing municipal guardianship audits for prodigals, heavy drinkers, and confused elders.
+- 1550 CE: Ottoman Sultan Suleiman I begins constructing the *Süleymaniye Külliyesi* in Istanbul, endowing a salaried *darüşşifa* and medical college with dedicated chambers and attendants for mentally distressed residents.
+- 1551 CE: Spanish Crown issues royal decrees in Valladolid ordering viceroys in New Spain and Peru to fund Indigenous hospital wards (*Hospital Real de Naturales*) out of tribute revenues.
+- 1552 CE: English Parliament orders parish churchwardens to record weekly lists of impotent and impaired poor and collect regular church-door alms to sustain them at home.
+- 1553 CE: King Edward VI charters *Bridewell* Palace in London as a municipal house of correction combining forced labor for idle vagrants with separate civic oversight of *Bethlem* Hospital.
+- 1554 CE: Joseon court officials under King Myeongjong audit *Hwalinseo* clinics in Hanyang following harvest failure, releasing state rice gruel and herbal decoctions to homeless and distraught residents.
+- 1555 CE: City councilors in London unite governance of *Bethlem* and *Bridewell* under a single board of civic governors, linking custodial care of distracted inmates directly to municipal vagrancy administration.
+- 1556 CE: Ottoman *Süleymaniye Darüşşifa* opens in Istanbul under royal *waqf* statutes allocating fixed daily salaries for physicians, syrup makers, cooks, and bath attendants serving agitated inmates without patient fees.
+- 1557 CE: City governors in London record formal admission bonds at *Bethlem* Hospital requiring relatives or parishes to pay weekly boarding fees for confined distracted residents.
+- 1559 CE: Spanish Crown issues royal ordinances in Madrid establishing *Hospital Real de San Andrés* wards in Lima with separate barred rooms for violent or wandering residents.
+- 1561 CE: French Estates-General at Orléans promulgates the *Ordonnance d'Orléans*, directing municipal magistrates rather than clergy to administer endowed hospitals and poor-relief rolls.
+- 1562 CE: Scottish Parliament enacts laws curbing tavern drunkenness and banning Sunday market drinking across royal burghs.
+- 1563 CE: English Parliament enacts the *Witchcraft Act* under Queen Elizabeth I, imposing death for fatal bewitchment and pillory terms for lesser accusations against distressed or quarrelsome neighbors.
+- 1563 CE: English Parliament passes a poor-relief statute empowering justices of the peace to levy compulsory assessments on parishioners who refuse voluntary alms for impotent and impaired neighbors.
+- 1565 CE: City councilors in Antwerp and Ghent standardize annual household stipends paid to rural foster families boarding mentally incapacitated townspeople.
+- 1566 CE: French King Charles IX issues the *Ordonnance de Moulins*, requiring every town and village to feed and shelter its own destitute, aged, and impaired inhabitants rather than passing them along roads.
+- 1566 CE: Spanish philanthropist Bernardino Álvarez opens the *Hospital de San Hipólito* in Mexico City, establishing the first hospital in the Americas dedicated specifically to mentally distressed and convalescent indigent residents.
+- 1567 CE: Archbishop Alonso de Montúfar and New Spain authorities grant alms-collection rights across Mexico and Guatemala to sustain Bernardino Álvarez's *Hospital de San Hipólito* wards.
+- 1569 CE: City of London conducts a municipal census of street beggars, sorting destitute residents into *Bridewell* workrooms, *St Thomas'* and *St Bartholomew's* infirmaries, and *Bethlem* custody.
+- 1571 CE: Ming dynasty administrators under the Longqing Emperor inspect county *Yangjiyuan* relief houses across Hebei and Shanxi to restore rice stipends diverted by local runners.
+- 1572 CE: English Parliament enacts the *Vagabonds Act*, creating parish *overseers of the poor* and compulsory local poor rates to fund home maintenance for impotent and impaired residents.
+- 1572 CE: Elector Augustus of Saxony promulgates the *Kursächsische Konstitutionen*, setting harsher witchcraft penalties that draw melancholic and isolated rural women into torture interrogations.
+- 1574 CE: Ottoman Sultan Selim II completes the *Selimiye* complex in Edirne alongside standing *waqf* inspections protecting salaries inside Edirne's *Bayezid II* music-therapy hospital.
+- 1576 CE: English Parliament enacts the *Poor Law Act*, ordering counties to buy stocks of wool, hemp, and iron to put idle poor to work while keeping impotent and impaired poor on parish pensions.
+- 1577 CE: Imperial Diet at Frankfurt am Main reissues police ordinances tightening guardianship inventories for estates of confused, prodigal, or intoxicated burghers.
+- 1579 CE: Scottish Parliament enacts a poor-relief statute modeled on English parish rolls, requiring local tax assessments to support aged, sick, and impaired residents inside their birth parishes.
+- 1581 CE: Ming Grand Secretary Zhang Juzheng completes the *Single Whip Law* tax commutation across China, monetizing land levies used by counties to purchase *Yangjiyuan* relief grain.
+- 1583 CE: Ottoman Sultan Murad III orders construction of the *Atik Valide Külliyesi* in Üsküdar, Istanbul, endowing a salaried *darüşşifa* featuring dedicated quiet chambers for agitated patients.
+- 1584 CE: English writer Reginald Scot publishes *The Discoverie of Witchcraft* in London, arguing before magistrates that accused witches are mostly poor, aged, and melancholic neighbors needing charity rather than execution.
+- 1585 CE: Municipal councilors in Basel and Bern coordinate parish settlement agreements returning non-resident distraught wanderers to home villages with escort stipends.
+- 1586 CE: Ottoman governor Murad III's *waqf* deeds endow the *Muradiye* (*Manisa*) *darüşşifa* in western Anatolia, funding herbal *mesir* paste distributions and attendants for mentally distressed residents.
+- 1587 CE: Toyotomi Hideyoshi issues edicts in Kyoto disarming peasants (*Sword Hunt*) and tightening village collective responsibility (*gonin-gumi* precursors) governing local disputes and wandering beggars.
+- 1589 CE: Pope Sixtus V charters the *Ospedale dei Poveri Mendicanti* at Ponte Sisto in Rome to clear street beggars and house destitute, elderly, and distraught residents indoors.
+- 1590 CE: Spanish Crown confirms statutes of the *Brothers of Charity of San Hipólito* in Mexico City, expanding dedicated mental-ward hospices to Puebla, Oaxtepec, and Veracruz.
+- 1591 CE: Duchy of Lorraine magistrate Nicolas Rémy publishes *Daemonolatreiae* from Nancy court records, fueling witch-trial prosecutions of distressed rural villagers across eastern France.
+- 1592 CE: Joseon court officials reopen emergency *Hwalinseo* gruel stations across Seoul and provincial roads during the Imjin War to shelter displaced, bereaved, and starving families.
+- 1594 CE: Municipal councilors in Amsterdam charter the *Rasphuis* house of correction for men, replacing mutilation with timed wood-rasping labor and chapel instruction.
+- 1595 CE: Ottoman *waqf* inspectors in Manisa and Istanbul audit annual sugar, spice, and saffron purchases used in compounding calming electuaries at state *darüşşifa* hospitals.
+- 1596 CE: Municipal councilors in Amsterdam open the *Spinhuis* house of correction for women, combining spinning quotas with civic custody for disorderly, intoxicated, and vagrant residents.
+- 1597 CE: English Parliament enacts the *Act for the Relief of the Poor*, consolidating parish overseers, compulsory poor rates, and family maintenance duties requiring parents and children to support impotent and impaired kin.
+- 1597 CE: King James VI of Scotland publishes *Daemonologie* in Edinburgh, backing royal witch-trial commissions that prosecuted melancholic and eccentric subjects across Scottish burghs.
+- 1598 CE: Civic governors of London audit *Bethlem* Hospital's twenty-bed capacity and weekly parish boarding arrears as urban population growth overwhelms medieval custody rooms.
+- 1598 CE: French King Henry IV promulgates the *Edict of Nantes*, ending decades of religious civil war and restoring municipal hospital access across divided French towns.
+- 1599 CE: Spanish municipal councils in Seville, Valencia, and Zaragoza audit dedicated *inocentes* ward budgets after harvest failures drive up indigent admissions.
+- 1600 CE: English justices of the peace enforce parish overseer tax rolls across counties, funding home pensions and boarding stipends for impaired villagers ahead of the 1601 codification.
+- 1600 CE: Ottoman *waqf* treasuries in Istanbul, Edirne, and Manisa disburse standing salaries to physicians, bathkeepers, cooks, and ward attendants serving mentally distressed inmates free of charge.
+- 1600 CE: Colonial hospital boards in Mexico City, Puebla, and Lima operate the Americas' earliest dedicated inpatient wards for indigent and mentally afflicted residents under Crown patronage.
+- 1601 CE: English Parliament enacts the *Poor Relief Act* (*43 Eliz. 1 c. 2*), making parish overseers and compulsory local poor rates permanent to fund home pensions, boarding, and family maintenance for impotent and impaired residents.
+- 1603 CE: Tokugawa shogunate in Edo formalizes *gonin-gumi* five-household neighborhood groups holding neighbors jointly responsible for supervising erratic, intoxicated, or violent residents at home.
+- 1604 CE: English Parliament passes the *Witchcraft Act* under King James I, expanding capital penalties for feeding or employing evil spirits and drawing isolated, distressed villagers into assize trials.
+- 1606 CE: English Parliament enacts the *Act to Repress the Odious and Loathsome Sin of Drunkenness*, levying five-shilling fines or six hours in the stocks on intoxicated parishioners.
+- 1607 CE: Spanish royal officials in Mexico City expand *Hospital de San Hipólito* wards under the Brothers of Charity to house indigent and mentally distressed residents arriving from across New Spain.
+- 1609 CE: English Parliament orders every county to build a *house of correction* (*bridewell*) to confine idle wanderers separately from parishes supporting aged and impaired neighbors.
+- 1611 CE: French royal council in Paris confirms municipal hospital boards auditing bread rations and locked cells assigned to agitated *insensés* inside the *Hôtel-Dieu*.
+- 1612 CE: Pendle witch trials at Lancaster Castle in England convict ten impoverished villagers on testimony fueled by neighborhood quarrels and fear.
+- 1614 CE: Dutch municipal magistrates in Haarlem and Leiden replicate Amsterdam's *Rasphuis* and *Spinhuis* workhouses, pairing timed labor quotas with civic detention for disorderly and drunken burghers.
+- 1616 CE: Ottoman Sultan Ahmed I completes the *Sultanahmet Külliyesi* in Istanbul, endowing a salaried *darüşşifa* hospital with dedicated chambers and attendants for agitated urban residents.
+- 1618 CE: City councilors in Nuremberg audit municipal *Zuchthaus* and *Narrenhäuslein* accounts separating violent intoxicated detainees from confused elders boarded with kin.
+- 1619 CE: English governors of *Bethlem* Hospital in Bishopsgate investigate steward Helkiah Crooke after complaints of embezzled patient food allowances and chained neglect.
+- 1621 CE: Tokugawa shogunate updates Edo town regulations permitting relatives to petition ward elders (*machi-bugyo*) for permission to build locked wooden home cages (*zashiki-ro*) for violent family members.
+- 1623 CE: English Parliament tightens tavern-licensing laws empowering justices of the peace to revoke alehouse permits where habitual tippling sparks brawls and household ruin.
+- 1625 CE: Spanish Crown confirms dedicated inpatient quarters for mentally afflicted women at the *Hospital de la Misericordia* and *San Andrés* in Lima, Peru.
+- 1627 CE: Prince-Bishopric courts in Bamberg and Würzburg escalate mass witch-trial executions drawing melancholic, elderly, and outspoken townspeople into torture confessions.
+- 1629 CE: Municipal councilors in Hamburg open a combined *Werk- und Zuchthaus* separating able-bodied beggars put to textile labor from impaired residents fed on civic stipends.
+- 1631 CE: Jesuit priest Friedrich Spee prints *Cautio Criminalis* anonymously in Rinteln, exposing how torture extracts false witchcraft confessions from frightened and melancholic prisoners.
+- 1632 CE: English royal commissioners inspect *Bethlem* Hospital in London, recording twenty-seven distracted inmates and ordering removal of Helkiah Crooke for diverting parish boarding money.
+- 1634 CE: French royal judges in Loudun prosecute Urbain Grandier amid collective possession accusations inside the Ursuline convent.
+- 1636 CE: Swedish Queen Christina's regency council orders parish churches across Sweden and Finland to maintain poor chests supporting destitute, aged, and impaired villagers.
+- 1638 CE: Massachusetts Bay General Court directs towns to support resident destitute and incapacitated neighbors rather than passing them along frontier roads.
+- 1640 CE: Ottoman *waqf* auditors in Istanbul, Edirne, and Manisa verify standing treasury stipends for physicians, syrup makers, and ward attendants serving mentally distressed patients without fees.
+- 1641 CE: Massachusetts Bay Colony enacts the *Body of Liberties*, exempting persons lacking reason from capital execution and protecting estates of incapacitated colonists under town selectmen.
+- 1642 CE: French missionary Jeanne Mance opens the *Hôtel-Dieu de Montréal* in New France, establishing early colonial infirmary rooms receiving sick and distraught settlers.
+- 1644 CE: Qing dynasty rulers entering Beijing retain Ming *Yangjiyuan* county relief houses and *Huimin Yaoju* public pharmacies to calm displaced households after dynastic war.
+- 1645 CE: Witchfinder Matthew Hopkins and John Stearne conduct paid interrogation sweeps across East Anglia, prompting parliamentary limits on sleep deprivation used to break distressed suspects.
+- 1646 CE: English Long Parliament votes to abolish the feudal *Court of Wards and Liveries*, shifting oversight of estates of incapacitated heirs back onto Chancery *lunacy* commissions.
+- 1647 CE: Rhode Island colonial assembly adopts poor-relief statutes requiring each town to appoint overseers funding home care or boarding for impaired inhabitants.
+- 1649 CE: Qing imperial censors audit northern provincial granaries distributing emergency grain rations to widowed, elderly, and incapacitated survivors of war and flood.
+- 1650 CE: Municipal aldermen in Ghent and Bruges renew rural foster-boarding contracts in Geel and neighboring parishes, paying annual stipends to farm households housing distressed townspeople.
+- 1652 CE: Dutch East India Company commander Jan van Riebeeck establishes a company hospital tent at the Cape of Good Hope holding sick and distraught sailors off arriving fleets.
+- 1654 CE: French Vincentian priests and lay donors organize provincial *hôpitaux généraux* in Lyon and Dijon to sweep beggars, prostitutes, and distraught wanderers off market streets.
+- 27-04-1656: King Louis XIV signs the royal edict establishing the *Hôpital Général* of Paris—uniting *Bicêtre*, *Salpêtrière*, and *La Pitié*—to confine beggars, vagrants, and *insensés* under police directors.
+- 1657 CE: Paris *Hôpital Général* opens its locked gates with armed archers patrolling city streets to escort destitute, intoxicated, and mentally afflicted residents inside.
+- 1658 CE: Joseon court officials under King Hyojong inspect *Hwalinseo* clinics in Seoul following winter famine, releasing state rice gruel and herbal decoctions to homeless residents.
+- 1659 CE: Qing dynasty codifies updated *Da Qing Lüli* (*Great Qing Code*) statutes commuting capital sentences for verified severely impaired offenders to family custody.
+- 1660 CE: English Restoration Parliament passes the *Tenures Abolition Act*, permanently ending the *Court of Wards and Liveries* while keeping Chancery wardship over *idiots* and *lunatics*.
+- 1661 CE: French royal ordinances authorize Paris police magistrates to issue *lettres de cachet* petitions allowing families to confine prodigal, drunken, or violent relatives at *Bicêtre* or *Salpêtrière*.
+- 1662 CE: English Parliament enacts the *Poor Relief Act* (*Settlement Act*), empowering justices of the peace to remove newly arrived destitute or impaired strangers back to their last settled parish within forty days.
+- 1664 CE: New Amsterdam civic magistrates surrender municipal poor-chest rolls to English colonial governors in New York, continuing parish constable oversight of distraught wanderers.
+- 1666 CE: French King Louis XIV appoints Gabriel Nicolas de la Reynie as first Lieutenant General of Police in Paris, pairing street lighting and tavern curfews with direct committal authority to *Bicêtre*.
+- 1667 CE: Mughal Emperor Aurangzeb issues imperial revenue orders auditing *waqf* alms kitchens and hospital endowments in Delhi and Ahmedabad serving indigent and impaired residents.
+- 1669 CE: Virginia House of Burgesses directs county vestries to levy tobacco tithes funding home care and private boarding for destitute, aged, and impaired parishioners.
+- 1670 CE: French royal edict orders every major town in France to establish a municipal *hôpital général* separating indigent workers from locked rooms for agitated inmates.
+- 1672 CE: Swedish royal ordinances formalize parish poorhouse (*fattigstuga*) construction across rural dioceses to house destitute elders and mentally afflicted villagers locally.
+- 1673 CE: Connecticut Colony statutes authorize county courts and selectmen to bind out or board distracted inhabitants lacking family guardians.
+- 1675 CE: City of London governors commission architect Robert Hooke to construct a palatial new *Bethlem* Hospital building at Moorfields, opening public viewing galleries where visitors paid pennies to observe inmates.
+- 1676 CE: Massachusetts Bay General Court enacts the colony's first statute explicitly directing town selectmen to take care of distracted persons so they do not wander or harm neighbors.
+- 1676 CE: New *Bethlem* Hospital opens at Moorfields in London with roughly one hundred and twenty cells, separating curable from incurable distracted inmates under civic governors.
+- 1678 CE: Spanish royal officials in Mexico City rebuild and expand *Hospital de San Hipólito* dormitories following earthquake damage, retaining dedicated wards for indigent mentally afflicted men.
+- 1679 CE: English Parliament passes the *Habeas Corpus Act*, creating judicial review of unlawful detention without extending automatic release hearings to parish-committed distracted inmates.
+- 1680 CE: Tokugawa shogunate under Tsunayoshi tightens Edo tavern curfews and enforces household registration checks tracking relatives confined inside locked domestic *zashiki-ro* cages.
+- 1681 CE: Municipal councilors in Frankfurt am Main open a combined *Armen-, Waisen- und Arbeitshaus* housing orphans, destitute elders, and agitated burghers in separate wings.
+- 1682 CE: William Penn's provincial assembly enacts the *Great Law* of Pennsylvania at Chester, directing counties to support impotent and impaired residents and curbing tavern drunkenness.
+- 1682 CE: French King Louis XIV issues a royal edict following the *Affair of the Poisons* decriminalizing witchcraft as fraud and ending capital witch executions across France.
+- 1684 CE: Qing Emperor Kangxi orders provincial governors to verify county *Yangjiyuan* grain stipends and winter shelter rooms for aged, disabled, and incapacitated poor.
+- 03-1685: King Louis XIV promulgates the *Code Noir* across French Caribbean slave colonies, stripping enslaved people of legal personhood while nominally requiring masters to feed aged or incapacitated laborers.
+- 1686 CE: Municipal councilors in Leipzig establish a civic *Zucht- und Waisenhaus* pairing forced textile labor for beggars with guarded cells for agitated townspeople.
+- 1687 CE: Spanish colonial authorities in Mexico City authorize founding of the *Hospital del Divino Salvador* (*La Canoa*) dedicated specifically to indigent mentally afflicted women.
+- 1689 CE: Massachusetts Bay selectmen record town-treasury payments constructing small timber detention huts beside family yards for violent distracted residents.
+- 1690 CE: English philosopher John Locke publishes *An Essay Concerning Human Understanding* in London, framing madness as faulty association of ideas rather than loss of reasoning and influencing later reform laws.
+- 1691 CE: English Parliament amends settlement rules allowing parishes to grant written certificates so poor workers can move without immediate removal unless they become chargeable through illness or incapacity.
+- 1692 CE: Salem witch trials in Massachusetts Bay execute nineteen accused residents before Governor William Phips dissolves the Court of Oyer and Terminer and bars spectral evidence.
+- 1693 CE: Pennsylvania provincial assembly updates poor-relief laws authorizing township overseers to levy taxes funding home stipends and family boarding for impaired neighbors.
+- 1694 CE: Dutch municipal magistrates in Amsterdam and Rotterdam expand public registries of interdicted prodigals and heavy drinkers barred from signing loans or selling property.
+- 1695 CE: Ottoman *waqf* inspectors in Istanbul, Edirne, and Manisa audit annual salary rolls for physicians, cooks, and bath attendants inside imperial *darüşşifa* mental wards.
+- 1696 CE: Bristol Corporation of the Poor obtains an act of Parliament uniting eighteen city parishes into a single workhouse board (*St Peter's Hospital*) housing indigent, sick, and distracted residents together.
+- 1697 CE: English Parliament enacts poor-relief amendments requiring pensioned paupers—including impotent and impaired residents—to wear a red or blue cloth badge (*P*) on their shoulder.
+- 1697 CE: Massachusetts Bay General Court passes a colony-wide law empowering justices of the peace to commit dangerous distracted persons to county houses of correction until recovered.
+- 1698 CE: Joseon court officials under King Sukjong open emergency *Hwalinseo* gruel stations in Seoul during the Great Gyeongsin Famine to shelter starving and bereaved families.
+- 1698 CE: French royal ordinances expand *Hôpital Général* lockups in Bordeaux, Toulouse, and Rouen to hold destitute, intoxicated, and agitated inmates under municipal directors.
+- 1699 CE: New York colonial assembly empowers city and county justices to levy poor taxes funding home boarding for destitute and incapacitated inhabitants.
+- 1699 CE: Qing Board of Revenue audits provincial relief registers verifying winter cotton cloth and rice rations issued to registered *Yangjiyuan* inmates.
+- 1700 CE: English parish overseers across rural counties combine home pensions, private neighbor boarding, and county bridewells to manage distracted residents under the *Poor Relief Act* and *Settlement Act*.
+- 1700 CE: French royal police and hospital directors administer locked *insensés* quarters at *Bicêtre* (for men) and *Salpêtrière* (for women) alongside family *lettres de cachet* petitions.
+- 1700 CE: Colonial hospital boards in Mexico City operate separate dedicated inpatient houses for mentally afflicted men (*San Hipólito*) and women (*El Divino Salvador*).
+- 1700 CE: Tokugawa ward elders in Edo and Osaka enforce *gonin-gumi* neighbor surveillance alongside magistrate permits for household *zashiki-ro* confinement rooms.
+- 1700 CE: Ottoman *waqf* treasuries in Istanbul, Edirne, and Manisa maintain fee-free inpatient rooms, bathhouses, and attendant payrolls serving agitated urban residents.
+- 1700 CE: Dutch and Flemish parish authorities in Geel, Ghent, and Bruges maintain household foster-boarding stipends alongside civic interdiction lists for prodigals and heavy drinkers.
+- 1701 CE: Qing dynasty administrators under the Kangxi Emperor audit county *Yangjiyuan* grain rolls across Zhili and Shandong to curb embezzlement of stipends owed to elderly and incapacitated poor.
+- 1703 CE: Russian Tsar Peter the Great orders parish and monastic almshouses in Moscow to shelter destitute, aged, and mentally afflicted subjects instead of letting them beg on church steps.
+- 1706 CE: City councilors in Vienna open the *Großarmenhaus* civic almshouse housing destitute veterans, orphans, and agitated townspeople in separate courtyard wings.
+- 1708 CE: Tokugawa shogunate officials in Edo tighten neighborhood *gonin-gumi* reporting rules requiring immediate notice to ward elders when a household confines a violent relative inside a locked *zashiki-ro* room.
+- 1711 CE: English Quaker John Bellers prints parliamentary proposals in London urging state-funded public hospitals combining medical care with work for poor and distracted subjects.
+- 1713 CE: Scottish Parliament and burgh magistrates in Edinburgh levy town assessments funding parish poor rolls and locked attic rooms for violent residents.
+- 1714 CE: English Parliament enacts the *Vagrancy Act* (*13 Ann. c. 26*), creating the first statutory clause empowering two justices of the peace to order furiously mad wanderers locked up safely without whipping.
+- 1718 CE: Ottoman Grand Vizier Nevşehirli Damat İbrahim Pasha audits Istanbul *waqf* revenues during the Tulip Era to sustain salaries inside imperial *darüşşifa* mental wards.
+- 1720 CE: French royal council issues emergency ordinances in Paris and Marseille enforcing plague cordons, curfew bells, and rumor penalties during the Great Plague of Marseille.
+- 1722 CE: English Parliament enacts *Knatchbull's Act* (*Workhouse Test Act*), authorizing parishes to unite and deny home pensions to poor applicants—including impaired neighbors—who refuse indoor workhouse entry.
+- 1723 CE: Russian Tsar Peter the Great issues Senate decrees barring monasteries from chaining harmless distracted residents while ordering violent cases held in guarded stone rooms.
+- 1724 CE: French King Louis XV issues a royal declaration against begging ordering able-bodied vagrants to the galleys while routing sick, aged, and *insensés* residents to municipal *hôpitaux généraux*.
+- 1726 CE: Qing dynasty Yongzheng Emperor establishes *Pujitang* charitable relief halls in Beijing and provincial capitals offering winter gruel, herbal decoctions, and shelter to destitute and distraught poor.
+- 1728 CE: English novelist Daniel Defoe publishes *Augusta Triumphans* in London, petitioning Parliament to inspect private madhouses where relatives allegedly locked up sane heirs for property.
+- 1729 CE: English Parliament passes the first *Gin Act*, imposing steep retail license fees and spirit duties to curb urban gin drunkenness tied to street violence and infant neglect.
+- 1731 CE: City of London opens the charitable *Guy's Hospital* wing endowed by Thomas Guy, reserving twenty dedicated inpatient beds for incurable distracted patients.
+- 1734 CE: Joseon King Yeongjo orders provincial governors across Korea to audit *Hwalinseo* relief clinics and exempt verified severely impaired subjects from penal flogging under royal review.
+- 1735 CE: English Parliament repeals the capital *Witchcraft Act* across Great Britain, ending criminal execution of eccentric, isolated, and melancholic villagers for sorcery.
+- 1736 CE: English Parliament passes the *Gin Act of 1736*, sparking London street riots before driving spirit sales underground into unlicensed cellar shops.
+- 1739 CE: Royal charter establishes London's *Foundling Hospital* under Thomas Coram, creating public intake for abandoned infants to reduce maternal despair and infanticide.
+- 1742 CE: Qing dynasty revises the *Da Qing Lüli* (*Great Qing Code*), mandating written family custody bonds (*suojin*) requiring relatives to guard severely impaired offenders inside locked home rooms.
+- 1744 CE: English Parliament enacts the *Vagrancy Act of 1744* (*17 Geo. 2 c. 5*), empowering two justices of the peace to chain and lock up furiously mad wanderers in county houses of correction and charge their home parishes.
+- 1747 CE: Prussian King Frederick II orders provincial chambers in Berlin and Breslau to separate violent *Rasende* detainees from petty debtors inside royal *Zuchthäuser*.
+- 1751 CE: English Parliament passes the *Gin Act of 1751* (*Tippling Act*), cutting retail gin outlets and barring distillers from selling directly to poor urban drinkers.
+- 11-05-1751: Pennsylvania provincial assembly charters the *Pennsylvania Hospital* in Philadelphia with matching public funds, reserving basement rooms for distracted colonists alongside medical patients.
+- 1751 CE: Public subscription opens *St Luke's Hospital for Lunaticks* at Windmill Hill in London as an alternative to *Bethlem*'s overcrowded Moorfields gallery.
+- 1752 CE: Pennsylvania Hospital opens temporary wards in Philadelphia admitting its first distracted patients under county-paid boarding bonds and family sureties.
+- 1754 CE: City councilors in Ghent begin planning the octagonal *Maison de Force* house of correction, separating classified work wings from locked rooms for agitated inmates.
+- 1756 CE: Pennsylvania Hospital opens its permanent Pine Street building in Philadelphia with dedicated ground-floor cells for mentally afflicted colonists.
+- 1758 CE: Spanish Crown confirms royal patronage over Mexico City's *Hospital del Divino Salvador* (*La Canoa*), expanding public beds for indigent mentally afflicted women.
+- 1762 CE: Russian Emperor Peter III decrees construction of dedicated *dollhauz* (*madhouse*) pavilions separate from monasteries, halting routine monastic confinement of distracted subjects.
+- 1763 CE: English House of Commons committee hears testimony exposing wrongful confinement of sane wives and heirs inside unregulated private madhouses around London.
+- 1764 CE: Milanese jurist Cesare Beccaria publishes *Dei delitti e delle pene* in Livorno, arguing against torture and capital punishment while urging proportional accountability for impaired offenders.
+- 1766 CE: Governors of *Bethlem* Hospital in London vote to end penny-admission public viewing of distracted inmates except when accompanied by a governor's signed ticket.
+- 1769 CE: Virginia Governor Norborne Berkeley (Lord Botetourt) urges the House of Burgesses in Williamsburg to fund a dedicated public hospital for distracted colonists.
+- 1770 CE: Virginia House of Burgesses passes the act establishing the *Public Hospital for Persons of Insane and Disordered Minds* in Williamsburg as North America's first tax-funded public mental hospital.
+- 1772 CE: Royal College of Physicians in London drafts licensing proposals after parliamentary bills to inspect private madhouses stall in the House of Lords.
+- 12-10-1773: Virginia's *Public Hospital* opens in Williamsburg under keeper James Galt, admitting its first county-funded patients into twenty-four locked cells.
+- 1774 CE: Grand Duke Peter Leopold of Tuscany orders hospital reforms in Florence directing Vincenzo Chiarugi to draft humane public rules banning beatings and iron fetters at Bonifazio Hospital.
+- 1774 CE: English Parliament enacts the *Madhouses Act of 1774* (*14 Geo. 3 c. 49*), requiring annual licenses, medical certificates for non-pauper admissions, and inspections by Royal College of Physicians commissioners.
+- 1775 CE: Russian Empress Catherine II promulgates the *Statute on the Administration of the Provinces*, establishing *Prikazy Obshchestvennogo Prizreniya* (Boards of Public Welfare) ordered to build public madhouses in every governorate.
+- 1776 CE: First Russian provincial welfare-board madhouse opens in Novgorod, separating detained agitated subjects from criminal prisons under civil governors.
+- 1777 CE: Spanish colonial viceroy Manuel de Guirior audits *Hospital de San Andrés* wards in Lima, earmarking municipal excise funds for indigent mentally afflicted residents.
+- 1779 CE: English Parliament enacts the *Penitentiary Act*, drafting cellular hard-labor prisons that sharpen statutory separation between convicted felons and parish-committed distracted residents.
+- 1780 CE: French royal minister Jacques Necker publishes prison and hospital inspection reports in Paris exposing chained *insensés* mixed with beggars inside *Bicêtre* and *Salpêtrière*.
+- 1781 CE: Habsburg Emperor Joseph II orders centralization of Viennese hospitals into the *Allgemeines Krankenhaus*, separating medical wards from custody of agitated residents.
+- 1782 CE: English Parliament enacts *Gilbert's Act*, authorizing parish unions to keep aged, sick, and impaired poor on outdoor home pensions rather than forcing them into workhouses.
+- 1784 CE: Habsburg Emperor Joseph II opens the five-story circular *Narrenturm* (*Fools' Tower*) in Vienna with 139 stone rooms funded by imperial hospital budgets to house agitated subjects indoors.
+- 1785 CE: French royal inspectors Jean Colombier and François Doublet print *Instruction sur la manière de gouverner les insensés*, circulating the first nationwide administrative manual on asylum hygiene and ventilation across France.
+- 1786 CE: Tokugawa shogunate compiles *Kujikata Osadamegaki* judicial precedents in Edo commuting death sentences for verified severely impaired killers to permanent family-cage confinement.
+- 1787 CE: Qing dynasty Board of Punishments enforces annual county inspections verifying that relatives holding impaired offenders under *suojin* home custody maintain intact locks and report escapes immediately.
+- 1788 CE: Grand Duke Peter Leopold of Tuscany enforces Bonifazio Hospital's public *Regolamento* in Florence, outlawing chains, corporal punishment, and public spectacle across state mental wards.
+- 1789 CE: Grand Duke Peter Leopold promulgates Tuscany's *Legge sui pazzi*, creating Europe's earliest comprehensive statute governing judicial commitment, public maintenance, and recovery discharge.
+- 16-03-1790: French National Constituent Assembly abolishes royal *lettres de cachet*, ordering judicial review of every person held by family or police petition at *Bicêtre*, *Salpêtrière*, and provincial houses.
+- 1790 CE: Massachusetts General Court passes a statute authorizing two justices of the peace to commit furiously mad residents to county houses of correction at town expense.
+- 1791 CE: French National Constituent Assembly enacts the *Penal Code of 1791* and municipal police laws requiring town officers to prevent wandering *insensés* from causing harm on public streets.
+- 1791 CE: U.S. Congress enacts the federal *Distilled Spirits Excise Act*, sparking the Whiskey Rebellion in western Pennsylvania while marking early national taxation of alcohol consumption.
+- 1792 CE: French revolutionary authorities place Jean-Baptiste Pussin over the *insensés* division at *Bicêtre* Hospital in Paris, replacing iron chains with linen waistcoats under municipal oversight.
+- 1793 CE: French National Convention decrees nationalization of endowed hospital assets while assigning Philippe Pinel to oversee *Bicêtre*'s mental wards under civic health commissioners.
+- 1794 CE: Prussian King Frederick William II promulgates the *Allgemeines Landrecht für die Preußischen Staaten*, codifying judicial interdiction, guardian audits, and state duty to shelter destitute impaired subjects.
+- 1795 CE: English Berkshire magistrates adopt the *Speenhamland* wage-supplement scale tied to bread prices, cushioning rural families against famine despair and workhouse entry.
+- 1795 CE: French Directory restores local municipal hospital boards (*commissions administratives des hospices*) to manage ward budgets, bread rations, and *insensés* custody.
+- 1796 CE: Quaker subscribers open *The Retreat* near York outside statutory madhouse parishes, demonstrating humane non-chain custody that informs subsequent parliamentary inquiries.
+- 1796 CE: Connecticut General Assembly updates colony-era statutes authorizing selectmen to place distracted residents lacking kin into private household boarding or county workhouses.
+- 1797 CE: English Parliament debates William Pitt's poor-law reform bill proposing county schools and home stipends for impotent and impaired families before withdrawing it under parish opposition.
+- 1797 CE: Spanish royal officials in Mexico City audit *Hospital de San Hipólito* lottery revenues supporting fee-free beds for indigent mentally afflicted men across New Spain.
+- 1798 CE: U.S. Congress enacts the *Act for the Relief of Sick and Disabled Seamen*, establishing payroll-deducted marine hospitals that shelter injured, feverish, and distraught merchant sailors.
+- 1798 CE: Massachusetts General Court authorizes construction of county receptacles separating committed distracted residents from convicted thieves inside houses of correction.
+- 1799 CE: New York State Legislature grants annual public treasury subsidies to the *New York Hospital* in Manhattan to maintain dedicated rooms for indigent mentally afflicted patients.
+- 1799 CE: Ottoman Sultan Selim III audits imperial *waqf* treasuries under *Nizam-ı Cedid* fiscal reforms while preserving standing ward payrolls at Istanbul's *Süleymaniye* and Edirne's *Bayezid II* hospitals.
+- 1800 CE: British Parliament enacts the *Criminal Lunatics Act of 1800* (*39 & 40 Geo. 3 c. 94*) following James Hadfield's shooting at King George III, mandating indefinite detention at His Majesty's pleasure for felony defendants acquitted for insanity.
+- 1800 CE: English county magistrates enforce the *Vagrancy Act of 1744* alongside Royal College of Physicians licensing under the *Madhouses Act of 1774*, leaving pauper inmates outside medical certification.
+- 1800 CE: French consular prefects appointed by Napoleon Bonaparte take administrative control over departmental hospices, standardizing admissions registers for *aliénés* across France.
+- 1800 CE: Tuscan magistrates enforce the *Legge sui pazzi* commitment and discharge procedures across Florence's Bonifazio Hospital wards without iron restraints.
+- 1800 CE: Habsburg imperial officials operate Vienna's *Narrenturm* alongside regional workhouses housing detained agitated subjects across Austria and Bohemia.
+- 1800 CE: Russian provincial Boards of Public Welfare maintain municipal madhouses across major governorates under Catherine II's 1775 provincial statute.
+- 1800 CE: Qing county magistrates enforce *Da Qing Lüli* household *suojin* custody bonds alongside *Yangjiyuan* and *Pujitang* relief rations for destitute impaired residents.
+- 1800 CE: Tokugawa ward elders in Edo and Osaka administer *Kujikata Osadamegaki* domestic confinement orders and *gonin-gumi* neighbor watch reports.
+- 1800 CE: Virginia's state treasury funds Williamsburg's *Public Hospital* while New York and Pennsylvania subsidize dedicated mental wards inside general hospitals.
+- 1800 CE: Municipal authorities in Geel, Ghent, and Bruges maintain household foster-boarding allowances alongside interdiction registries governing prodigal and incapacitated citizens.
+- 1802 CE: British Parliament enacts the *Health and Morals of Apprentices Act*, limiting parish-bound textile apprentices to twelve-hour days to curb exhaustion and abuse.
+- 1803 CE: Prussian King Frederick William III promulgates *Winklersche* and provincial directives ordering separation of curable agitated subjects from criminal convicts inside fortress workhouses.
+- 21-03-1804: Napoleon Bonaparte promulgates the *Code Civil* in Paris, codifying judicial *interdiction* to place adults in habitual imbecility, dementia, or fury under a family council and guardian.
+- 1807 CE: House of Commons select committee chaired by Charles Williams-Wynn exposes chaining of pauper inmates in British jails and workhouses, drafting county asylum legislation.
+- 23-06-1808: British Parliament enacts the *County Asylums Act 1808* (*Wynn's Act*), authorizing county magistrates to levy local rates to build public pauper lunatic asylums.
+- 1810 CE: Napoleon's *Code Pénal* enters force across France under Article 64, barring criminal guilt when the accused was in a state of *démence* at the time of the act.
+- 1811 CE: Nottinghamshire opens England's first rate-funded county asylum at Sneinton under the *County Asylums Act 1808*.
+- 1812 CE: Qing dynasty Board of Punishments tightens *Da Qing Lüli* reporting penalties on village headmen who fail to notify county magistrates when an impaired resident escapes home confinement.
+- 1815 CE: House of Commons select committee inspects *Bethlem* and York Asylum, publishing engravings of William Norris chained in an iron harness and prompting national licensing bills.
+- 1817 CE: Irish Chief Secretary Robert Peel secures passage of the *Lunatic Asylums (Ireland) Act*, empowering the Lord Lieutenant to build district public asylums funded by grand-jury presentments.
+- 1821 CE: Richmond District Lunatic Asylum in Dublin transitions into Ireland's first statutory district asylum serving indigent residents across assigned counties.
+- 1824 CE: Kentucky opens the *Eastern Lunatic Asylum* in Lexington using state appropriations, becoming the second tax-funded public mental hospital in the United States.
+- 1827 CE: New York State Legislature passes an act barring confinement of lunatics inside county jails with felons for longer than ten days unless certified dangerous.
+- 1828 CE: British Parliament enacts the *Madhouse Act 1828* and *County Asylums Act 1828*, creating Metropolitan Commissioners in Lunacy to inspect London houses and requiring annual county admission returns.
+- 1830 CE: Massachusetts General Court appoints Horace Mann to chair a legislative commission surveying jails and poorhouses, documenting chained distracted residents across towns.
+- 1833 CE: Massachusetts opens the *State Lunatic Hospital at Worcester*, establishing the first state-run asylum in New England funded directly to relieve town jails and almshouses.
+- 1834 CE: British Parliament enacts the *Poor Law Amendment Act*, grouping parishes into unions with workhouses while barring retention of dangerous lunatics inside union wards past fourteen days.
+- 1836 CE: Ottoman Sultan Mahmud II transfers Istanbul's remaining *Süleymaniye* mental-ward patients to the *Toptaşı Bimarhanesi* in Üsküdar under centralized imperial ministry oversight.
+- 30-06-1838: French Parliament enacts the *Loi sur les aliénés*, requiring every French *département* to maintain or contract a public asylum and creating dual voluntary (*placement volontaire*) and prefect-ordered (*placement d'office*) commitment.
+- 1839 CE: Upper Canada Legislature passes the *Provincial Lunatic Asylum Act* in Toronto, authorizing property taxes to construct a public asylum for the colony.
+- 1840 CE: British Parliament enacts the *Insane Prisoners Act 1840*, empowering the Home Secretary to transfer prisoners certified insane during trial or sentence directly to asylums.
+- 1841 CE: Reformer Dorothea Lynde Dix inspects East Cambridge Jail in Massachusetts, finding unheated cells holding agitated inmates alongside convicts and launching state-by-state legislative memorials.
+- 1842 CE: British Parliament enacts the *Lunacy Act 1842*, extending Metropolitan Commissioners' inspection authority across every county and private asylum in England and Wales.
+- 1843 CE: Dorothea Dix submits her *Memorial to the Legislature of Massachusetts* documenting chained and caged indigent residents in town almshouses, winning funding to enlarge Worcester State Hospital.
+- 19-06-1843: English Law Lords deliver the *M'Naghten Rules* to the House of Lords after Daniel M'Naghten's acquittal, defining criminal insanity around defect of reason preventing knowledge of the act's nature or wrongfulness.
+- 1844 CE: Egyptian ruler Muhammad Ali Pasha reorganizes Cairo's hospital administration, moving agitated residents out of the medieval Qalawun complex into dedicated state wards at Bulaq and subsequently Abbasiya.
+- 04-08-1845: British Parliament enacts the *Lunacy Act 1845* and *County Asylums Act 1845*, establishing the permanent *Commissioners in Lunacy* and compelling every county and borough to build pauper asylum beds.
+- 1846 CE: New Jersey Legislature charters the *New Jersey State Lunatic Asylum* in Trenton as the first public asylum built directly through Dorothea Dix's legislative campaign.
+- 1848 CE: New South Wales Legislative Council opens *Tarban Creek Lunatic Asylum* (later Gladesville) near Sydney under colonial government funding to remove agitated convicts and settlers from Parramatta Gaol.
+- 1848 CE: Massachusetts opens an experimental state school for *idiotic and feebleminded youth* in South Boston under Samuel Gridley Howe, initiating public special-education appropriations.
+- 1850 CE: Belgian Parliament enacts the national *Loi sur le régime des aliénés*, bringing Geel's centuries-old household foster-boarding colony under direct state medical inspectorship.
+- 1851 CE: Maine Legislature enacts the *Maine Law*, launching the first statewide prohibition statute banning manufacture and sale of intoxicating liquors across North America.
+- 1851 CE: Illinois Legislature repeals coverture commitment rules after Elizabeth Packard's later campaign exposes statutes allowing husbands to commit wives without independent jury proof.
+- 1852 CE: Belgian royal decree establishes the *Colonie de Gheel* state infirmary and ward-district inspectors overseeing peasant families boarding distressed residents.
+- 1854 CE: U.S. President Franklin Pierce vetoes Dorothea Dix's *Indigent Insane Bill*, which sought ten million acres of federal public land to fund state asylums, cementing state rather than federal asylum governance.
+- 1856 CE: Egyptian authorities open the *Abbasiya* public asylum outside Cairo under state health administration, serving indigent and court-referred residents across Egypt.
+- 1857 CE: Scottish Parliament enacts the *Lunacy (Scotland) Act 1857*, creating the General Board of Commissioners in Lunacy for Scotland and district asylum boards.
+- 1858 CE: British Parliament enacts the *Medical Act 1858*, creating the General Medical Council and restricting statutory lunacy certification to registered practitioners.
+- 1860 CE: British Parliament enacts the *Criminal Lunatic Asylums Act 1860*, authorizing a dedicated state asylum separate from county pauper wards.
+- 27-05-1863: *Broadmoor Criminal Lunatic Asylum* opens in Crowthorne, Berkshire under Home Office control to house felony defendants acquitted on insanity grounds.
+- 1864 CE: Russian Emperor Alexander II issues the *Zemstvo* provincial reform statute, transferring public madhouses from bureaucratic welfare boards to elected local *zemstvo* assemblies.
+- 1865 CE: Italian Parliament enacts the *Legge comunale e provinciale* after unification, obligating every Italian province to fund inpatient custody for poor *mentecatti*.
+- 1867 CE: Illinois Legislature enacts Elizabeth Packard's *Personal Liberty Bill*, requiring a jury trial before committing any adult—including married women—to a public or private asylum.
+- 1868 CE: Meiji government in Japan issues early police ordinances instructing ward officials to report violent or wandering *kyōjin* while leaving family home-cage custody (*zashiki-rō*) in place.
+- 1869 CE: New York State Legislature charters the *Willard Asylum for the Chronic Insane* on Seneca Lake, codifying separate low-cost state custody for long-stay county poorhouse transfers.
+- 1870 CE: Meiji government in Japan enacts the *Shinritsu Kōryō* penal code, commuting capital penalties for verified severely impaired offenders to family confinement.
+- 1871 CE: Province of Ontario enacts the *Insane Asylums Act*, empowering government inspectors to audit provincial wards and collect maintenance fees from solvent families.
+- 1872 CE: British Parliament enacts the *Infant Life Protection Act*, requiring registration of paid baby-farmers after scandals linking poverty, maternal despair, and infant deaths.
+- 1874 CE: Meiji authorities open the *Kyoto Tenkyōin* public asylum on Nanzenji grounds as Japan's first prefecture-funded Western-style psychiatric institution.
+- 1875 CE: Prussian Landtag enacts the *Dotationsgesetz*, shifting financial responsibility for provincial public asylums and poorhouses onto regional provincial associations.
+- 06-03-1876: Ottoman Sultan Abdülaziz approves the *Bimarhanelere Dair Nizamname* (*Regulation on Asylums*), barring chains and beatings across imperial hospitals and requiring physician certificates for admission and discharge.
+- 1877 CE: U.S. Supreme Court and state courts expand *parens patriae* guardianship audits protecting estates of habitual drunkards and incapacitated veterans.
+- 1878 CE: Meiji municipal officials in Tokyo open the *Tokyo-fu Tenkyōin* (precursor to Matsuzawa Hospital) funded by prefectural taxes to clear street wanderers ahead of foreign diplomatic visits.
+- 1879 CE: British Parliament enacts the *Habitual Drunkards Act 1879*, licensing voluntary *retreats* where alcohol-dependent adults could sign binding detention agreements up to twelve months.
+- 1880 CE: French Third Republic decrees secularization of nursing staffs across Paris public asylums (*Bicêtre* and *Salpêtrière*), replacing religious orders with salaried municipal attendants.
+- 1881 CE: New Zealand Parliament enacts the *Lunatics Act 1882* drafting reforms consolidating colonial asylum inspection and magistrate commitment forms across provinces.
+- 03-08-1882: U.S. Congress enacts the *Immigration Act of 1882*, imposing the first federal bar denying port entry to any *lunatic* or *idiot* deemed likely to become a public charge.
+- 1883 CE: British Parliament enacts the *Trial of Lunatics Act 1883* at Queen Victoria's urging, changing acquittal wording from *not guilty* to *guilty of the act or omission charged, but so insane as not to be responsible*.
+- 1884 CE: Swiss Canton of Zurich enacts cantonal asylum oversight statutes regulating private sanatoria alongside Burghölzli public admissions.
+- 1885 CE: Belgian Parliament establishes state agricultural *colonies de bienfaisance* at Merksplas and Wortel confining repeat vagrants and intoxicated beggars outside city centers.
+- 1886 CE: British Parliament enacts the *Idiots Act 1886*, creating the first statutory separation in England between *idiots* and *imbeciles* housed in training institutions and *lunatics* held in county asylums.
+- 1887 CE: Argentine municipal authorities in Buenos Aires expand *Hospicio de las Mercedes* under public subsidies to accommodate surging European immigrant admissions.
+- 1888 CE: British Parliament enacts the *Local Government Act 1888*, transferring ownership and rate-funded management of county asylums from appointed justices to elected county councils.
+- 1889 CE: New York State Legislature passes the *State Care Act* (signed in 1890), ordering every county poorhouse inmate transferred out of local almshouses into state-funded hospitals.
+- 29-03-1890: British Parliament enacts the *Lunacy Act 1890* (*53 & 54 Vict. c. 5*), requiring a judicial reception order from a magistrate plus two medical certificates before non-emergency private or pauper commitment.
+- 1891 CE: U.S. Congress enacts the *Immigration Act of 1891*, expanding federal inspection at Ellis Island and other ports to deport immigrants certified insane or epileptic within one year of landing.
+- 1892 CE: British India authorities continue enforcing the *Lunatic Asylums Act 1858* across Calcutta, Bombay, and Madras presidency asylums while drafting centralized Indian Lunacy bills.
+- 1893 CE: Massachusetts establishes the *Massachusetts Hospital for Dipsomaniacs and Inebriates* at Foxborough as the first state-run public hospital dedicated to alcohol treatment.
+- 1894 CE: Prussian *Allgemeines Landrecht* and imperial civil-code drafters standardize *Entmündigung* judicial interdiction rules for mental illness, feeblemindedness, and habitual drunkenness.
+- 1895 CE: Colony of Victoria and New South Wales amend colonial lunacy acts adding boarding-out provisions allowing quiet asylum patients to live with paid rural families.
+- 18-08-1896: German Emperor Wilhelm II promulgates the *Bürgerliches Gesetzbuch* (*BGB*, effective 1900), codifying national guardianship (*Vormundschaft*) and interdiction rules across the German Empire.
+- 1897 CE: Cape Colony Parliament enacts the *Lunacy Act 1897* in southern Africa, formalizing magistrate detention warrants and racially segregated wards at Valkenberg and Robben Island.
+- 1898 CE: British Parliament enacts the *Inebriates Act 1898*, empowering courts to commit repeat drunken offenders to state reformatories for up to three years.
+- 1899 CE: Illinois Legislature enacts the *Juvenile Court Act of 1899* in Chicago, creating the world's first statutory juvenile court routing troubled youths away from adult prisons.
+- 10-03-1900: Imperial Diet of Japan promulgates the *Seishinbyōsha Kango-hō* (*Mental Patients' Custody Act*), placing legal duty of confinement on household heads and authorizing police-inspected home cages (*zashiki-rō*).
+- 1900 CE: German Empire brings the *Bürgerliches Gesetzbuch* (*BGB*) into national force, standardizing civil incapacity, contract voidability, and judicial guardianship across all German states.
+- 1900 CE: New York State Commission in Lunacy administers centralized state hospitals holding transferred county poorhouse inmates under uniform taxpayer budgets.
+- 1900 CE: British county councils operate rate-funded public asylums under the judicial reception orders and Commissioners in Lunacy inspections mandated by the *Lunacy Act 1890*.
+- 1900 CE: French departmental prefects administer public *asiles d'aliénés* under the *Loi sur les aliénés* alongside secularized municipal nursing rosters.
+- 1900 CE: U.S. Treasury immigration inspectors enforce federal port exclusions barring arriving travelers certified with insanity, idiocy, or epilepsy from landing.
+- 1901 CE: Australian federal Parliament enacts the *Immigration Restriction Act 1901*, barring port entry to travelers certified as insane, idiotic, or likely to become a public charge.
+- 1902 CE: British Parliament enacts the *Licensing Act 1902*, empowering magistrates to grant separation orders to spouses of habitual drunkards and place repeat drinkers on police blacklists.
+- 14-02-1904: Italian Parliament enacts *Law No. 36* (*Legge Giolitti*), standardizing judicial commitment across provincial *manicomi* for persons deemed dangerous to themselves or others or causing public scandal.
+- 1905 CE: New Zealand Parliament passes amending lunacy statutes renaming colonial asylums *mental hospitals* to separate medical intake from penal custody.
+- 1906 CE: Canadian Parliament enacts the *Immigration Act 1906*, authorizing deportation of immigrants hospitalized inside provincial asylums within two years of landing.
+- 09-03-1907: Indiana Governor J. Frank Hanly signs the world's first statutory compulsory sterilization law, targeting institutionalized inmates labeled *feeble-minded*, *insane*, or habitual criminals.
+- 1908 CE: British Royal Commission on the Care and Control of the Feeble-Minded submits its report urging separate statutory detention colonies outside Poor Law workhouses.
+- 1909 CE: Connecticut Legislature enacts the first state marriage ban barring persons classified as epileptic, imbecile, or feeble-minded from marrying before age forty-five.
+- 1910 CE: Swedish Parliament amends poor-relief and asylum regulations expanding state-funded provincial hospital beds to relieve rural parish poorhouses.
+- 1911 CE: New Zealand Parliament enacts the *Mental Defectives Act 1911*, sorting detained residents into six statutory classes ranging from persons of unsound mind to social defectives.
+- 1912 CE: Imperial Legislative Council of British India enacts the *Indian Lunacy Act 1912*, centralizing magistrate reception orders and board-of-visitor inspections across presidency asylums.
+- 1913 CE: British Parliament enacts the *Mental Deficiency Act 1913*, creating the *Board of Control* and empowering local authorities to detain *idiots*, *imbeciles*, *feeble-minded* persons, and *moral defectives*.
+- 17-12-1914: U.S. President Woodrow Wilson signs the *Harrison Narcotics Tax Act*, shifting opiate and cocaine supply out of over-the-counter apothecaries into federal treasury regulation and criminal prosecution.
+- 1915 CE: French Ministry of the Interior establishes military neuropsychiatric centers behind the Western Front routing shell-shocked soldiers away from court-martial executions toward forward hospital rest.
+- 1916 CE: Union of South Africa Parliament enacts the *Mental Disorders Act 1916*, consolidating colonial lunacy laws into racially segregated detention institutions nationwide.
+- 1917 CE: U.S. Congress enacts the *Immigration Act of 1917*, adding *constitutional psychopathic inferiority* and chronic alcoholism to federal port-exclusion categories.
+- 1918 CE: British War Office convenes committees reviewing shell-shock discharges and pension eligibility for soldiers disabled by combat neurosis rather than visible wounds.
+- 27-03-1919: Imperial Diet of Japan enacts the *Seishinbyōin-hō* (*Mental Hospitals Act*), authorizing prefectures to build subsidized public mental hospitals alongside existing home-cage custody rules.
+- 1919 CE: U.S. states ratify the *Eighteenth Amendment* and Congress passes the *Volstead Act*, launching nationwide alcohol prohibition aimed at curbing drunkenness, domestic violence, and asylum admissions.
+- 1920 CE: British Ministry of Health assumes central oversight of county mental hospitals from the Home Office, renaming county asylums *mental hospitals*.
+- 1921 CE: Soviet People's Commissariat of Health (*Narkomzdrav*) opens district neuropsychiatric dispensaries in Moscow providing free outpatient consultations and work-leave certificates.
+- 1922 CE: British War Office publishes the *Report of the War Office Committee of Enquiry into "Shell-Shock"*, banning use of the term *shell-shock* in official army medical records.
+- 1923 CE: U.S. Treasury Department shuts down municipal morphine maintenance clinics in New York, New Orleans, and Shreveport, ending legal outpatient opiate maintenance for decades.
+- 1924 CE: Virginia General Assembly enacts the *Eugenical Sterilization Act*, authorizing state hospital superintendents to petition special boards for compulsory sterilization of institutionalized patients.
+- 1925 CE: French Ministry of Hygiene authorizes open-service (*services libres*) psychiatric wards in Paris allowing distressed residents to enter care without judicial *placement d'office*.
+- 1926 CE: British Royal Commission on Lunacy and Mental Disorder recommends permitting voluntary public-hospital admission without magistrate certification.
+- 02-05-1927: U.S. Supreme Court rules eight-to-one in *Buck v. Bell* upholding Virginia's compulsory sterilization of Carrie Buck at the State Colony for Epileptics and Feeble Minded.
+- 1927 CE: Brazilian federal decree reorganizes Rio de Janeiro's *Assistência a Psicopatas*, authorizing open outpatient clinics alongside inpatient hospital wards.
+- 1928 CE: Legislative Assembly of Alberta enacts the *Sexual Sterilization Act*, establishing a provincial Eugenics Board that orders thousands of sterilizations over four decades.
+- 1929 CE: U.S. Congress enacts the *Porter Narcotic Farm Act*, authorizing federal prison-hospitals in Lexington, Kentucky and Fort Worth, Texas to confine and treat drug-dependent inmates.
+- 1929 CE: Danish Parliament enacts Europe's first national sterilization statute permitting state-approved sterilization of institutionalized residents deemed socially unfit.
+- 10-07-1930: British Parliament enacts the *Mental Treatment Act 1930*, authorizing voluntary public mental-hospital admissions, temporary treatment without certification, and rate-funded outpatient clinics.
+- 1930 CE: U.S. Congress creates the *Federal Bureau of Narcotics* under Harry J. Anslinger and elevates the Division of Mental Hygiene inside the U.S. Public Health Service.
+- 1930 CE: Mexican federal health authorities open *La Castañeda* outpatient annex reforms in Mexico City separating indigent neurological, alcoholic, and acute psychiatric admissions.
+- 1930 CE: Weimar Republic health ministries issue Reich guidelines requiring documented patient consent for novel medical experiments inside German hospitals.
+- 1930 CE: Swedish Parliament drafts national sterilization proposals targeting institutionalized patients labeled feeble-minded or chronically mentally ill.
+- 1930 CE: Municipal councils across England and Wales appoint local mental-hospital visiting committees to launch free weekly outpatient clinics under the *Mental Treatment Act 1930*.
+- 1930 CE: Soviet health officials reorganize regional psychiatric hospitals under centralized five-year plan bed quotas tied to industrial fitness assessments.
+- 1930 CE: U.S. Veterans Administration consolidates federal neuropsychiatric hospitals serving World War I veterans under a single national agency.
+- 1930 CE: Australian state parliaments amend mental-hygiene statutes allowing voluntary short-stay admission at public receiving houses without magistrate warrants.
+- 1931 CE: Weimar Prussian Ministry of Welfare circulates austerity decrees cutting daily food and heating budgets across provincial public asylums during the Great Depression.
+- 1932 CE: Canton of Vaud in Switzerland applies Europe's earliest cantonal compulsory sterilization statute targeting institutionalized patients deemed hereditarily impaired.
+- 05-12-1933: Ratification of the *Twenty-first Amendment* ends U.S. federal alcohol prohibition, returning liquor licensing, taxation, and treatment funding to individual states.
+- 14-07-1933: Nazi regime in Germany enacts the *Gesetz zur Verhütung erbkranken Nachwuchses* (*Law for the Prevention of Hereditarily Diseased Offspring*), establishing Hereditary Health Courts that order compulsory sterilization of roughly 400,000 people.
+- 1934 CE: Swedish Parliament enacts its first national sterilization statute (expanded in 1941), authorizing sterilization of institutionalized and legally incapacitated residents.
+- 1934 CE: Norwegian Parliament enacts the *Sterilization Act of 1934*, permitting guardian-consented sterilization of residents classified as feeble-minded or severely mentally ill.
+- 1935 CE: Finnish Parliament enacts national sterilization and marriage-ban laws restricting reproduction among institutionalized citizens labeled mentally deficient.
+- 1935 CE: U.S. Public Health Service opens the first federal *Narcotic Farm* in Lexington, Kentucky combining locked prison perimeter security with inpatient withdrawal wards.
+- 1936 CE: Nazi interior ministry issues police decrees routing habitual beggars, alcoholics, and *asocial* detainees into concentration camps alongside asylum transfers.
+- 1937 CE: U.S. Congress enacts the *Marihuana Tax Act*, imposing prohibitive federal transfer taxes and criminal penalties across cannabis possession and prescribing.
+- 1938 CE: French Ministry of Public Health issues circular instructions authorizing departmental social-service follow-up visits for discharged asylum patients.
+- 1939 CE: Adolf Hitler signs a backdated authorization memo in Berlin initiating *Aktion T4*, directing state physicians and transport agencies to murder over 70,000 institutionalized psychiatric and disabled patients in gas chambers.
+- 1940 CE: Nazi authorities begin starving and overdosing institutionalized patients inside German and occupied Polish asylums (*decentralized euthanasia*) alongside gas-chamber killings at Grafeneck, Brandenburg, Hartheim, Sonnenstein, Bernburg, and Hadamar.
+- 1941 CE: U.S. War Department mobilizes neuropsychiatric induction screening across draft boards, rejecting over one million men for psychiatric or intellectual reasons during World War II.
+- 1942 CE: U.S. Supreme Court rules unanimously in *Skinner v. Oklahoma* striking down punitive sterilization of repeat thieves as violating equal protection while leaving *Buck v. Bell* intact.
+- 1943 CE: British Emergency Medical Service operates regional neurosis centers funding taxpayer-covered inpatient and group treatment for bombed civilians and stressed war workers.
+- 1944 CE: U.S. Congress enacts the *Servicemen's Readjustment Act* (*GI Bill*), funding Veterans Administration hospital expansion and university psychology fellowships nationwide.
+- 1945 CE: U.S. Army medical officers and Allied prosecutors document mass starvation and lethal injections inside captured German asylums including Hadamar and Kaufbeuren.
+- 03-07-1946: U.S. President Harry S. Truman signs the *National Mental Health Act*, establishing the *National Institute of Mental Health* and authorizing federal grants for state outpatient clinics and clinician training.
+- 22-07-1946: Sixty-one nations sign the *Constitution of the World Health Organization* in New York City, defining health as complete physical, mental, and social well-being rather than merely absence of disease.
+- 1946 CE: British Parliament enacts the *National Health Service Act 1946*, bringing county mental hospitals and mental-deficiency colonies under unified national tax funding.
+- 1947 CE: U.S. Military Tribunal I delivers the *Nuremberg Code* during the Doctors' Trial, establishing voluntary informed consent as mandatory for human medical and psychiatric experiments.
+- 1948 CE: British *National Health Service* enters operation across England, Wales, and Scotland, abolishing pauper-rate distinctions between fee-paying and indigent mental-hospital patients.
+- 10-12-1948: United Nations General Assembly adopts the *Universal Declaration of Human Rights* in Paris, affirming security of person, equality before the law, and social support during sickness and disability.
+- 1948 CE: World Health Organization adopts *ICD-6* in Geneva, adding a dedicated *Mental, Psychoneurotic, and Personality Disorders* section for the first time in international public-health statistics.
+- 1949 CE: National Institute of Mental Health formally opens inside the U.S. Public Health Service in Bethesda, Maryland, disbursing federal matching funds to state community-clinic boards.
+- 1949 CE: Council of Europe adopts foundational human-rights drafting texts in Strasbourg barring inhuman or degrading detention practices across member states.
+- 01-05-1950: Diet of Japan enacts the *Seishin Eisei-hō* (*Mental Hygiene Law*), abolishing legal private home cages (*zashiki-rō*) and obligating every prefecture to establish public mental hospitals.
+- 1950 CE: Council of Europe signs the *European Convention on Human Rights* in Rome, authorizing lawful detention of *persons of unsound mind* under Article 5(1)(e) subject to judicial review.
+- 1950 CE: U.S. state governors convene at the Governors' Conference in White Sulphur Springs, West Virginia, commissioning the first fifty-state audit of overcrowded state mental hospitals.
+- 1950 CE: Canadian federal health grants distribute national matching funds to provinces expanding psychiatric units inside general hospitals.
+- 1950 CE: British Ministry of Health publishes outpatient clinic returns showing steady growth in voluntary admissions overtaking magistrate certification under the *Mental Treatment Act 1930*.
+- 1950 CE: French departmental prefectures maintain dual voluntary and *placement d'office* hospital budgets while piloting post-discharge social-worker visits.
+- 1950 CE: Italian provincial administrations continue enforcing *Law No. 36* (*Legge Giolitti*) registering committed *manicomio* patients in police criminal-record ledgers.
+- 1950 CE: Swedish, Norwegian, and Danish health boards continue enforcing statutory sterilization reviews for institutionalized citizens alongside expanding welfare-state hospital budgets.
+- 1950 CE: Alberta Eugenics Board continues issuing compulsory sterilization orders for institutionalized youths and adults under the 1928 provincial statute.
+- 1950 CE: Indian state governments administer public mental hospitals under the colonial-era *Indian Lunacy Act 1912* while drafting post-independence health-survey reforms.
+- 1950 CE: South African health ministries enforce racially segregated admissions and staffing across state mental hospitals under the *Mental Disorders Act 1916*.
+- 1950 CE: Soviet Ministry of Health administers regional psychiatric dispensaries and locked hospitals under centralized state quotas and forensic work-capacity boards.
+- 1950 CE: U.S. Public Health Service operates federal narcotics prison-hospitals in Lexington and Fort Worth alongside newly funded state outpatient mental-hygiene clinics.
+- 1951 CE: U.S. Congress enacts the *Boggs Act*, imposing mandatory minimum prison sentences for first-time narcotics and cannabis possession offenses across federal courts.
+- 1952 CE: U.S. Congress enacts the *Immigration and Nationality Act* (*McCarran-Walter Act*), barring entry to noncitizens certified with *psychopathic personality*, epilepsy, or narcotic addiction.
+- 1953 CE: World Health Organization Expert Committee on Mental Health issues its third report in Geneva urging member states to replace isolated custody asylums with open community psychiatric services.
+- 01-07-1954: U.S. Court of Appeals for the District of Columbia Circuit issues *Durham v. United States*, excusing criminal acts found to be the *product* of mental disease or defect.
+- 1955 CE: U.S. state and county mental-hospital resident census peaks near 559,000 inpatients before chlorpromazine prescribing and community funding begin reversing bed totals.
+- 28-07-1955: U.S. Congress enacts the *Mental Health Study Act*, chartering the Joint Commission on Mental Illness and Health to audit national asylum and clinic policy.
+- 1956 CE: U.S. Congress enacts the *Narcotic Control Act*, raising mandatory federal drug penalties and permitting capital sentences for heroin sales to minors.
+- 1956 CE: U.S. Congress amends the *Social Security Act* to launch *Social Security Disability Insurance* (*SSDI*), extending cash income benefits to workers disabled by severe mental illness.
+- 1957 CE: British Royal Commission on the Law Relating to Mental Illness and Mental Deficiency (*Percy Commission*) recommends shifting mental care from legal detention toward informal hospital admission.
+- 1958 CE: U.S. Supreme Court rules in *Trop v. Dulles* that stripping citizenship as punishment violates the Eighth Amendment, reinforcing evolving standards of decency in detention law.
+- 1959 CE: British Parliament enacts the *Mental Health Act 1959*, abolishing the *Board of Control*, ending magistrate orders for ordinary civil admissions, and establishing *Mental Health Review Tribunals*.
+- 15-03-1960: French Ministry of Public Health issues its *circulaire* launching *sectorisation psychiatrique*, dividing each *département* into geographic catchment sectors served by one continuous outpatient and inpatient team.
+- 1960 CE: Joint Commission on Mental Illness and Health submits *Action for Mental Health* to the U.S. Congress, recommending caps on large state-hospital beds and federal grants for local clinics.
+- 30-03-1961: United Nations plenipotentiaries sign the *Single Convention on Narcotic Drugs* in New York City, consolidating global treaty controls over opium, coca, and cannabis supply.
+- 1961 CE: Canadian Parliament enacts the *Narcotic Control Act*, authorizing indeterminate preventive detention alongside mandatory minimum prison terms for trafficking.
+- 1961 CE: U.S. President John F. Kennedy appoints the *President's Panel on Mental Retardation* to draft federal community-service and civil-rights legislation.
+- 25-06-1962: U.S. Supreme Court rules in *Robinson v. California* that criminalizing the status of being addicted to narcotics constitutes cruel and unusual punishment under the Eighth Amendment.
+- 1962 CE: Soviet Ministry of Health and Serbsky Institute expand forensic diagnoses of *sluggish schizophrenia* used to commit political dissidents indefinitely inside special psychiatric hospitals.
+- 1962 CE: U.S. Congress enacts the *Kefauver-Harris Drug Amendments* following thalidomide injuries, requiring proof of both safety and efficacy before FDA approval of psychiatric medications.
+- 05-02-1963: U.S. President John F. Kennedy delivers his special message to Congress calling for a *bold new approach* to replace custodial state institutions with local community centers.
+- 24-10-1963: U.S. President John F. Kennedy signs the *Maternal and Child Health and Mental Retardation Planning Amendments*, funding state plans for community developmental services.
+- 31-10-1963: U.S. President John F. Kennedy signs the *Community Mental Health Act* (*Mental Retardation Facilities and Community Mental Health Centers Construction Act*), authorizing federal construction grants for neighborhood centers.
+- 1964 CE: World Medical Association adopts the *Declaration of Helsinki* in Finland, codifying independent review and informed consent for clinical research including incapacitated subjects.
+- 1964 CE: U.S. Congress enacts the *Civil Rights Act of 1964*, barring racial segregation across federally funded hospitals, clinics, and state mental institutions under Title VI.
+- 1964 CE: U.S. Congress enacts the *Food Stamp Act of 1964*, expanding household nutrition support for low-income and disabled residents.
+- 1964 CE: Japanese Diet amends the *Mental Hygiene Law* after the stabbing of U.S. Ambassador Edwin O. Reischauer, tightening prefectural reporting and emergency involuntary hospitalization powers.
+- 1965 CE: U.S. Congress enacts *Medicare* and *Medicaid* (*Title XVIII* and *Title XIX* of the Social Security Act), embedding the *IMD exclusion* that barred federal Medicaid matching funds for adult patients aged twenty-one to sixty-four in standalone mental institutions.
+- 1965 CE: U.S. Congress amends the *Community Mental Health Act* to add federal staffing grants paying initial clinician salaries at local centers.
+- 1965 CE: New York State Legislature establishes the *Mental Health Information Service* inside appellate courts to notify committed patients of judicial review rights.
+- 1965 CE: U.S. Congress passes the *Drug Abuse Control Amendments*, placing barbiturates, amphetamines, and hallucinogens under federal record-keeping rules.
+- 1965 CE: British Parliament enacts the *Murder (Abolition of Death Penalty) Act 1965* in Great Britain, removing capital trials from disputes over diminished responsibility.
+- 1965 CE: Canadian provinces launch universal public hospital-insurance coverage extending inpatient psychiatric ward access inside general hospitals.
+- 1965 CE: Swedish Parliament reorganizes county council health boards (*landsting*) to take over state mental hospitals and expand outpatient clinics.
+- 1965 CE: U.S. Veterans Administration expands community foster-home placement stipends moving long-stay psychiatric veterans out of locked federal wards.
+- 1965 CE: Australian state governments adopt updated mental-health acts introducing medical review boards for involuntary detention appeals.
+- 1965 CE: West German federal health ministries commission parliamentary inquiries into overcrowded provincial *Landeskrankenhäuser* inherited from the postwar period.
+- 1965 CE: Mexican Secretariat of Health launches demolition planning for Mexico City's overcrowded *La Castañeda* asylum in favor of smaller regional farm and acute hospitals.
+- 1965 CE: Dutch municipal health services expand *Sociaal-Psychiatrische Diensten* funding home-visiting psychiatric nurses to avert hospital admission.
+- 1965 CE: Finnish national health boards fund municipal outpatient mental-health bureaus (*mielenterveystoimisto*) linked to regional hospital districts.
+- 1965 CE: U.S. Office of Economic Opportunity funds neighborhood health centers pairing primary medical care with community outreach counselors in low-income districts.
+- 1966 CE: U.S. Congress enacts the *Narcotic Addict Rehabilitation Act*, creating civil commitment pathways as an alternative to federal prison for eligible opioid-dependent defendants.
+- 1966 CE: U.S. Court of Appeals for the District of Columbia Circuit rules in *Rouse v. Cameron* that patients involuntarily committed after an insanity acquittal hold a statutory right to treatment.
+- 16-12-1966: United Nations General Assembly adopts the *International Covenant on Civil and Political Rights* and *International Covenant on Economic, Social and Cultural Rights*, recognizing the right to the highest attainable standard of physical and mental health.
+- 01-07-1967: California Governor Ronald Reagan signs the *Lanterman-Petris-Short Act* (effective 1969), ending indefinite non-criminal civil commitment and restricting holds to seventy-two-hour evaluation and fourteen-day certification based on imminent danger or grave disability.
+- 1967 CE: British Parliament enacts the *Abortion Act 1967*, authorizing lawful termination in Great Britain when two physicians certify risk to the pregnant woman's physical or mental health.
+- 1968 CE: Italian Parliament enacts *Law No. 431* (*Legge Mariotti*), authorizing voluntary psychiatric admissions, removing mandatory police-record registration for voluntary stays, and funding *Centri di Igiene Mentale*.
+- 1968 CE: U.S. Congress enacts the *Alcoholic and Narcotic Addict Rehabilitation Amendments*, authorizing federal grants for community detoxification and counseling centers.
+- 1969 CE: California brings the *Lanterman-Petris-Short Act* into statewide operation, setting the statutory template adopted across most U.S. states over the following decade.
+- 27-10-1970: U.S. President Richard Nixon signs the *Comprehensive Drug Abuse Prevention and Control Act* (*Controlled Substances Act*), classifying psychoactive drugs into Schedules I through V and repealing most federal mandatory minimums.
+- 31-12-1970: U.S. President Richard Nixon signs the *Comprehensive Alcohol Abuse and Alcoholism Prevention, Treatment, and Rehabilitation Act* (*Hughes Act*), creating the *National Institute on Alcohol Abuse and Alcoholism* (*NIAAA*) and barring federal employment discrimination for alcohol history.
+- 1971 CE: United Nations plenipotentiaries sign the *Convention on Psychotropic Substances* in Vienna, extending international treaty controls to amphetamines, barbiturates, benzodiazepines, and LSD.
+- 1971 CE: British Parliament enacts the *Misuse of Drugs Act 1971*, sorting controlled substances into Classes A, B, and C advised by the Advisory Council on the Misuse of Drugs.
+- 20-12-1971: United Nations General Assembly proclaims the *Declaration on the Rights of Mentally Retarded Persons*, affirming rights to medical care, education, and due-process safeguards against abuse.
+- 1971 CE: Provincial government of Alberta repeals its 1928 *Sexual Sterilization Act*, dissolving the Alberta Eugenics Board after forty-three years of compulsory orders.
+- 13-04-1972: U.S. District Judge Frank M. Johnson Jr. issues binding constitutional standards in *Wyatt v. Stickney* in Alabama, mandating minimum staffing ratios, individualized treatment plans, and humane living conditions in state institutions.
+- 23-06-1972: U.S. Court of Appeals for the District of Columbia Circuit replaces the *Durham* rule in *United States v. Brawner* with the American Law Institute substantial-capacity test for criminal responsibility.
+- 18-10-1972: Federal court in Wisconsin rules in *Lessard v. Schmidt* that civil commitment requires proof of imminent danger of physical harm shown by a recent overt act plus counsel and probable-cause hearings.
+- 30-10-1972: U.S. Congress creates *Supplemental Security Income* (*SSI*) inside the *Social Security Act*, providing federal monthly cash payments and Medicaid linkage to low-income adults disabled by mental illness.
+- 1972 CE: U.S. Congress enacts the *Drug Abuse Office and Treatment Act*, funding community methadone maintenance and outpatient counseling programs nationwide.
+- 1973 CE: U.S. Congress enacts the *Rehabilitation Act of 1973*, barring disability discrimination—including psychiatric disability—in federal agencies, contractors, and federally funded programs under Section 504.
+- 1973 CE: U.S. President Richard Nixon establishes the *Drug Enforcement Administration* (*DEA*) by executive reorganization plan, consolidating federal drug enforcement and prescriber registration.
+- 1973 CE: New York State Legislature enacts the *Rockefeller Drug Laws*, imposing severe mandatory prison terms for narcotic possession and sale that expand incarcerated populations with untreated addiction.
+- 1973 CE: U.S. District Court rules in *Souder v. Brennan* that institutionalized psychiatric and developmental-disability patients performing hospital work are covered by federal minimum-wage laws, ending unpaid peonage labor.
+- 1973 CE: Province of British Columbia repeals its 1933 *Sexual Sterilization Act*, ending statutory sterilization orders in western Canada.
+- 1974 CE: U.S. Congress enacts the *National Research Act*, creating the National Commission for the Protection of Human Subjects to draft ethical rules protecting prisoners, children, and institutionalized patients.
+- 1974 CE: U.S. Congress enacts the *Juvenile Justice and Delinquency Prevention Act*, pressing states to remove status offenders and non-criminal runaway youths from secure detention jails.
+- 1974 CE: U.S. Congress creates the *National Institute on Drug Abuse* (*NIDA*) as a standalone federal research institute funding addiction treatment and epidemiology grants.
+- 1974 CE: Swedish Parliament abolishes its 1934/1941 compulsory sterilization statutes following public scrutiny of welfare-state eugenics boards.
+- 26-06-1975: U.S. Supreme Court rules unanimously in *O'Connor v. Donaldson* that a state cannot constitutionally confine a non-dangerous person capable of surviving safely in freedom alone or with willing family and friends.
+- 1975 CE: West German federal Bundestag receives the *Psychiatrie-Enquête* commission report exposing inhumane asylum conditions and launching regional community-psychiatry reform across West Germany.
+- 1975 CE: U.S. Congress enacts the *Special Health Revenue Sharing Act* (*Public Law 94-63*) over presidential veto, requiring community mental health centers to add screening, follow-up, children's, elderly, and substance-use services.
+- 29-11-1975: U.S. President Gerald Ford signs the *Education for All Handicapped Children Act* (*Public Law 94-142*), guaranteeing free appropriate public education in the least restrictive environment for youths with emotional disturbance and learning disabilities.
+- 09-12-1975: United Nations General Assembly proclaims the *Declaration on the Rights of Disabled Persons*, affirming equal civil and political rights alongside protection against exploitation and degrading treatment.
+- 1975 CE: Provincial government of Trieste under Franco Basaglia executes municipal resolutions dismantling locked wards at San Giovanni hospital and funding cooperative jobs and neighborhood apartments.
+- 1975 CE: U.S. Department of Health, Education, and Welfare issues Section 504 rulemaking drafts extending accessibility and non-discrimination rules to psychiatric and substance-use conditions.
+- 1975 CE: Australian federal government introduces *Medibank* universal public health insurance covering inpatient and outpatient psychiatric specialist fees nationwide.
+- 1975 CE: French Ministry of Health issues implementing decrees under the 1970 hospital reform act integrating psychiatric catchment sectors into regional public health planning.
+- 1975 CE: Norwegian Parliament prepares repeal of its 1934 sterilization statute in favor of voluntary adult consent rules enacted shortly thereafter.
+- 1975 CE: U.S. state mental-hospital resident censuses fall below 200,000 inpatients nationwide while housing shortages and fragmented community funding leave discharged adults reliant on board-and-care homes.
+- 1975 CE: Canadian federal and provincial health ministers coordinate community-housing and outpatient clinic budgets as long-stay provincial asylum beds decline sharply.
+- 1976 CE: U.S. National Institute of Mental Health launches the *Community Support Program* (*CSP*) to fund case management, housing assistance, and crisis outreach for adults with serious mental illness.
+- 1976 CE: New Jersey Supreme Court rules in *In re Quinlan* authorizing withdrawal of life-sustaining ventilation upon guardian and ethics-committee review, shaping medical-incapacity law.
+- 1977 CE: U.S. Department of Health, Education, and Welfare signs final implementing regulations for Section 504 of the *Rehabilitation Act of 1973* following disability-rights sit-ins in San Francisco and Washington, D.C.
+- 1977 CE: World Psychiatric Association General Assembly in Honolulu adopts the *Declaration of Hawaii*, barring psychiatrists from using diagnostic labels to detain political dissidents.
+- 1977 CE: Norwegian Parliament repeals its 1934 compulsory sterilization statute, establishing voluntary adult request rules under medical review.
+- 1978 CE: President's Commission on Mental Health chaired by Rosalynn Carter submits its four-volume report documenting underserved rural, minority, child, and chronically ill populations.
+- 1978 CE: U.S. Congress enacts the *Indian Child Welfare Act* (*ICWA*), curbing forced removal of Native American children into boarding schools and non-tribal foster homes tied to intergenerational trauma.
+- 18-04-1979: U.S. National Commission publishes the *Belmont Report*, codifying respect for persons, beneficence, and justice for research involving institutionalized and cognitively impaired participants.
+- 30-04-1979: U.S. Supreme Court rules unanimously in *Addington v. Texas* that involuntary civil commitment requires *clear and convincing evidence*, rejecting the lower preponderance standard.
+- 20-06-1979: U.S. Supreme Court rules in *Parham v. J. R.* that parents may admit minor children to state mental hospitals following review by a neutral medical factfinder rather than a formal adversarial trial.
+- 24-10-1979: European Court of Human Rights rules in *Winterwerp v. the Netherlands* that lawful detention of a person of unsound mind under Article 5(1)(e) requires objective medical expertise and periodic judicial review.
+- 1979 CE: U.S. Court of Appeals for the First Circuit rules in *Rogers v. Okin* in Massachusetts that committed psychiatric patients retain a qualified right to refuse antipsychotic medication outside emergencies.
+- 07-10-1980: U.S. President Jimmy Carter signs the *Mental Health Systems Act of 1980*, authorizing targeted federal grants for community support services, prevention, and patient-rights advocacy.
+- 1980 CE: U.S. Congress enacts the *Civil Rights of Institutionalized Persons Act* (*CRIPA*), empowering the Department of Justice to investigate and sue states over abusive conditions in public mental hospitals and jails.
+- 20-04-1981: U.S. Supreme Court rules in *Pennhurst State School and Hospital v. Halderman* that the federal *Developmentally Disabled Assistance and Bill of Rights Act* created funding conditions rather than enforceable substantive rights.
+- 13-08-1981: U.S. President Ronald Reagan signs the *Omnibus Budget Reconciliation Act of 1981* (*OBRA*), repealing most of the *Mental Health Systems Act* and converting categorical clinic funds into reduced state *Alcohol, Drug Abuse, and Mental Health Services* block grants.
+- 1981 CE: U.S. Social Security Administration accelerates *Continuing Disability Reviews* that terminate federal disability benefits for hundreds of thousands of adults with psychiatric impairments before courts restore review standards.
+- 1981 CE: European Court of Human Rights rules in *X v. United Kingdom* that restricted forensic patients detained indefinitely must have access to a court empowered to review lawfulness and order release.
+- 18-06-1982: U.S. Supreme Court rules in *Youngberg v. Romeo* that involuntarily committed residents hold Fourteenth Amendment rights to safe conditions, freedom from unreasonable restraint, and minimally adequate training.
+- 21-06-1982: Federal jury in Washington, D.C. finds John Hinckley Jr. not guilty by reason of insanity in the shooting of President Ronald Reagan, triggering rapid state and federal insanity-defense restrictions.
+- 1982 CE: U.S. Congress passes the *Tax Equity and Fiscal Responsibility Act* (*TEFRA*), creating the *Katie Beckett* Medicaid waiver option letting families care for severely disabled children at home instead of institutions.
+- 1983 CE: British Parliament enacts the *Mental Health Act 1983* for England and Wales, creating the *Mental Health Act Commission*, tightening consent-to-treatment rules for medication and psychosurgery, and expanding tribunal review.
+- 1983 CE: Spanish Parliament reforms the *Código Civil* to replace broad family-petition confinement with judicial authorization before involuntary psychiatric admission.
+- 1984 CE: Australian federal government launches *Medicare* universal public health insurance covering outpatient psychiatric consultations and inpatient hospital care across all states.
+- 1984 CE: U.S. Congress enacts the *Social Security Disability Benefits Reform Act of 1984*, requiring proof of medical improvement before terminating psychiatric disability benefits.
+- 12-10-1984: U.S. President Ronald Reagan signs the *Insanity Defense Reform Act of 1984*, abolishing the volitional prong in federal courts, shifting the burden of proof onto the defendant, and barring expert testimony on the ultimate legal issue.
+- 1984 CE: U.S. Congress enacts the *National Minimum Drinking Age Act*, withholding federal highway funds from states allowing alcohol purchase below age twenty-one.
+- 1984 CE: U.S. Congress enacts the *Victims of Crime Act* (*VOCA*), establishing the Crime Victims Fund to finance crisis counseling, rape-crisis hotlines, and trauma shelters nationwide.
+- 1985 CE: U.S. Supreme Court rules in *Ake v. Oklahoma* that indigent felony defendants whose sanity is a significant factor at trial hold a due-process right to state-funded psychiatric evaluation.
+- 1985 CE: Swiss Parliament enacts federal *Fürsorgerische Freiheitsentziehung* civil-code amendments granting involuntarily placed residents prompt judicial appeal rights across all cantons.
+- 1985 CE: Japanese health ministry commissions legal reforms following the *Utsunomiya Hospital* scandal in Tochigi Prefecture, where staff beatings killed two psychiatric inpatients.
+- 1986 CE: Spanish Parliament enacts the *Ley General de Sanidad*, mandating integration of psychiatric care into general hospitals and abolishing standalone public *manicomios*.
+- 23-05-1986: U.S. President Ronald Reagan signs the *Protection and Advocacy for Mentally Ill Individuals Act* (*PAMII*), funding independent state agencies to investigate abuse and neglect inside psychiatric facilities.
+- 26-06-1986: U.S. Supreme Court rules in *Ford v. Wainwright* that the Eighth Amendment prohibits executing a prisoner who is insane and unable to understand the punishment and its reason.
+- 27-10-1986: U.S. President Ronald Reagan signs the *Anti-Drug Abuse Act of 1986*, creating the 100-to-1 federal sentencing disparity between crack and powder cocaine alongside mandatory minimum prison terms.
+- 1986 CE: Dutch municipal health services in Amsterdam expand needle-exchange and low-threshold methadone buses to curb HIV transmission and overdose deaths among heroin users.
+- 1986 CE: Swiss authorities in Zurich tolerate open needle distribution at Platzspitz park while piloting medical and social outreach for opioid-dependent residents.
+- 1986 CE: New Zealand Parliament enacts the *Homosexual Law Reform Act 1986*, decriminalizing consensual same-sex conduct and ending statutory framing of gay men as criminal offenders.
+- 1986 CE: U.S. Congress enacts the *Emergency Medical Treatment and Labor Act* (*EMTALA*), obligating Medicare-participating emergency departments to screen and stabilize acute psychiatric emergencies regardless of ability to pay.
+- 1986 CE: Canadian Parliament enacts the *Young Offenders Act* implementation reforms separating adolescent detention and court-ordered psychological assessments from adult prisons.
+- 22-05-1987: Parliament of India enacts the *Mental Health Act 1987*, repealing the colonial *Indian Lunacy Act 1912*, renaming asylums *psychiatric hospitals*, and creating central and state mental-health authorities.
+- 22-07-1987: U.S. President Ronald Reagan signs the *Stewart B. McKinney Homeless Assistance Act*, creating federal shelter, transitional housing, and outreach grants serving unhoused adults with serious mental illness.
+- 1987 CE: Diet of Japan enacts the *Seishin Hoken-hō* (*Mental Health Act*, effective 1988), creating voluntary admission status, Psychiatric Review Boards, and statutory rights to mail and phone calls.
+- 1987 CE: U.S. Congress enacts the *Omnibus Budget Reconciliation Act of 1987* nursing-home reforms, establishing *PASRR* screening to halt inappropriate warehousing of adults with serious mental illness inside nursing homes.
+- 1987 CE: U.S. Congress enacts the *Anti-Drug Abuse* follow-on appropriations expanding federal block-grant set-asides for community substance-use treatment.
+- 1988 CE: New Zealand government releases the *Mason Report* after inquiries at Carrington Hospital in Auckland, recommending patient advocates and culturally responsive Māori mental-health services.
+- 1988 CE: U.S. Congress enacts the *Fair Housing Amendments Act of 1988*, outlawing discriminatory municipal zoning and landlord refusals targeting group homes for people with psychiatric disabilities.
+- 18-11-1988: U.S. President Ronald Reagan signs the *Anti-Drug Abuse Act of 1988*, creating the *Office of National Drug Control Policy* and adding mandatory minimum penalties for simple crack possession.
+- 20-12-1988: United Nations conference in Vienna adopts the *United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances*, requiring signatory states to criminalize drug cultivation, trafficking, and money laundering.
+- 1988 CE: Brazilian Constituent Assembly promulgates the *Constitution of 1988*, establishing the universal *Sistema Único de Saúde* (*SUS*) underpinning community *CAPS* psychosocial centers.
+- 1988 CE: Scottish and English local authorities begin implementing *Griffiths Report* community-care proposals separating social-services purchasing from hospital bed management.
+- 1988 CE: Miami-Dade County prosecutors and judges launch early planning for the nation's first dedicated *drug court* diverting non-violent substance-use defendants into supervised treatment.
+- 1989 CE: Dade County, Florida opens the first U.S. *Drug Treatment Court*, substituting judicial status hearings, urinalysis, and outpatient counseling for felony incarceration.
+- 1989 CE: World Psychiatric Association General Assembly in Athens readmits the Soviet All-Union Society conditionally after international audits expose political misuse of psychiatric commitment.
+- 20-11-1989: United Nations General Assembly adopts the *Convention on the Rights of the Child*, obligating ratifying nations to protect children from abuse, neglect, and arbitrary detention while ensuring health care.
+- 1989 CE: Australian Health Ministers launch planning for the first *National Mental Health Strategy* to shift funding out of standalone psychiatric hospitals into mainstream health districts.
+- 1989 CE: U.S. Congress amends *Medicaid* *EPSDT* rules requiring states to cover any medically necessary behavioral-health screening and treatment for eligible children under age twenty-one.
+- 27-02-1990: U.S. Supreme Court rules in *Zinermon v. Burch* that state hospital staff violated due process by accepting a voluntary admission form from a disoriented man incapable of informed consent.
+- 27-02-1990: U.S. Supreme Court rules in *Washington v. Harper* that prison officials may administer antipsychotic medication involuntarily to a gravely disabled or dangerous inmate after an administrative hearing without a judicial trial.
+- 17-04-1990: U.S. Supreme Court rules in *Employment Division v. Smith* that neutral drug laws barring peyote use did not violate the Free Exercise Clause, prompting later federal statutory protection for Native American Church ceremonies.
+- 27-06-1990: French Parliament enacts *Law No. 90-527*, reforming the 1838 asylum statute to add departmental psychiatric hospitalization commissions and tighten medical-certificate timelines.
+- 29-06-1990: British Parliament enacts the *National Health Service and Community Care Act 1990*, transferring long-stay community-care budgets to local authorities and accelerating closure of Victorian asylums.
+- 26-07-1990: U.S. President George H. W. Bush signs the *Americans with Disabilities Act of 1990* (*ADA*), prohibiting employment, public-service, and public-accommodation discrimination based on psychiatric or substance-use disability.
+- 1990 CE: U.S. Congress enacts the *Immigration Act of 1990*, repealing the 1952 statutory bar excluding travelers on the basis of *psychopathic personality* or sexual deviation.
+- 1990 CE: U.S. Congress enacts the *Radiation Exposure Compensation Act* and expands Veterans Affairs readjustment counseling (*Vet Centers*) serving Vietnam War veterans with PTSD.
+- 1990 CE: Pan American Health Organization and regional delegates adopt the *Caracas Declaration* in Venezuela, calling on Latin American nations to restructure custodial asylums around community primary care.
+- 1990 CE: German reunification extends West German *Betreuungsrecht* guardianship-reform legislation (enacted in 1990, effective 1992) across eastern states, abolishing total *Entmündigung* interdiction.
+- 1990 CE: Swedish Parliament enacts the *Care of Abusers (Special Provisions) Act* (*LVM*) amendments setting six-month judicial limits on compulsory addiction detention.
+- 1990 CE: Finnish Parliament enacts the *Mental Health Act* (*Mielenterveyslaki*), restricting involuntary psychiatric care to severe mental illness paired with danger or grave deterioration when other services fail.
+- 1990 CE: Canadian Supreme Court rules in *R. v. Chaulk* upholding the Criminal Code presumption of sanity and defendant burden on mental-disorder defenses under the Charter.
+- 1990 CE: U.S. federal agencies launch the *Projects for Assistance in Transition from Homelessness* (*PATH*) formula grant program funding street outreach and case management.
+- 1990 CE: Italian regional health authorities enforce final administrative schedules closing remaining state-run *manicomio* wards under *Law 180*.
+- 1990 CE: Dutch Parliament drafts *BOPZ* (*Special Admissions to Psychiatric Hospitals Act*) rules separating involuntary admission from separate consent for forced medication.
+- 1990 CE: South African health ministries begin dismantling formal apartheid ward segregation inside public psychiatric hospitals following unbanning of anti-apartheid organizations.
+- 1990 CE: Japanese prefectures operate newly established Psychiatric Review Boards auditing periodic reports filed for involuntary *medical protection* admissions.
+- 1990 CE: Australian state governments draft uniform mental-health review tribunal procedures ahead of the 1992 National Mental Health Policy.
+- 1990 CE: U.S. Department of Justice initiates *CRIPA* consent decrees mandating staffing, suicide-prevention, and discharge-planning reforms across state hospitals and county jails.
+- 1990 CE: U.S. state Medicaid programs expand *Home and Community-Based Services* (*1915(c)*) waivers financing supported apartments and assertive community treatment teams.
+- 1990 CE: European ministries of health coordinate cross-border harm-reduction and methadone policies responding to rising HIV rates among people who inject drugs.
+- 1990 CE: U.S. state legislatures enforce post-Hinckley *guilty but mentally ill* verdicts alongside narrowed insanity defenses in criminal courts.
+- 1991 CE: Canadian Parliament enacts *Bill C-30*, replacing indefinite Lieutenant Governor warrants with Criminal Code Review Boards conducting annual risk assessments for accused persons found not criminally responsible.
+- 17-12-1991: United Nations General Assembly adopts the *Principles for the Protection of Persons with Mental Illness and the Improvement of Mental Health Care* (*MI Principles*), establishing international benchmarks for least-restrictive care and independent review.
+- 1991 CE: New Zealand Parliament enacts the *Accident Rehabilitation and Compensation Insurance Act* restructuring statutory lump-sum and counseling coverage for trauma survivors.
+- 01-01-1992: Germany brings the *Betreuungsgesetz* (*Custodianship Law*) into national force, abolishing total *Entmündigung* interdiction and preserving legal capacity alongside tailored custodian scopes.
+- 1992 CE: Australian Health Ministers endorse the first *National Mental Health Policy* and five-year plan, shifting budgets out of standalone psychiatric hospitals into mainstream area health services.
+- 18-05-1992: U.S. Supreme Court rules in *Riggins v. Nevada* that forcing antipsychotic medication on a criminal defendant during trial violates due process absent overriding justification and medical appropriateness.
+- 18-05-1992: U.S. Supreme Court rules in *Foucha v. Louisiana* that a state cannot continue confining an insanity acquittee who is no longer mentally ill solely on claims of antisocial dangerousness.
+- 10-07-1992: U.S. President George H. W. Bush signs the *ADAMHA Reorganization Act*, abolishing the Alcohol, Drug Abuse, and Mental Health Administration, creating *SAMHSA*, and moving *NIMH*, *NIDA*, and *NIAAA* into the *National Institutes of Health*.
+- 1992 CE: New Zealand Parliament enacts the *Mental Health (Compulsory Assessment and Treatment) Act 1992*, centering compulsory orders on serious danger or diminished self-care and requiring respect for cultural identity.
+- 1992 CE: Swiss Federal Council authorizes medical heroin-assisted treatment (*PROVE*) trials in Zurich and Bern after open drug scenes spark overdose and HIV crises.
+- 1992 CE: U.S. Department of Health and Human Services issues *Synar Amendment* rulemaking mandates requiring states to enact and enforce laws barring tobacco sales to minors under age eighteen as a condition of block grants.
+- 1992 CE: British Department of Health publishes *The Health of the Nation*, setting England's first national public-health target to reduce suicide rates by fifteen percent.
+- 1993 CE: U.S. Congress enacts the *Family and Medical Leave Act of 1993* (*FMLA*), guaranteeing twelve weeks of unpaid job-protected leave for serious physical or mental health conditions.
+- 28-06-1993: U.S. Supreme Court rules in *Godinez v. Moran* that the competency standard for pleading guilty or waiving counsel is no higher than the standard for standing trial.
+- 1993 CE: Australian Human Rights and Equal Opportunity Commission releases the *Burdekin Report*, documenting widespread housing neglect, stigma, and rights violations affecting Australians with mental illness.
+- 1993 CE: Japan amends its *Seishin Hoken-hō* into the *Fundamental Law for Persons with Disabilities*, formally recognizing psychosocial disability inside national welfare law.
+- 1993 CE: Russian Federation enacts the *Law on Psychiatric Care and Guarantees of Citizens' Rights*, introducing judicial approval for involuntary hospitalization after Soviet-era abuse disclosures.
+- 1994 CE: Dutch Parliament brings the *Wet BOPZ* (*Special Admissions to Psychiatric Hospitals Act*) into force, separating involuntary admission from separate legal grounds required for forced treatment.
+- 13-09-1994: U.S. President Bill Clinton signs the *Violence Against Women Act* (*VAWA*) inside the *Violent Crime Control and Law Enforcement Act*, funding domestic-violence shelters, hotlines, and trauma counseling while expanding prison construction.
+- 06-10-1994: U.S. President Bill Clinton signs the *American Indian Religious Freedom Act Amendments of 1994*, protecting ceremonial peyote use by Native American Church members from federal and state drug prosecution.
+- 1994 CE: Swedish Parliament enacts the *Act Concerning Support and Service for Persons with Certain Functional Impairments* (*LSS*) alongside the 1995 *Psykiatrireformen* assigning municipalities housing and daily-activity duties.
+- 1994 CE: U.S. federal health agencies release the *Center for Mental Health Services* guidelines promoting consumer-operated drop-in centers across state block-grant plans.
+- 1995 CE: Diet of Japan renames its statute the *Act on Mental Health and Welfare for the Mentally Disabled*, introducing the *Mental Disability Certificate* granting transit discounts and tax deductions.
+- 1995 CE: British Parliament enacts the *Mental Health (Patients in the Community) Act 1995*, creating supervised discharge powers in England and Wales for patients leaving hospital.
+- 1995 CE: British Parliament enacts the *Disability Discrimination Act 1995*, prohibiting workplace discrimination against employees with clinically well-recognized mental impairments.
+- 1995 CE: U.S. Food and Drug Administration approves Purdue Pharma's extended-release oxycodone (*OxyContin*) with labeling claims of low addiction risk that subsequently fuel North America's prescription opioid crisis.
+- 1996 CE: U.S. Congress enacts the *Contract with America Advancement Act of 1996*, terminating *SSI* and *SSDI* cash disability benefits where alcoholism or drug addiction is a contributing factor material to disability.
+- 13-06-1996: U.S. Supreme Court rules in *Jaffee v. Redmond* recognizing a federal psychotherapist-patient privilege protecting confidential counseling notes from compelled civil disclosure.
+- 21-08-1996: U.S. President Bill Clinton signs the *Health Insurance Portability and Accountability Act* (*HIPAA*), establishing federal privacy rules with heightened authorization protection for separate psychotherapy notes.
+- 26-09-1996: U.S. President Bill Clinton signs the *Mental Health Parity Act of 1996* (effective 1998), barring large employer health plans from imposing lower annual or lifetime dollar caps on mental-health benefits than on medical benefits.
+- 1996 CE: California voters approve *Proposition 215* (*Compassionate Use Act*), enacting the first U.S. state law authorizing medical cannabis use upon physician recommendation.
+- 1996 CE: U.S. Congress enacts the *Personal Responsibility and Work Opportunity Reconciliation Act*, replacing open-ended welfare aid with time-limited *TANF* rules while leaving untreated depression and trauma barriers in low-income parents.
+- 1996 CE: Broward County, Florida begins designing the first dedicated U.S. *Mental Health Court* to divert non-violent defendants with serious mental illness from jail into community treatment.
+- 1996 CE: World Health Organization, World Bank, and Harvard School of Public Health publish *The Global Burden of Disease*, ranking unipolar major depression among the leading causes of disability worldwide.
+- 1996 CE: South African Parliament enacts post-apartheid health-restructuring policies drafting repeal of the segregated *Mental Disorders Act 1916*.
+- 1996 CE: Norwegian Parliament adopts the *Escalation Plan for Mental Health* white-paper framework committing multi-year national funding to municipal housing and outpatient teams.
+- 1996 CE: Canadian provinces expand Assertive Community Treatment (*ACT*) team funding to reduce revolving-door readmissions after provincial asylum closures.
+- 1996 CE: Scottish Office launches national framework planning for community-based mental-health services separate from English statutory reforms.
+- 1996 CE: European Union member states establish the *European Monitoring Centre for Drugs and Drug Addiction* (*EMCDDA*) operational reporting network in Lisbon.
+- 1996 CE: U.S. Health Care Financing Administration approves Medicaid managed-care carve-out waivers shifting public behavioral-health claims onto capitated specialty plans across states.
+- 1997 CE: Broward County, Florida opens the first U.S. *Mental Health Court*, substituting judicial check-ins, housing linkage, and outpatient care for jail detention.
+- 23-06-1997: U.S. Supreme Court rules five-to-four in *Kansas v. Hendricks* upholding civil commitment of *sexually violent predators* after prison terms expire when a mental abnormality impairs behavioral control.
+- 05-08-1997: U.S. President Bill Clinton signs the *Balanced Budget Act of 1997*, creating the *State Children's Health Insurance Program* (*SCHIP*) expanding behavioral-health coverage to uninsured children.
+- 1997 CE: Swedish Parliament appoints a historical commission investigating forced sterilizations performed between 1935 and 1975, leading to statutory ex gratia compensation payments in 1999.
+- 1997 CE: Swiss voters approve a national referendum endorsing heroin-assisted maintenance treatment alongside prevention, therapy, and harm reduction (*four-pillar policy*).
+- 1997 CE: Australian Health Ministers launch the *Second National Mental Health Plan* prioritizing depression literacy, youth early intervention, and consumer participation on service boards.
+- 1998 CE: British Department of Health publishes *Modernising Mental Health Services*, pledging crisis resolution, assertive outreach, and early-intervention psychosis teams across England.
+- 1998 CE: U.S. Congress enacts the *Higher Education Amendments of 1998*, suspending federal college financial aid for students convicted of drug possession or sale offenses.
+- 1998 CE: U.S. state attorneys general sign the *Master Settlement Agreement* with major tobacco manufacturers, directing multi-billion-dollar annual payments to states with only a fraction earmarked for cessation.
+- 1998 CE: French Ministry of Employment and Solidarity issues circulars creating *permanences d'accès aux soins de santé* (*PASS*) linking uninsured and unhoused patients to hospital social and psychiatric care.
+- 1998 CE: Italian Ministry of Health enforces final administrative closure orders ending public *ospedali psichiatrici* admissions twenty years after *Law 180*.
+- 1998 CE: U.S. federal *Mental Health Parity Act of 1996* enters nationwide force across employer plans with over fifty workers, leaving copay, visit-limit, and substance-use gaps unaddressed.
+- 1999 CE: New York State Legislature enacts *Kendra's Law*, authorizing court-ordered *Assisted Outpatient Treatment* (*AOT*) for adults with serious mental illness and repeated hospitalizations or violence.
+- 22-06-1999: U.S. Supreme Court rules six-to-three in *Olmstead v. L.C.* that unjustified institutional segregation of persons with mental disabilities constitutes unlawful discrimination under Title II of the *Americans with Disabilities Act*.
+- 1999 CE: White House convenes the first *White House Conference on Mental Health* in Washington, D.C., spotlighting parity gaps and rural provider shortages.
+- 13-12-1999: U.S. Surgeon General David Satcher releases *Mental Health: A Report of the Surgeon General*, declaring mental health fundamental to health and documenting effective treatments alongside wide unmet need.
+- 1999 CE: Swedish Parliament enacts compensation legislation awarding 175,000 kronor each to surviving victims of compulsory state sterilizations.
+- 1999 CE: German federal health reforms pass the *Psychotherapeutengesetz* (effective 1999), granting licensed psychological psychotherapists and child psychotherapists direct statutory health-insurance billing rights.
+- 1999 CE: Canadian Parliament enacts *Bill C-68* and sentencing reforms expanding conditional community sentences for non-violent offenders experiencing mental illness or addiction.
+- 1999 CE: British Home Office and Department of Health issue joint proposals on *dangerous and severe personality disorder* (*DSPD*), sparking civil-liberties debates over preventive detention.
+- 2000 CE: U.S. Department of Health and Human Services issues *Olmstead* guidance letters urging state Medicaid directors to build community housing and waiver slots to transition residents out of institutions.
+- 2000 CE: U.S. Congress enacts the *Garrett Lee Smith* precursor youth-suicide task-force reports and funds *SAMHSA* jail-diversion grants for adults with co-occurring disorders.
+- 17-10-2000: U.S. President Bill Clinton signs the *Children's Health Act of 2000*, restricting physical restraint and seclusion in federally funded psychiatric facilities and enacting the *Drug Addiction Treatment Act of 2000* (*DATA 2000*) allowing waivered office physicians to prescribe buprenorphine.
+- 13-11-2000: U.S. President Bill Clinton signs *America's Law Enforcement and Mental Health Project*, authorizing federal Department of Justice grants to create up to one hundred local mental-health courts.
+- 29-11-2000: Portuguese Parliament enacts *Law 30/2000* (effective July 2001), decriminalizing personal possession and use of all illicit drugs and routing individuals to administrative *Commissions for the Dissuasion of Drug Addiction*.
+- 2000 CE: California voters approve *Proposition 36* (*Substance Abuse and Crime Prevention Act of 2000*), mandating community drug treatment instead of incarceration for first- and second-time non-violent possession offenses.
+- 2000 CE: British Parliament enacts the *Care Standards Act 2000*, creating independent regulatory inspection standards for private psychiatric hospitals, care homes, and residential clinics in England and Wales.
+- 2000 CE: British Department of Health releases *The NHS Plan*, mandating nationwide rollout of 335 crisis-resolution home-treatment teams, assertive outreach teams, and early-intervention psychosis services.
+- 2000 CE: European Union proclaims the *Charter of Fundamental Rights of the European Union* in Nice, affirming physical and mental integrity alongside free and informed consent in medicine.
+- 2000 CE: U.S. Department of Health and Human Services publishes final *HIPAA Privacy Rule* regulations establishing federal confidentiality standards across medical and behavioral-health records.
+- 2000 CE: Australian federal government launches *beyondblue*, a jointly funded national initiative targeting depression stigma, workplace policy, and primary-care screening.
+- 2000 CE: U.S. federal courts enforce *Olmstead* settlement agreements requiring state health agencies to fund supported apartments and Assertive Community Treatment teams for discharged hospital residents.
+- 2000 CE: New York State Office of Mental Health deploys county *Assisted Outpatient Treatment* monitoring teams tracking court-ordered medication and case-management plans under *Kendra's Law*.
+- 2000 CE: Canadian health ministries launch *Insite* supervised-injection planning negotiations in Vancouver's Downtown Eastside to curb fatal heroin overdoses and HIV transmission.
+- 2000 CE: French Parliament enacts *Law No. 2000-614* and hospital-modernization budgets expanding psychiatric sector staffing for emergency rooms and prisons.
+- 2000 CE: Japanese Ministry of Health, Labour and Welfare prepares community-housing transition subsidies aiming to discharge tens of thousands of long-stay *social hospitalization* psychiatric inpatients.
+- 2000 CE: South African Parliament drafts the *Mental Health Care Act* replacing colonial-era detention rules with seventy-two-hour assessment windows and regional review boards.
+- 2000 CE: Brazilian Congress advances Paulo Delgado's psychiatric-reform bill (enacted in 2001) restricting new asylum beds and funding municipal *CAPS* community centers.
+- 2000 CE: U.S. Substance Abuse and Mental Health Services Administration initiates physician training curricula preparing office-based doctors for *DATA 2000* buprenorphine waivers.
+- 2000 CE: World Health Organization dedicates global health planning toward the *World Health Report 2001* urging integration of mental-health treatment into primary care worldwide.
+- 06-04-2001: Brazilian President Fernando Henrique Cardoso signs *Law No. 10.216* (*Lei Paulo Delgado*), redirecting public funds away from standalone psychiatric beds toward municipal *CAPS* community psychosocial centers.
+- 01-07-2001: Portugal brings *Law 30/2000* into nationwide force, routing people stopped with personal drug quantities to health-and-social-work *Commissions for the Dissuasion of Drug Addiction* instead of criminal courts.
+- 2001 CE: World Health Organization releases *The World Health Report 2001: Mental Health: New Understanding, New Hope* in Geneva, urging governments to integrate mental-health care into primary clinics and close custodial asylums.
+- 2001 CE: U.S. Surgeon General David Satcher publishes *Mental Health: Culture, Race, and Ethnicity*, documenting stark disparities in diagnosis, outpatient access, and involuntary commitment across racial and ethnic groups.
+- 2001 CE: U.S. Department of Health and Human Services issues *New Freedom Initiative* executive orders directing federal agencies to remove regulatory barriers hindering *Olmstead* community integration.
+- 2001 CE: Australian federal health budget launches the *Better Outcomes in Mental Health Care* initiative funding general practitioners to prepare written mental-health plans and refer to allied therapists.
+- 2001 CE: Canadian federal government enacts the *Marihuana Medical Access Regulations*, creating a national authorization track for therapeutic cannabis possession.
+- 2001 CE: Irish Parliament enacts the *Mental Health Act 2001*, creating the *Mental Health Commission* and automatic independent tribunals reviewing involuntary admissions within twenty-one days.
+- 2001 CE: Dutch Parliament enacts the *Termination of Life on Request and Assisted Suicide (Review Procedures) Act*, requiring due-care verification of voluntary request and unbearable suffering under independent regional review committees.
+- 2001 CE: U.S. Congress enacts the *No Child Left Behind Act*, pairing standardized testing mandates with school-based safe-and-drug-free prevention grants.
+- 2002 CE: Belgian Parliament enacts the *Act on Euthanasia*, permitting physician-assisted dying for competent adults experiencing constant, unbearable physical or mental suffering from an incurable condition.
+- 2002 CE: Belgian Parliament enacts the *Law on Patients' Rights*, codifying informed consent, access to medical and psychiatric records, and refusal of treatment across hospitals.
+- 20-06-2002: U.S. Supreme Court rules six-to-three in *Atkins v. Virginia* that executing defendants with intellectual disability violates the Eighth Amendment ban on cruel and unusual punishment.
+- 08-10-2002: U.S. Food and Drug Administration approves sublingual buprenorphine (*Subutex*) and buprenorphine-naloxone (*Suboxone*) for office-based opioid-dependence treatment under *DATA 2000* physician waivers.
+- 06-11-2002: South African President Thabo Mbeki signs the *Mental Health Care Act No. 17 of 2002* (effective 2004), replacing apartheid-era statutes with seventy-two-hour assessment windows and regional review boards.
+- 2002 CE: U.S. President George W. Bush establishes the *President's New Freedom Commission on Mental Health* by executive order to audit fragmented federal and state service delivery.
+- 2002 CE: Brazilian Ministry of Health issues *Ordinance GM/MS No. 336*, classifying municipal *Centros de Atenção Psicossocial* (*CAPS I*, *CAPS II*, *CAPS III*, *CAPSi*, and *CAPSad*) for adults, children, and substance use.
+- 2002 CE: Argentine City of Buenos Aires Legislature enacts *Law 448* establishing community mental-health rights and prohibiting construction of new standalone public asylums in the capital.
+- 2002 CE: German Federal Constitutional Court and guardianship ministries expand funding for volunteer and professional custodians (*Betreuer*) under the *Betreuungsgesetz*.
+- 2002 CE: British Department of Health publishes *National Suicide Prevention Strategy for England*, targeting high-risk groups including recently discharged psychiatric inpatients and prisoners.
+- 2003 CE: Scottish Parliament enacts the *Mental Health (Care and Treatment) (Scotland) Act 2003* (effective 2005), embedding *significantly impaired decision-making ability*, named persons, and advance statements into statute.
+- 16-06-2003: U.S. Supreme Court rules in *Sell v. United States* that courts may force antipsychotic medication solely to restore trial competence only when important government interests, narrow tailoring, and medical appropriateness are proven.
+- 22-07-2003: *President's New Freedom Commission on Mental Health* releases *Achieving the Promise: Transforming Mental Health Care in America*, declaring the public system in shambles and endorsing recovery-oriented care and screening.
+- 15-09-2003: *Insite* opens in Vancouver's Downtown Eastside under a federal *Controlled Drugs and Substances Act* exemption as North America's first legally sanctioned supervised drug-injection site.
+- 2003 CE: U.S. Congress enacts the *Medicare Prescription Drug, Improvement, and Modernization Act*, creating *Medicare Part D* prescription coverage with *protected class* rules requiring plans to cover nearly all antidepressants and antipsychotics.
+- 2003 CE: U.S. Congress enacts the *Prison Rape Elimination Act* (*PREA*), mandating zero-tolerance standards, trauma screening, and confidential counseling access inside jails, prisons, and juvenile lockups.
+- 2003 CE: Brazilian federal government enacts *Law No. 10.708* launching the *De Volta para Casa* (*Back Home*) program paying monthly rehabilitation stipends directly to long-stay patients discharged from psychiatric hospitals.
+- 2003 CE: Japanese Diet enacts the *Act on Medical Care and Treatment for Persons Who Have Caused Serious Cases Under the Condition of Insanity* (effective 2005), creating specialized forensic wards and court-supervised outpatient teams.
+- 2003 CE: European Court of Human Rights rules in *Hutchison Reid v. United Kingdom* clarifying periodic judicial review standards for restricted patients held on public-safety grounds.
+- 2003 CE: U.S. Department of Health and Human Services brings the *HIPAA Privacy Rule* into mandatory compliance nationwide, governing release of psychotherapy notes and behavioral-health claims.
+- 2003 CE: New Zealand Ministry of Health establishes *Te Pou* workforce-development programs supporting Māori, Pacific, and peer-led mental-health services.
+- 2003 CE: Swiss Federal Assembly updates narcotics-law ordinances keeping heroin-assisted maintenance clinics funded under compulsory health insurance.
+- 2003 CE: U.S. Substance Abuse and Mental Health Services Administration launches the *Access to Recovery* (*ATR*) voucher program letting clients choose clinical or faith-based addiction counseling providers.
+- 2003 CE: Council of Europe adopts *Recommendation Rec(2004)10* drafting rules restricting involuntary placement and mechanical restraint across member states.
+- 2003 CE: U.S. state Medicaid directors expand *Targeted Case Management* billing rules financing community outreach for adults leaving state hospitals and county jails.
+- 2003 CE: Australian federal and state ministers adopt the *National Mental Health Plan 2003–2008*, adding disaster-trauma response and co-occurring substance-use coordination.
+- 2003 CE: Canadian Senate Standing Committee on Social Affairs, Science and Technology launches hearings under Michael Kirby leading toward the *Out of the Shadows at Last* national policy blueprint.
+- 2003 CE: French Ministry of Health unveils multi-year *Plan Psychiatrie et Santé Mentale* draft budgets funding child-psychiatry beds and prison *UHSA* hospital units.
+- 2003 CE: Spanish autonomous communities expand community rehabilitation flats and day centers completing regional replacement of provincial *manicomios*.
+- 2003 CE: U.S. Department of Veterans Affairs expands primary-care mental-health integration mandates across regional medical centers serving returning Iraq and Afghanistan service members.
+- 2004 CE: British Parliament enacts the *Domestic Violence, Crime and Victims Act 2004*, reforming unfitness-to-plead disposals and expanding victim-support rights across England and Wales.
+- 15-10-2004: U.S. Food and Drug Administration directs manufacturers to add a *black-box warning* on antidepressants highlighting elevated suicidal thinking and behavior in children and adolescents.
+- 21-10-2004: U.S. President George W. Bush signs the *Garrett Lee Smith Memorial Act*, authorizing federal grants for state, tribal, and university youth suicide-prevention screening and crisis training.
+- 02-11-2004: California voters pass *Proposition 63* (*Mental Health Services Act*), levying a one-percent income-tax surcharge on personal income above one million dollars to fund county prevention, housing, and full-service partnerships.
+- 2004 CE: South Africa brings the *Mental Health Care Act No. 17 of 2002* into operation nationwide, requiring district general hospitals to provide seventy-two-hour emergency psychiatric assessments.
+- 2004 CE: British Parliament enacts the *Gender Recognition Act 2004*, allowing transgender adults to obtain legal gender recognition following specialist dysphoria panel review without mandatory genital surgery.
+- 2004 CE: Council of Europe Committee of Ministers adopts *Recommendation Rec(2004)10*, setting European human-rights standards for involuntary placement, least-restrictive care, and independent monitoring.
+- 2004 CE: Japanese Ministry of Health, Labour and Welfare publishes *Reform Vision for Mental Health and Welfare*, pledging a ten-year shift from inpatient beds toward community living support.
+- 2004 CE: U.S. Congress enacts the *Anabolic Steroid Control Act of 2004*, expanding Schedule III controlled-substance restrictions across steroid precursors.
+- 2004 CE: Canadian federal government establishes the *Public Health Agency of Canada*, incorporating population mental-health promotion and suicide surveillance into its mandate.
+- 2004 CE: U.S. Department of Defense launches post-deployment health assessments adding standardized depression, alcohol, and PTSD screening questions for returning troops.
+- 2004 CE: European Union member states adopt the *EU Drugs Strategy 2005–2012* balancing supply enforcement with demand reduction, opioid substitution, and needle exchange.
+- 2004 CE: Chilean Ministry of Health integrates depression and schizophrenia into the universal *AUGE* (*Acceso Universal con Garantías Explícitas*) package guaranteeing maximum wait times and capped copays.
+- 2004 CE: Argentine National Congress and provincial ministries expand community mental-health working groups drafting federal replacement of custodial asylum statutes.
+- 2004 CE: U.S. Centers for Medicare & Medicaid Services issues revised hospital conditions of participation tightening documentation and face-to-face evaluation deadlines after restraint or seclusion.
+- 2004 CE: Finnish Ministry of Social Affairs and Health launches national municipal alcohol-tax adjustments paired with primary-care brief-intervention guidelines.
+- 2004 CE: New Zealand Parliament enacts the *Care of Children Act 2004*, centering family-court custody disputes on child safety and psychological well-being.
+- 2004 CE: U.S. Congress authorizes the *Mentally Ill Offender Treatment and Crime Reduction Act* (*MIOTCRA*), funding joint police-clinician crisis training and jail-diversion courts.
+- 14-01-2005: European Ministerial Conference on Mental Health adopts the *Mental Health Declaration for Europe* and *Action Plan* in Helsinki, committing fifty-two nations to phase out large custodial institutions.
+- 01-03-2005: U.S. Supreme Court rules five-to-four in *Roper v. Simmons* barring capital punishment for crimes committed under age eighteen, citing developmental immaturity and vulnerability to peer pressure.
+- 07-04-2005: British Parliament enacts the *Mental Capacity Act 2005* for England and Wales, establishing a statutory presumption of capacity, *best interests* checklists, advance refusals, and *Lasting Power of Attorney*.
+- 2005 CE: U.S. Congress enacts the *Combat Methamphetamine Epidemic Act of 2005* (enacted via Patriot Act renewal drafting), placing behind-the-counter purchase limits and ID logs on pseudoephedrine.
+- 2005 CE: French Parliament enacts *Law No. 2005-102* (*Loi handicap*), recognizing *handicap psychique* (psychiatric disability) in national law and creating departmental *MDPH* single-window support boards.
+- 2005 CE: Japan brings its *Services and Supports for Persons with Disabilities Act* (*Shōgaisha Jiritsu Shien-hō*) and forensic medical-observation act into operation, unifying municipal community support for physical, intellectual, and psychiatric disabilities.
+- 2005 CE: Scottish Executive brings the *Mental Health (Care and Treatment) (Scotland) Act 2003* into force, establishing the *Mental Health Tribunal for Scotland* and statutory patient advocacy rights.
+- 2005 CE: California Department of Mental Health begins disbursing initial *Proposition 63* (*Mental Health Services Act*) county planning grants funding stakeholder councils and *whatever it takes* housing teams.
+- 2005 CE: U.S. Department of Defense mandates the *Post-Deployment Health Re-Assessment* (*PDHRA*) ninety to one hundred eighty days after return from deployment to catch delayed PTSD and depression.
+- 2005 CE: European Commission publishes its green paper *Improving the Mental Health of the Population: Towards a Strategy on Mental Health for the European Union* in Brussels.
+- 2005 CE: World Health Organization publishes *Mental Health Policy and Service Guidance Package* modules in Geneva giving ministries legislative drafting templates aligned with human-rights norms.
+- 2005 CE: Australian federal government establishes the *National Youth Mental Health Foundation* planning framework leading directly to nationwide *headspace* youth drop-in centers.
+- 2005 CE: Canadian federal and provincial health ministers endorse national harm-reduction frameworks alongside continued federal exemption renewals for Vancouver's *Insite* facility.
+- 2005 CE: U.S. Congress enacts the *Deficit Reduction Act of 2005*, creating the *Money Follows the Person* demonstration grant helping states transition long-stay institutional residents into community apartments.
+- 2005 CE: Brazilian Ministry of Health hosts national psychiatric-reform evaluations documenting steady reductions in public asylum beds alongside expansion past six hundred municipal *CAPS* centers.
+- 2005 CE: South African provincial health departments establish regional *Mental Health Review Boards* auditing every involuntary and assisted admission warrant.
+- 2005 CE: German federal ministries expand outpatient *Integrierte Versorgung* (integrated care) statutory insurance contracts pooling psychiatrist, therapist, and home-crisis nurse budgets.
+- 2005 CE: Norwegian Directorate of Health issues national clinical guidelines mandating municipal individual care plans (*individuell plan*) for residents with severe long-term mental illness.
+- 2005 CE: Swedish National Board of Health and Welfare allocates targeted municipal grants funding supported employment and clubhouse drop-in centers for adults with psychiatric disabilities.
+- 2005 CE: U.S. federal *Substance Abuse and Mental Health Services Administration* releases national consensus statement defining ten components of mental-health recovery including self-direction and peer support.
+- 2005 CE: Irish Health Service Executive assumes national management of public psychiatric services while publishing the *A Vision for Change* drafting blueprint to close remaining Victorian hospitals.
+- 2005 CE: U.S. Veterans Health Administration expands dedicated *OEF/OIF* transition case managers linking combat veterans to VA counseling, housing, and disability benefits.
+- 2006 CE: Irish Department of Health and Children publishes *A Vision for Change*, committing Ireland to close remaining Victorian psychiatric hospitals in favor of multidisciplinary community teams.
+- 2006 CE: Australian federal government launches *headspace* youth drop-in centers offering low-barrier counseling, drug support, and primary care for ages twelve through twenty-five.
+- 01-11-2006: Australian federal government brings the *Better Access* initiative into operation under *Medicare*, subsidizing up to twelve (and in exceptional cases eighteen) annual psychology and allied therapy sessions on a doctor's plan.
+- 13-12-2006: United Nations General Assembly adopts the *Convention on the Rights of Persons with Disabilities* (*CRPD*) in New York City, recognizing equal legal capacity under Article 12 and community living under Article 19 for psychosocial disabilities.
+- 2006 CE: Canadian Senate committee chaired by Michael Kirby releases *Out of the Shadows at Last*, recommending creation of a permanent national mental-health commission.
+- 2006 CE: U.S. Congress reauthorizes the *Ryan White HIV/AIDS Treatment Modernization Act*, preserving core federal funding for outpatient mental-health and substance-use counseling linked to HIV care.
+- 2006 CE: U.S. Centers for Medicare & Medicaid Services launches *Money Follows the Person* rebalancing grant awards financing rent deposits and peer transition coaches for residents leaving institutions.
+- 2006 CE: New Zealand Ministry of Health publishes *Te Tāhuhu: Improving Mental Health 2005–2015*, expanding primary-care brief counseling and Kaupapa Māori service contracts.
+- 2006 CE: Scottish Executive publishes *Delivering for Mental Health*, setting national targets to cut antidepressant growth rates, reduce readmissions, and shorten psychological-therapy waits.
+- 2006 CE: U.S. Department of Veterans Affairs mandates annual depression, alcohol misuse (*AUDIT-C*), and PTSD screening across primary-care clinics nationwide.
+- 2006 CE: European Union member states adopt the *Alcohol Strategy* targeting underage drinking, drink-driving limits, and primary-care brief advice across member nations.
+- 2006 CE: Japanese Ministry of Health, Labour and Welfare enacts the *Basic Act for Suicide Prevention*, elevating suicide from private tragedy to a statutory municipal and national policy duty.
+- 2007 CE: Canadian Prime Minister Stephen Harper establishes the *Mental Health Commission of Canada* (*MHCC*) to draft a national strategy and run housing-first homelessness trials.
+- 19-07-2007: British Parliament enacts the *Mental Health Act 2007* amending England and Wales law, introducing *Community Treatment Orders* (*CTOs*), widening responsible-clinician roles beyond psychiatrists, and adding *Deprivation of Liberty Safeguards* (*DoLS*) to the *Mental Capacity Act 2005*.
+- 2007 CE: U.S. Congress enacts the *Joshua Omvig Veterans Suicide Prevention Act*, directing the Veterans Health Administration to place dedicated suicide-prevention coordinators at every VA medical center.
+- 2007 CE: British Department of Health publishes *New Ways of Working* workforce guidance redistributing medication, crisis, and therapy duties across nurses, psychologists, and psychiatrists.
+- 2007 CE: Spanish Ministry of Health approves the first *Estrategia en Salud Mental del Sistema Nacional de Salud*, harmonizing community-care benchmarks across seventeen autonomous regions.
+- 2007 CE: Swiss Federal Council updates federal disability-insurance (*IV*) rules emphasizing early job-retention coaching and supported employment ahead of permanent psychiatric pensions.
+- 2007 CE: U.S. Food and Drug Administration expands its antidepressant suicidal-thinking boxed warning to cover young adults aged eighteen through twenty-four.
+- 2007 CE: California counties launch full-service partnership housing teams funded by *Proposition 63* tax revenues serving unhoused adults with serious mental illness.
+- 2007 CE: Brazilian Ministry of Health convenes regional judicial and health forums enforcing *Law No. 10.216* bed reductions and expanding twenty-four-hour *CAPS III* crisis units.
+- 2007 CE: Norwegian Directorate of Health publishes national action guidelines reducing mechanical restraint and belt-bed use across acute psychiatric departments.
+- 2007 CE: Finnish Ministry of Social Affairs and Health adopts the *Mieli 2009* planning framework merging substance-use and mental-health outpatient clinics inside municipalities.
+- 2007 CE: U.S. Department of Defense establishes the *Defense Centers of Excellence for Psychological Health and Traumatic Brain Injury* to standardize combat-stress and concussion screening.
+- 2007 CE: New Zealand Health and Disability Commissioner strengthens statutory patient-advocacy access inside compulsory inpatient assessment wards.
+- 2007 CE: South African National Department of Health audits provincial *Mental Health Review Boards* tasked with reviewing every seventy-two-hour emergency psychiatric hold.
+- 2007 CE: U.S. Congress enacts the *Second Chance Act of 2007* (signed April 2008), authorizing federal reentry grants for cognitive-behavioral therapy, addiction treatment, and transitional housing after prison.
+- 03-05-2008: United Nations *Convention on the Rights of Persons with Disabilities* (*CRPD*) enters into binding international force following its twentieth state ratification.
+- 2008 CE: Canadian federal government allocates 110 million dollars to the *Mental Health Commission of Canada* for the five-city *At Home / Chez Soi* randomized Housing First trial serving unhoused adults with mental illness.
+- 2008 CE: U.S. Congress enacts the *Medicare Improvements for Patients and Providers Act* (*MIPPA*), phasing down Medicare's discriminatory fifty-percent outpatient mental-health coinsurance to match the twenty-percent medical rate by 2014.
+- 03-10-2008: U.S. President George W. Bush signs the *Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008* (*MHPAEA*), barring large group health plans from imposing stricter copays, visit caps, or prior authorizations on mental-health and substance-use care than on medical care.
+- 2008 CE: European Union hosts the high-level conference in Brussels launching the *European Pact for Mental Health and Well-being* across youth, workplace, older-adult, and suicide-prevention pillars.
+- 2008 CE: Swiss voters approve a national referendum making medical heroin-assisted maintenance permanent inside Switzerland's federal *Narcotics Act*.
+- 2008 CE: Japanese Cabinet adopts the *General Principles of Suicide Prevention Policy*, funding municipal hotlines, debt counseling, and gatekeeper workshops across prefectures.
+- 2008 CE: U.S. Department of Veterans Affairs launches the national *Veterans Crisis Line* (initially linked through the National Suicide Prevention Lifeline) staffed round the clock by trained responders.
+- 2008 CE: Buffalo, New York establishes one of the earliest dedicated U.S. *Veterans Treatment Courts* pairing mentor veterans with VA trauma and substance-use supervision instead of jail.
+- 2008 CE: Scottish Government publishes *Towards a Mentally Flourishing Scotland*, integrating population mental-health promotion across schools, workplaces, and prisons.
+- 2008 CE: Chilean Ministry of Health expands statutory *AUGE* guaranteed-access timelines to cover bipolar disorder and alcohol and drug dependence in youths.
+- 2008 CE: U.S. Congress reauthorizes the *Higher Education Opportunity Act*, repealing the permanent loss of federal student aid for single drug-possession convictions while preserving treatment-completion reinstatement.
+- 2008 CE: Australian Council of Australian Governments approves national partnership funding expanding *headspace* youth centers and early-psychosis teams across states.
+- 2009 CE: England and Wales bring *Deprivation of Liberty Safeguards* (*DoLS*) under the *Mental Capacity Act 2005* into operation to review non-consensual care-home and hospital restrictions.
+- 2009 CE: U.S. Congress enacts the *American Recovery and Reinvestment Act* (*ARRA*), injecting stimulus funding into Medicaid matching rates, community health centers, and electronic health-record incentives (*HITECH Act*) with stricter *HIPAA* breach rules.
+- 2009 CE: U.S. Congress enacts the *Children's Health Insurance Program Reauthorization Act* (*CHIPRA*), extending *MHPAEA* parity requirements directly to state *CHIP* behavioral-health plans.
+- 22-06-2009: U.S. President Barack Obama signs the *Family Smoking Prevention and Tobacco Control Act*, granting the FDA authority to regulate nicotine levels, ban flavored cigarettes other than menthol, and restrict youth marketing.
+- 2009 CE: U.S. President Barack Obama signs the *Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act*, expanding federal prosecution and victim-support resources for bias-motivated violence.
+- 2009 CE: U.S. Department of Justice issues technical guidance reinforcing *Olmstead* community-integration enforcement, triggering multi-state settlement decrees moving adults out of state hospitals and sheltered workshops.
+- 2009 CE: U.S. Department of Justice issues the *Ogden Memo*, advising federal prosecutors not to focus resources on individuals complying with state medical-cannabis laws.
+- 2009 CE: British Department of Health publishes *New Horizons: A Shared Vision for Mental Health*, shifting policy emphasis toward early prevention, resilience, and cross-government well-being metrics.
+- 2009 CE: Swedish Government launches *PRIO* rehabilitation guarantees reimbursing county councils for cognitive-behavioral therapy and multimodal pain care to curb long-term sick leave.
+- 2009 CE: German federal guardianship law amends the *BGB* to grant statutory binding force to written psychiatric and medical *Patientenverfügungen* (advance directives).
+- 2009 CE: Czech Republic, Poland, and Baltic health ministries adopt EU structural-fund transition plans preparing closure of large rural psychiatric institutions in favor of community centers.
+- 2009 CE: Mexican Congress enacts *narcomenudeo* reforms decriminalizing personal possession thresholds of cannabis, cocaine, and heroin while mandating treatment referral upon a third citation.
+- 2009 CE: Argentine Supreme Court and congressional committees draft comprehensive rights-based national mental-health legislation prohibiting new standalone asylums.
+- 2009 CE: Ghanaian Parliament debates draft mental-health legislation creating visiting committees to inspect prayer camps and psychiatric hospitals for chaining and abuse.
+- 2009 CE: Indian Ministry of Health and Family Welfare opens regional consultations to replace the *Mental Health Act 1987* with a *CRPD*-aligned rights statute.
+- 2009 CE: Australian federal government commissions the *Fourth National Mental Health Plan* establishing national public reporting on seclusion, restraint, and post-discharge follow-up rates.
+- 2009 CE: U.S. Department of Veterans Affairs and Department of Housing and Urban Development expand *HUD-VASH* permanent supportive housing vouchers pairing rent subsidies with VA clinical case management.
+- 2009 CE: U.S. Federal Aviation Administration revises aeromedical rules allowing commercial pilots on stable SSRI regimens to seek special-issuance medical certificates instead of automatic grounding.
+- 2009 CE: U.S. Department of Health and Human Services releases interim final rules implementing *MHPAEA* parity standards across non-quantitative treatment limits such as prior authorization and fail-first step therapy.
+- 2009 CE: Canadian provincial health ministries expand telepsychiatry networks connecting northern Indigenous and rural clinics to urban specialist teams.
+- 23-03-2010: U.S. President Barack Obama signs the *Patient Protection and Affordable Care Act* (*ACA*), classifying mental-health and substance-use services as *essential health benefits*, banning pre-existing-condition denials, and extending parity to individual and small-group plans.
+- 17-05-2010: U.S. Supreme Court rules in *Graham v. Florida* that sentencing juveniles to life without parole for non-homicide offenses violates the Eighth Amendment, citing adolescent brain development.
+- 03-08-2010: U.S. President Barack Obama signs the *Fair Sentencing Act of 2010*, cutting the federal crack-to-powder cocaine sentencing disparity from 100-to-1 to 18-to-1 and repealing mandatory minimums for simple crack possession.
+- 2010 CE: *Affordable Care Act* dependent-coverage provision takes effect, allowing young adults to remain on parents' health insurance plans through age twenty-six during peak onset years for mood and psychotic disorders.
+- 2010 CE: British Parliament enacts the *Equality Act 2010*, consolidating disability non-discrimination duties across employers, schools, and public services for long-term mental impairments.
+- 25-11-2010: Argentine National Congress enacts *National Mental Health Law No. 26.657*, banning creation of new public or private neuropsychiatric asylums, mandating interdisciplinary teams, and setting a target to replace existing asylums with general-hospital beds.
+- 2010 CE: British Prime Minister David Cameron directs the Office for National Statistics to launch the *Measuring National Well-being* programme tracking population life satisfaction and anxiety alongside GDP.
+- 2010 CE: U.S. federal government releases its first *National HIV/AIDS Strategy* linking housing stability, substance-use harm reduction, and behavioral-health retention to viral suppression.
+- 2010 CE: U.S. Department of Justice signs a landmark *Olmstead* settlement agreement with Georgia requiring supported housing, crisis apartments, and Assertive Community Treatment teams for thousands of residents exiting state hospitals.
+- 2010 CE: U.S. Congress enacts the *Tribal Law and Order Act*, expanding coordinated federal-tribal funding for alcohol, substance-use, and trauma treatment across Indian Country.
+- 2010 CE: U.S. Congress enacts the *Healthy, Hunger-Free Kids Act*, updating school nutrition standards tied to child growth, attention, and household food security.
+- 2010 CE: Australian Health Ministers endorse the *Fourth National Mental Health Plan* committing states to publish annual seclusion and mechanical-restraint rates per thousand bed days.
+- 2010 CE: Canadian federal and provincial justice ministers expand *Mental Health Court* dockets diverting accused persons with severe mental illness into community supervision and housing plans.
+- 2010 CE: European Court of Human Rights rules in *Shtukaturov v. Russia* that stripping an adult of full legal capacity and authorizing psychiatric confinement solely on a guardian's request violates Articles 5 and 8.
+- 2010 CE: French Constitutional Council rules in *Question prioritaire de constitutionnalité* proceedings that involuntary psychiatric hospitalization without prompt judicial review violates constitutional liberty, triggering 2011 statutory reform.
+- 2010 CE: Japanese Ministry of Health, Labour and Welfare launches municipal *outreach promotion* pilots dispatching multidisciplinary teams to visit isolated residents (*hikikomori*) and untreated adults at home.
+- 2010 CE: Brazilian Ministry of Health expands *Consultório na Rua* street-outreach teams bringing nurses, social workers, and psychologists directly to unhoused people using crack and alcohol.
+- 2010 CE: South African health ministries launch provincial primary-health-care re-engineering plans integrating depression and substance-use screening into community nurse visits.
+- 2010 CE: U.S. Centers for Medicare & Medicaid Services issues guidance letting states cover peer-support specialists as reimbursable Medicaid providers under rehabilitation options.
+- 2010 CE: United Nations Committee on the Rights of Persons with Disabilities begins reviewing initial state-party reports, pressing governments to replace substituted guardianship with supported decision-making.
+- 02-02-2011: British Department of Health publishes *No Health Without Mental Health* in London, committing England to *parity of esteem* between mental and physical health outcomes across the NHS.
+- 2011 CE: World Health Organization releases the *Mental Health Atlas 2011* in Geneva, reporting that low-income countries spent less than two percent of health budgets on mental health with most funds tied to custodial hospitals.
+- 05-07-2011: French Parliament enacts *Law No. 2011-803*, mandating automatic review by a *juge des libertés et de la détention* within fifteen days of any involuntary psychiatric hospitalization.
+- 2011 CE: U.S. Department of Justice signs an *Olmstead* settlement agreement with Delaware requiring mobile crisis teams, peer respites, and supported apartments to replace state-hospital placements.
+- 30-09-2011: Supreme Court of Canada rules nine-to-zero in *Canada (Attorney General) v. PHS Community Services Society* ordering the federal health minister to renew Vancouver's *Insite* supervised-injection exemption.
+- 2011 CE: German Federal Constitutional Court issues landmark rulings in Karlsruhe restricting forced antipsychotic medication in forensic and civil wards to strict last-resort danger with prior judicial authorization.
+- 2011 CE: Brazilian Ministry of Health issues *Ordinance GM/MS No. 3.088*, creating the *Rede de Atenção Psicossocial* (*RAPS*) linking primary clinics, *CAPS* centers, street outreach, and residential care.
+- 2011 CE: Spanish Parliament enacts *Law 26/2011* harmonizing national disability and guardianship statutes with the *UN Convention on the Rights of Persons with Disabilities*.
+- 2011 CE: U.S. Department of Veterans Affairs launches the *Make the Connection* public campaign and expands same-day primary-care mental-health access across VA clinics.
+- 2011 CE: New Zealand government releases *Rising to the Challenge* planning consultations shifting funds toward primary-care brief counseling and Māori whānau-centered support.
+- 2011 CE: Australian federal budget commits multi-year funding to expand *headspace* youth centers toward ninety sites and launch early-psychosis youth services nationwide.
+- 2011 CE: South African National Department of Health convenes the national *Mental Health Summit* in Ekurhuleni drafting its first multi-year national mental-health policy framework.
+- 2011 CE: U.S. Office of National Drug Control Policy releases the *Prescription Drug Abuse Prevention Plan*, expanding state *Prescription Drug Monitoring Programs* (*PDMPs*) and safe take-back boxes.
+- 2011 CE: Scottish Parliament enacts the *Patient Rights (Scotland) Act 2011*, establishing statutory treatment-time guarantees and independent feedback channels across NHS mental-health boards.
+- 2011 CE: Japanese Ministry of Health, Labour and Welfare designates psychiatric illness as the fifth priority disease inside prefectural medical plans alongside cancer, stroke, heart disease, and diabetes.
+- 2011 CE: U.S. Centers for Medicare & Medicaid Services approves state health-home Medicaid options under the *ACA* paying coordinated care teams for adults with serious mental illness.
+- 2011 CE: European Court of Human Rights rules in *Stanev v. Bulgaria* (hearing concluded ahead of early 2012 judgment) scrutinizing placement of incapacitated adults inside remote social-care homes without consent.
+- 2011 CE: U.S. Department of Education issues guidance clarifying that bullying based on disability—including psychiatric and learning disabilities—triggers federal civil-rights investigation duties.
+- 2011 CE: Dutch health ministry introduces *basis-GGZ* stepped-care reforms shifting mild and moderate anxiety and depression referrals from specialist clinics into general-practice nurse teams.
+- 2011 CE: Irish Health Service Executive establishes dedicated national clinical programs for early-intervention psychosis, self-harm assessment in emergency rooms, and eating disorders.
+- 17-01-2012: European Court of Human Rights rules in *Stanev v. Bulgaria* that placing a partially incapacitated man inside a locked mountain social-care home without his consent violated Articles 3 and 5.
+- 27-03-2012: British Parliament enacts the *Health and Social Care Act 2012*, writing *parity of esteem* between mental and physical health directly into statutory duties of the Health Secretary and NHS England.
+- 2012 CE: Mental Health Commission of Canada releases *Changing Directions, Changing Lives*, Canada's first national mental-health strategy prioritizing Housing First, peer support, and Indigenous wellness.
+- 31-05-2012: Parliament of Ghana enacts the *Mental Health Act 2012* (*Act 846*), creating a Mental Health Authority and Visiting Committees empowered to inspect psychiatric hospitals and spiritual prayer camps.
+- 25-06-2012: U.S. Supreme Court rules five-to-four in *Miller v. Alabama* barring mandatory life-without-parole sentences for juveniles convicted of homicide, citing developmental neuroscience.
+- 28-06-2012: U.S. Supreme Court upholds the *Affordable Care Act* in *National Federation of Independent Business v. Sebelius* while making Medicaid expansion optional for individual states.
+- 2012 CE: Colorado and Washington voters approve ballot initiatives legalizing regulated adult-use cannabis possession and retail sales while earmarking excise revenues for prevention and treatment.
+- 2012 CE: U.S. President Barack Obama signs an executive order directing the Departments of Defense, Veterans Affairs, and Health and Human Services to expand crisis-line staffing and hire 1,600 VA mental-health clinicians.
+- 2012 CE: U.S. Department of Justice reaches an *Olmstead* settlement agreement with Virginia requiring community crisis services, supported housing, and waiver slots to replace state training centers.
+- 2012 CE: California enacts *Senate Bill 1172*, becoming the first U.S. state to prohibit licensed therapists from performing sexual-orientation or gender-identity conversion efforts on minors.
+- 2012 CE: New Zealand Ministry of Health publishes *Rising to the Challenge: The Mental Health and Addiction Service Development Plan 2012–2017*.
+- 2012 CE: Australian federal government establishes the *National Mental Health Commission* to publish independent annual report cards tracking seclusion, housing, and employment outcomes.
+- 2012 CE: German Bundestag enacts statutory amendments requiring separate judicial approval before administering coercive psychiatric medication on civil wards.
+- 2012 CE: U.S. Food and Drug Administration approves the *Risk Evaluation and Mitigation Strategy* (*REMS*) for extended-release and long-acting opioids mandating voluntary prescriber education.
+- 2012 CE: U.S. Substance Abuse and Mental Health Services Administration launches the *National Registry of Evidence-based Programs and Practices* expansion and trauma-informed concept working groups.
+- 2012 CE: Italian regional health authorities enforce *Law No. 9/2012* ordering closure of Italy's six high-security judicial psychiatric hospitals (*OPG*) in favor of small therapeutic *REMS* residences.
+- 2012 CE: European Union member states endorse the *Joint Action on Mental Health and Well-being* coordinating school prevention, workplace policy, and community transition across Europe.
+- 2012 CE: Japanese Diet amends the *Services and Supports for Persons with Disabilities Act* into the *Comprehensive Support Act for Persons with Disabilities*, expanding municipal consultation centers.
+- 2012 CE: U.S. Congress enacts the *Food and Drug Administration Safety and Innovation Act*, accelerating priority review pathways for serious psychiatric and substance-use therapeutics.
+- 2012 CE: World Health Organization Regional Office for Europe adopts the *European Mental Health Action Plan 2013–2020* emphasizing community care and anti-stigma monitoring.
+- 2013 CE: World Health Assembly in Geneva adopts the *Comprehensive Mental Health Action Plan 2013–2020*, setting global targets to boost service coverage by twenty percent and cut suicide rates by ten percent.
+- 2013 CE: French Parliament enacts *Law No. 2013-869*, tightening judicial review of involuntary psychiatric hospitalization from fifteen days down to twelve days from admission.
+- 2013 CE: South African National Health Council adopts the *National Mental Health Policy Framework and Strategic Plan 2013–2020*, mandating integration of mental health into district primary clinics.
+- 2013 CE: U.S. Department of Justice issues the *Cole Memo*, deprioritizing federal prosecution of state-regulated cannabis businesses complying with youth-access and diversion rules.
+- 08-11-2013: U.S. federal agencies publish final implementing rules for the *Mental Health Parity and Addiction Equity Act of 2008*, prohibiting stricter prior authorization, fail-first rules, or network reimbursement cuts on behavioral health.
+- 10-12-2013: Uruguayan Senate passes *Law No. 19.172*, making Uruguay the first country to establish state-regulated national cannabis production, pharmacy sales, and home cultivation.
+- 2013 CE: U.S. President Barack Obama announces the *BRAIN Initiative* directing federal neuroscience grants toward circuit mapping for mood, psychotic, and addiction disorders.
+- 2013 CE: New Jersey Governor Chris Christie signs a statutory ban barring licensed mental-health practitioners from conducting conversion practices with minors.
+- 2013 CE: Diet of Japan amends the *Act on Mental Health and Welfare*, abolishing the household-head consent system (*hogosha seido*) and requiring single-family consent alongside discharge-promotion staff.
+- 2013 CE: U.S. Congress reauthorizes the *Violence Against Women Act*, expanding culturally specific trauma services and tribal court jurisdiction over domestic violence.
+- 01-01-2014: *Affordable Care Act* marketplace plans and Medicaid expansion take effect across participating U.S. states, extending essential behavioral-health and addiction coverage to millions of previously uninsured adults.
+- 01-04-2014: U.S. President Barack Obama signs the *Protecting Access to Medicare Act of 2014*, authorizing the *Excellence in Mental Health Act* demonstration creating *Certified Community Behavioral Health Clinics* (*CCBHCs*) with twenty-four-hour crisis care and prospective Medicaid payment.
+- 11-04-2014: United Nations Committee on the Rights of Persons with Disabilities adopts *General Comment No. 1* on Article 12, urging states to abolish substituted guardianship and involuntary psychiatric treatment in favor of supported decision-making.
+- 2014 CE: U.S. Supreme Court rules in *Hall v. Florida* striking down rigid IQ-70 cutoffs in capital intellectual-disability evaluations, requiring consideration of standard error of measurement and adaptive functioning.
+- 2014 CE: U.S. Drug Enforcement Administration reschedules hydrocodone combination painkillers from Schedule III to stricter Schedule II controls to curb diversion and opioid dependence.
+- 2014 CE: Oregon, Alaska, and Washington, D.C. voters approve ballot measures legalizing regulated adult-use cannabis possession alongside youth-prevention earmarks.
+- 2014 CE: Canadian federal government enacts the *Not Criminally Responsible Reform Act* (*Bill C-14*), creating a *high-risk accused* designation extending review intervals up to thirty-six months.
+- 2014 CE: British Department of Health and NHS England publish *Achieving Better Access to Mental Health Services by 2020*, introducing England's first national waiting-time standards for talking therapies and early psychosis.
+- 2014 CE: Indian Union Cabinet approves the *National Mental Health Policy* promoting universal district-level community care and rights protections ahead of statutory overhaul.
+- 2014 CE: U.S. Department of Justice reaches an *Olmstead* settlement with New Hampshire expanding mobile crisis teams, Assertive Community Treatment, and supported apartments.
+- 12-02-2015: U.S. President Barack Obama signs the *Clay Hunt Suicide Prevention for American Veterans Act*, mandating annual independent audits of VA mental-health programs and loan-repayment incentives for psychiatrists.
+- 2015 CE: Italian regional health services complete closure of judicial psychiatric hospitals (*OPG*), transferring forensic patients into small twenty-bed community *REMS* residences.
+- 2015 CE: United Nations General Assembly adopts the *2030 Agenda for Sustainable Development* in New York City, incorporating mental-health promotion and substance-use treatment into *Sustainable Development Goal 3* (*Targets 3.4 and 3.5*).
+- 2015 CE: British Parliament enacts the *Modern Slavery Act 2015*, creating statutory victim-support pathways and trauma counseling referrals for trafficking survivors.
+- 2015 CE: U.S. Centers for Medicare & Medicaid Services issues State Medicaid Director Letter *SMD 15-003*, launching *Section 1115* waivers allowing states to receive federal Medicaid matching funds for short-term residential addiction stays despite the *IMD exclusion*.
+- 2015 CE: Irish Parliament enacts the *Assisted Decision-Making (Capacity) Act 2015*, replacing Victorian wardship with tiered decision-making assistance, co-decision-making, and advance healthcare directives.
+- 2015 CE: Scottish Parliament enacts the *Mental Health (Scotland) Act 2015*, strengthening advance-statement registers and independent advocacy access across hospital boards.
+- 2015 CE: U.S. Congress enacts the *Every Student Succeeds Act* (*ESSA*), authorizing flexible school-district block grants (*Title IV-A*) for trauma-informed counseling, suicide prevention, and positive behavioral supports.
+- 2015 CE: U.S. Department of Health and Human Services selects twenty-four states for planning grants to build *Certified Community Behavioral Health Clinics* (*CCBHCs*).
+- 2015 CE: Australian National Mental Health Commission submits its *Contributing Lives, Thriving Communities* review recommending regional *Primary Health Networks* commission local stepped mental-health care.
+- 2015 CE: U.S. Food and Drug Administration approves intranasal naloxone (*Narcan*) for rapid lay-responder reversal of opioid overdoses, accelerating state standing-order pharmacy laws.
+- 2015 CE: Canadian Parliament enacts the *Respect for Communities Act* (*Bill C-2*), setting strict municipal and police consultation hurdles for new supervised-consumption sites.
+- 2015 CE: Illinois, Oregon, and Washington, D.C. enact statutory bans prohibiting licensed clinicians from practicing conversion efforts with minors.
+- 2015 CE: French Ministry of Health updates regional mental-health project (*PTSM*) statutes requiring territorial coordination across hospitals, social housing, and general practitioners.
+- 2015 CE: Norwegian Ministry of Health issues formal directives ordering regional health trusts to establish dedicated medication-free inpatient treatment tracks for psychosis.
+- 2015 CE: U.S. Department of Veterans Affairs expands *Veterans Choice Program* network contracts allowing eligible veterans facing long waits or travel distances to see community therapists.
+- 2015 CE: German Bundestag enacts the *Präventionsgesetz* (*Prevention Act*), obligating statutory health insurers to fund workplace, school, and daycare stress and addiction prevention.
+- 2015 CE: South African provincial health authorities begin auditing non-governmental residential placements in Gauteng ahead of the *Life Esidimeni* contract-termination crisis.
+- 2015 CE: World Health Organization publishes *mhGAP Humanitarian Intervention Guide* policy modules equipping emergency ministries to deploy brief counseling in conflict and displacement zones.
+- 2015 CE: U.S. federal agencies launch multi-agency *Data-Driven Justice* initiatives connecting county jails and community crisis systems to divert frequent emergency utilizers into housing and outpatient care.
+- 2016 CE: South African Gauteng Department of Health terminates its long-standing *Life Esidimeni* hospital contract and transfers over 1,700 chronic psychiatric patients into unlicensed NGOs, resulting in more than 140 preventable deaths and a landmark arbitration overhaul.
+- 18-03-2016: U.S. Centers for Disease Control and Prevention publishes its *Guideline for Prescribing Opioids for Chronic Pain*, steering primary-care prescribers toward non-opioid therapy and lower morphine milligram equivalents.
+- 17-06-2016: Canadian Parliament enacts *Bill C-14* legalizing medical assistance in dying for competent adults with grievous and irremediable conditions while temporarily deferring sole mental-illness eligibility.
+- 22-07-2016: U.S. President Barack Obama signs the *Comprehensive Addiction and Recovery Act* (*CARA*), expanding naloxone access grants, recovery housing standards, and nurse-practitioner and physician-assistant buprenorphine prescribing waivers.
+- 13-12-2016: U.S. President Barack Obama signs the *21st Century Cures Act*, creating the Assistant Secretary for Mental Health and Substance Use, funding state opioid-response grants, and tightening *MHPAEA* non-quantitative treatment-limit enforcement.
+- 2016 CE: U.S. Centers for Medicare & Medicaid Services finalizes Medicaid managed-care rules permitting plans to cover up to fifteen days per month in adult standalone psychiatric facilities (*in lieu of services*) despite the *IMD exclusion*.
+- 2016 CE: NHS England publishes *The Five Year Forward View for Mental Health*, committing one billion pounds annually to perinatal clinics, liaison psychiatry, and talking-therapy expansion.
+- 2016 CE: California, Massachusetts, Maine, and Nevada voters approve ballot measures legalizing regulated adult-use cannabis alongside youth-prevention and community reinvestment funds.
+- 2016 CE: Australian federal government transfers primary-care mental-health commissioning to thirty-one regional *Primary Health Networks* tasked with stepped-care planning from low-intensity digital tools to complex coordination.
+- 2016 CE: French Parliament enacts *Law No. 2016-41* modernizing the health system and mandating territorial mental-health projects (*PTSM*) across every *département*.
+- 2016 CE: German Bundestag enacts the *PsychVVG* hospital-financing reform replacing rigid flat-rate psychiatric ward budgets with staffing-linked quality agreements and home-equivalent inpatient treatment (*Stationsäquivalente Behandlung*).
+- 2016 CE: Norwegian Parliament adopts national patient-pathway reforms (*pakkeforløp*) setting maximum wait-time milestones from referral to assessment and active care in mental health and addiction.
+- 2016 CE: Scottish Government launches ten-year strategy consultations integrating community link workers inside primary-care clinics across deprived neighborhoods.
+- 2016 CE: Costa Rican and Colombian health ministries enact national mental-health policy plans shifting budgets from central psychiatric hospitals into primary-care teams.
+- 2016 CE: U.S. Department of Health and Human Services selects eight demonstration states—including Oregon, New York, and Minnesota—to launch prospective-payment *Certified Community Behavioral Health Clinics* (*CCBHCs*).
+- 2016 CE: U.S. Food and Drug Administration updates boxed warnings highlighting respiratory-depression hazards when opioids and benzodiazepines are co-prescribed.
+- 2016 CE: Canadian federal health ministry simplifies exemptions for municipal supervised-consumption sites through *Bill C-37* drafting in response to escalating fentanyl overdoses.
+- 2016 CE: Japanese Diet revises the *Basic Act for Suicide Prevention*, requiring every municipality and prefecture to draft its own funded local suicide-prevention plan.
+- 2016 CE: Irish Government appoints a national Minister of State for Mental Health and Older People to oversee community-team staffing under *A Vision for Change*.
+- 2016 CE: U.S. Department of Education issues guidance reminding school districts that repeated informal removals of pupils with emotional or behavioral disabilities violate federal *IDEA* safeguards.
+- 07-04-2017: Parliament of India enacts the *Mental Healthcare Act 2017* (effective 2018), decriminalizing attempted suicide, guaranteeing a statutory right to mental healthcare, and authorizing nominated representatives and advance directives.
+- 2017 CE: Canadian Parliament enacts *Bill C-37*, streamlining federal approval of supervised drug-consumption sites and banning unregistered pill presses used in counterfeit fentanyl manufacturing.
+- 2017 CE: U.S. President Donald Trump directs the Department of Health and Human Services to declare the opioid crisis a nationwide *public health emergency*, renewing ninety-day emergency declarations continuously thereafter.
+- 2017 CE: U.S. Centers for Medicare & Medicaid Services issues State Medicaid Director Letter *SMD 17-003*, expanding *Section 1115* waivers so states can claim federal matching funds for residential addiction care.
+- 2017 CE: British Prime Minister Theresa May commissions the *Independent Review of the Mental Health Act* chaired by Simon Wessely to examine rising detentions and racial disparities in England and Wales.
+- 2017 CE: British Department of Health and Department for Education publish the green paper *Transforming Children and Young People's Mental Health Provision*, funding school *Mental Health Support Teams* and four-week wait pilots.
+- 2017 CE: Australian Health Ministers endorse the *Fifth National Mental Health and Suicide Prevention Plan*, integrating regional health-network and hospital-district suicide follow-up targets.
+- 2017 CE: Spanish Constitutional Court and regional health ministries reinforce judicial authorization timelines for urgent involuntary admissions across autonomous communities.
+- 2017 CE: Swedish Government allocates multi-year national grants expanding municipal *first-line* youth mental-health clinics outside specialist child psychiatry.
+- 2017 CE: Finnish Ministry of Social Affairs and Health launches national planning for *Sote* regional health-and-social counties uniting municipal substance-use and hospital psychiatric budgets.
+- 2017 CE: U.S. Department of Veterans Affairs launches *REACH VET*, deploying predictive health-record algorithms to flag high-risk veterans for proactive outreach calls.
+- 2017 CE: South African Health Ombudsman Malegapuru Makgoba publishes the *Life Esidimeni* inquiry report ordering regulatory licensing audits of every residential mental-health home nationwide.
+- 2017 CE: Mexican Congress approves medical-cannabis amendments to the *General Health Law* authorizing therapeutic cannabinoid imports and clinical research.
+- 2017 CE: U.S. state legislatures in Connecticut, Nevada, New Mexico, and Rhode Island enact statutory bans barring licensed clinicians from practicing conversion efforts on minors.
+- 2017 CE: German Federal Constitutional Court rules that physical five-point or seven-point belt restraint lasting beyond thirty minutes on psychiatric wards requires prior approval by a judge.
+- 21-06-2018: Canadian Parliament enacts the *Cannabis Act* (*Bill C-45*, effective October 2018), establishing nationwide regulated adult-use cannabis sales, packaging warnings, and youth-possession limits.
+- 04-09-2018: Peruvian government promulgates *Legislative Decree No. 1384*, abolishing interdiction for adults with psychosocial and intellectual disabilities and recognizing full legal capacity with supported decision-making.
+- 24-10-2018: U.S. President Donald Trump signs the *Substance Use-Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act* (*SUPPORT Act*), expanding Medicaid coverage for former foster youths to age twenty-six and funding *CCBHC* extensions.
+- 2018 CE: U.S. Centers for Medicare & Medicaid Services issues State Medicaid Director Letter *SMD 18-011*, opening *Section 1115* waivers for short-term adult inpatient stays for serious mental illness despite the *IMD exclusion*.
+- 2018 CE: British Prime Minister Theresa May appoints Jackie Doyle-Price as the United Kingdom's first Minister for Suicide Prevention alongside a national loneliness strategy.
+- 2019 CE: NHS England publishes the *NHS Long Term Plan*, ring-fencing 2.3 billion pounds annually in new mental-health funding for community crisis lines, perinatal teams, and young-adult services through age twenty-five.
+- 05-03-2019: U.S. Food and Drug Administration approves Janssen's intranasal esketamine (*Spravato*) for treatment-resistant depression under a mandatory *REMS* clinic-monitoring and registry program.
+- 30-05-2019: New Zealand Government delivers its first *Wellbeing Budget*, committing 1.9 billion New Zealand dollars across primary-clinic health-improvement practitioners, crisis teams, and Kaupapa Māori services.
+- 2019 CE: World Health Assembly in Geneva extends the *Comprehensive Mental Health Action Plan* through 2030, adding digital-health, human-rights, and emergency-preparedness indicators.
+- 2019 CE: U.S. Food and Drug Administration approves Sage Therapeutics's intravenous brexanolone (*Zulresso*) as the first drug labeled specifically for postpartum depression inside certified monitoring centers.
+- 2019 CE: British Parliament enacts the *Mental Capacity (Amendment) Act 2019*, drafting *Liberty Protection Safeguards* to replace *Deprivation of Liberty Safeguards* in England and Wales.
+- 2019 CE: German Bundestag enacts the *Psychotherapeutenausbildungsreform*, establishing a direct university bachelor's and master's degree plus state licensure track for psychotherapists.
+- 2019 CE: German Bundestag enacts the *Digitale-Versorgung-Gesetz* (*Digital Healthcare Act*), authorizing statutory health insurers to reimburse certified prescription digital apps (*DiGA*) including depression and insomnia CBT tools.
+- 2019 CE: Colombian Congress enacts *Law 1996 of 2019*, abolishing judicial interdiction and establishing formal support agreements (*acuerdos de apoyo*) for adults with psychosocial disabilities.
+- 2019 CE: Scottish Government establishes the independent *Scottish Mental Health Law Review* chaired by John Scott to align domestic compulsion law with human-rights treaties.
+- 2019 CE: Australian Royal Commission into Victoria's Mental Health System releases its interim report declaring Victoria's hospital-centered system broken and recommending a new mental-health levy.
+- 2019 CE: U.S. Department of Veterans Affairs implements the *MISSION Act*, widening veteran eligibility for community-network psychotherapy and psychiatry appointments.
+- 2019 CE: French Ministry of Health creates the national *Délégué ministériel à la santé mentale et à la psychiatrie* post to coordinate hospital staffing and suicide-prevention hotlines.
+- 2019 CE: U.S. states including New York, Colorado, and Maine enact conversion-practice bans for minors alongside expanded state parity audit laws.
+- 2019 CE: South African National Department of Health approves the *National Mental Health Policy Framework* implementation recovery plan following the *Life Esidimeni* inquest.
+- 2019 CE: Canadian federal government launches the *Canadian Pain Task Force* to balance opioid-prescribing caution against abrupt tapering harm in chronic-pain patients.
+- 2019 CE: U.S. Food and Drug Administration issues safety communications warning clinicians against rapid discontinuation of prescribed opioids in physically dependent patients.
+- 2019 CE: Mexican Secretariat of Health initiates restructuring merging federal psychiatric hospitals, addiction commissions, and community mental-health centers into one primary-care directorate.
+- 2019 CE: Japanese Ministry of Health, Labour and Welfare publishes national survey and municipal outreach guidelines supporting socially withdrawn residents (*hikikomori*) across prefectures.
+- 2019 CE: European Union adopts the *Directive on Work-Life Balance for Parents and Carers*, expanding statutory carer and parental leave across member states.
+- 26-02-2020: German Federal Constitutional Court strikes down Section 217 of the Criminal Code barring commercial assisted-suicide services, affirming a constitutional right to self-determined death across health conditions.
+- 03-2020: U.S. Drug Enforcement Administration and Department of Health and Human Services invoke *COVID-19* public-health emergency waivers suspending in-person exam rules under the *Ryan Haight Act* for controlled-substance teleprescribing including buprenorphine.
+- 03-2020: U.S. Centers for Medicare & Medicaid Services waives geographic and originating-site restrictions, authorizing Medicare reimbursement for home-based video and audio-only psychotherapy nationwide.
+- 27-03-2020: U.S. President Donald Trump signs the *CARES Act*, injecting emergency funding into *SAMHSA* crisis grants, *CCBHC* expansion, and temporarily aligning *42 CFR Part 2* addiction-record rules closer to *HIPAA*.
+- 2020 CE: Australian federal government doubles subsidized *Better Access* Medicare psychology sessions from ten to twenty per calendar year in response to pandemic isolation and bushfire trauma.
+- 2020 CE: Irish Department of Health publishes *Sharing the Vision*, replacing *A Vision for Change* with a ten-year national policy covering prevention, digital counseling, and specialist teams.
+- 17-10-2020: U.S. President Donald Trump signs the *National Suicide Hotline Designation Act of 2020*, designating *988* as the universal three-digit dialing code for the National Suicide Prevention Lifeline and authorizing state telecom fees.
+- 03-11-2020: Oregon voters pass *Measure 110* (*Drug Addiction Treatment and Recovery Act*), decriminalizing personal possession of small amounts of illicit drugs into a civil citation and routing cannabis tax revenue to recovery centers.
+- 03-11-2020: Oregon voters pass *Measure 109* (*Oregon Psilocybin Services Act*), creating the first U.S. state regulatory framework for licensed facilitator-supervised psilocybin service centers.
+- 2020 CE: Finnish Government adopts the *National Mental Health Strategy and Programme for Suicide Prevention 2020–2030*, embedding mental-health impact reviews across public ministries.
+- 2020 CE: German statutory health insurers begin reimbursing the first approved prescription digital mental-health applications (*DiGA*) for depression, anxiety, and insomnia upon physician or therapist prescription.
+- 2020 CE: U.S. Congress enacts the *Consolidated Appropriations Act, 2021*, requiring health plans to perform and submit written comparative analyses proving *MHPAEA* parity on prior authorization and network rules.
+- 2020 CE: British NHS trusts deploy urgent twenty-four-hour local mental-health crisis telephone lines across every area of England ahead of schedule during pandemic lockdowns.
+- 2020 CE: Canadian federal government launches the free *Wellness Together Canada* national online portal supplying self-guided modules, peer coaching, and phone counseling nationwide.
+- 2020 CE: French Ministry of Health launches emergency reimbursement pilots (*PsyEnfantAdo*) covering ten fee-free sessions with private psychologists for youths aged three through seventeen.
+- 2020 CE: Spanish Ministry of Health updates national suicide-prevention planning and funds regional crisis hotlines amid pandemic distress.
+- 2020 CE: New Zealand health districts deploy initial *Access and Choice* health-improvement practitioners directly inside general-practice clinics under *Wellbeing Budget* appropriations.
+- 2020 CE: U.S. Substance Abuse and Mental Health Services Administration authorizes take-home methadone doses of fourteen to twenty-eight days for stable opioid-treatment-program patients during pandemic emergencies.
+- 2020 CE: World Health Organization launches global guidance on maintaining essential mental, neurological, and substance-use services alongside remote psychosocial triage during emergencies.
+- 2020 CE: U.S. federal courts and state corrections departments expand compassionate-release and jail-diversion orders reducing crowded detention exposure for medically vulnerable and mentally ill inmates.
+- 01-01-2021: U.S. federal *Consolidated Appropriations Act, 2021* provisions take effect, requiring commercial health plans to prepare written *MHPAEA* comparative analyses on non-quantitative treatment limits for federal and state audit.
+- 01-01-2021: U.S. Medicare permanent telehealth expansion rules take effect for behavioral-health visits delivered to patients in their homes, subject to periodic in-person visit rules later delayed by Congress.
+- 01-01-2021: California implements *Senate Bill 855*, requiring commercial health plans and insurers to cover medically necessary treatment of all *DSM* and *ICD* mental-health and substance-use disorders under uniform clinical criteria.
+- 13-01-2021: British Department of Health and Social Care publishes *Reforming the Mental Health Act*, proposing higher detention thresholds, statutory care-and-treatment plans, and replacement of nearest relatives with nominated persons.
+- 01-02-2021: Oregon brings *Measure 110* into statewide operation, converting personal possession of small quantities of controlled substances into a Class E violation waived upon completing a health assessment call.
+- 02-03-2021: Royal Commission into Victoria's Mental Health System submits its final report in Melbourne recommending sixty-five reforms, closure of legacy acute units, and a dedicated payroll levy funding local hubs.
+- 11-03-2021: U.S. President Joe Biden signs the *American Rescue Plan Act of 2021*, appropriating nearly four billion dollars for *SAMHSA* block grants and *CCBHCs* alongside an eighty-five percent Medicaid matching rate for mobile crisis teams.
+- 17-03-2021: Canadian Parliament enacts *Bill C-7*, amending medical-assistance-in-dying law to drop the reasonably foreseeable death requirement while placing a two-year sunset exclusion on sole mental-illness eligibility.
+- 25-03-2021: Spanish Parliament enacts *Organic Law 3/2021* regulating euthanasia and assisted suicide for competent adults experiencing serious, chronic, and incapacitating suffering under regional guarantee commissions.
+- 2021 CE: Victorian Parliament enacts the *Mental Health and Wellbeing Levy* payroll surcharge on large employers to raise dedicated annual revenues for community mental-health hubs across Victoria, Australia.
+- 2021 CE: U.S. Department of Health and Human Services issues *Practice Guidelines for the Administration of Buprenorphine for Treating Opioid Use Disorder*, exempting eligible prescribers treating up to thirty patients from extra training-hour hurdles.
+- 2021 CE: U.S. Centers for Medicare & Medicaid Services approves state Medicaid amendments adding qualifying twenty-four-hour community mobile crisis intervention teams under the *American Rescue Plan Act*.
+- 2021 CE: British Department for Education and NHS England expand school-based *Mental Health Support Teams* covering roughly a quarter of pupils in England alongside senior mental-health lead grants.
+- 2021 CE: U.S. Department of Veterans Affairs implements *Commander John Scott Hannon Veterans Mental Health Care Improvement Act* (*STAFF* Sergeant Parker Gordon Fox) suicide-prevention grant rules funding local community groups.
+- 2021 CE: Canadian federal government announces funding for national mental-health service standards developed with the *Standards Council of Canada* and *Health Standards Organization*.
+- 2021 CE: Australian federal budget commits 2.3 billion Australian dollars to the *National Mental Health and Suicide Prevention Plan*, funding adult *Head to Health* clinics and universal aftercare after hospital suicide presentations.
+- 2021 CE: New Zealand Health Minister Andrew Little commissions repeal and replacement drafting for the *Mental Health (Compulsory Assessment and Treatment) Act 1992* to align compulsion rules with human-rights norms.
+- 2021 CE: U.S. Substance Abuse and Mental Health Services Administration awards initial state planning grants preparing telecom routing and call-center staffing for the July 2022 *988* launch.
+- 2021 CE: Dutch health ministry publishes *Zorgprestatiemodel* payment-reform regulations (effective 2022) replacing complex bundled diagnostic codes with transparent session-by-session mental-health billing.
+- 2021 CE: German Federal Joint Committee (*G-BA*) implements revised *Personalausstattung Psychiatrie und Psychosomatik* (*PPP-RL*) minimum ward-staffing ratios across inpatient psychiatric hospitals.
+- 2021 CE: Finnish Parliament passes the *Wellbeing Services Counties* (*hyvinvointialue*) reform transferring municipal mental-health, addiction, and hospital budgets to twenty-one regional counties.
+- 2021 CE: Swedish Government assigns the Public Health Agency and National Board of Health and Welfare to draft a ten-year cross-ministry national strategy on mental health and suicide prevention.
+- 2021 CE: Norwegian Parliament adopts national escalation audits reviewing municipal housing, youth low-threshold clinics, and wait-time targets across regional health trusts.
+- 2021 CE: Irish Department of Health establishes the *Sharing the Vision* National Implementation and Monitoring Committee tracking community-team expansion and digital counseling referrals.
+- 2021 CE: Scottish Government publishes its *Mental Health Transition and Recovery Plan* funding community well-being funds and distress brief intervention hubs across NHS boards.
+- 2021 CE: Welsh Government updates its *Together for Mental Health* delivery plan expanding *111 press 2* urgent mental-health telephone access across health boards.
+- 2021 CE: U.S. Department of Justice issues renewed *Olmstead* enforcement notices directing states to expand mobile crisis and supported housing rather than relying on emergency rooms and jails.
+- 2021 CE: U.S. Department of Labor, Health and Human Services, and Treasury initiate formal audits demanding written *MHPAEA* comparative analyses from commercial insurers and third-party administrators.
+- 2021 CE: U.S. Congress expands *Loan Repayment Program* awards inside the *National Health Service Corps* targeting addiction and behavioral-health clinicians in rural and shortage counties.
+- 2021 CE: California enacts the *Children and Youth Behavioral Health Initiative* committing over four billion dollars to school-linked counseling, virtual coaching apps, and crisis triage.
+- 2021 CE: Washington State Legislature enacts *House Bill 1477*, imposing a monthly telecom line fee to fund regional crisis call centers and mobile rapid-response teams ahead of *988*.
+- 2021 CE: Virginia, Nevada, and Colorado enact state *988* implementation statutes establishing dedicated crisis-trust funds and mobile response standards.
+- 2021 CE: U.S. Food and Drug Administration grants emergency-use and digital-health regulatory guidance streamlining low-risk computerized behavioral-health apps during pandemic shortages.
+- 2021 CE: U.S. Drug Enforcement Administration authorizes mobile narcotic-treatment vans allowing licensed opioid-treatment programs to dispense methadone directly in rural and unhoused communities.
+- 2021 CE: British Columbia provincial government petitions Health Canada for a federal *Controlled Drugs and Substances Act* exemption decriminalizing small personal quantities of opioids, cocaine, methamphetamine, and MDMA.
+- 2021 CE: Portuguese Directorate-General for Intervention on Addictive Behaviours and Dependencies (*SICAD*) marks twenty years of *Law 30/2000* while reviewing municipal funding for outreach teams.
+- 2021 CE: Colombian Ministry of Health issues operational rules implementing *Law 1996* supported decision-making agreements through public notaries and conciliation centers.
+- 2021 CE: Peruvian Ministry of Health expands *Centros de Salud Mental Comunitaria* past two hundred neighborhood clinics replacing inpatient asylum beds under *Legislative Decree No. 1384* reforms.
+- 2021 CE: Indian Ministry of Health and Family Welfare drafts budget plans for *Tele-MANAS* toll-free twenty-four-hour multilingual tele-mental-health hubs across states and union territories.
+- 2021 CE: South African National Department of Health convenes provincial audits enforcing licensing and human-rights inspection standards across residential mental-health NGOs.
+- 2021 CE: French President Emmanuel Macron convenes the *Assises de la santé mentale et de la psychiatrie* in Paris, announcing reimbursement of eight psychologist visits (*MonPsy*) and hundreds of new public-sector posts.
+- 01-10-2021: France launches the free, confidential national suicide-prevention telephone number *3114* staffed round the clock by trained nurses and psychologists inside regional hospital hubs.
+- 19-10-2021: American Academy of Pediatrics, American Academy of Child and Adolescent Psychiatry, and Children's Hospital Association declare a national state of emergency in children's mental health in the United States.
+- 15-11-2021: U.S. President Joe Biden signs the *Infrastructure Investment and Jobs Act*, expanding rural broadband subsidies supporting home video psychotherapy in underserved counties.
+- 07-12-2021: U.S. Surgeon General Vivek H. Murthy issues the advisory *Protecting Youth Mental Health*, calling for school screening, social-media safety rules, and expanded crisis-line staffing.
+- 2021 CE: U.S. Department of Health and Human Services releases its *Overdose Prevention Strategy* uniting primary prevention, harm reduction including fentanyl test strips, evidence-based treatment, and recovery support.
+- 2021 CE: U.S. Substance Abuse and Mental Health Services Administration authorizes federal grant recipients to purchase fentanyl test strips to prevent fatal synthetic-opioid overdoses.
+- 2021 CE: U.S. Centers for Medicare & Medicaid Services finalizes Physician Fee Schedule rules allowing permanent Medicare payment for audio-only mental-health visits when video is unavailable or declined.
+- 2021 CE: U.S. Federal Communications Commission adopts rules requiring telecom carriers to route calls and text messages dialed to *988* directly to the National Suicide Prevention Lifeline by mid-2022.
+- 2021 CE: California enacts *Senate Bill 221*, requiring health plans to provide follow-up non-urgent mental-health and substance-use appointments within ten business days of a prior visit.
+- 2021 CE: Illinois enacts the *Mental Health Early Action on Campus Act* follow-on appropriations expanding peer support and counseling access across public colleges and universities.
+- 2021 CE: New York State enacts statutory staffing and crisis-stabilization center licensing rules funding twenty-four-hour walk-in alternatives to hospital emergency rooms.
+- 2021 CE: Texas Legislature authorizes expansion of regional *Texas Child Mental Health Care Consortium* telepsychiatry consultations linking pediatricians directly to academic child psychiatrists.
+- 2021 CE: Canadian federal government appoints Carolyn Bennett as Canada's first dedicated Minister of Mental Health and Addictions inside the federal Cabinet.
+- 2021 CE: Canadian Radio-television and Telecommunications Commission opens public regulatory proceedings to adopt *9-8-8* as Canada's three-digit suicide-prevention crisis line.
+- 2021 CE: British Parliament Joint Committee on Human Rights and pre-legislative panels review draft *Mental Health Act* reforms addressing disproportionate detention of Black adults under community treatment orders.
+- 2021 CE: British Department for Digital, Culture, Media and Sport publishes the draft *Online Safety Bill* requiring platforms to mitigate self-harm and suicide encouragement content accessible to minors.
+- 2021 CE: European Parliament adopts resolutions calling on the European Commission to propose a comprehensive EU-wide mental-health strategy and recognize work-related psychosocial risks.
+- 2021 CE: World Health Organization Regional Office for Europe launches the *Pan-European Mental Health Coalition* in Brussels uniting ministries, user groups, and researchers on service transformation.
+- 2021 CE: Spanish Ministry of Health approves the updated *Estrategia de Salud Mental 2022–2026* alongside a dedicated national three-digit suicide-prevention helpline (*024*).
+- 2021 CE: Italian Parliament approves national *Bonus Psicologo* subsidy proposals inside budget negotiations to help residents pay private psychotherapy fees amid pandemic waitlists.
+- 2021 CE: German coalition government agreement pledges expansion of statutory psychotherapy seats in rural districts, faster appointment wait times, and regulated adult cannabis legalization.
+- 2021 CE: Belgian federal health ministry invests over 150 million euros annually into *conventionnés* first-line psychological care offering low-copay sessions inside community networks.
+- 2021 CE: Austrian federal ministry launches the *Gesund aus der Krise* initiative funding free outpatient psychotherapy blocks for children, adolescents, and young adults.
+- 2021 CE: Swiss Federal Council approves pilot ordinances authorizing municipal trials of regulated adult cannabis sales paired with health monitoring in Basel, Zurich, and Geneva.
+- 2021 CE: Japanese Cabinet appoints Tetsushi Sakamoto as Japan's first Minister for Loneliness and Isolation to coordinate hotline, housing, and youth outreach across ministries.
+- 2021 CE: South Korean Ministry of Health and Welfare launches its second five-year *Basic Plan for Mental Health* expanding community trauma centers and outpatient copay subsidies.
+- 2021 CE: Singapore Ministry of Health establishes the *Interagency Taskforce on Mental Health and Wellbeing* coordinating school counseling, workplace guidance, and community triage.
+- 2021 CE: Philippine Department of Health expands *Mental Health Act* (*Republic Act No. 11036*) implementation budgets funding essential psychiatric medicines at rural health units.
+- 2021 CE: Kenyan Ministry of Health launches its *Mental Health Action Plan 2021–2025* following task-force findings recommending repeal of punitive attempted-suicide provisions.
+- 2021 CE: Ghanaian Mental Health Authority publishes regulatory instruments enforcing inspection standards across prayer camps and community psychiatric units under *Act 846*.
+- 2021 CE: Brazilian federal and state health councils defend *RAPS* community budgets against federal proposals redirecting public funds toward abstinence-only therapeutic communities.
+- 2021 CE: Argentine Ministry of Health issues national audit targets pressing provinces to complete conversion of remaining standalone psychiatric asylums into general-hospital wards under *Law 26.657*.
+- 2021 CE: Chilean Congress enacts *Law No. 21.331* on the recognition and protection of the rights of persons in mental-health care, restricting involuntary hospitalization and psychosurgery.
+- 2021 CE: Mexican Senate and Chamber of Deputies draft comprehensive *General Health Law* amendments abolishing construction of new psychiatric asylums in favor of community primary care.
+- 2021 CE: U.S. Department of Health and Human Services releases its first joint *Report to Congress* flagging widespread insurer noncompliance with *MHPAEA* parity rules on outpatient network rates and prior authorizations.
+- 2021 CE: U.S. Equal Employment Opportunity Commission issues technical guidance clarifying workplace accommodation obligations for pandemic-related anxiety, depression, and PTSD under the *ADA*.
+- 2021 CE: U.S. Department of Justice opens civil-rights investigations into police crisis response and state psychiatric hospital staffing in multiple jurisdictions.
+- 2021 CE: U.S. state Medicaid agencies expand coverage of doula and perinatal community health workers to address postpartum depression and maternal mortality disparities.
+- 2021 CE: World Health Organization publishes updated *Mental Health Atlas 2020* findings showing global median government spending remained near two percent of total health budgets despite rising need.
+- 2022 CE: U.S. Centers for Medicare & Medicaid Services implements *No Surprises Act* good-faith-estimate rules requiring outpatient psychotherapists to give uninsured and self-pay clients written annual cost estimates ahead of intake.
+- 05-04-2022: France brings the *MonPsy* reimbursement scheme into nationwide operation, covering up to eight annual sessions with partnered private psychologists upon physician referral.
+- 10-05-2022: Spain launches the free, round-the-clock national suicide-prevention telephone helpline *024* (*Línea de atención a la conducta suicida*) operated through the Ministry of Health.
+- 16-05-2022: Mexico publishes *General Health Law* mental-health amendments in the *Diario Oficial de la Federación*, prohibiting construction of new standalone psychiatric asylums and shifting public budgets into community primary care.
+- 25-06-2022: U.S. President Joe Biden signs the *Bipartisan Safer Communities Act*, expanding *Certified Community Behavioral Health Clinics* nationwide and appropriating over one billion dollars for school mental-health staffing and pediatric telehealth.
+- 16-07-2022: United States transitions the National Suicide Prevention Lifeline to the three-digit dialing and texting code *988* across telecom carriers nationwide.
+- 01-09-2022: Victoria, Australia brings the *Mental Health and Wellbeing Act 2022* into statutory planning (effective September 2023), creating local hubs, opt-out non-legal advocacy, and targets to phase out seclusion and restraint.
+- 14-09-2022: California Governor Gavin Newsom signs *Senate Bill 1338* creating the *Community Assistance, Recovery, and Empowerment* (*CARE*) Court pathway authorizing civil petitions for court-ordered treatment plans in untreated schizophrenia-spectrum disorders.
+- 10-10-2022: India's Ministry of Health and Family Welfare launches *Tele-MANAS*, establishing free round-the-clock multilingual tele-mental-health cells linked to district hospitals across states and union territories.
+- 29-12-2022: U.S. President Joe Biden signs the *Consolidated Appropriations Act, 2023*, enacting the *Mainstreaming Addiction Treatment* (*MAT*) *Act* repealing the federal *DATA 2000* X-waiver for buprenorphine and the *MATE Act* mandating eight hours of addiction training for DEA-registered prescribers.
+- 2022 CE: U.S. Centers for Disease Control and Prevention issues its revised *Clinical Practice Guideline for Prescribing Opioids for Pain*, removing rigid dose ceilings and warning against abrupt involuntary tapering.
+- 2022 CE: U.S. Department of Health and Human Services releases the *Roadmap for Behavioral Health Integration*, directing federal grant programs to embed depression, trauma, and addiction care inside primary clinics.
+- 2022 CE: U.S. Substance Abuse and Mental Health Services Administration launches the *988* Spanish-language line and specialized LGBTQI+ youth subnetwork pilot routing callers to affirmed counselors.
+- 2022 CE: U.S. Department of Veterans Affairs expands *COMPACT Act* rulemaking (effective January 2023) covering free emergency suicidal-crisis care for eligible veterans at VA and non-VA hospitals alike.
+- 2022 CE: U.S. Department of Justice reaches *Olmstead* enforcement agreements and civil-rights findings pressing states to replace segregated sheltered workshops and emergency-room boarding with mobile crisis teams.
+- 2022 CE: Australian federal government allows temporary pandemic doubling of *Better Access* Medicare psychology sessions from ten to twenty per year to expire back to ten annual sessions following program evaluation.
+- 2022 CE: Australian federal government establishes the *National Office for Suicide Prevention* to coordinate cross-portfolio data linkage across welfare, housing, and hospital emergency departments.
+- 2022 CE: Health Canada grants British Columbia a three-year *Controlled Drugs and Substances Act* exemption (effective January 2023) removing criminal penalties for personal possession up to 2.5 grams of select illicit drugs.
+- 2022 CE: Canadian Parliament passes temporary extension legislation delaying medical-assistance-in-dying eligibility for persons whose sole underlying medical condition is a mental illness.
+- 2022 CE: British Department of Health and Social Care opens public calls for evidence for a ten-year mental-health plan before folding priorities into England's *Major Conditions Strategy*.
+- 2022 CE: Scottish Government and Convention of Scottish Local Authorities publish joint *Mental Health and Wellbeing Strategy* consultation drafts prioritizing community prevention and distress brief interventions.
+- 2022 CE: Irish Department of Health rolls out text-based crisis service *50808* funding alongside expanded perinatal specialist teams inside maternity hospitals.
+- 2022 CE: Dutch health authorities bring the *Zorgprestatiemodel* payment reform into national operation, billing outpatient mental-health care by exact clinician discipline and session duration.
+- 2022 CE: Belgian federal health ministry expands *conventionnés* primary-care psychology funding, lowering out-of-pocket session fees and waiving copays for children and adolescents.
+- 2022 CE: Italian Ministry of Health opens the first application portal for the national *Bonus Psicologo* voucher reimbursing private psychotherapy sessions for low- and middle-income residents.
+- 2022 CE: German Bundestag enacts statutory guardianship reforms (*Gesetz zur Reform des Vormundschafts- und Betreuungsrechts*, effective January 2023) placing supported decision-making ahead of substitute consent.
+- 2022 CE: Swiss cantons including Basel-Stadt launch regulated adult-use cannabis pilot dispensaries requiring participant health questionnaires and addiction-counseling referrals.
+- 2022 CE: Japanese Diet amends the *Act on Mental Health and Welfare* (effective April 2024), tightening family-consent checks, mandating abuse-reporting duties by hospital staff, and capping involuntary *medical protection* terms.
+- 2022 CE: South Korean Ministry of Health and Welfare expands national insurance reimbursement for psychiatric counseling interviews and regional post-disaster mind-relief buses.
+- 2022 CE: Singapore Ministry of Health launches the *mindline.sg* digital triage portal connecting residents to anonymous self-help tools, emotional-support chats, and community counseling hubs.
+- 2022 CE: New Zealand Health *Te Whatu Ora* assumes unified national hospital and community commissioning, scaling *Access and Choice* health-improvement practitioners inside general practices.
+- 2022 CE: Kenyan Parliament passes the *Mental Health (Amendment) Act 2022*, establishing county mental-health councils, patient consent rules, and quality-assurance inspection duties.
+- 2022 CE: Ghanaian Mental Health Authority publishes national anti-stigma and prayer-camp chaining prohibition directives backed by regional visiting committees.
+- 2022 CE: Brazilian health councils restore federal funding allocations for municipal *CAPS* centers and *Consultório na Rua* street teams following national policy review.
+- 2022 CE: Argentine Ministry of Health creates federal-provincial transition agreements funding assisted apartments to replace remaining chronic asylum pavilions under *Law 26.657*.
+- 2022 CE: Chilean Ministry of Health launches the *Construyendo Salud Mental* plan funding municipal community centers and the national suicide-prevention line **4141*.
+- 2022 CE: World Health Organization and International Labour Organization publish joint *Mental Health at Work* policy briefs urging employers to redesign excessive workloads and shift schedules rather than offering wellness apps alone.
+- 2022 CE: World Health Organization releases *World Mental Health Report: Transforming Mental Health for All*, urging governments to shift budgets out of custodial hospitals into community networks.
+- 2022 CE: U.S. Food and Drug Administration approves over-the-counter regulatory pathways and prepares priority review of nonprescription intranasal naloxone to widen overdose rescue access.
+- 2022 CE: U.S. state legislatures across more than twenty states enact permanent audio-only and home-video telehealth parity laws for licensed counselors, social workers, and psychologists.
+- 01-01-2023: Germany brings its comprehensive guardianship-law reform into force, obligating courts and custodians (*Betreuer*) to follow the adult's documented wishes rather than overriding them under objective welfare standards.
+- 17-01-2023: U.S. Department of Veterans Affairs implements Section 201 of the *COMPACT Act*, covering free emergency inpatient and outpatient crisis care for eligible veterans in acute suicidal crisis regardless of VA enrollment.
+- 31-01-2023: British Columbia launches its three-year federal pilot decriminalizing possession of up to 2.5 grams of opioids, crack and powder cocaine, methamphetamine, and MDMA for adults aged eighteen and older.
+- 03-02-2023: Australia's *Therapeutic Goods Administration* announces rescheduling of psilocybin (for treatment-resistant depression) and MDMA (for PTSD) from Schedule 9 to Schedule 8 effective July 2023 for authorized psychiatrists.
+- 29-03-2023: U.S. Food and Drug Administration approves four-milligram intranasal naloxone (*Narcan*) for over-the-counter nonprescription sale across pharmacies, grocery stores, and vending machines.
+- 02-05-2023: U.S. Surgeon General Vivek H. Murthy issues the advisory *Our Epidemic of Loneliness and Isolation*, framing social disconnection as a population health priority alongside smoking and obesity.
+- 23-05-2023: U.S. Surgeon General Vivek H. Murthy releases *Social Media and Youth Mental Health*, urging federal age-appropriate safety standards and platform risk audits.
+- 07-06-2023: European Commission adopts *A Comprehensive Approach to Mental Health* in Brussels, earmarking 1.23 billion euros across twenty flagship initiatives covering prevention, youth, work, and anti-stigma rules.
+- 27-06-2023: U.S. Drug Enforcement Administration brings *MATE Act* eight-hour substance-use training requirements into force for physicians, nurse practitioners, and physician assistants renewing controlled-substance registrations.
+- 01-07-2023: Australia brings Schedule 8 authorized-prescriber rules for psilocybin and MDMA into force under strict ethics-committee oversight and psychiatrist-only administration protocols.
+- 01-09-2023: Victoria, Australia brings the *Mental Health and Wellbeing Act 2022* into force alongside regional Mental Health and Wellbeing Locals offering walk-in support without referrals.
+- 01-10-2023: First cohort of California counties—including San Francisco, San Diego, Orange, Riverside, Stanislaus, Tuolumne, and Glenn—opens civil *CARE Court* dockets under *Senate Bill 1338*.
+- 12-10-2023: California Governor Gavin Newsom signs *Senate Bill 43*, expanding California's *Lanterman-Petris-Short Act* definition of *grave disability* to include inability to provide personal safety or necessary medical care due to severe substance use disorder.
+- 26-10-2023: British Parliament grants Royal Assent to the *Online Safety Act 2023*, imposing statutory duties on digital platforms to remove illegal suicide and self-harm encouragement content and shield minors from harmful feeds.
+- 30-11-2023: Canada launches the national three-digit *9-8-8 Suicide Crisis Helpline* funded by the Public Health Agency of Canada and coordinated by the Centre for Addiction and Mental Health in English and French.
+- 2023 CE: U.S. federal departments of Labor, Health and Human Services, and Treasury issue proposed *MHPAEA* parity rules requiring health plans to evaluate network adequacy and provider reimbursement rates alongside prior authorization.
+- 2023 CE: U.S. Department of Health and Human Services launches nationwide *988* videophone access in American Sign Language for deaf and hard-of-hearing callers.
+- 2023 CE: U.S. Centers for Medicare & Medicaid Services approves Medicare billing codes (effective January 2024) allowing licensed marriage and family therapists and mental-health counselors to bill Medicare directly for the first time.
+- 2023 CE: U.S. Substance Abuse and Mental Health Services Administration issues updated *42 CFR Part 2* rulemaking drafts aligning substance-use treatment consent workflows closer to *HIPAA* while barring prosecutorial use without court orders.
+- 2023 CE: U.S. Drug Enforcement Administration extends temporary pandemic telemedicine flexibilities allowing clinicians to prescribe buprenorphine and controlled psychiatric medications via video without an initial in-person exam.
+- 2023 CE: Oregon opens its first state-licensed psilocybin service centers under *Measure 109*, operating non-medical facilitated sessions without requiring a psychiatric diagnosis.
+- 2023 CE: Colorado regulators draft implementing rules for the *Natural Medicine Health Act* approved by voters to license regulated healing centers and facilitator training.
+- 2023 CE: New York State enacts commercial-insurance network and reimbursement rules expanding outpatient crisis-stabilization centers and school-based mental-health satellite clinics.
+- 2023 CE: Illinois enacts the *Healthcare Protection Act* drafting packages targeting step-therapy and prior-authorization hurdles across inpatient and outpatient behavioral health.
+- 2023 CE: Scottish Government publishes its finalized *Mental Health and Wellbeing Strategy* alongside the *Independent Scottish Mental Health Law Review* report calling for human-rights reform of compulsory detention.
+- 2023 CE: British Government publishes England's *Suicide Prevention Strategy 2023–2028*, setting five-year targets across online safety, middle-aged men, self-harm aftercare, and rail/bridge barriers.
+- 2023 CE: Irish Department of Health brings provisions of the *Assisted Decision-Making (Capacity) Act 2015* into operation, launching the *Decision Support Service* and abolishing Victorian wardship.
+- 2023 CE: French health ministry expands *MonPsy* session reimbursement discussions after low psychologist participation driven by capped session fees.
+- 2023 CE: Italian Parliament makes the *Bonus Psicologo* psychotherapy subsidy permanent in national budget law while raising the per-person voucher ceiling for lower-income households.
+- 2023 CE: Spanish Ministry of Health funds autonomous-community psychologist hires inside primary-care health centers to shorten multi-month specialist waitlists.
+- 2023 CE: Finnish *Wellbeing Services Counties* assume operational responsibility for integrated municipal mental-health, addiction, and hospital psychiatric services nationwide.
+- 2023 CE: Swedish Government receives draft proposals for a ten-year cross-ministry national mental-health and suicide-prevention strategy uniting schools, labor offices, and clinics.
+- 2023 CE: Norwegian Parliament approves the ten-year *Escalation Plan for Mental Health 2023–2033*, earmarking three billion kroner in cumulative growth for youth drop-in care and severe illness teams.
+- 2023 CE: Singapore Ministry of Health launches the *National Mental Health and Well-Being Strategy*, introducing a tiered-care model and mandatory workplace mental-well-being guidelines.
+- 2023 CE: Japanese Diet enacts the *Loneliness and Isolation Countermeasures Promotion Act* (effective April 2024), creating permanent statutory regional councils coordinating outreach to isolated residents.
+- 2023 CE: South Korean Presidential Committee on Mental Health Policy Innovation announces plans expanding subsidized national psychological-counseling vouchers toward one million residents by 2027.
+- 2023 CE: Brazilian Ministry of Health creates the dedicated *Departamento de Saúde Mental, Álcool e Outras Drogas* to rebuild municipal *CAPS* financing and residential deinstitutionalization teams.
+- 2023 CE: Chilean Ministry of Health brings the national suicide-prevention line **4141* into round-the-clock operation integrated with primary-care follow-up referrals.
+- 2023 CE: Pakistani Parliament enacts repeal of Section 325 of the Pakistan Penal Code, decriminalizing attempted suicide and shifting crisis cases toward medical care.
+- 2023 CE: Ghana's Parliament passes *Criminal Offences (Amendment)* legislation repealing criminal penalties for attempted suicide nationwide.
+- 01-01-2024: U.S. Centers for Medicare & Medicaid Services activates direct Medicare Part B billing for licensed marriage and family therapists and licensed mental health counselors nationwide.
+- 02-02-2024: U.S. Substance Abuse and Mental Health Services Administration publishes its final *42 CFR Part 8* rule making pandemic take-home methadone flexibilities permanent and allowing audio-visual initiation of buprenorphine inside opioid treatment programs.
+- 16-02-2024: U.S. Department of Health and Human Services issues final *42 CFR Part 2* regulations allowing single patient consent for future treatment, payment, and healthcare operations while strengthening bans on prosecutorial use.
+- 29-02-2024: Canadian Parliament enacts *Bill C-62*, postponing medical-assistance-in-dying eligibility for persons whose sole underlying medical condition is a mental illness until March 2027.
+- 01-04-2024: Japan brings both its *Loneliness and Isolation Countermeasures Promotion Act* and revised *Act on Mental Health and Welfare* into nationwide operation, enforcing hospital abuse-reporting duties and capped involuntary terms.
+- 07-05-2024: Health Canada approves British Columbia's request to amend its *Controlled Drugs and Substances Act* exemption, re-criminalizing illicit drug possession in public spaces including hospitals, parks, and transit while keeping private-residence exemptions.
+- 15-06-2024: France upgrades *MonPsy* into *Mon Soutien Psy*, raising reimbursed private psychologist sessions from eight to twelve per year, lifting per-session fee caps to fifty euros, and allowing direct access without a physician referral.
+- 01-07-2024: South Korea launches its *National Mind Investment Support Project*, subsidizing eight professional psychological-counseling sessions for adults flagged with depression, anxiety, or post-disaster distress.
+- 01-09-2024: Oregon brings *House Bill 4002* into statewide force, repealing *Measure 110* decriminalization by restoring misdemeanor penalties for personal drug possession alongside optional county deflection pathways.
+- 09-09-2024: U.S. departments of Labor, Health and Human Services, and Treasury issue final *MHPAEA* parity rules requiring commercial health plans to evaluate network composition, out-of-network reimbursement, and prior authorization for parity compliance.
+- 17-10-2024: U.S. Federal Communications Commission adopts wireless *georouting* rules directing carriers to route *988* voice calls to local crisis centers based on physical tower location rather than phone area code.
+- 06-11-2024: British Government introduces the *Mental Health Bill* in the House of Lords to overhaul the *Mental Health Act 1983*, narrowing detention criteria, ending routine placement of autistic and learning-disabled people without co-occurring mental illness, and replacing nearest relatives with nominated persons.
+- 29-11-2024: Australian Parliament passes the *Online Safety Amendment (Social Media Minimum Age) Act 2024*, barring children under age sixteen from holding accounts on major social-media platforms following a twelve-month compliance window.
+- 01-12-2024: Remaining California counties bring civil *CARE Court* dockets into statewide operation under *Senate Bill 1338*, completing phased rollout across all fifty-eight counties.
+- 2024 CE: U.S. Drug Enforcement Administration and Department of Health and Human Services issue a third temporary rule extending pandemic telemedicine flexibilities for controlled psychiatric and buprenorphine prescribing through December 2025.
+- 2024 CE: U.S. Department of Health and Human Services publishes final *Section 504 of the Rehabilitation Act* disability rules strengthening *Olmstead* integration mandates and barring discriminatory medical-rationing formulas against people with psychiatric disabilities.
+- 2024 CE: U.S. Centers for Medicare & Medicaid Services approves *Section 1115* Medicaid reentry waivers across additional states authorizing behavioral-health and addiction medications up to ninety days before jail or prison release.
+- 2024 CE: U.S. Congress reauthorizes funding expanding *Certified Community Behavioral Health Clinics* across additional demonstration states under prospective Medicaid payment rates.
+- 2024 CE: U.S. Surgeon General Vivek H. Murthy issues the advisory *Parents Under Pressure*, highlighting caregiver chronic stress and calling for paid family leave and accessible community childcare.
+- 2024 CE: U.S. state legislatures including Illinois enact *Healthcare Protection Act* bans prohibiting prior authorization for inpatient adult and youth psychiatric hospital admissions in state-regulated plans.
+- 2024 CE: Colorado state regulators begin issuing facilitator and healing-center license applications under the *Natural Medicine Health Act* governing supervised psilocybin sessions.
+- 2024 CE: Massachusetts voters reject *Question 4*, declining to legalize regulated natural-psychedelic possession and supervised healing centers statewide.
+- 2024 CE: German Bundestag enacts the *Cannabisgesetz* (*CanG*), legalizing limited adult possession and nonprofit cultivation associations alongside mandatory youth-prevention officers and school buffer zones.
+- 2024 CE: British Department for Education expands school *Mental Health Support Teams* past forty percent of pupils in England while piloting open-access *Young Futures* drop-in hubs.
+- 2024 CE: Scottish Government publishes draft consultation bills following the *Independent Scottish Mental Health Law Review* to embed supported decision-making across compulsory orders.
+- 2024 CE: Irish Government approves drafting heads of the *Mental Health Bill 2024* to replace the *Mental Health Act 2001* with capacity-based admission safeguards and regulation of all community residences.
+- 2024 CE: Dutch health ministry and insurers implement *Integraal Zorgakkoord* agreements pairing exploratory pre-intake consultations with general-practice triage to shorten specialist psychotherapy waitlists.
+- 2024 CE: Belgian federal health ministry waives out-of-pocket fees for first-line *conventionnés* psychological care for all residents under age twenty-four nationwide.
+- 2024 CE: Swedish Government adopts its ten-year national strategy *It's About Life* (*Det handlar om livet*) coordinating suicide prevention, school support, and labor-market inclusion across twenty-six agencies.
+- 2024 CE: New Zealand Government introduces the *Mental Health Bill* in Wellington to repeal and replace the *Mental Health (Compulsory Assessment and Treatment) Act 1992* with supported decision-making principles.
+- 2024 CE: Australian federal government launches free walk-in *Medicare Mental Health Centres* upgrading adult community hubs without requiring a referral or appointment.
+- 2024 CE: India's Ministry of Health and Family Welfare launches the *Tele-MANAS* mobile application and video-consultation tier expanding toll-free crisis and counseling access beyond voice calls.
+- 2024 CE: Singapore Ministry of Health publishes the *Tripartite Guidelines on Flexible Work Arrangement Requests*, requiring employers to formally review remote and staggered-hour requests tied to caregiving and well-being.
+- 2024 CE: Brazilian Ministry of Health issues updated financing rules expanding twenty-four-hour *CAPS III* crisis beds and residential therapeutic services across underserved northern and northeastern states.
+- 2024 CE: Mexican federal health authorities integrate national addiction and mental-health commissions into the unified *CONASAMA* agency overseeing primary-care clinics under the 2022 asylum-closure law.
+- 2024 CE: Chilean Congress advances comprehensive mental-health bill debates tying municipal primary-care budgets to guaranteed wait-time ceilings for depression and anxiety.
+- 2024 CE: Kenyan High Court and parliamentary committees review petitions challenging Section 226 of the Penal Code criminalizing attempted suicide as unconstitutional discrimination against health conditions.
+- 2024 CE: World Health Organization publishes updated *mhGAP* third-edition policy briefs urging ministries to integrate brief psychological interventions inside noncommunicable-disease and maternal clinics.
+- 2024 CE: U.S. Federal Trade Commission enforces *Health Breach Notification Rule* amendments requiring consumer mental-health and therapy apps to notify users and regulators after unauthorized ad-tech data sharing.
+- 2024 CE: European Union brings the *Artificial Intelligence Act* into force in Brussels, classifying emotion-recognition tools in workplaces and schools as prohibited practices and regulating high-risk clinical AI triage systems.
+- 09-01-2025: Kenyan High Court rules Section 226 of the Penal Code unconstitutional in Nairobi, striking down criminal prosecution of attempted suicide as violating equality and dignity rights.
+- 2025 CE: U.S. Drug Enforcement Administration issues proposed special-registration rules for controlled-substance telemedicine prescribing while extending temporary pandemic flexibilities through the end of 2025.
+- 2025 CE: Utah enacts *House Bill 452* governing mental-health chatbots, barring developers from selling user disclosures for targeted ads and mandating clear disclosures that automated systems are not human clinicians.
+- 2025 CE: Nevada enacts *Assembly Bill 406* prohibiting artificial-intelligence systems from representing themselves as licensed mental-health providers or offering standalone professional therapy services.
+- 17-07-2025: U.S. Substance Abuse and Mental Health Services Administration terminates the specialized *988* *Press 3* LGBTQI+ youth subnetwork routing line, folding callers back into general *988* crisis queues.
+- 01-08-2025: Illinois enacts the *Wellness and Oversight for Psychological Resources Act* (*House Bill 1806*), prohibiting AI systems from independently making therapeutic decisions or delivering psychotherapy without a licensed clinician.
+- 2025 CE: U.S. departments of Labor, Health and Human Services, and Treasury announce enforcement pauses and reconsideration rulemaking on select 2024 *MHPAEA* final-rule provisions following federal court litigation by employer groups.
+- 2025 CE: U.S. federal agencies execute workforce reductions and reorganization proposals across *SAMHSA* and federal behavioral-health grant offices alongside congressional debates over Medicaid financing.
+- 2025 CE: California implements expanded *Senate Bill 43* grave-disability rules across remaining counties alongside *Proposition 1* bond funds financing locked and unlocked behavioral-health treatment beds and veteran housing.
+- 2025 CE: Colorado issues its first state licenses for natural-medicine healing centers and clinical facilitators under the *Natural Medicine Health Act*.
+- 2025 CE: British Office of Communications (*Ofcom*) brings *Online Safety Act 2023* illegal-harms and child-safety codes into enforcement, requiring platforms to suppress suicide and self-harm algorithms for minors.
+- 18-12-2025: British Parliament grants Royal Assent to the *Mental Health Act 2025* reforming England and Wales compulsion law, raising detention thresholds, introducing statutory care-and-treatment plans, and limiting Community Treatment Orders.
+- 10-12-2025: Australia brings its statutory under-sixteen social-media account ban into nationwide operation across major platforms following age-assurance trials.
+- 2025 CE: U.S. Drug Enforcement Administration and Department of Health and Human Services issue a fourth temporary extension preserving pandemic telemedicine prescribing flexibilities for buprenorphine and controlled psychiatric medications into 2026.
+- 2025 CE: U.S. state legislatures across more than twenty states enact bell-to-bell school smartphone restrictions citing adolescent attention, cyberbullying, and classroom anxiety metrics.
+- 2025 CE: New York State enacts statewide *distraction-free schools* smartphone-ban rules paired with expanded youth outpatient clinic grants.
+- 2025 CE: U.S. Department of Justice and federal courts maintain existing *Olmstead* consent decrees requiring state investments in mobile crisis teams and supported apartments over state-hospital beds.
+- 2025 CE: U.S. Food and Drug Administration convenes Digital Health Advisory Committee reviews examining safety guardrails, crisis-escalation rules, and clinical-trial standards for generative-AI mental-health software.
+- 2025 CE: Canadian federal and provincial health ministries expand *Integrated Youth Services* walk-in hubs (*Foundry*, *Youth Wellness Hubs Ontario*, and *Aire ouverte*) offering single-door counseling and peer support.
+- 2025 CE: British Columbia health authorities prepare evaluation reports ahead of the scheduled expiry of the province's three-year federal personal-possession decriminalization pilot.
+- 2025 CE: Scottish Government introduces updated mental-health reform consultations aligning incapacity, guardianship, and compulsion law into unified human-rights legislation.
+- 2025 CE: Irish Oireachtas advances committee amendments on the *Mental Health Bill* extending Mental Health Commission inspection powers to community residential hostels.
+- 2025 CE: French Ministry of Health designates mental health as France's *Grande Cause Nationale 2025*, funding public anti-stigma campaigns, *3114* staffing, and expanded *Mon Soutien Psy* uptake.
+- 2025 CE: German statutory health insurers expand reimbursement listings for prescription digital mental-health applications (*DiGA*) while debating rural psychotherapy licensing quotas.
+- 2025 CE: Italian Ministry of Health issues renewed annual *Bonus Psicologo* subsidy rounds amid demand far exceeding appropriated budget ceilings.
+- 2025 CE: Spanish Ministry of Health approves its *Action Plan for Mental Health 2025–2027* and dedicated suicide-prevention action plan funding primary-care psychologists and youth lines.
+- 2025 CE: European Commission publishes implementation updates on its *Comprehensive Approach to Mental Health* tracking cross-border anti-stigma, workplace psychosocial, and youth digital-safety initiatives.
+- 2025 CE: Swiss municipal cannabis pilot studies in Zurich, Basel, Bern, and Geneva publish interim public-health monitoring data tracking regulated access alongside counseling referrals.
+- 2025 CE: Finnish *Wellbeing Services Counties* implement statutory *therapy guarantee* (*terapiatakuu*, effective May 2025) requiring public primary services to begin brief psychosocial care for children and youths under age twenty-three within twenty-eight days.
+- 2025 CE: Norwegian Directorate of Health publishes mid-term audits of the *Escalation Plan for Mental Health 2023–2033* monitoring municipal low-threshold youth teams and acute bed capacity.
+- 2025 CE: Japanese Ministry of Health, Labour and Welfare expands municipal *hikikomori* support stations and anonymous chat hotlines under statutory loneliness-countermeasure councils.
+- 2025 CE: South Korean Ministry of Health and Welfare expands *National Mind Investment Support Project* counseling vouchers alongside mandatory workplace suicide-gatekeeper education.
+- 2025 CE: Singapore Ministry of Health launches *national mindline 1771* integrating twenty-four-hour voice and text triage with community tiered-care referrals.
+- 2025 CE: India's Ministry of Health and Family Welfare reports millions of cumulative calls handled through *Tele-MANAS* hubs across thirty-six states and union territories in twenty languages.
+- 2025 CE: South African National Department of Health deploys updated NGO licensing inspection audits and community mental-health guidelines implementing *Life Esidimeni* arbitration mandates.
+- 2025 CE: Ghana's Mental Health Authority and civil-society partners expand community-based psychiatric nursing units replacing chained prayer-camp placements following suicide decriminalization.
+- 2025 CE: Brazilian Ministry of Health expands *RAPS* funding allocations for municipal *CAPS* teams, residential therapeutic homes, and harm-reduction street clinics.
+- 2025 CE: Peruvian and Colombian health ministries audit notary and community-clinic uptake of supported decision-making agreements replacing plenary guardianship.
+- 2025 CE: World Health Organization releases updated *Mental Health Atlas* and rights-based legislative guidance benchmarking national spending shares, community bed shifts, and suicide-prevention laws.
+- 2025 CE: International licensing authorities across North America, Europe, and Oceania coordinate regulatory advisories requiring explicit informed consent before clinicians use AI scribing or automated triage tools with therapy patients.
+- 01-01-2026: California brings *Senate Bill 243* into statewide operation, requiring companion-chatbot operators to disclose non-human status, block self-harm encouragement, display crisis-line referrals during suicidal ideation, and send break reminders to minors.
+- 01-01-2026: U.S. state companion-chatbot and AI-therapy oversight rules take effect across New York and neighboring jurisdictions, mandating clear automated-system disclosures and crisis-routing protocols during user distress.
+- 31-01-2026: British Columbia's three-year federal *Controlled Drugs and Substances Act* pilot decriminalizing personal possession of small drug amounts reaches its scheduled expiry without renewal, returning province-wide possession rules to federal criminal statutes.
+- 2026 CE: U.S. Drug Enforcement Administration and Department of Health and Human Services maintain extended telemedicine prescribing flexibilities for buprenorphine and controlled psychiatric medications throughout the calendar year while finalizing permanent special-registration rules.
+- 2026 CE: U.S. departments of Labor, Health and Human Services, and Treasury conduct reconsideration rulemaking on contested provisions of the 2024 *MHPAEA* parity regulations while continuing statutory audits of non-quantitative treatment limits.
+- 2026 CE: Illinois, Nevada, and Utah licensing authorities enforce statutory bans prohibiting standalone artificial-intelligence systems from advertising or practicing licensed psychotherapy without human clinician oversight.
+- 2026 CE: Additional U.S. state legislatures introduce and enact disclosure, data-privacy, and minor-safety bills restricting consumer chatbots from simulating licensed clinical diagnoses or discouraging contact with human therapists.
+- 2026 CE: U.S. Food and Drug Administration advances lifecycle-oversight frameworks for adaptive healthcare and mental-health AI software, shifting regulatory review from one-time premarket clearance to ongoing post-deployment monitoring.
+- 2026 CE: U.S. Centers for Medicare & Medicaid Services administers permanent home-based video and audio-only Medicare behavioral-health telehealth coverage alongside congressional extensions postponing mandatory in-person visit intervals.
+- 2026 CE: State Medicaid agencies expand *Section 1115* justice-involved reentry demonstrations authorizing behavioral-health screening, naloxone, and addiction medications up to ninety days prior to jail or prison release.
+- 2026 CE: California counties operate expanded *Senate Bill 43* grave-disability commitment criteria alongside *Proposition 1* bond-funded construction of residential treatment beds, crisis stabilization units, and veteran supportive housing.
+- 2026 CE: California counties submit annual *CARE Court* docket metrics tracking civil petitions, voluntary service agreements, housing linkages, and graduation rates under *Senate Bill 1338*.
+- 2026 CE: U.S. states operating *988* telecom-fee trust funds maintain tower-based wireless georouting so voice calls connect callers to local crisis centers rather than distant area-code queues.
+- 2026 CE: State and nonprofit crisis networks operate specialized LGBTQI+ youth crisis routing lines independently after federal termination of the dedicated *988* *Press 3* subnetwork.
+- 2026 CE: U.S. school districts across states with bell-to-bell smartphone bans publish first-year attendance, disciplinary, and counseling-referral audits alongside expanded school-linked telehealth hubs.
+- 2026 CE: New York State enforces statewide bell-to-bell *distraction-free schools* smartphone restrictions paired with state grants funding outpatient youth satellite clinics inside public school buildings.
+- 2026 CE: U.S. Department of Veterans Affairs operates *COMPACT Act* zero-cost emergency suicidal-crisis coverage across VA and community emergency departments alongside *REACH VET* outreach flags.
+- 2026 CE: U.S. Substance Abuse and Mental Health Services Administration enforces permanent *42 CFR Part 8* rules authorizing extended take-home methadone schedules and audio-visual buprenorphine initiation inside opioid treatment programs.
+- 2026 CE: U.S. health systems and behavioral-health practices apply aligned *42 CFR Part 2* single-consent workflows for treatment, payment, and operations while preserving strict court-order bars on prosecutorial disclosure.
+- 2026 CE: Colorado state regulators oversee licensed natural-medicine healing centers, facilitator training programs, and adverse-event reporting logs under the *Natural Medicine Health Act*.
+- 2026 CE: Oregon state regulators administer licensed facilitator-supervised psilocybin service centers under *Measure 109* alongside county deflection programs created after *House Bill 4002*.
+- 2026 CE: U.S. Federal Trade Commission enforces *Health Breach Notification Rule* compliance against direct-to-consumer therapy platforms and mood apps barring undisclosed sharing of intake questionnaires with advertising networks.
+- 2026 CE: State psychology, social-work, and counseling boards update informed-consent rules requiring explicit written client permission before clinicians deploy automated AI scribing or session-summary software.
+- 2026 CE: U.S. Department of Justice monitors active *Olmstead* consent decrees requiring state investments in mobile crisis teams, Assertive Community Treatment, and supported apartments over state-hospital beds.
+- 2026 CE: U.S. Centers for Medicare & Medicaid Services reimburses prospective-payment *Certified Community Behavioral Health Clinics* across participating demonstration states requiring round-the-clock crisis access regardless of insurance status.
+- 2026 CE: Municipal health departments in Eugene, Denver, Albuquerque, San Francisco, and Durham fund unarmed mobile crisis response vans pairing paramedics and peer specialists for non-violent distress dispatches.
+- 2026 CE: State Medicaid plans in Massachusetts, New York, Wisconsin, and Oregon reimburse unlocked peer-run crisis respites as voluntary community alternatives to psychiatric emergency departments.
+- 2026 CE: U.S. Department of Labor and Equal Employment Opportunity Commission enforce *ADA* reasonable-accommodation standards covering remote work, flexible scheduling, and medical leave for psychiatric disabilities.
+- 2026 CE: U.S. Congress and federal agencies debate renewal windows for enhanced marketplace health-insurance tax credits affecting out-of-pocket psychotherapy and addiction-treatment premiums.
+- 2026 CE: Tribal health authorities administer Indian Health Service behavioral-health and substance-use grants funding culturally grounded healing circles, youth crisis lines, and telehealth psychiatry across Indian Country.
+- 2026 CE: Canadian federal and provincial ministries prepare parliamentary and clinical readiness reviews ahead of the March 2027 sunset on *Bill C-62*'s exclusion of sole mental-illness medical assistance in dying.
+- 2026 CE: Canadian provinces operate integrated *9-8-8 Suicide Crisis Helpline* voice and text triage alongside walk-in *Integrated Youth Services* hubs offering single-door counseling and peer support.
+- 2026 CE: Mexican federal health agency *CONASAMA* oversees conversion of legacy psychiatric hospital budgets into community primary-care mental-health teams under the 2022 *General Health Law* reform.
+- 2026 CE: Brazilian Ministry of Health funds municipal *CAPS* psychosocial centers, twenty-four-hour *CAPS III* crisis beds, and *Consultório na Rua* street-outreach teams across the *RAPS* network.
+- 2026 CE: Argentine national and provincial health authorities audit residential assisted-living placements and general-hospital psychiatric beds enforcing *National Mental Health Law No. 26.657*.
+- 2026 CE: Chilean Ministry of Health operates guaranteed *AUGE* wait-time ceilings for depression, bipolar disorder, and schizophrenia alongside the national **4141* suicide-prevention line.
+- 2026 CE: Colombian and Peruvian ministries of health audit notary-registered supported decision-making agreements replacing plenary judicial interdiction for adults with psychosocial disabilities.
+- 2026 CE: Portuguese health commissions operate administrative *Commissions for the Dissuasion of Drug Addiction* under *Law 30/2000*, routing personal-possession citations into voluntary health and social referrals.
+- 2026 CE: Spanish Ministry of Health funds autonomous-community primary-care psychologist posts and the round-the-clock *024* suicide-prevention helpline under its *Action Plan for Mental Health 2025–2027*.
+- 2026 CE: French health ministry administers direct-access *Mon Soutien Psy* reimbursement covering twelve annual private psychologist sessions alongside the national *3114* suicide-prevention network.
+- 2026 CE: British Department of Health and Social Care drafts secondary regulations, codes of practice, and workforce training plans preparing phased implementation of the *Mental Health Act 2025* in England and Wales.
+- 2026 CE: NHS England publishes disaggregated *NHS Talking Therapies* recovery and waiting-time audits tracking equity across ethnicity, age, and neighborhood deprivation indices.
+- 2026 CE: British Office of Communications (*Ofcom*) enforces *Online Safety Act 2023* child-safety and illegal-harms duties requiring social platforms to curb suicide and self-harm recommendation feeds for minors.
+- 2026 CE: Scottish Government advances unified mental-health and incapacity reform drafting aligning compulsory detention review with supported decision-making standards.
+- 2026 CE: Irish Oireachtas and Department of Health finalize statutory reforms replacing the *Mental Health Act 2001* while operating the *Decision Support Service* and *50808* crisis text service.
+- 2026 CE: German Bundestag and statutory health insurers maintain reimbursed prescription digital mental-health applications (*DiGA*), *PPP-RL* inpatient ward-staffing floors, and supported custodianship rules.
+- 2026 CE: Dutch health ministry and insurers enforce *Zorgprestatiemodel* session-based billing alongside general-practice exploratory consultations to shorten specialist psychotherapy queues.
+- 2026 CE: Belgian federal health ministry funds fee-free first-line *conventionnés* psychological care for residents under age twenty-four and low-copay sessions for adults.
+- 2026 CE: Italian Ministry of Health disburses annual income-tiered *Bonus Psicologo* psychotherapy vouchers while regional health authorities operate twenty-bed *REMS* residences in place of closed forensic asylums.
+- 2026 CE: Swiss federal and cantonal health authorities evaluate multi-city regulated adult cannabis pilot cohorts alongside insurance-covered heroin-assisted maintenance and four-pillar harm-reduction clinics.
+- 2026 CE: Finnish *Wellbeing Services Counties* enforce the statutory *terapiatakuu* (*therapy guarantee*), requiring public primary services to start brief psychosocial interventions for youths under age twenty-three within twenty-eight days.
+- 2026 CE: Swedish public agencies implement the ten-year cross-ministry *It's About Life* strategy aligning school counseling, sick-leave rehabilitation, and suicide-prevention targets.
+- 2026 CE: Norwegian regional health trusts and municipalities track multi-year funding allocations under the *Escalation Plan for Mental Health 2023–2033* alongside medication-free psychosis treatment tracks.
+- 2026 CE: European Union member states enforce *Artificial Intelligence Act* prohibitions on workplace and school emotion-recognition systems alongside high-risk compliance standards for clinical AI triage tools.
+- 2026 CE: European Commission tracks cross-border youth digital-safety, anti-stigma, and workplace psychosocial-risk grants under *A Comprehensive Approach to Mental Health*.
+- 2026 CE: Australian *eSafety Commissioner* conducts compliance audits and platform-enforcement reviews during the first full year of Australia's statutory under-sixteen social-media account ban.
+- 2026 CE: Australian federal and state governments operate walk-in *Medicare Mental Health Centres*, *headspace* youth hubs, and Schedule 8 psychiatrist-only authorized-prescriber rules for psilocybin and MDMA.
+- 2026 CE: Victoria, Australia funds regional *Mental Health and Wellbeing Locals* and opt-out non-legal advocacy through dedicated *Mental Health and Wellbeing Levy* payroll revenues.
+- 2026 CE: New Zealand Parliament advances legislative stages replacing the *Mental Health (Compulsory Assessment and Treatment) Act 1992* with supported decision-making rules while funding primary-clinic health-improvement practitioners.
+- 2026 CE: Japanese prefectures and municipalities operate statutory loneliness-countermeasure councils, *hikikomori* home-outreach stations, and capped involuntary *medical protection* review terms.
+- 2026 CE: South Korean Ministry of Health and Welfare scales *National Mind Investment Support Project* counseling vouchers alongside mandatory workplace suicide-prevention gatekeeper education.
+- 2026 CE: Singapore Ministry of Health operates round-the-clock *national mindline 1771* voice and text triage linked to community tiered-care teams and flexible-work employer guidelines.
+- 2026 CE: India's Ministry of Health and Family Welfare operates toll-free multilingual *Tele-MANAS* voice and video hubs linked to district hospitals alongside *Mental Healthcare Act 2017* advance-directive rules.
+- 2026 CE: Pakistani provincial health departments implement hospital-based crisis referral protocols following repeal of criminal attempted-suicide penalties under Section 325.
+- 2026 CE: Kenyan Ministry of Health and county councils align emergency-department crisis protocols with the High Court ruling striking down criminal prosecution of attempted suicide under Section 226.
+- 2026 CE: Ghanaian Mental Health Authority operates regional visiting committees inspecting prayer camps and community psychiatric nursing units following statutory suicide decriminalization.
+- 2026 CE: South African National Department of Health enforces residential NGO licensing audits and regional *Mental Health Review Board* oversight implemented after the *Life Esidimeni* arbitration.
+- 2026 CE: Zimbabwean municipal clinics and partner health networks operate grandmother-led *Friendship Bench* problem-solving circles integrated into primary care across Harare and regional districts.
+- 2026 CE: World Health Organization tracks global progress toward *Comprehensive Mental Health Action Plan 2013–2030* and *Sustainable Development Goal 3* targets across member-state spending and suicide registries.
+- 2026 CE: World Health Organization and UN human-rights bodies benchmark national mental-health statutes against *QualityRights* guidance phasing out plenary guardianship, seclusion, and mechanical restraint.
+- 2026 CE: International pharmacovigilance and ethics authorities in Australia, Switzerland, Canada, and the United States enforce two-clinician boundary protocols and independent integration oversight in authorized psychedelic therapy trials.
+- 2026 CE: Public health ministries across North America, Europe, and Oceania require age-assurance evaluations and algorithmic transparency reporting for youth-facing social feeds tied to self-harm and eating-disorder content.
+- 2026 CE: National health-data regulators audit mental-health apps and AI chatbots for crisis-handoff latency, hallucinated medical claims, and prohibition on selling user emotional disclosures.
+- 2026 CE: Correctional health agencies across Canada, Britain, Australia, and participating U.S. states pair intake suicide screening with pre-release opioid-agonist induction and warm community handoffs.
+- 2026 CE: Humanitarian health clusters deploy WHO *Problem Management Plus* and *Step-by-Step* brief guided interventions inside displacement camps and conflict-affected primary clinics.
+- 2026 CE: National statistical agencies in Britain, Canada, Australia, and Nordic countries publish annual population loneliness, psychological distress, and youth well-being indicators alongside economic accounts.
+- 2026 CE: Employer occupational-health regulations in the European Union, Japan, South Korea, and Singapore incorporate workload pacing, after-hours disconnection norms, and anti-bullying duties into psychosocial-risk audits.
+- 2026 CE: Publicly funded university and hospital training systems expand paid stipends for peer-support specialists, bilingual community health workers, and cultural mediators inside multidisciplinary teams.
+- 2026 CE: Health ministries auditing post-pandemic behavioral-health budgets publish disaggregated access, wait-time, and involuntary-detention figures by race, income, rurality, and age bracket.
+- 2026 CE: Licensing boards and health ministries across North America, Europe, and Oceania enforce parallel statutory rules distinguishing regulated human psychotherapy, prescription digital therapeutics, and general consumer wellness chatbots as of December 2026.
+

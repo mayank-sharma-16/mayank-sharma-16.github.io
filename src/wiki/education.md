@@ -2,6 +2,17 @@
 title: Education
 ---
 
+# List
+
+## Programs
+
+### Associate
+
+#### United States
+
+##### Texas
+- [[acc-aas-in-addictions-counseling|Associate of Applied Science (AAS) in Addictions Counseling - Austin Community College]]
+
 ## Timeline
 - 3000 BCE: Temple scribes in Uruk in southern Mesopotamia copy standardized *Professions List* (*Lu A*) clay tablets ranking titles from leader to baker to train novice accountants in proto-cuneiform signs.
 - 2990 BCE: Uruk Eanna precinct teachers arrange practice clay tablets in divided columns separating teacher model signs on the left from student copies on the right.

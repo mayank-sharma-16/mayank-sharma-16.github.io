@@ -1,5 +1,5 @@
 ---
-title: Backgammon — Behavioral & Decision Telemetry
+title: Backgammon
 description: Playable Backgammon against an AI opponent with dice rolling, bar entry, bearing off, toggleable experimenter telemetry, session history, meta-scores, and charts.
 tags:
   - tools

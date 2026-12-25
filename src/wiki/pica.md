@@ -1,0 +1,87 @@
+---
+title: Pica
+---
+
+# History
+
+## Timeline
+- 400 BCE: Hippocratic physicians on Cos record pregnant women and pale youths craving earth, stones, and ashes inside clinical treatises on diet and humors.
+- 100 CE: Greek physician Soranus of Ephesus catalogs *kissa* (*craving for strange substances*) during early pregnancy in Rome, listing charcoal, plaster, and unripe fruit.
+- 150 CE: Greek physician Galen of Pergamon links cravings for clay and chalk in pregnant women to corrupted stomach fluids.
+- 1025 CE: Persian physician Ibn Sina describes earth-eating cravings (*waham*) in *Al-Qanun fi al-Tibb*, advising iron-rich syrups and roasted meats alongside dietary redirection.
+- 1563 CE: French physician Ambroise Paré uses the Latin noun *pica* (*magpie*, noted for pecking varied objects) in Paris to classify persistent appetite for non-food substances.
+- 1661 CE: English physician Thomas Willis documents chalk- and coal-eating in pale young women (*chlorosis*) in Oxford, pairing mineral remedies with walking regimens.
+- 1786 CE: British physician John Hunter describes *cachexia africana* (severe dirt-eating anemia) among enslaved laborers on Jamaican sugar plantations, attributing it to brutal deprivation and parasitic infection.
+- 1808 CE: Physician David Mason and Caribbean observers record clay-eating epidemics on plantations where iron muzzles were forced onto enslaved people instead of treating hookworm and malnutrition.
+- 1835 CE: French physician Jean-Baptiste Bouillaud documents plaster- and paper-eating in Paris hospital wards among severely anemic patients.
+- 1899 CE: Italian physician Edoardo Perroncito and parasitologists link widespread clay-eating in tunnel workers and rural families to hookworm (*Ancylostoma*) blood loss.
+- 1909 CE: American public-health teams under Charles Wardell Stiles survey rural southern communities, tying dirt-eating (*geophagia*) to hookworm anemia rather than moral defect.
+- 1924 CE: Pediatricians in Baltimore and New York City link peeling lead-paint ingestion in toddlers to severe encephalopathy, prompting early household hazard warnings.
+- 1942 CE: Nutritionists Cecile Hoover Edwards and southern U.S. home economists interview pregnant women in Alabama and Georgia practicing laundry-starch eating (*amylophagia*) and white-clay eating.
+- 1952 CE: American Psychiatric Association publishes *DSM-I* in Washington, D.C. without a standalone pica diagnosis, grouping non-food ingestion under supplementary feeding terms.
+- 1954 CE: Cecile Hoover Edwards publishes dietary surveys in the *Journal of the American Dietetic Association* documenting cornstarch and clay substitution displacing iron-rich meals during pregnancy.
+- 1956 CE: Pediatrician Robert J. Haggerty and Boston clinicians report rising childhood lead poisoning linked to repetitive plaster and windowsill paint-chip ingestion.
+- 1958 CE: Physician Philip Lanzkowsky publishes clinical observations in *Archives of Disease in Childhood* showing dirt-eating ceased rapidly in South African children after intramuscular iron therapy.
+- 1959 CE: Pediatricians Frances K. Millican, Reginald S. Lourie, and Emma M. Layman publish outpatient interviews in Washington, D.C. examining oral habits and supervision gaps in young children with pica.
+- 1962 CE: Marcia Cooper publishes *Pica* in Springfield, Illinois, reviewing cross-cultural geophagia practices across Africa, the Mediterranean, and the American South.
+- 1964 CE: Anthropologist John M. Hunter begins mapping clay-quarry trade networks in Ghana and the southern United States, separating culturally shared clay consumption from compulsive pica.
+- 1966 CE: Pediatricians in Chicago and New York pair blood-lead screening with household paint-chip removal when evaluating toddlers presenting with pica.
+- 1968 CE: American Psychiatric Association publishes *DSM-II* in Washington, D.C., introducing *pica* as a listed feeding disturbance under *special symptoms*.
+- 1969 CE: U.S. Air Force physician Charles A. Coltman Jr. coins *pagophagia* (*compulsive ice-eating*) in *JAMA*, documenting twenty-three iron-deficient patients whose ice cravings vanished within days of iron repletion.
+- 1971 CE: U.S. Congress enacts the *Lead-Based Paint Poisoning Prevention Act*, funding screening and abatement aimed directly at childhood paint-chip pica.
+- 1972 CE: Behavior analysts in Kansas and Florida begin testing differential reinforcement of alternative chewing to reduce hazardous non-food mouthing in institutionalized adults with intellectual disability.
+- 1973 CE: Physician A. S. Prasad and Middle Eastern nutrition teams report zinc deficiency alongside iron deficiency in rural youths practicing clay-eating.
+- 1974 CE: Behavior therapists Nathan H. Azrin and Richard M. Foxx publish *overcorrection* oral-hygiene procedures used in institutional settings before later ethical shifts toward non-aversive care.
+- 1975 CE: World Health Organization publishes *ICD-9* in Geneva listing *pica* under *special symptoms or syndromes not elsewhere classified*.
+- 1976 CE: Hematologist William H. Crosby publishes clinical notes in *Archives of Internal Medicine* highlighting ice-chewing and celery-craving as bedside clues to occult iron-deficiency anemia.
+- 1977 CE: *DSM-III* Task Force members draft minimum duration and developmental-appropriateness criteria separating pica from normal infant mouthing under eighteen months.
+- 1978 CE: Pediatric surgeons publish case series documenting gastric *trichobezoars* (*Rapunzel syndrome*) caused by swallowed hair requiring surgical removal.
+- 1979 CE: Behavior analysts test *response blocking* and redirection to edible crunchy snacks to lower cigarette-butt and paper ingestion without punitive sprays.
+- 18-05-1980: American Psychiatric Association publishes *DSM-III* in Washington, D.C., formally establishing *Pica* under *Eating Disorders* within disorders first evident in infancy, childhood, or adolescence.
+- 1983 CE: Psychiatrist Danford D. E. and A. M. Huber report low plasma zinc and iron concentrations in institutionalized adults displaying chronic non-food ingestion.
+- 1984 CE: Geographer John M. Hunter and Robert De Kleine publish field analyses of clay tablets sold in regional markets, distinguishing ceremonial and digestive clay use from psychiatric pica.
+- 1985 CE: Behavior analysts Cathleen C. Piazza, Wayne W. Fisher, and Kennedy Krieger Institute teams begin functional analyses in Baltimore testing whether pica is maintained by automatic sensory reinforcement.
+- 1987 CE: American Psychiatric Association publishes *DSM-III-R* in Washington, D.C., keeping *Pica* inside childhood eating disorders with a one-month duration threshold.
+- 1990 CE: World Health Organization endorses *ICD-10* in Geneva, establishing *Pica of infancy and childhood* as a standalone code under *Other behavioural and emotional disorders*.
+- 1991 CE: Anthropologist Sera L. Young begins comparative research on clay and starch craving during pregnancy across East Africa and North America.
+- 1992 CE: Behavior analysts publish *matched stimulation* trials showing providing safe, texture-matched edible items reduces automatically reinforced pica in developmental clinics.
+- 1994 CE: American Psychiatric Association publishes *DSM-IV* in Washington, D.C., moving *Pica* into *Feeding and Eating Disorders of Infancy or Early Childhood* and adding a rule requiring separate clinical attention when occurring alongside another disorder.
+- 1996 CE: Cathleen C. Piazza, Wayne W. Fisher, Gregory P. Hanley, Kellie Hilker, and K. Mark Derby publish functional-analysis outcomes in the *Journal of Applied Behavior Analysis* confirming most severe pica persists without social attention due to oral sensory feedback.
+- 1998 CE: Cathleen C. Piazza, Wayne W. Fisher, Gregory P. Hanley, Linda A. LeBlanc, April S. Worsdell, Susan E. Lindauer, and Kris M. Keeney publish in the *Journal of Applied Behavior Analysis* demonstrating that matched edible textures reduce pica without punishment.
+- 1999 CE: Hematologists publish clinical audits showing pagophagia resolves rapidly after intravenous or oral iron replacement even before hemoglobin fully normalizes.
+- 2000 CE: American Psychiatric Association publishes *DSM-IV-TR* in Washington, D.C., keeping *Pica* under childhood feeding disorders while noting pregnancy and intellectual disability associations.
+- 2002 CE: Behavior analysts Henry S. Roane, Cathleen C. Piazza, and colleagues publish *response interruption and redirection* (*RIRD*) protocols lowering hazardous floor-scavenging pica in outpatient clinics.
+- 2004 CE: Obstetric researchers report elevated anemia and low ferritin levels among pregnant women practicing pagophagia, geophagia, and amylophagia across urban prenatal clinics.
+- 2006 CE: Applied behavior analysts publish systematic reviews identifying non-contingent access to safe preferred chews paired with response blocking as core non-aversive pica interventions.
+- 2007 CE: Sera L. Young, Paul W. Sherman, Julius B. Lucks, and Gretel H. Pelto test adaptive hypotheses of geophagia in *The Quarterly Review of Biology*, evaluating clay adsorption of dietary toxins and pathogens alongside iron binding.
+- 2009 CE: Pediatric gastroenterologists publish diagnostic imaging checklists separating radiolucent paper, foam, and hair bezoars from metallic foreign bodies ingested during pica episodes.
+- 2010 CE: Sera L. Young publishes *Craving Earth: Understanding Pica* at Columbia University Press in New York City, synthesizing ethnographic, obstetric, and nutritional evidence across cultures.
+- 2011 CE: Sera L. Young, Paul W. Sherman, Julius B. Lucks, and Gretel H. Pelto publish meta-analytic data confirming geophagia and amylophagia correlate strongly with low hemoglobin, hematocrit, and plasma zinc.
+- 2012 CE: *DSM-5* Eating Disorders Work Group chaired by B. Timothy Walsh recommends removing *Pica* from the childhood-only chapter so adults and pregnant patients receive accurate coding.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C., placing *Pica* inside the lifespan *Feeding and Eating Disorders* chapter, setting a minimum suggested age of two years, and excluding culturally supported practices.
+- 2014 CE: Mia S. Miao, Y. Miao, and meta-analytic collaborators publish pooled estimates in *American Journal of Epidemiology* confirming significant odds ratios linking pica to anemia and low zinc across pregnancy and childhood.
+- 2014 CE: Oral-biology researchers propose that chewing ice in iron-deficient pagophagia triggers vascular blood-flow boosts to the brain, temporarily sharpening alertness and reaction speed.
+- 2015 CE: Autism and developmental-pediatrics networks publish prevalence surveys documenting elevated rates of non-food mouthing and ingestion among autistic children with co-occurring intellectual disability.
+- 2016 CE: Pediatric emergency-medicine guidelines warn against multiple high-powered neodymium magnet ingestions during pica episodes due to bowel-wall perforation risk.
+- 2017 CE: Behavior analysts publish caregiver-led *baited-room* safety training protocols teaching parents to sweep floors, lock laundry pods, and reinforce trading found objects for preferred snacks.
+- 2018 CE: World Health Organization releases *ICD-11* diagnostic definitions assigning *Pica* lifespan code *6B84* under *Feeding or eating disorders* without restricting onset to childhood.
+- 2018 CE: Eating-disorder researchers led by Jennifer J. Thomas and Kamryn T. Eddy publish clinical interviews distinguishing *Pica* (non-nutritive, non-food substances) from *Avoidant/Restrictive Food Intake Disorder* (*ARFID*).
+- 2019 CE: German and Swiss population screening studies led by Anja Hilbert report adult and child pica prevalence estimates near one to five percent depending on strictness of cultural exclusions.
+- 2019 CE: Obstetric clinics add non-judgmental questions about ice, cornstarch, baking soda, and clay cravings into routine prenatal anemia panels.
+- 2020 CE: Pandemic household confinement increases time near cleaning supplies, foam cushions, and craft beads, prompting telepractice parent coaching for pica-proofing rooms.
+- 2021 CE: Systematic reviews of behavioral pica interventions confirm antecedent environmental enrichment and object-exchange training cut dangerous ingestion incidents across home and school settings.
+- 2022 CE: American Psychiatric Association publishes *DSM-5-TR* in Washington, D.C., retaining *Pica* criteria while expanding notes on culturally sanctioned clay consumption and diagnostic co-occurrence with *ARFID* and autism.
+- 2022 CE: World Health Organization brings *ICD-11* coding into official international use, guiding hospitals to code *6B84 Pica* alongside underlying iron or zinc deficiency when both require management.
+- 2022 CE: Hematologists document rapid disappearance of chalk, cardboard, and raw-rice cravings within one to two weeks following intravenous ferric carboxymaltose infusion in iron-deficient adults.
+- 2023 CE: Eating-disorder assessment teams validate structured diagnostic interview modules (*Pica, ARFID, and Rumination Disorder Interview*, *PARDI*) separating sensory-driven non-food ingestion from weight-shape concerns.
+- 2023 CE: Environmental-health studies flag imported market clays and spice mixtures containing elevated lead and arsenic among pregnant patients practicing geophagia.
+- 2024 CE: Clinical guidance papers pair ferritin, complete blood count, serum zinc, and blood-lead testing as mandatory first-step medical workups for every new *Pica* presentation.
+- 2024 CE: Applied behavior analysts publish neurodiversity-affirming pica protocols replacing aversive reprimands with safe food-grade silicone chews, crunch-matched snacks, and voluntary object-trade reinforcement.
+- 2025 CE: Prenatal clinics across North America, Britain, and sub-Saharan Africa integrate direct pagophagia and amylophagia screening into first-trimester iron-deficiency pathways.
+- 2025 CE: Pediatric gastroenterology and surgery teams issue updated button-battery and super-magnet ingestion algorithms tailored to children with recurrent pica.
+- 2025 CE: Cross-cultural clinical guidelines emphasize interviewing patients about family tradition, digestive relief, and spiritual meaning before classifying clay or starch consumption as *Pica*.
+- 2026 CE: Outpatient feeding and eating clinics align *DSM-5-TR* *Pica* with *ICD-11* *6B84*, pairing rapid micronutrient repletion with environmental hazard sweeps and sensory-matched oral substitutes.
+- 2026 CE: School individualized education and safety plans for pupils with persistent pica specify line-of-sight playground checks, locked art-supply bins, and object-exchange reinforcement tokens.
+- 2026 CE: Adult primary-care and hematology practices use sudden-onset ice, raw-pasta, or paper cravings as routine clinical prompts to test occult gastrointestinal blood loss and ferritin depletion.
+- 2026 CE: Multi-disciplinary *PARDI* intake teams track co-occurring *Pica*, *ARFID*, and *Rumination Disorder* profiles separately rather than folding non-food cravings into anorexia or bulimia pathways.
+- 2026 CE: Public-health maternal nutrition programs pair iron-folic acid supplementation with lead-free education to reduce hazardous clay and paint ingestion during pregnancy.

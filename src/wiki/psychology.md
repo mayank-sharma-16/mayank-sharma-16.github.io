@@ -3,28 +3,19 @@ title: Psychology
 ---
 
 # Overview
-Psychology is the study of the human mind and the mental processes that shape outward behavior.
+Psychology is the study of the human mind and the internal mental processes that shape outward behavior.
 
-## Major Schools
-
+# Subfields
 - [[behaviorism|Behaviorism]]
-
-- Cognitivism
-
-- Psychoanalytic/Psychodynamic
-
-- Humanistic/Existential
-
-## Major Subields
-
-- [[psychoneuroendocrinology|Psychoneuroendocrinology]]
-
-- [[psychoneuropharmacology|Psychoneuropharmacology]]
-
-- [[psychoneuroimmunology|Psychoneuroimmunology]]
-
 - Behavioral Genetics & [[epigenetics|epigenetics]]
-
-- [[neuropsychology|Neuropsychology]]
-
+- Cognitivism
+- Existential
+- Humanistic
 - Industrial-Organizational (I-O) Psychology
+- [[neuropsychology|Psychoneurology]]
+  - [[psychoneuroendocrinology|Psychoneuroendocrinology]]
+  - [[psychoneuropharmacology|Psychoneuropharmacology]]
+  - [[psychoneuroimmunology|Psychoneuroimmunology]]
+- [[psychogastroenterology|Psychogastroenterology]]
+- Psychoanalysis
+- Psychodynamism

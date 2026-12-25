@@ -786,7 +786,7 @@ There are supposedly over 8,000 distinct religious traditions around the world, 
   - Srikula (Sri Vidya)
   - Kalikula
 - Smartism
-  - Advaita Vedanta (Dashanami monastic orders)
+  - [[advaita-vedanta|Advaita Vedanta]] (Dashanami monastic orders)
 - Modern reform movements
   - Brahmo Samaj
     - Adi Brahmo Samaj

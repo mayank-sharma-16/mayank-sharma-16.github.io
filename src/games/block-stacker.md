@@ -1,5 +1,5 @@
 ---
-title: Block Stacker — Behavioral & Planning Telemetry
+title: Block Stacker
 description: Playable 10x20 falling-block puzzle with hold queue, next-piece preview, ghost landing guide, toggleable experimenter telemetry, session history, meta-scores, and charts.
 tags:
   - tools
