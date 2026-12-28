@@ -4,6 +4,9 @@ title: Technology
 
 # List
 
+## Concepts
+- [[analog|analog]]
+
 ## Platforms
 - [[7-cups|7 Cups]]
 - [[discord|Discord]]

@@ -5,12 +5,14 @@ title: Medications
 # List
 
 ## Concepts
-- [[activation-threshold|Activation Threshold]]
-- [[agonist|Agonist]]
+- [[activation-threshold|activation threshold]]
+- [[agonist|agonist]]
+- [[anesthesia|anesthesia]]
+- [[antagonist|antagonist]]
 
 ## Examples
 
-### Analgesics
+### [[analgesia|Analgesics]]
 - [[acetanilide|Acetanilide]]
 
 ### Antidepressants

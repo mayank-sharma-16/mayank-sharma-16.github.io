@@ -5,9 +5,10 @@ title: Symptom
 # List
 
 - [[aboulia|aboulia]]
-- [[agitation|Agitation]]
-- [[akathisia|Akathisia]]
-- [[alexithymia|Alexithymia]]
+- [[agitation|agitation]]
+- [[akathisia|akathisia]]
+- [[alexithymia|alexithymia]]
+- [[anhedonia|anhedonia]]
 - [[dissociation|dissociation]]
 - [[catatonia|catatonia]]
 - [[insomnia|insomnia]]

@@ -17,6 +17,8 @@ title: Television & Film
 - [[a-star-is-born-1937|A Star Is Born (1937)]]
 - [[a-star-is-born-1954|A Star Is Born (1954)]]
 - [[a-star-is-born|A Star Is Born (2018)]]
+- [[amy|Amy]]
+- [[animal-kingdom|Animal Kingdom]]
 - Philadelphia (1993)
 
 ## Shows

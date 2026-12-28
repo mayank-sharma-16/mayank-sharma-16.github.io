@@ -24,4 +24,5 @@ title: Quotes, Terms, and Phrases
 - [[agape|agape]]
 - [[agency|agency]]
 - [[akrasia|akrasia]]
+- [[amor-fati|amor fati]]
 - [[telos|telos]]

@@ -21,5 +21,9 @@ title: Events
 - All California Young People in Alcoholics Anonymous (ACYPAA) Annual Roundup
 - Alliance for Recovery Centered Organizations (ARCO) [[recovery-leadership-summit|Recovery Leadership Summit]]
 
+### Fundraisers
+- [[annual-cure-addiction-now-benefit|Annual Cure Addiction Now Fundraising Evening]]
+- [[annual-matthew-perry-foundation-summit-o|Annual Matthew Perry Foundation Summit on Addiction and Recovery]]
+
 ### Symposiums
 - Frontiers in Addiction Research

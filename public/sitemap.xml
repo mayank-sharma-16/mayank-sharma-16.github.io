@@ -2,6 +2,9 @@
     <loc>https://manknotes.com/about</loc>
     <lastmod>2026-12-15T16:53:21.000Z</lastmod>
   </url><url>
+    <loc>https://manknotes.com/</loc>
+    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+  </url><url>
     <loc>https://manknotes.com/assessments/</loc>
     <lastmod>2026-12-27T23:47:58.109Z</lastmod>
   </url><url>
@@ -32,6 +35,9 @@
     <loc>https://manknotes.com/games/</loc>
     <lastmod>2026-12-08T21:03:06.000Z</lastmod>
   </url><url>
+    <loc>https://manknotes.com/q-and-a/</loc>
+    <lastmod>2026-12-27T23:47:58.151Z</lastmod>
+  </url><url>
     <loc>https://manknotes.com/guides/defining-a-problem</loc>
     <lastmod>2026-12-22T18:33:07.000Z</lastmod>
   </url><url>
@@ -40,9 +46,6 @@
   </url><url>
     <loc>https://manknotes.com/guides/recovery-pathways</loc>
     <lastmod>2026-12-22T18:33:07.000Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/models/acrobot</loc>
     <lastmod>2026-12-25T01:12:51.000Z</lastmod>
@@ -58,9 +61,6 @@
   </url><url>
     <loc>https://manknotes.com/models/schelling-segregation</loc>
     <lastmod>2026-12-25T01:12:51.000Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/q-and-a/</loc>
-    <lastmod>2026-12-27T23:47:58.151Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/simulations/boids</loc>
     <lastmod>2026-12-22T18:33:07.000Z</lastmod>
@@ -124,24 +124,6 @@
   </url><url>
     <loc>https://manknotes.com/wiki/90-days-to-wholeness</loc>
     <lastmod>1970-01-01T00:00:02.015Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/wiki/ASAM-annual-conference</loc>
-    <lastmod>1970-01-01T00:00:01.954Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/wiki/BERO</loc>
-    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/wiki/CSAM-annual-conference</loc>
-    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/wiki/ISAJE-conference</loc>
-    <lastmod>1970-01-01T00:00:02.001Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/wiki/SABMiller</loc>
-    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
-  </url><url>
-    <loc>https://manknotes.com/wiki/Section-319-of-the-Public-Health-Service-Act</loc>
-    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/a-common-struggle</loc>
     <lastmod>1970-01-01T00:00:02.015Z</lastmod>
@@ -941,6 +923,9 @@
     <loc>https://manknotes.com/wiki/asads-conference</loc>
     <lastmod>1970-01-01T00:00:01.974Z</lastmod>
   </url><url>
+    <loc>https://manknotes.com/wiki/ASAM-annual-conference</loc>
+    <lastmod>1970-01-01T00:00:01.954Z</lastmod>
+  </url><url>
     <loc>https://manknotes.com/wiki/asam-live-conferences</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
@@ -1155,6 +1140,9 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/bernie-glassman</loc>
+    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
+  </url><url>
+    <loc>https://manknotes.com/wiki/BERO</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/best-served-cold-by-joe-abercrombie-2009</loc>
@@ -1374,7 +1362,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/brain</loc>
-    <lastmod>2026-12-28T08:02:30.175Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/brainwashed-coffee</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -2175,6 +2163,9 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/crystal-meth-anonymous</loc>
+    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
+  </url><url>
+    <loc>https://manknotes.com/wiki/CSAM-annual-conference</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/cure-addiction-now-blog</loc>
@@ -3000,7 +2991,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/events</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/everard-maynwaringe</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -4136,6 +4127,9 @@
     <loc>https://manknotes.com/wiki/ippei-mizuhara</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
+    <loc>https://manknotes.com/wiki/ISAJE-conference</loc>
+    <lastmod>1970-01-01T00:00:02.001Z</lastmod>
+  </url><url>
     <loc>https://manknotes.com/wiki/isolation-of-affect</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
@@ -4788,7 +4782,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/literature</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/lithium</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -5079,7 +5073,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/medications</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/medicine-wheel-recovery</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -5961,7 +5955,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/organizations</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/oscar-wilde</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -6123,7 +6117,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/people</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/peptides</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -6228,7 +6222,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/philosophy</loc>
-    <lastmod>2026-12-27T23:46:08.119Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/phobia</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -6516,7 +6510,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/public-policy</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/publishers</loc>
     <lastmod>2026-12-25T01:12:51.000Z</lastmod>
@@ -6600,7 +6594,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/quotes</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/qwop</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -7016,6 +7010,9 @@
     <loc>https://manknotes.com/wiki/ryan-haight-online-pharmacy-consumer-pro</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
+    <loc>https://manknotes.com/wiki/SABMiller</loc>
+    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
+  </url><url>
     <loc>https://manknotes.com/wiki/sackler-family</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
@@ -7149,6 +7146,9 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/section-307-of-the-california-penal-code</loc>
+    <lastmod>2026-11-23T23:47:42.000Z</lastmod>
+  </url><url>
+    <loc>https://manknotes.com/wiki/Section-319-of-the-Public-Health-Service-Act</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/secular-organizations-for-sobriety</loc>
@@ -7656,7 +7656,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/spirituality</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/split</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -7752,7 +7752,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/subjects</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/sublingual</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -7842,7 +7842,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/symptom</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/synchronic</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -7926,7 +7926,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/technology</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/ted-kennedy</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
@@ -7941,7 +7941,7 @@
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/television-and-film</loc>
-    <lastmod>2026-12-25T01:12:51.000Z</lastmod>
+    <lastmod>2026-12-28T15:54:29.000Z</lastmod>
   </url><url>
     <loc>https://manknotes.com/wiki/telos</loc>
     <lastmod>2026-11-23T23:47:42.000Z</lastmod>

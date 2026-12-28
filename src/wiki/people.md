@@ -6,6 +6,10 @@ title: People
 
 ## Activists
 - [[ada-halbeirch|Ada Halbeirch]]
+- [[angeliska-polacheck|Angeliska Polacheck]]
+- [[anne-bingham|Anne Bingham]]
+- [[anne-smith|Anne Smith]]
+- [[anthony-benezet|Anthony Benezet]]
 - Bill W.
 
 ## Artists
@@ -13,6 +17,7 @@ title: People
 ### Actors
 - Amber Valletta
 - Angelina Jolie
+- Angus Cloud
 - Anna Faris
 - Anna Nicole Smith
 - Anthony Hopkins
@@ -55,25 +60,35 @@ title: People
 - [[aaron-strand|Aaron Strand]]
 - [[akira-kurosawa|Akira Kurosawa]]
 
+### Painters
+- [[andy-warhol|Andy Warhol]]
+
 ### Singers
+- [[amy-winehouse|Amy Winehouse]]
 - Doechii
 - Easy-E
 - Elton John
 - Eminem
 
 ### Writers
-- Aldous Huxley
+- [[aldous-huxley|Aldous Huxley]]
 
 ## Clinicians
 
 ### Physicians
 - [[abraham-adolf-baer|Abraham Adolf Baer (1834-1908)]]
+- [[andrew-kolodny|Andrew Kolodny]]
 - Benjamin Rush
 - Thomas Trotter
+
+#### Psychiatrists
+- [[andrew-saxon|Andrew Saxon]]
 
 ## Politicians
 - [[alexander-hamilton|Alexander Hamilton]]
 - [[alexander-the-great|Alexander the Great]]
+- [[andrew-johnson|Andrew Johnson]]
+- [[ann-richards|Ann Richards]]
 
 ## Researchers
 
@@ -94,6 +109,9 @@ title: People
 ### Historians
 - [[adela-gjuricova|Adela Gjuricova]]
 - [[akira-hashimoto|Akira Hashimoto]]
+
+#### Medical Historians
+- [[andrew-wear|Andrew Wear]]
 
 ### Neuroscientists
 - George Miller Beard

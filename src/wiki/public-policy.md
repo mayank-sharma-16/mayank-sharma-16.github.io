@@ -14,6 +14,7 @@ title: Public Policy
 - [[21st-century-cures-act|21st Century Cures Act]]
 - [[affordable-and-safe-drug-im|Affordable and Safe Prescription Drug Importation Act of 2025]]
 - [[alcohol-and-drug-abuse-education-amendments-of-1978|Alcohol and Drug Abuse Education Amendments of 1978]]
+- [Analogue (Designer Drug) Act of 1984](analogue-designer-drug-act-of-1984.md)
 
 #### California
 - [[[1887 California Scientific Temperance Instruction Law](1887-california-scientific-temperance-instruction-law.md)]]

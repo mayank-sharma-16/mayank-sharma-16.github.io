@@ -18,7 +18,7 @@ title: Periodicals
 - American Association of Industrial Nurses Journal
 - American Behavioral Scientist
 - American Journal of Drug and Alcohol Abuse
-- Annals of Internal Medicine
+- [[annals-of-internal-medicine|Annals of Internal Medicine]]
 - Annals of Neurology
 - Behaviour Research and Therapy
 - Behavior Therapy

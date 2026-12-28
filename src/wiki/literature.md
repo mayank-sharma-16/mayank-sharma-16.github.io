@@ -11,15 +11,28 @@ title: Literature
 
 ### Non-Fiction
 
-#### Cultural Commentary
-- [[america-the-anxious-how-our-pursuit-of-h|America the Anxious - How Our Pursuit of Happiness Is Creating a Nation of Nervous Wrecks]]
-
 #### Historical
 - [[a-history-of-agnostics-in-aa|A History of Agnostics in AA (2017)]]
 - [[aa-comes-of-age|A.A. Comes of Age (1957)]]
 
+##### Ancient Egyptian
+- [Ancient Egyptian Medicine](ancient-egyptian-medicine-1996-by-john-f-nunn.md)
+
 ##### Biographical
 - [[a-common-struggle|A Common Struggle: A Personal Journey Through the Past and Future of Mental Illness and Addiction (2015)]]
+- [An Opium-Eater in America (1842)](an-opium-eater-in-america-by-william-blair-1842.md)
+
+#### Philosophy
+- [[a-theory-of-system-justification|A Theory of System Justification (2020)]]
+
+#### Politics
+- [Anarchism and the Black Revolution (1979)](anarchism-and-the-black-revolution.md)
+- [Anarchy in the Age of Dinosaurs (2003)](anarchy-in-the-age-of-dinosaurs.md)
+
+#### Social Commentary
+- [[america-the-anxious-how-our-pursuit-of-h|America the Anxious - How Our Pursuit of Happiness Is Creating a Nation of Nervous Wrecks]]
+
+
 
 #### Self-Help
 - [[90-days-to-wholeness|90 Days to Wholeness (2015)]]
@@ -34,12 +47,11 @@ title: Literature
 ###### Evangelical
 - [Addiction and Virtue - Beyond the Models of Disease and Choice (Strategic Initiatives in Evangelical Theology)](addiction-and-virtue-beyond-the-models-o.md)
 
-#### Textbooks
-
-##### Systems Theory
-- [[a-theory-of-system-justification|A Theory of System Justification (2020)]]
 
 ## Essay
+
+### Monographs
+- [[an-address-delivered-before-the-washingt|An Address Delivered Before the Washington City Temperance Society]]
 
 ### Pamphlet
 - [A Delicate Diet for Daintiemouthde Droonkardes](a-delicate-diet-for-daintiemouthde-droon.md)
@@ -48,6 +60,9 @@ title: Literature
 - [A Friendly Admonition to the Drinkers of Gin, Brandy, and Other Distilled Spirituous Liquors (1734)](a-friendly-admonition-to-the-drinkers.md)
 - [A Philosophical and Statistical History of the Inventions and Customs of Ancient and Modern Nations in the Manufacture and Use of Inebriating Liquors (1838)](a-philosophical-and-statistical-history.md)
 - [A View of the Nervous Temperament (1808)](a-view-of-the-nervous-temperament-by-thomas-trotter-1808.md)
+- [An Inquiry into the Effects of Spirituous Liquors Upon the Human Body](an-inquiry-into-the-effects-of-spirituou.md)
+- [An Inuective ageinst Glotony and Dronkennes (An Invective Against Gluttony and Drunkenness) (1545)](an-inuective-ageinst-glotony-and-dronkennes.md)
+
 
 ## [[periodicals|Periodicals]]
 

@@ -362,6 +362,7 @@ title: Subjects
       - Prosopography
 
 # Medicine
+  - Anesthesiology
   - Oncology
 
 # Psychology

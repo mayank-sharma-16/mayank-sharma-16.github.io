@@ -9,6 +9,8 @@ There are supposedly over 8,000 distinct religious traditions around the world, 
 ## Concepts
 - [[ahimsa|ahimsa]]
 - [[alignment|alignment]]
+- [[anatta|anatta]]
+- [[anekantavda|anekāntavāda]]
 
 ## Taxonomy
 

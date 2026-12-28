@@ -4,6 +4,11 @@ title: Philosophy
 
 # List
 
+## Concepts
+- [[accountability|accountability]]
+- [[answerability|answerability]]
+- [[a priori|a priori]]
+
 ## Subjects
 - Metaphysics
   - Ontology
