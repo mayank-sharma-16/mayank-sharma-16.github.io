@@ -8,7 +8,7 @@ title: People
 - [[ada-halbeirch|Ada Halbeirch]]
 - Bill W.
 
-## Artists & Entertainers
+## Artists
 
 ### Actors
 - Amber Valletta
@@ -53,11 +53,16 @@ title: People
 
 ### Directors
 - [[aaron-strand|Aaron Strand]]
+- [[akira-kurosawa|Akira Kurosawa]]
 
 ### Singers
 - Doechii
+- Easy-E
 - Elton John
 - Eminem
+
+### Writers
+- Aldous Huxley
 
 ## Clinicians
 
@@ -66,6 +71,9 @@ title: People
 - Benjamin Rush
 - Thomas Trotter
 
+## Politicians
+- [[alexander-hamilton|Alexander Hamilton]]
+- [[alexander-the-great|Alexander the Great]]
 
 ## Researchers
 
@@ -84,13 +92,15 @@ title: People
 - Peter Wolf
 
 ### Historians
-- Adela Gjuricova
+- [[adela-gjuricova|Adela Gjuricova]]
+- [[akira-hashimoto|Akira Hashimoto]]
 
 ### Neuroscientists
 - George Miller Beard
 - [[nora-d-volkow|Nora D. Volkow]]
 
 ### Philosophers
+- [[alfred-remen-mele|Alfred Remen Mele]]
 - Hannah Pickard
 
 ### Psychiatrists
@@ -102,4 +112,5 @@ title: People
 - [[adi-jaffe|Adi Jaffe]]
 
 ### Sociologists
+- Alfred Vierkandt
 - Georg Simmel

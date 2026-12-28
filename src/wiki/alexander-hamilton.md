@@ -4,7 +4,7 @@ slug: recovery/people/politicians-and-policymakers/cabinet-members/alexander-ham
 ---
 
 # Overview
-Alexander Hamilton was the first Secretary of the Treasury of the United States. 
+Alexander Hamilton was the first Secretary of the Treasury of the United States. Historians have noted that he displayed many of the symptoms that are typical of manic episodes ("how do you write like you're running out of time?") and possibly indicative of bipolar disorder.
 
 Hamilton wrote extensively about the threat "ardent [[spirits|spirits]]" (or hard [[liquor|liquor]] as concentrated forms of [[alcohol|alcohol]]) posed to public health and the national moral character of the US, especially for soldiers and militias. In Federalist No. 12, he discusses the virtues of taxing liquor with the added benefit of bringing in significant revenue for the state:
 

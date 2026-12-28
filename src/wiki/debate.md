@@ -1,0 +1,167 @@
+---
+title: Debate
+---
+
+# History
+
+## Timeline
+- 2400 BCE: Scribes at Ebla in northern Syria copy bilingual lexical lists grouping courtroom terms for accuser, witness, and reply alongside royal treaty clauses.
+- 2350 BCE: Sumerian royal inscriptions from Lagash under Urukagina record public boundary disputes with Umma argued before priestly arbitrators citing earlier stele markers.
+- 2100 BCE: Ur III court clerks at Nippur record *di-til-la* (*completed lawsuit*) tablets capturing alternating claims, oaths, and witness rebuttals before panels of judges.
+- 2050 BCE: Sumerian poets under King Shulgi of Ur compose *Debate Between Hoe and Plow*, staging paired bragging speeches and a final verdict by Enlil favoring the humble hoe.
+- 2020 BCE: Ur III court scribes at Girsu log property and divorce pleadings requiring each litigant to answer the opponent's statement point by point before sealing the clay tablet.
+- 2000 BCE: Sumerian schoolmasters compose *Debate Between Sheep and Grain*, pitting livestock against barley before Enki and Enlil judge grain superior for sustaining cities.
+- 1980 BCE: Sumerian authors draft *Debate Between Bird and Fish*, staging alternating insults over nests and spawning marshes until Enki awards the verdict to the bird.
+- 1960 BCE: Sumerian scribes compose *Debate Between Winter and Summer*, pairing seasonal boasts over floods and harvests before Enlil rules for Winter.
+- 1950 BCE: Sumerian school texts preserve *Debate Between Tree and Reed*, contrasting timber beams with marsh thatch in alternating spoken rounds.
+- 1930 BCE: Sumerian poets compose *Debate Between Silver and Copper*, weighing prestige metal against working bronze tools in paired rebuttal speeches.
+- 1900 BCE: Old Babylonian teachers in Nippur's *edubba* (*tablet house*) assign *Two Scribes* (*Enkimansi and Girnishag*) where senior and junior pupils trade insults over grammar, surveying, and accounting.
+- 1890 BCE: Old Babylonian *edubba* tablets record *A Supervisor and a Scribe*, staging a formal exchange between a strict foreman and a former student defending his competence.
+- 1880 BCE: Old Babylonian schoolrooms copy *Two Women B*, staging a sharp street-and-courtyard disputation between rival women judged by neighborhood elders.
+- 1870 BCE: Middle Kingdom Egyptian scribes compose *The Eloquent Peasant*, recording nine escalating petition speeches by Khunanup pressing chief steward Rensi to answer injustice.
+- 1860 BCE: Middle Kingdom Egyptian authors compose *The Dispute Between a Man and His Ba*, structuring alternating verse and prose speeches debating endurance versus death.
+- 1850 BCE: Old Babylonian judges at Sippar record inheritance trials where sisters and brothers read competing seal-stamped contracts aloud to rebut rival shares.
+- 1830 BCE: Old Babylonian diplomatic envoys at Mari send clay dispatches to Zimri-Lim quoting opposing tribal elders arguing over pasture rights and alliance oaths.
+- 1810 BCE: Mari palace scribes transcribe *rihsatum* (*assembly talk*) meetings among Hana pastoralists debating war and peace before royal deputies.
+- 1790 BCE: Old Babylonian scribes compile *Dialogue Between a Man and His God*, alternating lament charges with divine answers inside a structured complaint sequence.
+- 1770 BCE: Scribes at Nippur copy *Debate Between Date Palm and Tamarisk*, setting orchard fruit against shade wood in alternating courtyard claims.
+- 1760 BCE: Old Babylonian legal clerks at Larsa record water-rights hearings where canal neighbors present opposing dike measurements before town mayors.
+- 1750 BCE: Babylonian stonecutters carve Hammurabi's stele laws prescribing false-accusation penalties requiring a speaker who cannot prove a capital charge to suffer that penalty.
+- 1740 BCE: Middle Kingdom Egyptian scribes copy *Teaching of Ptahhotep* manuscripts advising disputants to stay silent while an angry rival speaks so onlookers judge the calmer speaker stronger.
+- 1730 BCE: Old Babylonian schoolboys at Ur practice copying Sumerian *adaman-duga* (*contest literature*) tablets in four-column layouts pairing claim and counter-claim.
+- 1720 BCE: Old Babylonian court clerks at Babylon log merchant partnership audits where investors rebut caravan loss tallies line by line.
+- 1710 BCE: Scribes at Eshnunna record boundary-wall arbitrations where neighbors summon sworn measurers to refute encroaching brickwork.
+- 1700 BCE: Middle Kingdom Egyptian tomb and papyrus copies preserve *Admonitions of Ipuwer*, framing royal policy failure through direct accusing speeches before the Lord of All.
+- 1680 BCE: Hittite scribes at Hattusa begin recording *panku* noble-assembly meetings where elders answer royal succession proposals.
+- 1650 BCE: Hittite King Hattusili I delivers his bilingual Akkadian-Hittite testament before the *panku* assembly at Kushshara, defending his disinheritance of Labarna against court critics.
+- 1620 BCE: Kassite-era Babylonian scholars collect older Sumerian disputation poems into multi-tablet library series at Nippur.
+- 1600 BCE: Second Intermediate Period Egyptian scribes copy the *Carnarvon Tablet*, recording King Kamose's council debate where advisors warn against attacking Hyksos Avaris and Kamose refutes their caution.
+- 1580 BCE: Hittite King Telipinu promulgates the *Edict of Telipinu* before the *panku* assembly, granting nobles formal voice to rebuke royal bloodshed.
+- 1550 BCE: Early *Rigvedic* poet-priests in the Punjab compose *brahmodya* riddle hymns (*Rigveda* 1.164) trading cryptic questions on cosmic order during soma sacrifices.
+- 1500 BCE: *Rigvedic* ritualists stage alternating question-and-answer verses between the *hotr* and *brahman* priests beside the sacrificial fire.
+- 1450 BCE: New Kingdom Egyptian scribes record Thutmose III's war council before Megiddo on Karnak temple walls, pitting cautious generals against the king's argument for the narrow Aruna pass.
+- 1400 BCE: Hurrian and Hittite scribes at Hattusa translate Mesopotamian contest dialogues into training exercises for bilingual palace clerks.
+- 1350 BCE: Amarna diplomatic tablets preserve pointed exchanges between Pharaoh Akhenaten and kings Burnaburiash II of Babylon and Tushratta of Mitanni disputing gold weight and bride-gifts.
+- 1330 BCE: Amarna letters from Rib-Hadda of Byblos rebut rival Canaanite rulers' accusations before Egyptian commissioners using quoted treaty promises.
+- 1300 BCE: Middle Assyrian scribes copy *Dialogue of Pessimism* drafts pairing a master's shifting proposals with a servant's nimble arguments for and against each plan.
+- 1275 BCE: Ramesside scribes at Deir el-Medina record *kenbet* workmen's-court sessions where village stonecutters argue wage arrears, tool loans, and wall disputes.
+- 1250 BCE: Hittite Queen Puduhepa sends diplomatic tablets to Ramesses II contesting dowry delays and quoting prior treaty drafts clause by clause.
+- 1200 BCE: Ugaritic palace scribes record merchant-shipwreck and harbor-tax disputes argued before royal prefects prior to Ugarit's destruction.
+- 1150 BCE: Deir el-Medina scribes log Amennakhte's labor-strike petitions where tomb workers rebut foreman excuses for missed grain rations.
+- 1100 BCE: Late Ramesside scribes compose *Report of Wenamun*, staging sharp exchanges between Egyptian envoy Wenamun and Byblos ruler Zakarbaal over timber payment and cedar credit.
+- 1070 BCE: Egyptian papyrus copies of *Contendings of Horus and Seth* stage decades of courtroom speeches, insults, and tie-breaking letters before the Ennead tribunal.
+- 1046 BCE: Western Zhou Duke of Zhou delivers remonstrance speeches preserved in the *Shangshu* (*Book of Documents*) defending the *Mandate of Heaven* against skeptical Shang remnants and suspicious brothers.
+- 1020 BCE: Western Zhou bronze vessel inscriptions record land-exchange hearings where lineage heads recite witness lists before royal arbitrators.
+- 1000 BCE: Early Israelite and Levantine gate-court traditions convene elders at town gates to weigh opposing witness claims in property and kinship disputes.
+- 950 BCE: Western Zhou scribes cast the *Qiu Wei* bronze vessels documenting contested jade-and-field swaps settled after rival valuation speeches.
+- 920 BCE: Neo-Assyrian scribes at Nineveh and Assur recopy Old Babylonian contest poems including *Date Palm and Tamarisk* for apprentice diplomats.
+- 900 BCE: Early *Yajurveda* (*Vajasaneyi Samhita*) priests codify formal *brahmodya* question-and-answer rounds performed during the *ashvamedha* horse sacrifice.
+- 880 BCE: Western Zhou court recorders log *Mao Gong Ding* and bronze-edict speeches answering aristocratic objections to royal tax levies.
+- 850 BCE: Phoenician merchant councils at Tyre and Sidon weigh harbor-toll disputes before royal judges and suffete magistrates.
+- 820 BCE: Urartian royal inscriptions at Tushpa record border-tribute arbitrations with neighboring highland rulers.
+- 800 BCE: Aramaean scribes compose early versions of the *Words of Ahiqar*, pairing courtroom accusation speeches with proverb rebuttals.
+- 780 BCE: Western Zhou court ministers debate King Xuan's military campaigns and census counts in speeches later quoted inside the *Guoyu* (*Discourses of the States*).
+- 760 BCE: Greek rhapsodes shape the *Iliad*'s Book 1 and Book 9 assembly scenes, staging point-by-point speeches by Agamemnon, Achilles, Odysseus, Phoenix, and Ajax.
+- 750 BCE: Greek poet Hesiod composes *Works and Days* in Boeotia, rebuking his brother Perses and gift-devouring kings over a contested inheritance trial.
+- 740 BCE: Neo-Assyrian intelligence letters from Nimrud quote provincial governors rebutting rival officers' reports on border horse counts.
+- 720 BCE: Spartan elders inside the *gerousia* and monthly *apella* assembly weigh proposals by shout-vote (*boē*) after opposing royal and ephor speeches.
+- 710 BCE: Videha and Kuru ritualists in northern India expand prose commentary debates inside the *Shatapatha Brahmana* testing rival sacrifice interpretations.
+- 701 BCE: Neo-Assyrian field commander (*Rabshakeh*) stands before Jerusalem's wall delivering a Hebrew speech to King Hezekiah's envoys Eliakim, Shebna, and Joah, who answer by demanding Aramaic instead.
+- 700 BCE: Early *Brihadaranyaka Upanishad* editors compile King Janaka's Videha court debate where Yajnavalkya answers eight challengers including Ashvala, Artabhaga, and Uddalaka Aruni.
+- 690 BCE: Philosopher Gargi Vachaknavi questions Yajnavalkya twice in King Janaka's Videha assembly, pressing cosmic-regress questions until Yajnavalkya halts her before declaring him unmatched.
+- 685 BCE: Vidagdha Shakalya challenges Yajnavalkya in King Janaka's court over the count of gods, narrowing thirty-three hundred and three down to one in rapid back-and-forth rounds.
+- 680 BCE: Spring and Autumn period scribes in Lu begin logging ministerial court debates inside annals later expanded by the *Zuo Zhuan*.
+- 670 BCE: Neo-Assyrian scholar letters to Esarhaddon dispute eclipse omens and intercalary months, quoting rival astrologers' tablet readings to refute them.
+- 660 BCE: Qi minister Guan Zhong's court arguments in Linzi weigh salt-and-iron taxation against direct grain levies before Duke Huan of Qi.
+- 650 BCE: Ionian city councils at Miletus and Ephesus hold citizen assembly debates over colony charters sent to the Black Sea.
+- 645 BCE: Jin nobles debate Duke Wen's alliance strategy against Chu before the Battle of Chengpu in speeches preserved in Spring and Autumn chronicles.
+- 640 BCE: *Chandogya Upanishad* compilers record King Pravahana Jaivali questioning Shvetaketu in Panchala assembly rounds that expose gaps in his Vedic schooling.
+- 635 BCE: Satyakama Jabala and Uddalaka Aruni conduct teacher-student questioning rounds in Kuru-Panchala hermitages separating direct testimony from lineage boasting.
+- 630 BCE: Nineveh royal library scribes under Ashurbanipal index surviving clay tablets of *Hoe and Plow*, *Bird and Fish*, and *Silver and Copper* under catalog tags.
+- 625 BCE: Corinthian and Megarian councils stage rival assembly speeches over Isthmus trade tolls and colonial arbitration at Corcyra.
+- 621 BCE: Athenian lawgiver Draco posts written homicide statutes on wooden *axones* in Athens, forcing accusers and kin to argue intentional versus accidental killing against fixed text.
+- 618 BCE: Chu and Zheng ministers trade quoted *Book of Odes* couplets during diplomatic banquets to signal treaty terms and rebut insults indirectly.
+- 615 BCE: Lydian envoys at Sardis and Milesian delegates exchange truce terms after years of harvest raids.
+- 610 BCE: Early Greek Milesian thinkers around Thales begin trading testable natural explanations for earthquakes and eclipses open to pupil rebuttal.
+- 605 BCE: Babylonian scribes under Nebuchadnezzar II record temple-council disputes at Uruk's Eanna archive over sheep-shearing quotas and prebend shares.
+- 601 BCE: Kuru-Panchala and Videha court assemblies sustain seasonal *brahmodya* prize contests offering cattle with gold-capped horns to the speaker left standing after cross-questioning.
+- 600 BCE: Vedic scholars in northern India hold royal-court *brahmodya* and *shastrartha* debates testing rival interpretations of ritual hymns and metaphysics.
+- 450 BCE: Greek Sophist Protagoras of Abdera teaches students in Athens that every question carries two opposing arguments (*dissoi logoi*) that can be defended in turn.
+- 400 BCE: Anonymous Greek treatise *Dissoi Logoi* records paired speeches arguing both sides of beauty, justice, and truth for classroom debate practice.
+- 350 BCE: Aristotle composes *Topics* and *Sophistical Refutations* in Athens, codifying dialectical rules for structured question-and-answer debate and cataloging logical fallacies.
+- 200 BCE: Indian logician Aksapada Gautama's school compiles early *Nyaya Sutra* rules separating fair truth-seeking debate (*vada*), victory-seeking debate (*jalpa*), and destructive cavil (*vitanda*).
+- 90 BCE: Roman rhetorical schools train youths in *suasoriae* and *controversiae*, assigning mock courtroom cases with fixed speaking turns and opposing counsel.
+- 55 BCE: Marcus Tullius Cicero completes *De Oratore* in Rome, framing adversarial argument around invention, arrangement, style, memory, and delivery.
+- 81 BCE: Han dynasty court in Chang'an convenes the *Discourses on Salt and Iron* (*Yantielun*), recording formal policy debates between Legalist ministers and Confucian scholars over state monopolies.
+- 450 CE: Buddhist logicians at Nalanda in Bihar run public gatekeeping debates requiring visiting scholars to defend theses before admission.
+- 792 CE: Tibetan king Trisong Detsen sponsors the *Samye Debate* near Lhasa pitting Indian gradualist scholar Kamalashila against Chinese Chan master Moheyan.
+- 1150 CE: University of Paris masters formalize the scholastic *quaestio disputata*, staging an objector (*opponens*), a defender (*respondens*), and a master's final determination.
+- 1230 CE: Paris theology faculties institute twice-yearly *quodlibet* debates where audience members pose any question at random for live refutation.
+- 1350 CE: Tibetan Gelug monasteries standardize courtyard *tsenyi* debate featuring standing challengers clapping hands to punctuate logical consequences against seated defenders.
+- 1547 CE: English House of Commons adopts formal speaking rules requiring members to address the Speaker rather than naming rivals directly during floor debate.
+- 1620 CE: Francis Bacon publishes *Novum Organum* in London, cataloging four *idols* of the mind that distort public disputation.
+- 1741 CE: London tradesmen and lawyers open the *Robin Hood Society* debating club near Butcher Row, charging sixpence admission for timed five-minute speeches.
+- 1775 CE: London debating societies admit women speakers and open *La Belle Assemblée* for public argument on marriage, law, and politics.
+- 1789 CE: U.S. House of Representatives adopts rules drafted under Thomas Jefferson's parliamentary study governing motions to table, amend, and close floor debate.
+- 1801 CE: Thomas Jefferson publishes *A Manual of Parliamentary Practice* in Washington, D.C., setting procedural order for Senate debates.
+- 1815 CE: Students at the University of Cambridge found the *Cambridge Union Society* to stage formal adversarial motions modeled on Westminster procedure.
+- 1823 CE: Students at the University of Oxford establish the *Oxford Union Society*, institutionalizing floor speeches, points of information, and division votes.
+- 21-08-1858: Abraham Lincoln and Stephen A. Douglas open the first of seven Illinois Senate debates in Ottawa using a fixed format of one-hour opening, ninety-minute reply, and thirty-minute rejoinder.
+- 1876 CE: Henry Martyn Robert publishes *Robert's Rules of Order* in Chicago, standardizing motion precedence and debate limits for civic clubs and assemblies.
+- 1892 CE: Harvard University and Yale University stage the first modern U.S. intercollegiate debate in Cambridge, Massachusetts without naming a formal winner.
+- 1893 CE: Harvard and Yale adopt judged decision ballots in New Haven, launching scored intercollegiate debate contests across North America.
+- 1906 CE: U.S. colleges found *Delta Sigma Rho* in Chicago as an honor society recognizing varsity intercollegiate debaters.
+- 1913 CE: High schools in Texas, Oklahoma, and Wisconsin standardize statewide tournament brackets under state interscholastic leagues.
+- 1922 CE: Oxford Union sends its first touring debate team across the Atlantic, introducing witty audience-judged parliamentary style to U.S. campuses.
+- 1925 CE: Educators found the *National Forensic League* (later *National Speech & Debate Association*) in Ripon, Wisconsin to track high school debate points and national tournaments.
+- 1926 CE: J. Stanley Gray introduces the *Oregon Plan* cross-examination format at the University of Oregon, adding direct question periods between constructive and rebuttal speeches.
+- 1927 CE: U.S. college leagues adopt direct cross-examination slots across regional tournaments, replacing uninterrupted essay reading.
+- 1931 CE: *National Forensic League* hosts its inaugural national high school debate tournament in Ripon, Wisconsin.
+- 1935 CE: Radio network *NBC Blue* launches *America's Town Meeting of the Air* from New York City, broadcasting live debates followed by audience floor questions.
+- 1947 CE: U.S. Military Academy at West Point hosts the first *National Debate Tournament* (*NDT*), crowning a national champion in two-on-two policy debate.
+- 1948 CE: Thomas E. Dewey and Harold Stassen hold the first broadcast U.S. presidential primary debate over radio from Portland, Oregon on banning the Communist Party.
+- 1952 CE: British and Australian universities expand four-team *British Parliamentary* (*BP*) debate pairing opening and closing government and opposition benches.
+- 1956 CE: Adlai Stevenson and Estes Kefauver hold the first televised U.S. presidential primary debate in Miami, Florida.
+- 26-09-1960: John F. Kennedy and Richard M. Nixon meet in Chicago for the first televised U.S. general-election presidential debate, drawing roughly seventy million viewers.
+- 1966 CE: Argumentation theorists Douglas Ehninger and Wayne Brockriede publish *Decision by Debate* in New York City, framing debate around cooperative critical testing of claims.
+- 1971 CE: Jack Howe founds the *Cross Examination Debate Association* (*CEDA*) in California to emphasize audience clarity and value propositions alongside policy plans.
+- 1974 CE: Valérie Giscard d'Estaing and François Mitterrand hold France's first televised presidential runoff debate in Paris, establishing a fixture of Fifth Republic campaigns.
+- 1976 CE: Gerald Ford and Jimmy Carter resume U.S. general-election televised presidential debates after a sixteen-year hiatus, sponsored by the League of Women Voters.
+- 1979 CE: *National Forensic League* pilots one-on-one *Lincoln–Douglas* value debate for high schoolers, shifting rounds away from rapid policy evidence dumps.
+- 1981 CE: Inaugural *World Universities Debating Championship* (*WUDC*) convenes in Glasgow, Scotland, standardizing international *British Parliamentary* rules.
+- 1985 CE: Emory University and Atlanta public schools launch the first *Urban Debate League*, funding coaching and tournament travel for under-resourced city high schools.
+- 1987 CE: Democratic and Republican national committees form the *Commission on Presidential Debates* in Washington, D.C., taking over general-election debate production from the League of Women Voters.
+- 1988 CE: Inaugural *World Schools Debating Championships* convenes in Australia, combining prepared motions with impromptu hour-prep rounds for secondary teams.
+- 1992 CE: Bill Clinton, George H. W. Bush, and Ross Perot hold the first U.S. general-election *town hall* presidential debate in Richmond, Virginia taking questions directly from undecided voters.
+- 1995 CE: *National Association for Urban Debate Leagues* forms in Chicago to replicate public-school debate programs across major U.S. cities.
+- 1996 CE: *CEDA* and *NDT* align around a single annual college policy resolution, merging rapid evidence-driven *kritik* and policy styles.
+- 2002 CE: *National Forensic League* adds two-on-two *Public Forum* debate designed for lay community judges and accessible current-events arguments.
+- 2006 CE: Tyler Brûlé and Rosenkranz Foundation launch *Intelligence Squared U.S.* (*Open to Debate*) Oxford-style live debates in New York City scored by pre- and post-debate audience polls.
+- 2007 CE: CNN and YouTube host U.S. presidential primary debates built around citizen-submitted video questions.
+- 2011 CE: IBM's *Watson* competes on *Jeopardy!*, prompting IBM Research in Haifa to launch *Project Debater* to build an autonomous live-argumentation system.
+- 2013 CE: College *NDT* finals feature Louisville debaters winning with performance and identity-based counter-arguments (*kritiks*), widening debate over traditional resolution frameworks.
+- 2014 CE: *National Forensic League* rebrands as the *National Speech & Debate Association* (*NSDA*), modernizing digital ballot and evidence-sharing rules.
+- 11-02-2019: IBM's *Project Debater* argues against world champion debater Harish Natarajan in San Francisco on subsidizing preschools, delivering timed constructive, rebuttal, and summary speeches.
+- 2020 CE: Pandemic campus closures move *WUDC*, *NDT*, and *NSDA* national tournaments onto video rooms with shared cloud evidence chains and digital prep timers.
+- 2021 CE: *Nature* publishes the technical paper detailing *Project Debater*'s claim-mining, stance-detection, and rebuttal-generation pipeline.
+- 2022 CE: Hybrid in-person and online debate circuits adopt standardized open-source evidence disclosure wikis requiring teams to post citations before rounds begin.
+- 2023 CE: High school and college leagues issue initial tournament rules restricting live generative-AI prompting during prep time and in-round cross-examination.
+- 27-06-2024: Joe Biden and Donald Trump hold the earliest U.S. general-election presidential debate in Atlanta under network-hosted rules featuring muted microphones between turns and no studio audience.
+- 2024 CE: *Commission on Presidential Debates* loses its thirty-six-year role managing U.S. general-election debates after both major campaigns negotiate directly with broadcasters.
+- 2024 CE: Researchers publish controlled studies showing large language models matched or exceeded human debaters in short online persuasive exchanges when given basic demographic context.
+- 2024 CE: *NSDA* and university parliamentary unions update honor codes separating permitted pre-tournament research assistance from banned real-time AI rebuttal drafting.
+- 2025 CE: European and North American university unions expand *pro-am* and multilingual *British Parliamentary* divisions lowering entry barriers for non-native English speakers.
+- 2025 CE: Debate leagues test audio-verified citation checks after fabricated AI-generated quotes surface in novice tournament evidence packets.
+- 2025 CE: Civic organizations in Taiwan, Ireland, and Belgium pair formal two-sided stage debates with small-group moderated citizen tables to reduce winner-take-all polarization.
+- 2025 CE: Secondary *Urban Debate Leagues* expand middle-school *Public Forum* and Spanish-language divisions across public districts in Chicago, New York, Los Angeles, and Atlanta.
+- 2025 CE: Tibetan monastic colleges in Bylakuppe and Dharamsala host public courtyard *tsenyi* debate exchanges alongside neuroscience researchers recording attention rhythms.
+- 2026 CE: *World Universities Debating Championship* and *World Schools Debating Championships* run strictly device-free prep rooms during impromptu motion preparation.
+- 2026 CE: High school *NSDA* tournaments enforce mandatory URL and verbatim paragraph verification inside shared speech documents to stop hallucinated citations.
+- 2026 CE: Broadcast networks in democratic elections retain automatic microphone muting and real-time split-screen fact-check tickers introduced during mid-2020s campaign debates.
+- 2026 CE: Argument-mapping platforms display live premise-and-rebuttal trees beside public policy debates so viewers trace unanswered claims across rounds.
+- 2026 CE: Intercollegiate leagues maintain distinct tracks across rapid evidence-based *NDT/CEDA*, value-focused *Lincoln–Douglas*, lay-friendly *Public Forum*, and impromptu *British Parliamentary*.
+- 2026 CE: Law schools and medical ethics programs adopt Oxford-style pre- and post-vote audience shifts to train students in steel-manning opposing testimony.
+- 2026 CE: Human-versus-AI exhibition debates shift from factual recall toward value trade-offs, lived testimony, and cross-examination follow-up pressure.
+- 2026 CE: Online asynchronous debate leagues connect rural secondary schools across time zones using recorded constructive speeches and live video crossfires.
+- 2026 CE: Tournament equity committees standardize pronoun check-ins, trigger-notice options, and judge-adaptation sheets across regional high school and university circuits.
+- 2026 CE: Public libraries and civic halls revive neighborhood town-hall debates scored on audience movement rather than binary win-loss ballots.

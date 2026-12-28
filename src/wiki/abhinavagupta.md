@@ -1,0 +1,55 @@
+---
+title: Abhinavagupta
+---
+
+# History
+
+## Timeline
+- 855 CE: Avantivarman ascends the throne of Kashmir according to Kalhana's *Rajatarangini*, anchoring the court horizon of Kallata Bhatta, Anandavardhana, and Ratnakara.
+- 856 CE: Avantivarman's engineer Suyya clears silt obstructions along the Jhelum River near Baramulla as recorded in Kalhana's *Rajatarangini*.
+- 883 CE: Shankaravarman succeeds Avantivarman on the throne of Kashmir according to Kalhana's *Rajatarangini*, anchoring the court horizon of Jayanta Bhatta.
+- 900 CE: Somananda composes the *Shivadrishṭi* in Kashmir, founding the non-dual *Pratyabhijna* recognition school inherited by Abhinavagupta.
+- 930 CE: Utpaladeva composes the *Ishvarapratyabhijnakarika* in Kashmir, supplying the core verses on which Abhinavagupta writes two commentaries.
+- 958 CE: Queen Didda assumes regency authority in Srinagar as recorded in Kalhana's *Rajatarangini*.
+- 975 CE: Abhinavagupta studies *dramaturgy* under Bhatta Tauta in Kashmir, absorbing the critique of imitation theories that anchors his *Abhinavabharati*.
+- 980 CE: Abhinavagupta studies non-dual *Trika* and *Krama* lineages under Lakshmanagupta and Shambhunatha in Jalandhara and Kashmir.
+- 985 CE: Abhinavagupta completes the *Malinivijayavarttika*, defending non-dual ritual freedom against dualist *Shaiva Siddhanta* exegesis.
+- 988 CE: Abhinavagupta composes the *Paratrishikavivarana*, interpreting phonemic vibration (*matrika*) and supreme speech (*paravac*) inside *Trika* practice.
+- 02-12-990: Abhinavagupta completes the *Kramastotra* in Kashmir, recording the exact Laukika calendar date inside the hymn's closing colophon.
+- 992 CE: Abhinavagupta completes the *Tantraloka* in thirty-seven chapters, synthesizing *Trika*, *Krama*, *Kaula*, and *Pratyabhijna* liturgy and metaphysics.
+- 28-01-993: Abhinavagupta completes the *Bhairavastava* in Kashmir, fixing its exact Laukika date in the poem's concluding verse.
+- 995 CE: Abhinavagupta abridges the *Tantraloka* into the prose-and-verse *Tantrasara* for students lacking time for the full encyclopedic treatise.
+- 998 CE: Abhinavagupta completes the *Dhvanyalokalochana*, commenting on Anandavardhana's *Dhvanyaloka* to ground poetic suggestion (*dhvani*) in aesthetic relish (*rasa*).
+- 1000 CE: Abhinavagupta completes the *Abhinavabharati* on Bharata's *Natyashastra*, establishing *shantarasa* (tranquil savoring) as the ninth and unifying aesthetic *rasa*.
+- 1005 CE: Abhinavagupta composes the *Paramarthasara*, adapting *Shesha*'s earlier *Adharakarikas* into one hundred and five non-dual Shaiva verses.
+- 1010 CE: Abhinavagupta composes the *Gitarthasamgraha*, reading the *Bhagavad Gita* as a non-dual treatise on inner detachment and recognition.
+- 10-01-1015: Abhinavagupta completes the *Ishvarapratyabhijnavimarshini* (*Laghuvimarshini*) in Kashmir, recording the exact Laukika completion date in its colophon.
+- 1016 CE: Abhinavagupta completes the *Ishvarapratyabhijnavivritivimarshini* (*Brihativimarshini*), his extended commentary on Utpaladeva's lost auto-commentary.
+- 1020 CE: Pupil Kshemaraja composes the *Pratyabhijnahridaya* in Kashmir, distilling Abhinavagupta's recognition philosophy into twenty concise aphorisms.
+- 1025 CE: Kshemaraja completes the *Spandanirnaya* and *Shivasutravimarshini*, aligning *Spanda* vibration texts with Abhinavagupta's *Pratyabhijna* vocabulary.
+- 1050 CE: Kashmiri poetician Mammata incorporates Abhinavagupta's *rasadhvani* theory into the *Kavyaprakasha*, spreading it across Sanskrit literary curricula.
+- 1060 CE: Pupil Madhuraja Yogin composes the *Gurupanchashika*, leaving the earliest devotional portrait of Abhinavagupta teaching amid pupils and musical instruments.
+- 1150 CE: Kashmiri poet-historian Mankha praises Abhinavagupta's intellectual lineage in the *Shrikanthacharita*, confirming his continuing prestige in Srinagar.
+- 1200 CE: Kashmiri commentator Jayaratha writes the *Viveka* commentary on Abhinavagupta's *Tantraloka*, preserving ritual details and variant readings across all thirty-seven chapters.
+- 1275 CE: Chola-region scholar Mahesvarananda composes the *Maharthamanjari* in Chidambaram, carrying Abhinavagupta's *Krama* and *Pratyabhijna* synthesis into Tamil country.
+- 1300 CE: Bhaskarakantha later prepares the *Bhaskari* commentary on the *Ishvarapratyabhijnavimarshini*, anchoring transmission of Abhinavagupta's logic in Kashmir.
+- 1911 CE: Jagaddhara Zadoo and Srinagar pandits launch the *Kashmir Series of Texts and Studies* (*KSTS*), initiating modern print publication of non-dual Shaiva manuscripts.
+- 1918 CE: Mukund Ram Shastri edits the first *Kashmir Series of Texts and Studies* volume of Abhinavagupta's *Tantraloka* with Jayaratha's *Viveka* commentary in Srinagar.
+- 1921 CE: Madhusudan Kaul Shastri edits the *Tantrasara* and *Malinivijayavarttika* in Srinagar under the *Kashmir Series of Texts and Studies*.
+- 1926 CE: Manavalli Ramakrishna Kavi publishes the first volume of Bharata's *Natyashastra* with Abhinavagupta's *Abhinavabharati* in the *Gaekwad's Oriental Series* in Baroda.
+- 1935 CE: Kanti Chandra Pandey publishes *Abhinavagupta: An Historical and Philosophical Study* in Banaras, compiling the first comprehensive modern monograph on his dates and works.
+- 1938 CE: K. A. Subramania Iyer and Kanti Chandra Pandey edit the *Bhaskari* alongside Abhinavagupta's *Ishvarapratyabhijnavimarshini* in Allahabad.
+- 1956 CE: Raniero Gnoli publishes *The Aesthetic Experience According to Abhinavagupta* in Rome, translating the *rasasutra* section of the *Abhinavabharati*.
+- 1969 CE: J. L. Masson and M. V. Patwardhan publish *Santarasa and Abhinavagupta's Philosophy of Aesthetics* in Poona, sparking debate over whether *shantarasa* belongs on stage.
+- 1972 CE: Raniero Gnoli prints his complete Italian translation of the *Tantraloka* (*Luce delle Tantre*) in Turin.
+- 1985 CE: Jaideva Singh publishes his annotated English translation of Abhinavagupta's *Paratrishikavivarana* edited by Bettina Bäumer in Delhi.
+- 1987 CE: R. C. Dwivedi and Navjivan Rastogi reprint the revised eight-volume *Tantraloka* with Jayaratha's *Viveka* in Delhi alongside Rastogi's introduction.
+- 1988 CE: Alexis Sanderson publishes *Saivism and the Tantric Traditions* in London, mapping how Abhinavagupta subordinated fierce *Kaula* and *Krama* rites inside respectable householder *Trika*.
+- 1990 CE: Daniel H. H. Ingalls, Jeffrey Moussaieff Masson, and M. V. Patwardhan publish *The Dhvanyaloka of Anandavardhana with the Locana of Abhinavagupta* at Harvard University Press.
+- 1992 CE: Raffaele Torella publishes his critical edition and translation of Utpaladeva's *Ishvarapratyabhijnakarika*, clarifying Abhinavagupta's debt to Utpaladeva.
+- 2003 CE: Isabelle Ratié begins philological research in Paris reconstructing Abhinavagupta's debates against Buddhist *Vijnanavada* and *Nyaya* opponents inside the *Vimarshini* and *Vivritivimarshini*.
+- 2005 CE: Lyne Bansat-Boudon and Kamaleshadatta Tripathi publish *An Introduction to Tantric Philosophy: The Paramarthasara of Abhinavagupta with the Commentary of Yogaraja* in London.
+- 2011 CE: Isabelle Ratié publishes *Le Soi et l'Autre* in Leiden, auditing Abhinavagupta's arguments for shared universal consciousness against Buddhist solipsism objections.
+- 2016 CE: Lawrence McCrea and Sheldon Pollock publish studies in *A Rasa Reader* at Columbia University Press reassessing Abhinavagupta's break from Bhatta Nayaka's aesthetic theory.
+- 2021 CE: Isabelle Ratié publishes *Utpaladeva on the Power of Action*, tracing textual transmission between Utpaladeva's *Vivriti* and Abhinavagupta's *Brihativimarshini*.
+- 2026 CE: Sanskrit philology and philosophy-of-mind seminars pair Abhinavagupta's colophon-dated *Vimarshini* (1015 CE) with *Abhinavabharati* aesthetic theory and Buddhist epistemological counterarguments.

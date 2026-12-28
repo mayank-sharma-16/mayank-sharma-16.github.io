@@ -6,6 +6,7 @@ title: Medications
 
 ## Concepts
 - [[activation-threshold|Activation Threshold]]
+- [[agonist|Agonist]]
 
 ## Examples
 

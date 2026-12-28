@@ -1,5 +1,5 @@
 ---
-title: Alcoholics Anonymous (AA)
+title: Alcoholics Anonymous (AA) Intergroup
 slug: registry/mutual-aid/alcoholics-anonymous
 ---
 

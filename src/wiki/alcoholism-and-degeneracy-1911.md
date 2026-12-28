@@ -1,7 +1,9 @@
 ---
 title: Alcoholism and Degeneracy
 published: 1911
-author: C.W. Saleeby; Donald F. Shearer 
+creators: 
+- C.W. Saleeby
+- Donald F. Shearer 
 ---
 
 # Links 

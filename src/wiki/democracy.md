@@ -1,0 +1,90 @@
+---
+title: Democracy
+---
+
+# History
+
+## Timeline
+- 2300 BCE: According to Assyriologist Thorkild Jacobsen, early Uruk held bicameral assemblies that elected a king at Kish
+- 1900 BCE: According to 2026 Sciences Advances study rankings, Mohenjo-Daro is comparable to Athens and Republican Rome in collective governance indexes. House-size inequality is noted to have fallen over time according to calculation, as measured by Gini scores. However, voting rules remain ambiguous since the Indus script remains undeciphered
+- 1890 BCE: A civic assembly at Sippar in early Mesopotamia is documented as having held judicial authority, though they may have referred to an assembly of wealthy family clans rather than commonly accessible democracy
+- 508 BCE: Athenian reformer Cleisthenes reorganizes Attica into ten mixed tribes in Athens, anchoring lawmaking inside the citizen *ekklesia* assembly and the five-hundred-member *boule* council.
+- 487 BCE: Athenian citizens conduct the first recorded *ostracism* vote in the Agora, scratching a rival's name on pottery shards (*ostraka*) to exile him for ten years without seizing his property.
+- 462 BCE: Athenian statesman Ephialtes transfers judicial powers from the aristocratic Areopagus council to citizen juries (*dikasteria*) chosen by lot.
+- 449 BCE: Roman plebeians secure publication of the *Twelve Tables* in the Roman Forum, fixing written civil rules accessible to common citizens alongside patricians.
+- 287 BCE: Roman dictator Quintus Hortensius passes the *Lex Hortensia*, making resolutions (*plebiscita*) passed by the plebeian assembly binding on all Roman citizens.
+- 930 CE: Icelandic chieftains and free farmers convene the first *Alþingi* outdoor parliament at Þingvellir, reciting laws aloud and settling disputes without a king.
+- 1215 CE: King John of England seals *Magna Carta* at Runnymede, placing royal taxation and arrest under baronial consent and lawful judgment.
+- 1291 CE: Alpine valleys of Uri, Schwyz, and Unterwalden form the Swiss confederation, practicing open-air *Landsgemeinde* voting by raised hands.
+- 1573 CE: Polish-Lithuanian nobles adopt the *Henrician Articles* in Warsaw, binding elected monarchs to convene the *Sejm* parliament every two years and respect religious peace.
+- 1647 CE: English New Model Army soldiers and Leveller delegates hold the *Putney Debates*, arguing whether every adult man holds an equal voice in choosing representatives.
+- 16-12-1689: English Parliament enacts the *Bill of Rights*, barring royal suspension of laws, requiring frequent parliaments, and protecting speech inside debates.
+- 04-07-1776: Continental Congress adopts the *Declaration of Independence* in Philadelphia, grounding lawful government in the consent of the governed.
+- 17-09-1787: Constitutional Convention delegates sign the *United States Constitution* in Philadelphia, establishing an elected House of Representatives, Senate, and presidency under separated powers.
+- 26-08-1789: French National Constituent Assembly adopts the *Declaration of the Rights of Man and of the Citizen* in Paris, proclaiming law the expression of the general will.
+- 15-12-1791: U.S. states ratify the first ten amendments (*Bill of Rights*), protecting speech, press, assembly, and petition in federal law.
+- 1792 CE: French National Convention elects deputies by universal male suffrage following the fall of the monarchy in Paris.
+- 01-01-1804: Jean-Jacques Dessalines proclaims Haitian independence at Gonaïves after enslaved revolutionaries defeat French colonial rule, reshaping Atlantic debates over citizenship and equality.
+- 1832 CE: British Parliament passes the *Reform Act 1832*, abolishing rotten boroughs and extending voting seats to growing industrial towns.
+- 1838 CE: Working-class organizers in London publish the *People's Charter*, demanding universal male suffrage, secret ballots, equal districts, and paid members of Parliament.
+- 1848 CE: French Second Republic abolishes slavery across its colonies and restores direct universal male suffrage for national elections.
+- 1856 CE: Colonies of Victoria and South Australia introduce government-printed *secret ballots* (*Australian ballot*), curbing open-air intimidation at polling booths.
+- 03-02-1870: U.S. states ratify the *Fifteenth Amendment*, prohibiting federal and state governments from denying voting rights on account of race, color, or previous condition of servitude.
+- 19-09-1893: Governor Lord Glasgow signs New Zealand's *Electoral Act 1893*, making New Zealand the first self-governing country to grant women the right to vote in parliamentary elections.
+- 1902 CE: Australian federal Parliament enacts the *Commonwealth Franchise Act 1902*, granting white women voting and candidacy rights while excluding most Aboriginal and Torres Strait Islander voters.
+- 1906 CE: Grand Duchy of Finland grants full universal suffrage and eligibility to stand for parliament to both women and men.
+- 1913 CE: Norwegian Storting approves full women's suffrage across national parliamentary elections following earlier income-limited rounds.
+- 1918 CE: British Parliament passes the *Representation of the People Act 1918*, enfranchising nearly all men over twenty-one and women over thirty meeting property rules.
+- 1919 CE: German National Assembly adopts the *Weimar Constitution*, introducing proportional representation, referendums, and equal voting for women and men.
+- 18-08-1920: U.S. states ratify the *Nineteenth Amendment*, barring federal and state denial of voting rights on account of sex.
+- 1928 CE: British Parliament passes the *Representation of the People (Equal Franchise) Act 1928*, matching women's voting age to men's at twenty-one.
+- 26-01-1950: India brings its *Constitution* into force, launching the world's largest parliamentary democracy built on universal adult suffrage regardless of caste, literacy, or gender.
+- 1951 CE: India opens polling across its first general election, registering more than 173 million voters using pictorial party symbols for non-literate citizens.
+- 06-03-1957: Ghana attains independence under Kwame Nkrumah following multiparty legislative elections, initiating sub-Saharan Africa's postwar wave of sovereign republics.
+- 1960 CE: Canadian Parliament amends the *Canada Elections Act* to extend unconditional federal voting rights to registered First Nations people without forcing loss of treaty status.
+- 1962 CE: Australian Parliament amends the *Commonwealth Electoral Act* to grant all Aboriginal and Torres Strait Islander adults the right to enroll and vote in federal elections.
+- 23-01-1964: U.S. states ratify the *Twenty-fourth Amendment*, outlawing poll taxes in federal primary and general elections.
+- 06-08-1965: U.S. President Lyndon B. Johnson signs the *Voting Rights Act of 1965*, outlawing literacy tests and placing jurisdictions with histories of disenfranchisement under federal preclearance.
+- 1969 CE: British Parliament passes the *Representation of the People Act 1969*, lowering the UK voting age from twenty-one to eighteen.
+- 01-07-1971: U.S. states ratify the *Twenty-sixth Amendment*, lowering the voting age to eighteen nationwide amid Vietnam War draft protests.
+- 1971 CE: Swiss male voters approve a national referendum granting Swiss women the right to vote and stand in federal elections.
+- 25-04-1974: Portuguese officers execute the bloodless *Carnation Revolution* in Lisbon, toppling the *Estado Novo* dictatorship and inaugurating multiparty elections.
+- 1975 CE: Death of Francisco Franco opens Spain's *Transición* toward a multiparty parliamentary monarchy ratified by voters in 1978.
+- 1983 CE: Raúl Alfonsín takes office as Argentina's elected president in Buenos Aires, ending seven years of military junta rule and opening public trials of junta commanders.
+- 1986 CE: Millions of Filipino citizens gather along EDSA avenue in Manila during the *People Power Revolution*, forcing Ferdinand Marcos into exile and restoring elected government under Corazon Aquino.
+- 1987 CE: South Korean street protests compel ruling leaders to accept the *June 29 Declaration*, restoring direct presidential elections and constitutional court review.
+- 1988 CE: Chilean voters reject General Augusto Pinochet's bid for another eight-year term in a national plebiscite, paving the way for multiparty elections.
+- 04-06-1989: Polish voters back *Solidarity* candidates in partially free parliamentary elections, sweeping nearly every contested Senate seat.
+- 09-11-1989: East German border guards open crossings along the *Berlin Wall* in Berlin, accelerating multiparty transitions across Central and Eastern Europe.
+- 1990 CE: Swiss Federal Supreme Court orders Appenzell Innerrhoden to admit women to its open-air *Landsgemeinde* assembly, completing universal adult suffrage across every Swiss canton.
+- 1991 CE: Zambian voters elect Frederick Chiluba in multiparty balloting ending single-party rule under Kenneth Kaunda through a peaceful handover.
+- 27-04-1994: South Africans of all races cast ballots in the nation's first non-racial democratic election, electing Nelson Mandela president and dismantling apartheid.
+- 1996 CE: Taiwanese voters cast ballots in the island's first direct presidential election, completing transition from martial law to competitive multiparty rule.
+- 1998 CE: Indonesian protests topple Suharto's thirty-two-year *New Order* regime, launching direct multiparty parliamentary and later presidential elections across the archipelago.
+- 1998 CE: Voters in Northern Ireland and the Republic of Ireland ratify the *Good Friday Agreement* in simultaneous referendums, creating power-sharing assembly rules.
+- 2000 CE: Mexican voters elect Vicente Fox of the National Action Party, ending seventy-one consecutive years of single-party Institutional Revolutionary Party presidential rule.
+- 2002 CE: Timor-Leste inaugurates its first elected parliament and president in Dili following UN-supervised independence balloting.
+- 2004 CE: Ukrainian demonstrators camp on Kyiv's Maidan square during the *Orange Revolution*, winning a court-ordered rerun of a rigged presidential runoff.
+- 2006 CE: Nepal's mass *Jana Andolan II* protests restore parliament and lead to abolition of the monarchy in favor of a federal democratic republic.
+- 2008 CE: Bhutan holds its first democratic National Assembly elections under a new constitution transferring executive lawmaking from the throne to elected parties.
+- 17-12-2010: Street vendor Mohamed Bouazizi sets himself alight in Sidi Bouzid, sparking Tunisian protests that oust Zine El Abidine Ben Ali and lead to Tunisia's 2014 multiparty constitution.
+- 25-06-2013: U.S. Supreme Court strikes down the coverage formula of the *Voting Rights Act* in *Shelby County v. Holder*, ending federal preclearance for state voting-rule changes.
+- 2014 CE: Taiwan's *Sunflower Movement* occupies the Legislative Yuan chamber in Taipei, catalyzing open-data civic platforms such as *vTaiwan* for participatory bill drafting.
+- 2015 CE: Myanmar holds competitive multiparty parliamentary elections bringing Aung San Suu Kyi's National League for Democracy into civilian government prior to the 2021 military coup.
+- 2016 CE: Irish Government convenes a randomly selected *Citizens' Assembly* of ninety-nine voters to deliberate abortion law and climate policy ahead of national referendums.
+- 2018 CE: Malaysian voters end six decades of uninterrupted *Barisan Nasional* coalition rule in general elections, producing the country's first peaceful alternation of power.
+- 2019 CE: Belgian German-speaking community establishes the *Ostbelgien Model*, pairing an elected parliament with a permanent randomly drawn citizens' council.
+- 2020 CE: U.S. states expand no-excuse mail balloting and early drop boxes during pandemic lockdowns, lifting general-election turnout to its highest share of eligible citizens since 1900.
+- 06-01-2021: Rioters breach the U.S. Capitol in Washington, D.C. during electoral-vote counting before Congress reconvenes overnight to certify Joe Biden's election.
+- 2022 CE: U.S. Congress enacts the *Electoral Count Reform Act*, clarifying that the vice president's role in counting electoral votes is ministerial and raising objection thresholds.
+- 2022 CE: French citizens' convention on end-of-life policy convenes 184 randomly selected residents in Paris to submit legislative recommendations directly to Parliament.
+- 2023 CE: Polish voters turn out at record post-communist levels to replace the ruling Law and Justice government with a multiparty coalition led by Donald Tusk.
+- 2023 CE: Guatemalan voters elect anti-corruption candidate Bernardo Arévalo, overcoming months of prosecutorial challenges to complete a peaceful presidential inauguration.
+- 2024 CE: More than sixty countries holding national elections—including India, Mexico, Indonesia, South Africa, the United Kingdom, and the United States—test deepfake disclosure rules and election-administration resilience.
+- 2024 CE: South Africa's African National Congress loses its parliamentary majority for the first time since 1994, forming a multiparty Government of National Unity.
+- 03-12-2024: South Korean lawmakers scale fences into the National Assembly in Seoul to vote down President Yoon Suk Yeol's martial-law decree within hours, followed by his impeachment.
+- 2025 CE: European Union member states enforce political-advertising transparency rules under Regulation 2024/900 requiring clear sponsor labels and limits on microtargeting voters with sensitive personal data.
+- 2025 CE: Municipal and regional parliaments in Paris, Brussels, Berlin, and Oregon embed standing randomly selected citizens' assemblies alongside elected councils for housing and budget decisions.
+- 2026 CE: U.S. states administer midterm congressional and gubernatorial elections under divergent mail-ballot deadlines, voter-ID statutes, and AI synthetic-media disclosure rules.
+- 2026 CE: Election commissions in Brazil, India, Taiwan, and European Union states deploy cryptographic audit logs and rapid fact-checking channels to counter cloned audio and video during campaigns.
+- 2026 CE: Comparative democracy monitors track simultaneous expansion of deliberative citizens' assemblies alongside contested judicial independence and executive checks across established and new republics.

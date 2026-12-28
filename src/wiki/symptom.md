@@ -6,6 +6,8 @@ title: Symptom
 
 - [[aboulia|aboulia]]
 - [[agitation|Agitation]]
+- [[akathisia|Akathisia]]
+- [[alexithymia|Alexithymia]]
 - [[dissociation|dissociation]]
 - [[catatonia|catatonia]]
 - [[insomnia|insomnia]]

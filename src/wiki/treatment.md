@@ -1,3 +1,661 @@
 ---
-title: Treatmen
+title: Treatment
 ---
+
+# List
+
+- Clinical medicine
+  - Pharmacotherapy
+    - Small-molecule drug therapy
+    - Biologics
+      - Monoclonal antibody therapy
+      - Cytokine therapy
+      - Fusion protein therapy
+      - Enzyme replacement therapy
+    - Nucleic acid therapy
+      - Gene therapy
+      - Gene editing therapy
+      - Antisense oligonucleotide therapy
+      - RNA interference therapy
+      - Messenger RNA therapy
+    - Cell therapy
+      - Hematopoietic stem cell transplantation
+      - CAR-T cell therapy
+      - Tumor-infiltrating lymphocyte therapy
+      - Mesenchymal stromal cell therapy
+    - Hormone therapy
+      - Hormone replacement therapy
+      - Androgen deprivation therapy
+      - Endocrine suppression therapy
+    - Antimicrobial therapy
+      - Antibacterial therapy
+      - Antiviral therapy
+      - Antifungal therapy
+      - Antiparasitic therapy
+      - Anthelmintic therapy
+    - Immunotherapy
+      - Immune checkpoint inhibition
+      - Allergen immunotherapy
+      - Adoptive cell transfer
+      - Immunosuppressive therapy
+    - Antineoplastic therapy
+      - Cytotoxic chemotherapy
+      - Targeted kinase inhibition
+      - Antibody-drug conjugate therapy
+    - Psychopharmacology
+      - Antidepressant pharmacotherapy
+      - Antipsychotic pharmacotherapy
+      - Mood stabilizer pharmacotherapy
+      - Anxiolytic pharmacotherapy
+      - Stimulant pharmacotherapy
+      - Addiction pharmacotherapy
+    - Analgesic therapy
+      - Opioid analgesia
+      - Non-opioid analgesia
+      - Adjuvant neuropathic analgesia
+    - Anesthesia
+      - General anesthesia
+      - Neuraxial anesthesia
+      - Peripheral nerve block anesthesia
+      - Local infiltration anesthesia
+      - Procedural sedation
+  - Surgery
+    - Open surgery
+    - Minimally invasive surgery
+      - Laparoscopic surgery
+      - Thoracoscopic surgery
+      - Arthroscopic surgery
+      - Endoscopic surgery
+      - Robotic-assisted surgery
+      - Natural orifice transluminal endoscopic surgery
+    - Microsurgery
+    - Reconstructive surgery
+    - Organ transplantation
+    - Vascularized composite allotransplantation
+    - Neurosurgery
+    - Cardiothoracic surgery
+    - Vascular surgery
+    - Orthopedic surgery
+    - General surgery
+    - Colorectal surgery
+    - Hepatobiliary surgery
+    - Endocrine surgery
+    - Urologic surgery
+    - Gynecologic surgery
+    - Ophthalmic surgery
+    - Otolaryngologic surgery
+    - Fetal surgery
+  - Interventional procedures
+    - Interventional radiology
+      - Transcatheter embolization
+      - Percutaneous thermal ablation
+      - Cryoablation
+      - Image-guided biopsy
+      - Percutaneous drainage
+    - Interventional cardiology
+      - Percutaneous coronary intervention
+      - Transcatheter valve replacement
+      - Catheter ablation
+    - Endovascular neurointervention
+      - Mechanical thrombectomy
+      - Aneurysm coiling
+    - Interventional pulmonology
+      - Bronchoscopic ablation
+      - Endobronchial valve placement
+    - Interventional gastroenterology
+      - Endoscopic mucosal resection
+      - Endoscopic submucosal dissection
+    - Interventional pain management
+      - Diagnostic nerve blocks
+      - Epidural steroid injections
+      - Radiofrequency neurotomy
+      - Spinal cord stimulation
+      - Dorsal root ganglion stimulation
+      - Intrathecal drug delivery
+  - Radiation therapy
+    - External beam radiation therapy
+      - Intensity-modulated radiation therapy
+      - Volumetric modulated arc therapy
+      - Stereotactic body radiation therapy
+      - Stereotactic radiosurgery
+      - Proton beam therapy
+      - Carbon ion therapy
+    - Brachytherapy
+      - Low-dose-rate brachytherapy
+      - High-dose-rate brachytherapy
+    - Radiopharmaceutical therapy
+    - Intraoperative radiation therapy
+  - Device-based neuromodulation
+    - Electroconvulsive therapy
+    - Transcranial magnetic stimulation
+      - Repetitive transcranial magnetic stimulation
+      - Theta-burst stimulation
+      - Deep transcranial magnetic stimulation
+    - Transcranial direct current stimulation
+    - Transcranial alternating current stimulation
+    - Focused ultrasound neuromodulation
+    - Vagus nerve stimulation
+    - Deep brain stimulation
+    - Responsive neurostimulation
+  - Extracorporeal support
+    - Hemodialysis
+    - Hemodiafiltration
+    - Peritoneal dialysis
+    - Continuous renal replacement therapy
+    - Extracorporeal membrane oxygenation
+    - Plasmapheresis
+    - Leukapheresis
+    - Photopheresis
+    - Mechanical ventilation
+    - Hyperbaric oxygen therapy
+  - Transfusion medicine
+    - Red blood cell transfusion
+    - Platelet transfusion
+    - Fresh frozen plasma transfusion
+    - Cryoprecipitate transfusion
+    - Intravenous immunoglobulin therapy
+    - Convalescent plasma therapy
+  - Preventive medicine
+    - Immunization
+      - Active immunization
+        - Pathogen vaccines
+          - Live attenuated vaccines
+          - Inactivated vaccines
+          - Subunit vaccines
+          - Recombinant protein vaccines
+          - Toxoid vaccines
+          - Viral vector vaccines
+          - Nucleic acid vaccines
+            - mRNA vaccines
+            - DNA vaccines
+        - Conjugate hapten vaccines (anti-drug immunotherapies)
+          - Anti-opioid conjugate vaccines (ARMR-100)
+          - Anti-nicotine conjugate vaccines
+          - Anti-cocaine conjugate vaccines
+      - Passive immunization
+        - Polyclonal immunoglobulin therapy
+          - Convalescent plasma
+          - Hyperimmune globulin
+          - Antivenom
+          - Antitoxin
+        - Monoclonal antibody immunoprophylaxis
+          - Anti-pathogen monoclonal antibodies
+          - Anti-drug monoclonal antibodies
+    - Chemoprophylaxis
+    - Pre-exposure prophylaxis
+    - Post-exposure prophylaxis
+    - Screening intervention
+  - Palliative care
+    - Symptom palliation
+    - Palliative sedation
+    - Hospice care
+- Psychotherapy
+  - Behavioral therapy
+    - Classical conditioning therapies
+      - Systematic desensitization
+      - Flooding
+      - Implosive therapy
+      - Aversion therapy
+      - Covert sensitization
+    - Operant conditioning therapies
+      - Applied behavior analysis
+      - Contingency management
+      - Community reinforcement approach
+      - Token economy therapy
+      - Habit reversal training
+      - Comprehensive behavioral intervention for tics
+      - Functional analytic psychotherapy
+    - Exposure therapies
+      - Exposure and response prevention
+      - Prolonged exposure
+      - Interoceptive exposure
+      - Virtual reality exposure therapy
+      - Written exposure therapy
+      - Narrative exposure therapy
+    - Behavioral activation
+      - Brief behavioral activation treatment for depression
+  - Cognitive behavioral therapy
+    - Rational emotive behavior therapy
+    - Beckian cognitive therapy
+      - Standard cognitive behavioral therapy
+      - Cognitive therapy for psychosis
+      - Cognitive behavioral therapy for insomnia
+      - Enhanced cognitive behavior therapy for eating disorders
+      - Trauma-focused cognitive behavioral therapy
+      - Unified protocol for transdiagnostic treatment
+      - Rumina­tion-focused cognitive behavioral therapy
+      - Cognitive behavioral analysis system of psychotherapy
+    - Cognitive processing therapy
+    - Problem-solving therapy
+    - Self-instructional training
+    - Stress inoculation training
+    - Schema therapy
+    - Inference-based cognitive behavioral therapy
+    - Metacognitive therapy
+    - Relapse prevention therapy
+  - Contextual behavioral therapy
+    - Acceptance and commitment therapy
+      - Focused acceptance and commitment therapy
+      - DNA-V developmental model
+    - Dialectical behavior therapy
+      - Radically open dialectical behavior therapy
+      - Dialectical behavior therapy for posttraumatic stress disorder
+    - Compassion-focused therapy
+    - Process-based therapy
+    - Mindfulness-based cognitive therapy
+    - Mindfulness-based stress reduction
+    - Mindfulness-based relapse prevention
+    - Mindfulness-based eating awareness training
+  - Psychodynamic psychotherapy
+    - Classical psychoanalysis
+    - Ego psychology
+    - Modern psychoanalysis
+    - Object relations therapy
+      - Kleinian psychoanalysis
+      - Bionian field therapy
+      - British Independent Group therapy
+      - Transference-focused psychotherapy
+    - Self psychology
+    - Intersubjective systems therapy
+    - Interpersonal psychoanalysis
+    - Relational psychoanalysis
+    - Lacanian psychoanalysis
+    - Adlerian individual psychology
+    - Jungian analytical psychology
+      - Classical Zurich analytical psychology
+      - Developmental London analytical psychology
+      - Archetypal psychology
+    - Brief psychodynamic therapy
+      - Intensive short-term dynamic psychotherapy
+      - Short-term anxiety-provoking psychotherapy
+      - Time-limited dynamic psychotherapy
+      - Supportive-expressive psychotherapy
+      - Dynamic interpersonal therapy
+      - Panic-focused psychodynamic psychotherapy
+    - Mentalization-based treatment
+    - Child-parent psychotherapy
+    - Interpersonal psychotherapy
+      - Interpersonal and social rhythm therapy
+  - Humanistic psychotherapy
+    - Person-centered therapy
+    - Focusing-oriented psychotherapy
+    - Pre-therapy
+    - Gestalt therapy
+      - Relational Gestalt therapy
+      - Dialogic Gestalt therapy
+    - Emotion-focused therapy
+    - Accelerated experiential dynamic psychotherapy
+    - Motivational interviewing
+  - Existential psychotherapy
+    - Daseinsanalysis
+    - Logotherapy
+    - Existential-humanistic psychotherapy
+    - Existential analysis
+    - Meaning-centered psychotherapy
+  - Transpersonal psychotherapy
+    - Psychosynthesis
+    - Holotropic breathwork
+    - Psychedelic-assisted psychotherapy
+      - MDMA-assisted psychotherapy
+      - Psilocybin-assisted psychotherapy
+      - Ketamine-assisted psychotherapy
+      - LSD-assisted psychotherapy
+      - Ibogaine-assisted therapy
+  - Systemic psychotherapy
+    - Bowen family systems therapy
+    - Structural family therapy
+    - Strategic family therapy
+      - Mental Research Institute brief therapy
+      - Haley-Madanes strategic therapy
+    - Contextual family therapy
+    - Experiential family therapy
+      - Human validation process model
+      - Symbolic-experiential family therapy
+    - Milan systemic family therapy
+    - Internal family systems therapy
+    - Emotionally focused couples therapy
+    - Gottman method couples therapy
+    - Integrative behavioral couple therapy
+    - Traditional behavioral couple therapy
+    - Imago relationship therapy
+    - Psychobiological approach to couple therapy
+    - Multisystemic therapy
+    - Multidimensional family therapy
+    - Functional family therapy
+    - Brief strategic family therapy
+  - Constructivist psychotherapy
+    - Narrative therapy
+      - Externalizing conversation therapy
+      - Collective narrative practice
+    - Solution-focused brief therapy
+    - Solution-oriented therapy
+    - Personal construct therapy
+    - Coherence therapy
+    - Collaborative-dialogic therapy
+    - Open Dialogue
+    - Reflecting team therapy
+  - Somatic psychotherapy
+    - Vegetotherapy
+    - Orgonomy
+    - Bioenergetic analysis
+    - Biosynthesis
+    - Biodynamic psychology
+    - Core energetics
+    - Radix body therapy
+    - Somatic experiencing
+    - Sensorimotor psychotherapy
+    - Trauma releasing exercises
+    - NeuroAffective Relational Model
+    - Hakomi method
+  - Bilateral processing therapy
+    - Eye movement desensitization and reprocessing
+      - Attachment-focused eye movement desensitization and reprocessing
+    - Brainspotting
+    - Accelerated resolution therapy
+    - Reconsolidation of traumatic memories protocol
+  - Expressive arts therapy
+    - Art therapy
+      - Psychodynamic art therapy
+      - Expressive therapies continuum
+    - Music therapy
+      - Nordoff-Robbins music therapy
+      - Guided imagery and music
+      - Neurologic music therapy
+      - Analytical music therapy
+    - Drama therapy
+      - Developmental transformations
+      - Role method
+    - Psychodrama
+      - Sociodrama
+    - Dance movement therapy
+      - Authentic movement
+    - Sandplay therapy
+    - Play therapy
+      - Child-centered play therapy
+      - Filial therapy
+      - Theraplay
+    - Poetry therapy
+    - Bibliotherapy
+    - Expressive writing therapy
+  - Clinical hypnosis
+    - Ericksonian hypnotherapy
+    - Cognitive-behavioral hypnotherapy
+    - Gut-directed hypnotherapy
+  - East Asian clinical psychotherapy
+    - Morita therapy
+    - Naikan therapy
+    - Dohsa-hou
+  - Group psychotherapy
+    - Interpersonal process group therapy
+    - Tavistock group relations therapy
+    - Psychoeducational group therapy
+    - Therapeutic community treatment
+  - Animal-assisted psychotherapy
+    - Equine-assisted psychotherapy
+    - Canine-assisted psychotherapy
+- Addiction recovery programs
+  - Twelve-step fellowships
+    - Alcoholics Anonymous
+    - Narcotics Anonymous
+    - Cocaine Anonymous
+    - Crystal Meth Anonymous
+    - Marijuana Anonymous
+    - Gamblers Anonymous
+    - Overeaters Anonymous
+    - Sex Addicts Anonymous
+    - Al-Anon Family Groups
+    - Adult Children of Alcoholics
+  - Secular recovery programs
+    - SMART Recovery
+    - LifeRing Secular Recovery
+    - Secular Organizations for Sobriety
+    - Women for Sobriety
+    - Moderation Management
+  - Faith-based recovery programs
+    - Refuge Recovery
+    - Recovery Dharma
+    - Celebrate Recovery
+    - Millati Islami
+  - Harm reduction services
+    - Syringe services programs
+    - Overdose education and naloxone distribution
+    - Supervised consumption services
+    - Drug checking services
+    - Housing First programs
+- Rehabilitation medicine
+  - Physical therapy
+    - Orthopedic manual therapy
+    - Neurological rehabilitation
+    - Cardiopulmonary rehabilitation
+    - Vestibular rehabilitation
+    - Pelvic floor rehabilitation
+    - Oncology rehabilitation
+    - Pediatric physical therapy
+    - Geriatric physical therapy
+    - Aquatic therapy
+    - Cryotherapy
+    - Thermotherapy
+    - Electrotherapy
+  - Occupational therapy
+    - Activities of daily living retraining
+    - Hand therapy
+    - Sensory integration therapy
+    - Cognitive rehabilitation therapy
+    - Vocational rehabilitation
+    - Driver rehabilitation
+    - Assistive technology fitting
+  - Speech-language pathology
+    - Aphasia rehabilitation
+    - Dysphagia therapy
+    - Voice therapy
+    - Fluency therapy
+    - Motor speech therapy
+    - Augmentative communication training
+  - Audiological rehabilitation
+    - Hearing aid fitting
+    - Cochlear implant rehabilitation
+    - Tinnitus retraining therapy
+  - Vision rehabilitation
+    - Low-vision rehabilitation
+    - Neuro-optometric rehabilitation
+    - Orientation and mobility training
+  - Orthotics
+  - Prosthetics
+  - Respiratory therapy
+    - Pulmonary rehabilitation
+    - Airway clearance therapy
+  - Recreational therapy
+- Clinical nutrition
+  - Enteral nutrition
+  - Parenteral nutrition
+  - Medical nutrition therapy
+    - Renal diet therapy
+    - Ketogenic epilepsy therapy
+    - Low-FODMAP therapy
+    - Gluten-free celiac therapy
+    - Elimination diet protocols
+    - Dysphagia texture-modified diet therapy
+  - Clinical micronutrient repletion
+- Dental medicine
+  - Restorative dentistry
+  - Endodontics
+  - Periodontics
+  - Prosthodontics
+  - Orthodontics
+  - Pediatric dentistry
+  - Oral surgery
+  - Maxillofacial surgery
+  - Orofacial pain therapy
+- Traditional medical systems
+  - Traditional Chinese medicine
+    - Chinese herbal medicine
+    - Acupuncture
+      - Manual acupuncture
+      - Electroacupuncture
+      - Auricular acupuncture
+      - Scalp acupuncture
+    - Moxibustion
+    - Cupping therapy
+    - Gua sha
+    - Tui na
+    - Medical qigong
+    - Chinese dietary therapy
+  - Ayurveda
+    - Panchakarma
+      - Vamana
+      - Virechana
+      - Basti
+      - Nasya
+      - Raktamokshana
+    - Rasayana therapy
+    - Ayurvedic herbal medicine
+    - Abhyanga
+    - Shirodhara
+    - Swedana
+    - Satvavajaya
+  - Unani medicine
+    - Ilaj bil-tadbeer
+    - Ilaj bil-dawa
+    - Ilaj bil-ghiza
+    - Ilaj bil-yad
+    - Hijama
+  - Siddha medicine
+    - Varmam therapy
+    - Kaya kalpa therapy
+    - Siddha herbo-mineral therapy
+  - Sowa Rigpa
+    - Kunye massage
+    - Hor-me moxibustion
+    - Tibetan herbal pharmacology
+  - Kampo medicine
+  - Traditional Korean medicine
+    - Sasang constitutional medicine
+    - Pharmacopuncture
+    - Chuna manual therapy
+  - Indigenous healing systems
+    - Curanderismo
+    - Temazcal sweat lodge
+    - Australian bush medicine
+    - Traditional African herbalism
+    - Rongoa Maori
+    - Traditional Hawaiian lomilomi
+- Complementary practices
+  - Manual bodywork
+    - Chiropractic
+    - Osteopathic manipulative treatment
+    - Swedish massage
+    - Deep tissue massage
+    - Myofascial release
+    - Trigger point therapy
+    - Lymphatic drainage massage
+    - Neuromuscular therapy
+    - Shiatsu
+    - Thai massage
+    - Reflexology
+    - Craniosacral therapy
+    - Feldenkrais method
+    - Alexander technique
+    - Structural integration
+    - Trager approach
+    - Ortho-Bionomy
+    - Bowen technique
+  - Botanical medicine
+    - Western herbalism
+    - Clinical phytotherapy
+    - Aromatherapy
+    - Flower essence therapy
+  - Homeopathy
+    - Classical homeopathy
+    - Clinical homeopathy
+    - Isopathy
+  - Naturopathy
+    - Hydrotherapy
+    - Balneotherapy
+    - Thalassotherapy
+    - Fangotherapy
+    - Kneipp therapy
+  - Biofield practices
+    - Reiki
+    - Therapeutic Touch
+    - Healing Touch
+    - Pranic Healing
+    - Polarity therapy
+    - Zero balancing
+  - Anthroposophic medicine
+    - Eurythmy therapy
+    - Rhythmical massage
+  - Apitherapy
+  - Halotherapy
+  - Leech therapy
+- Lifestyle wellness
+  - Physical conditioning
+    - Aerobic training
+    - Resistance training
+    - High-intensity interval training
+    - Sprint interval training
+    - Plyometric training
+    - Mobility training
+    - Flexibility training
+    - Balance training
+    - Pilates
+    - Yoga asana practice
+    - Tai chi
+    - Calisthenics
+  - Sleep hygiene
+    - Circadian light exposure
+    - Sleep restriction scheduling
+    - Stimulus control routines
+    - Thermal bedroom regulation
+  - Thermal exposure
+    - Dry sauna bathing
+    - Infrared sauna bathing
+    - Steam bathing
+    - Cold water immersion
+    - Cryochamber exposure
+    - Contrast water therapy
+  - Breathwork
+    - Diaphragmatic breathing
+    - Box breathing
+    - Cyclic sighing
+    - Resonant frequency breathing
+    - Pranayama
+    - Buteyko breathing
+    - Oxygen Advantage method
+    - Hyperventilation breathwork
+  - Contemplative wellness
+    - Focused-attention meditation
+    - Open-monitoring meditation
+    - Loving-kindness meditation
+    - Compassion meditation
+    - Transcendental Meditation
+    - Yoga nidra
+    - Body scan meditation
+    - Walking meditation
+    - Forest bathing
+  - Everyday nutrition
+    - Whole-food dietary patterns
+    - Mediterranean dietary pattern
+    - DASH dietary pattern
+    - MIND dietary pattern
+    - Plant-based dietary patterns
+    - Time-restricted eating
+    - Intermittent fasting
+    - Prebiotic supplementation
+    - Probiotic supplementation
+    - Postbiotic supplementation
+    - Ergogenic supplementation
+    - Adaptogenic supplementation
+  - Recovery practices
+    - Active recovery
+    - Foam rolling
+    - Percussive massage therapy
+    - Pneumatic compression therapy
+    - Floatation-REST
+    - Red light photobiomodulation
+    - Earthing
+  - Biofeedback wellness
+    - Heart rate variability biofeedback
+    - Neurofeedback
+    - Electromyographic biofeedback
+    - Thermal biofeedback
+    - Galvanic skin response biofeedback

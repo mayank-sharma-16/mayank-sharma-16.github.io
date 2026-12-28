@@ -1,5 +1,5 @@
 ---
-title: Annual Roundup | All California Young People in Alcoholics Anonymous (ACYPAA)
+title: All California Young People in Alcoholics Anonymous (ACYPAA)
 created: 1973
 ---
 

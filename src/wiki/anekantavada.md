@@ -1,3 +1,3 @@
 ---
-title: Anekantavada
+title: Anekāntavāda
 ---

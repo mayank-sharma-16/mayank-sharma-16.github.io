@@ -1,0 +1,96 @@
+---
+title: Brahminism
+---
+
+# History
+
+## Timeline
+- 1500 BCE: Indo-Aryan poet-priests in the Punjab compose early family books of the *Rigveda*, designating officiating hymn-reciters and offering-bearers as *brahmanas*.
+- 1500 BCE: Oral poets of the *Atreya* house compose early hymns of *Rigveda* *Mandala* 5 in the Punjab, naming the *Atris* in *Rigveda* 5.40 and *Shyavashva* in *Rigveda* 5.61.
+- 1450 BCE: Oral poets of the *Kaushika* (*Kushika*) house compose early hymns of *Rigveda* *Mandala* 3 in the Punjab, naming *Vishvamitra*, the *Kushikas*, and the *Bharatas* in *Rigveda* 3.33 and 3.53.
+- 1400 BCE: *Atreya* reciters preserve their family *apri* animal-sacrifice liturgy (*Rigveda* 5.5) alongside the three-generation sequence *Atri*, *Archananas*, and *Shyavashva*.
+- 1380 BCE: Hittite and Mitanni cuneiform treaty tablets at Boghazköy invoke *Mitra*, *Varuna*, *Indra*, and *Nasatya*, anchoring Indo-Aryan deity names contemporary with the early family books.
+- 1350 BCE: *Kaushika* reciters preserve their family *apri* liturgy (*Rigveda* 3.4) carrying the clan marker *kushikasaḥ* alongside *Rigveda* 3.62.10 (*Gayatri*).
+- 1200 BCE: Kuru-period editors arrange the six core family books (*Mandalas* 2–7) by deity and descending hymn length while keeping separate clan liturgies intact.
+- 1200 BCE: Kuru rulers in Haryana and western Uttar Pradesh partner with priestly lineages to merge scattered clan hymns into the fixed *Rigveda Samhita* canon.
+- 1100 BCE: Kuru-Panchala ritualists divide sacrificial labor across four specialized offices—*hotr* (*Rigveda*), *udgatr* (*Samaveda*), *adhvaryu* (*Yajurveda*), and *brahman* (*Atharvaveda*).
+- 1000 BCE: Late *Rigveda* compilers insert the *Purushasukta* hymn (*Rigveda* 10.90), depicting *brahmana*, *rajanya*, *vaishya*, and *shudra* emerging from the mouth, arms, thighs, and feet of cosmic *Purusha*.
+- 900 BCE: *Brahmana* prose manuals codify sacrificial procedures across competing Vedic *shakha* schools in northern India.
+- 900 BCE: Priestly schools (*shakhas*) in northern India compose *Brahmana* prose manuals explaining exact altar geometry, meter counts, and error-repair chants for *Shrauta* sacrifices.
+- 850 BCE: Ritual compilers in the *Shatapatha Brahmana* designate learned *brahmanas* as *bhu-devas* (*gods on earth*) entitled to sacrificial fees (*dakshina*) in cattle and gold.
+- 800 BCE: *Taittiriya* and *Aitareya* lineages codify *upanayana* sacred-thread initiation restricting formal Vedic recitation to initiated boys of the upper three *varnas*.
+- 700 BCE: Forest-dwelling teachers in Videha and Kuru-Panchala compose the *Brihadaranyaka* and *Chandogya Upanishads*, reinterpreting outer fire sacrifice as inner knowledge of *brahman* and *atman*.
+- 600 BCE: Priestly jurists compile the earliest *Dharmasutras* (starting with *Apastamba*, *Gautama*, and *Baudhayana*), codifying household rites (*grihya*), dietary rules, and graded *varna* punishments.
+- 600 BCE: Compilers of the *Baudhayana Shrauta Sutra* append the *Pravara-kanda* clan tables grouping Brahmin lineages under seven primary *rishis* (*Bhrigu*, *Angiras*, *Atri*, *Vishvamitra*, *Kashyapa*, *Vasishtha*, and *Gautama* branches) plus *Agastya*.
+- 590 BCE: *Baudhayana* *Pravara-kanda* rules classify *pravara* invocations into one-sage (*ekarsheya*), two-sage, three-sage, and five-sage ancestor chains recited when invoking Agni.
+- 520 BCE: Gautama Buddha teaches in Magadha and Kosala, rejecting hereditary *brahmana* rank in the *Vasettha Sutta* and defining a true *brahmana* by ethical conduct rather than birth.
+- 500 BCE: Mahavira's Jain monastic order in Bihar rejects Vedic animal sacrifice and hereditary priestly authority over liberation.
+- 450 BCE: Grammarian Panini composes the *Ashtadhyayi* in Gandhara, fixing classical Sanskrit morphology for priestly recitation, commentary, and court records.
+- 300 BCE: Mauryan minister Kautilya's *Arthashastra* assigns *brahmana* *purohitas* royal counseling roles and exempts learned *shrotriya* priests from select land taxes.
+- 250 BCE: Mauryan Emperor Ashoka issues rock edicts banning royal animal sacrifices and commanding equal respect toward both *brahmanas* and *shramanas*.
+- 185 BCE: Brahmin general Pushyamitra Shunga assassinates Mauryan king Brihadratha in Pataliputra and performs two *ashvamedha* horse sacrifices restoring royal Vedic patronage.
+- 150 BCE: Grammarian Patanjali writes the *Mahabhashya* commentary on Panini, naming *Aryavarta* as the normative heartland of Sanskrit priestly speech.
+- 100 BCE: Satavahana monarchs in the Deccan issue Prakrit cave inscriptions recording tax-free village grants (*brahmadeya*) donated to Vedic *brahmana* lineages.
+- 100 CE: Juridical compilers assemble the *Manusmriti* (*Manava Dharmashastra*), fixing hereditary *varna* duties, endogamous marriage rules, and severe penalties for *shudras* hearing or reciting the Vedas.
+- 200 CE: Compilers of the *Yajnavalkya Smriti* refine property inheritance, ordeal trials, and court-procedure rules applied by royal *brahmana* assessors (*pradvivaka*).
+- 320 CE: Gupta rulers in Magadha revive Sanskrit court inscriptions, *ashvamedha* coins, and hereditary *agrahara* village charters settling *brahmana* families across Bengal, Odisha, and central India.
+- 400 CE: Compilers of early *Puranas* (*Vishnu*, *Markandeya*, and *Vayu*) fold regional shrine legends, pilgrimage vows (*vrata*), and temple *puja* into Sanskrit priestly liturgy.
+- 450 CE: Pallava kings in Kanchipuram charter *ghatika* Sanskrit colleges training *brahmana* scholars in Vedic exegesis, logic, and royal administration.
+- 500 CE: *Naradasmriti* jurists codify contract, debt, and guild-law rules administered alongside local caste councils (*panchayats*) in northern and western India.
+- 550 CE: Vakataka and Kadamba copper-plate charters in the Deccan grant tax-exempt agrarian plots to migrant *brahmana* clans who introduce plough calendars and Sanskrit recordkeeping.
+- 650 CE: Mimamsa philosopher Kumarila Bhatta defends eternal, authorless Vedic injunctions against Buddhist logicians Dignaga and Dharmakirti.
+- 700 CE: Mimamsa scholar Mandana Mishra debates ritual householder duties against renunciate knowledge in Mithila.
+- 788 CE: Kerala-born philosopher Adi Shankara (traditional dates 788–820 CE) systematizes *Advaita Vedanta* commentaries on the *Brahmasutras*, *Upanishads*, and *Bhagavad Gita*, establishing four *matha* monastic seats at Sringeri, Dwarka, Puri, and Joshimath.
+- 850 CE: Chola monarchs in Thanjavur endow self-governing *brahmadeya* assemblies (*sabha*), inscribing committee-election rules on Uttaramerur temple walls restricting assembly seats to landowning Vedic *brahmanas*.
+- 950 CE: Kashmiri Shaiva scholar Abhinavagupta composes Tantric ritual commentaries integrating non-dual metaphysics into householder priestly practice.
+- 1030 CE: Khwarazmian scholar Abu Rayhan al-Biruni documents *brahmana* monopoly over Sanskrit recitation, purity rules, and *varna* ranking in *Kitab fi Tahqiq ma li-l-Hind*.
+- 1100 CE: Tamil Sri Vaishnava theologian Ramanuja teaches *Vishishtadvaita* at Srirangam, opening temple hymn recitation (*Divya Prabandham*) in Tamil alongside Sanskrit liturgy.
+- 1150 CE: Jurist Vijnaneshvara writes the *Mitakshara* commentary on *Yajnavalkya Smriti* at Kalyani, defining birthright coparcenary inheritance across joint families.
+- 1160 CE: Virashaiva reformer Basavanna rejects hereditary *brahmana* mediation, Vedic sacrifice, and caste birth rank at Kalyana in Karnataka.
+- 1250 CE: Udupi theologian Madhva formulates *Dvaita* dualist Vedanta in coastal Karnataka, founding eight rotating *mathas* staffed by Tulu-speaking *brahmana* monks.
+- 1336 CE: Brothers Harihara and Bukka found the Vijayanagara Empire with guidance from Sringeri *Advaita* abbot Vidyaranya, patronizing Sayana's complete commentary on all four Vedas.
+- 1450 CE: Poet-saint Kabir in Banaras composes vernacular verses mocking sacred-thread pride and ritual bathing claims of hereditary *pandits*.
+- 1500 CE: Guru Nanak rejects the *janeu* sacred thread ceremony in Talwandi, founding Sikh teaching outside hereditary *brahmana* priesthood.
+- 1560 CE: Banaras jurist Kamalakara Bhatta and Maratha scholar Gaga Bhatta codify *dharmanibandha* digests governing penance, adoption, and royal coronation rites.
+- 1674 CE: Gaga Bhatta travels from Banaras to Raigad to perform Shivaji Bhonsle's Vedic *rajyabhisheka* coronation after constructing a Sisodia Rajput genealogy.
+- 1713 CE: Maratha ruler Shahu appoints Chitpavan *brahmana* Balaji Vishwanath as *Peshwa* in Pune, inaugurating a century of hereditary *brahmana* executive rule enforcing strict *varna* etiquette.
+- 1772 CE: East India Company Governor Warren Hastings issues his Judicial Plan assigning Hindu civil disputes to *brahmana* *pandits* interpreting Sanskrit *dharmashastra* digests.
+- 1776 CE: Nathaniel Brassey Halhed prints *A Code of Gentoo Laws* in London from Persian renderings of a Sanskrit digest compiled by eleven *brahmana* *pandits* in Calcutta.
+- 1794 CE: William Jones prints *Institutes of Hindu Law* (*Manusmriti*) in Calcutta, elevating a single Sanskrit priestly code into statutory colonial court authority across British India.
+- 1818 CE: British forces defeat the last Maratha *Peshwa*, Baji Rao II, ending state enforcement of Pune's *brahmana* sumptuary rules while retaining *brahmana* clerks across revenue offices.
+- 1828 CE: Rammohun Roy founds the *Brahmo Samaj* in Calcutta, attacking hereditary priestcraft, idol worship, and *sati* while appealing to monotheistic *Upanishadic* texts.
+- 1848 CE: Jyotirao Phule and Savitribai Phule open India's first school for girls and *shudra*/*atishudra* pupils in Pune, confronting orthodox *brahmana* bans on non-upper-caste literacy.
+- 1873 CE: Jyotirao Phule publishes *Gulamgiri* (*Slavery*) in Pune and founds the *Satyashodhak Samaj*, coining anti-*Brahmanical* critique and conducting weddings without *brahmana* priests.
+- 1875 CE: Dayananda Saraswati founds the *Arya Samaj* in Bombay, rejecting birth-based *brahmana* privilege while retaining Vedic authority for merit-based initiation.
+- 1888 CE: Ezhava reformer Narayana Guru consecrates a Shiva shrine at Aruvippuram in Travancore, challenging the monopoly of Namboothiri and Tamil *brahmanas* over temple sanctums.
+- 1901 CE: British Census Commissioner Herbert Hope Risley ranks castes nationwide by *social precedence* guided by *brahmana* ritual status, hardening fluid local communities into fixed census tiers.
+- 1902 CE: Shahu Maharaj of Kolhapur reserves fifty percent of princely-state administrative posts for non-*brahmana* communities to counter near-total *brahmana* dominance in bureaucracy.
+- 1916 CE: Non-*brahmana* leaders in Madras Presidency issue the *Non-Brahmin Manifesto* and form the *Justice Party*, winning provincial legislature majorities in 1920 and passing communal job quotas.
+- 1925 CE: E. V. Ramasamy (*Periyar*) launches the *Self-Respect Movement* in Tamil Nadu, organizing priestless *Self-Respect marriages* and public critiques of *Manusmriti* hierarchy.
+- 1927 CE: B. R. Ambedkar burns copies of the *Manusmriti* at Mahad in Maharashtra during the Chavdar Tale water-access struggle against caste exclusion.
+- 1936 CE: B. R. Ambedkar publishes *Annihilation of Caste* in Bombay, analyzing graded inequality and hereditary *brahmana* scriptural authority as the core architecture of caste.
+- 26-01-1950: India brings its Constitution into force under drafting chair B. R. Ambedkar, abolishing untouchability under Article 17 and barring caste discrimination in state employment and access.
+- 1955 CE: Indian Parliament enacts the *Hindu Marriage Act* and *Hindu Succession Act*, replacing *dharmashastra* *varna* marriage bars and *Mitakshara* exclusions with uniform statutory rules.
+- 1967 CE: Tamil Nadu's Dravida Munnetra Kazhagam (*DMK*) government amends the *Hindu Marriage Act* to give full legal validity to priestless *Self-Respect marriages*.
+- 1970 CE: Tamil Nadu Legislature amends the *Hindu Religious and Charitable Endowments Act* to abolish hereditary temple-priest succession, triggering the Supreme Court's 1972 *Seshammal* ruling upholding *Agama* lineage rules.
+- 1972 CE: Dalit writers Namdeo Dhasal, Raja Dhale, and J. V. Pawar found the *Dalit Panthers* in Bombay, deploying *Brahmanism* in manifestos to name systemic caste hierarchy beyond individual priests.
+- 1980 CE: Mandal Commission submits its report to the Government of India documenting under-representation of Other Backward Classes and recommending twenty-seven percent central job quotas.
+- 1984 CE: Kanshi Ram founds the *Bahujan Samaj Party* (*BSP*) in New Delhi, framing Indian electoral politics as a contest between the eighty-five percent *bahujan* majority and upper-caste minority control.
+- 1990 CE: Prime Minister V. P. Singh implements the Mandal Commission's twenty-seven percent Other Backward Classes reservation in central government jobs, triggering nationwide upper-caste protests.
+- 1992 CE: Supreme Court of India upholds Other Backward Classes reservations in *Indra Sawhney v. Union of India* while capping total vertical quotas at fifty percent.
+- 2002 CE: Supreme Court of India rules in *N. Adithayan v. Travancore Devaswom Board* that any trained person versed in temple rites—not solely a born *brahmana*—may serve as priest where no mandatory *Agama* bar applies.
+- 2006 CE: Tamil Nadu Chief Minister M. Karunanidhi issues a government order opening state-run *archaka* priest-training schools to candidates of all castes.
+- 2015 CE: Supreme Court of India rules in *Adi Saiva Sivachariyargal Nala Sangam v. Government of Tamil Nadu* that temple-priest appointments must honor valid *Agama* rules without violating constitutional equality.
+- 2017 CE: Kerala's Travancore Devaswom Board appoints thirty-six non-*brahmana* temple priests, including six Dalit priests, following state recruitment exams.
+- 2019 CE: Indian Parliament passes the *103rd Constitutional Amendment*, introducing ten percent *Economically Weaker Sections* (*EWS*) reservations covering unreserved castes including *brahmanas*.
+- 2020 CE: Seattle-based *Equality Labs* and U.S. civil-rights agencies face contested disputes after California's Department of Fair Employment and Housing sues Cisco Systems alleging caste discrimination by upper-caste managers.
+- 2021 CE: Tamil Nadu Chief Minister M. K. Stalin hands appointment orders to twenty-four non-*brahmana* trained *archakas* under the *All Castes Can Become Priests* scheme.
+- 2022 CE: Supreme Court of India upholds the ten percent *Economically Weaker Sections* quota three-to-two in *Janhit Abhiyan v. Union of India*.
+- 2023 CE: Seattle City Council adds caste as a protected category inside municipal anti-discrimination ordinances, becoming the first U.S. city to codify caste protections.
+- 2023 CE: California Governor Gavin Newsom vetoes *Senate Bill 403*, which sought to list caste explicitly inside California's civil-rights statutes, citing existing ancestry protections.
+- 2023 CE: Bihar state government publishes its caste-based survey tallying *brahmanas* at 3.66 percent of state population alongside sixty-three percent Backward and Extremely Backward Classes.
+- 2024 CE: Telangana and Karnataka governments conduct household socio-educational caste surveys tracking landholding, literacy, and public-sector share across *brahmana* and non-*brahmana* groups.
+- 2025 CE: Indian Union Cabinet approves inclusion of caste enumeration inside India's delayed decennial national census, ending the post-1931 freeze on nationwide non-SC/ST caste counts.
+- 2025 CE: Madras High Court hears ongoing writ petitions challenging non-*brahmana* *archaka* appointments at *Agama*-governed Shaiva and Vaishnava temples in Tamil Nadu.
+- 2026 CE: State temple boards in Tamil Nadu and Kerala operate mixed-caste priest rosters alongside hereditary *Agama* litigation pending in appellate courts.
+- 2026 CE: Indian census administrators test digital household questionnaires incorporating self-reported caste categories alongside *EWS*, *OBC*, *SC*, and *ST* reservation registries.

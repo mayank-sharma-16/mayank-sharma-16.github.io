@@ -17,6 +17,7 @@ title: Television & Film
 - [[a-star-is-born-1937|A Star Is Born (1937)]]
 - [[a-star-is-born-1954|A Star Is Born (1954)]]
 - [[a-star-is-born|A Star Is Born (2018)]]
+- Philadelphia (1993)
 
 ## Shows
 - [[21-jump-street-show|21 Jump Street]]

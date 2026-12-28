@@ -2,6 +2,9 @@
 title: Wiki
 ---
 
+# List
+
+- [[bias|Bias]]
 - [[disorder|Disorder]]
   - [[attention-deficit-hyperactivity-disorder|Attention-Deficit/Hyperactivity Disorder (ADHD)]]
   - [[generalized-anxiety-disorder|Generalized Anxiety Disorder (GAD)]]

@@ -6,18 +6,24 @@ title: Organizations
 
 ## Advocacy 
 
+### International
+- 
+
 ### United Kingdom
 - [[adfam|Adfam]]
 
 ### United States
 - [[advocates-for-opioid-recovery|Advocates for Opioid Recovery]]
-- American Association for the Treatment of Opioid Dependence (AATOD)
+- [[american-association-for-the-advancement-of-science|American Association for the Advancement of Science (AAAS)]]
+- [[american-association-for-the-study-and-cure-of-inebriety|American Association for the Study and Cure of Inebriety]]
+- [[american-association-for-the-treatment-of-opioid-dependence|American Association for the Treatment of Opioid Dependence (AATOD)]]
 - American Society of Addiction Medicine (ASAM)
 - Center on Addiction and Public Policy
 - Coalition for Whole Health (CWH)
 - Community Anti-Drug Coalitions of America (CADCA)
 - Drug Policy Alliance (DPA)
 - Faces & Voices of Recovery (FAVOR)
+  - [[alliance-for-recovery-centered-organizations|Alliance for Recovery Centered Organizations (ARCO)]]
 - Foundation for Opioid Response Efforts (FORE)
 - Friends of NIDA & Friends of NIAAA
 - Legal Action Center (LAC)
@@ -35,11 +41,14 @@ title: Organizations
 - Shatterproof
 - Steinberg Institute
 - Students for Sensible Drug Policy (SSDP)
+- The Global Fund to Fight AIDS, Tuberculosis, and Malaria
+- Treatment Action Campaign
 - Treatment Advocacy Center (TAC)
 - VOCAL-US
 
 #### Alabama
 - [[addiction-prevention-coalition|Addiction Prevention Coalition]]
+- [[alabama-alliance-for-recovery-residences|Alabama Alliance for Recovery Residences (AAAR)]]
 
 ## Art & Entertainment
 - [[addiction-recovery-arts-network|Addiction Recovery Arts Network]]
@@ -48,16 +57,194 @@ title: Organizations
 - Recovery Comedy
 - The London Alcohol-Free Comedy Club
 
-## Corporations
+## Drug Companies
 
-- The Walton Family
-  - Walton Enterprises LLC
-  - Walton Family Holdings Trust
-    - Sam's Club
-    - Walmart International
-    - Walmart U.S.
+### Alcohol
 
-### Healthcare
+### Tobacco
+- Philip Morris International (PMI)
+
+### Payers
+- Centene
+- CVS Health
+- Elevance Health
+- Humana
+- The Cigna Group
+- UnitedHealth Group
+
+### Pharmaceuticals
+- AbbVie
+- Alkermes
+- Alza Corporation
+- Amgen
+- Anesta Corporation
+- AstraZeneca
+- Bayer
+- Boehringer Ingelheim
+- Bristol Myers Squibb
+- Cephalon
+- Cipla
+- Dainippon Pharmaceutical Company
+- DuPont Pharmaceuticals
+- Eli Lilly
+- Endo Laboratories
+- Gilead Sciences
+- Glaxo Wellcome
+- GlaxoSmithKline (GSK)
+- Hoshi Pharmaceutical
+- Janssen Pharmaceutica
+- Johnson & Johnson
+  - McNeil Laboratories
+- Merck
+- Novartis
+- Novo Nordisk
+- Pfizer
+- Purdue Pharma
+- Regeneron Pharmaceuticals
+- Roche
+- Sankyo
+- Sanofi
+- Shanghai Benemae Pharmaceutical
+- Takeda Pharmaceutical
+- Vertex Pharmaceuticals
+
+### Wholesalers
+- Cardinal Health
+- Cencora
+  - PharmaLex
+  - World Courier
+  - XCenda
+- McKesson
+  - Biologics
+  - CoverMyMeds
+  - Ontada
+  - U.S. Oncology Network
+
+## Education and Research
+
+### Colleges
+- [[adept-educational-institute-of-new-england|ADEPT Educational Institute of New England]]
+- Association for Multidisciplinary Education and Research in Substance use and Addiction (AMERSA)
+- Association of Recovery in Higher Education (ARHE)
+- Association of Recovery Schools (ARS)
+- Breining Institute 
+- Brown University - Center for Alcohol and Addiction Studies (CAAS)
+- Columbia University - Columbia Division on Substance Use Disorders
+- Concordia University - Center for Studies in Behavioral Neurobiology (CSBN)
+- Harvard Medical School - Recovery Research Institute
+- Hazelden Betty Ford Graduate School - Butler Center for Research
+- Icahn School of Medicine - Addiction Institute at Mount Sinai
+- King's College London - National Addiction Centre
+- Ohio State University - Higher Education Center for Alcohol and Drug Misuse Prevention and Recovery (HECAOD)
+- Rutgers University - Center of Alcohol & Substance Use Studies (CAS)
+- Temple University Lewis Katz School of Medicine - Center for Substance Abuse Research (CSAR)
+- Texas Tech University - Center for the Study of Addiction and Recovery (CSAR)
+- University at Buffalo - Clinical and Research Institute on Addictions (CRIA)
+- University of Maryland - Center for Substance Use, Addiction & Health Research (CESAR)
+- [[addiction-center|University of Michigan Medical School - U-M Addiction Center]]
+- University of Southern California - Institute for Addiction Science (IAS)
+- [[addictions-drug-and-alcohol-institute|University of Washington - Addictions, Drug & Alcohol Institute (ADAI)]]
+
+#### United Kingdom
+- [[alcohol-drugs-and-the-family-research-interest-group|University of Birmingham - Alcohol, Drugs, and the Family research interest group]]
+
+#### United States
+
+##### Alabama
+- [[alabama-community-college-system-innovation-center|Alabama Community College System (ACCS) Innovation Center]]
+- [[alabama-drug-use-central-data-repository|Alabama Drug Use Central Data Repository]]
+- [[alabama-school-of-alcohol-and-other-drug-studies|Alabama School of Alcohol and Other Drug Studies]]
+
+##### Connecticut
+- [[alcohol-research-center|University of Connecticut - Alcohol Research Center (ARC)]]
+
+##### Illinois
+- [[alcohol-research-lab|University of Illinois Urbana-Champaign - Alcohol Research Lab]]
+
+### Consortiums
+- [Addiction Consortium on Research & Education Network (ACORN)](addiction-consortium-on-research-and-edu.md)
+
+### Independent
+- [Addiction and the Family International Network (AFINet)](addiction-and-the-family-international-network-afinet.md)
+- [[addiction-education-society|Addiction Education Society (AES)]]
+- Alcohol Research Group (ARG)
+- American Institutes for Research - Center for Addiction Research and Effective Solutions (AIR CARES) 
+- Beckley Foundation
+- C4 Recovery Foundation
+- Drug Policy Alliance (DPA)
+- Friends Research Institute (FRI)
+- Institute for Research, Education and Training in Addictions (IRETA)
+- International Consortium of Universities for Drug Demand Reduction (ICUDDR) 
+- Pacific Institute for Research and Evaluation (PIRE)
+- Partnership to End Addiction
+- Prevention Research Institute (PRI)
+- RAND Drug Policy Research Center (DPRC)
+- Treatment Research Institute (TRI)
+
+## Food & Drink
+
+### NA Beverages
+- AB InBev
+- Aplos
+- Asahi Group
+- Athletic Brewing Co.
+- Bacardi
+- BERO Brewing
+- Best Day Brewing
+- Boston Beer Company
+- Bravus Brewing Company
+- Carlsberg Group
+- CleanCo
+- Curious Elixirs
+- De Soi
+- Dhos Spirits
+- Diageo
+- Figlia
+- Fre by Sutter Home
+- Free Spirits
+- French Bloom
+- Ghia
+- Giesen
+- GO Brewing
+- Heineken
+- Hiyo
+- ISH Spirits
+- Kin Euphorics
+- Kit NA Brewing
+- Leitz
+- Luminara
+- Lyre's Spirit Co.
+- Mingle Mocktails
+- Mocktail Club
+- Molson Coors
+- Moment
+- Monday Distillery
+- NA Beverage Co
+- Noughty (Thomson & Scott)
+- Optimist Botanicals
+- Partake Brewing
+- Proxies by Acid League
+- RationAle Brewing
+- Recess
+- Ritual Zero Proof
+- Seedlip
+- Sentia Spirits
+- Sober Carpenter
+- Spiritless
+- St. Agrestis
+- Surely
+- TÖST 
+- The Alcohol-Free Co Ltd
+- The Pathfinder
+- Three Spirit
+- Untitled Art
+- WellBeing Brewing
+- Wilderton
+- Wilfred's
+
+## Healthcare & Wellness
+
+### Corporations
 - Acadia Healthcare
 - UnitedHealth Group
   - UnitedHealthcare
@@ -173,187 +360,23 @@ title: Organizations
   - DaVita Venture Group
 
 
-### Alcohol
+### [[syringe-services-program|Syringe Services Programs (SSPs)]] / Syringe Exchange Programs (SEPs)
 
-### [[publisher|Publishers]]
-- Amber-Allen Publishing
-- Hazelden Foundation
-- Johnson Institute Books
-- Pengiun Random House
-- SUNY Press
+#### United States
 
-### Tobacco
-- Philip Morris International (PMI)
-
-### Payers
-- Centene
-- CVS Health
-- Elevance Health
-- Humana
-- The Cigna Group
-- UnitedHealth Group
-
-### Pharmaceuticals
-- AbbVie
-- Alkermes
-- Alza Corporation
-- Amgen
-- Anesta Corporation
-- AstraZeneca
-- Bayer
-- Boehringer Ingelheim
-- Bristol Myers Squibb
-- Cephalon
-- Dainippon Pharmaceutical Company
-- DuPont Pharmaceuticals
-- Eli Lilly
-- Endo Laboratories
-- Gilead Sciences
-- Glaxo Wellcome
-- GlaxoSmithKline (GSK)
-- Hoshi Pharmaceutical
-- Janssen Pharmaceutica
-- Johnson & Johnson
-  - McNeil Laboratories
-- Merck
-- Novartis
-- Novo Nordisk
-- Pfizer
-- Purdue Pharma
-- Regeneron Pharmaceuticals
-- Roche
-- Sankyo
-- Sanofi
-- Shanghai Benemae Pharmaceutical
-- Takeda Pharmaceutical
-- Vertex Pharmaceuticals
-
-### Wholesalers
-- Cardinal Health
-- Cencora
-  - PharmaLex
-  - World Courier
-  - XCenda
-- McKesson
-  - Biologics
-  - CoverMyMeds
-  - Ontada
-  - U.S. Oncology Network
-
-## Education and Research
-
-### Colleges
-- [[adept-educational-institute-of-new-england|ADEPT Educational Institute of New England]]
-- Association for Multidisciplinary Education and Research in Substance use and Addiction (AMERSA)
-- Association of Recovery in Higher Education (ARHE)
-- Association of Recovery Schools (ARS)
-- Breining Institute 
-- Brown University - Center for Alcohol and Addiction Studies (CAAS)
-- Columbia University - Columbia Division on Substance Use Disorders
-- Concordia University - Center for Studies in Behavioral Neurobiology (CSBN)
-- Harvard Medical School - Recovery Research Institute
-- Hazelden Betty Ford Graduate School - Butler Center for Research
-- Icahn School of Medicine - Addiction Institute at Mount Sinai
-- King's College London - National Addiction Centre
-- Ohio State University - Higher Education Center for Alcohol and Drug Misuse Prevention and Recovery (HECAOD)
-- Rutgers University - Center of Alcohol & Substance Use Studies (CAS)
-- Temple University Lewis Katz School of Medicine - Center for Substance Abuse Research (CSAR)
-- Texas Tech University - Center for the Study of Addiction and Recovery (CSAR)
-- University at Buffalo - Clinical and Research Institute on Addictions (CRIA)
-- University of Maryland - Center for Substance Use, Addiction & Health Research (CESAR)
-- [[addiction-center|University of Michigan Medical School - U-M Addiction Center]]
-- University of Southern California - Institute for Addiction Science (IAS)
-- [[addictions-drug-and-alcohol-institute|University of Washington - Addictions, Drug & Alcohol Institute (ADAI)]]
-
-### Consortiums
-- [Addiction Consortium on Research & Education Network (ACORN)](addiction-consortium-on-research-and-edu.md)
-
-### Independent
-- [Addiction and the Family International Network (AFINet)](addiction-and-the-family-international-network-afinet.md)
-- [[addiction-education-society|Addiction Education Society (AES)]]
-- Alcohol Research Group (ARG)
-- American Institutes for Research - Center for Addiction Research and Effective Solutions (AIR CARES) 
-- Beckley Foundation
-- C4 Recovery Foundation
-- Drug Policy Alliance (DPA)
-- Friends Research Institute (FRI)
-- Institute for Research, Education and Training in Addictions (IRETA)
-- International Consortium of Universities for Drug Demand Reduction (ICUDDR) 
-- Pacific Institute for Research and Evaluation (PIRE)
-- Partnership to End Addiction
-- Prevention Research Institute (PRI)
-- RAND Drug Policy Research Center (DPRC)
-- Treatment Research Institute (TRI)
-
-## Food & Drink
-
-### NA Beverages
-- AB InBev
-- Aplos
-- Asahi Group
-- Athletic Brewing Co.
-- Bacardi
-- BERO Brewing
-- Best Day Brewing
-- Boston Beer Company
-- Bravus Brewing Company
-- Carlsberg Group
-- CleanCo
-- Curious Elixirs
-- De Soi
-- Dhos Spirits
-- Diageo
-- Figlia
-- Fre by Sutter Home
-- Free Spirits
-- French Bloom
-- Ghia
-- Giesen
-- GO Brewing
-- Heineken
-- Hiyo
-- ISH Spirits
-- Kin Euphorics
-- Kit NA Brewing
-- Leitz
-- Luminara
-- Lyre's Spirit Co.
-- Mingle Mocktails
-- Mocktail Club
-- Molson Coors
-- Moment
-- Monday Distillery
-- NA Beverage Co
-- Noughty (Thomson & Scott)
-- Optimist Botanicals
-- Partake Brewing
-- Proxies by Acid League
-- RationAle Brewing
-- Recess
-- Ritual Zero Proof
-- Seedlip
-- Sentia Spirits
-- Sober Carpenter
-- Spiritless
-- St. Agrestis
-- Surely
-- TÖST 
-- The Alcohol-Free Co Ltd
-- The Pathfinder
-- Three Spirit
-- Untitled Art
-- WellBeing Brewing
-- Wilderton
-- Wilfred's
-
-## Healthcare & Wellness
+##### Maine
+- Needlepoint Sanctuary
 
 ### Peer Support
 - Active Minds
 - Addictions Victorious 
 - Adult Children of Alcoholics (ACA) 
 - [Adult Children of Alcoholics & Dysfunctional Families (ACOA)](adult-children-of-alcoholics-and-dysfunctional-families.md)
-- All Addicts Anonymous (AAA)
+- [[al-anon|Al-Anon]]
+- [[alateen|Alateen]]
+- [[alcoholics-for-christ|Alcoholics for Christ]]
+- [[alcoholics-victorious|Alcoholics Victorious]]
+- [[all-addicts-anonymous|All Addicts Anonymous (AAA)]]
 - Alliance of Hope for Suicide Loss Survivors
 - ALZConnected
 - American Foundation for Suicide Prevention (AFSP) Healing Conversations
@@ -452,6 +475,7 @@ title: Organizations
 - The Compassionate Friends
 - The Dinner Party
 - The Dougy Center
+- The Global Network of People Living with HIV (GNP+)
 - The Phoenix
 - Tragedy Assistance for Suicide Prevention (TAPS)
 - TrevorSpace by The Trevor Project
@@ -472,8 +496,10 @@ title: Organizations
 - [[alateen|Alateen]]
 - [[alcoholics-anonymous|Alcoholics Anonymous]]
   - [[aa-japan-general-service-office|A.A. Japan General Service Office]]
+  - [[alcoholics-anonymous-intergroup|Alcoholics Anonymous Intergroup]]
 
 ### Treatment Providers
+- American Addiction Centers (AAC)
 - Betty Ford Center
 - IAFF Center of Excellence for Behavioral Health Treatment and Recovery
 - Massachusetts General Hospital
@@ -514,7 +540,43 @@ title: Organizations
 - [[aa-medallion-store|A.A. Medallion Store]]
 
 ### Nonprofits
+- [[america-lung-association|America Lung Association]]
 - [[police-assisted-addiction-and-recovery-initiative|Police-Assisted Addiction and Recovery Initiative (PAARI)]]
+
+## Professional Organizations
+
+#### United States
+- [[american-academy-of-addiction-psychiatry|American Academy of Addiction Psychiatry (AAAP)]]
+- [[american-academy-of-child-and-adolescent-psychiatry-aacap|American Academy of Child and Adolescent Psychiatry (AACAP)]]
+- [American Academy of Family Physicians (AAFP)](american-academy-of-family-physicians-aafp.md)
+- [[american-academy-of-pediatrics|American Academy of Pediatrics (AAP)]]
+- American Counseling Association (ACA)
+- Council for Accreditation of Counseling and Related Educational Programs (CACREP)
+- International Certification & Reciprocity Consortium (IC&RC)
+- National Addiction Studies Accreditation Commission (NASAC)
+- National Association for Alcoholism and Drug Abuse Counselors (NAADAC)
+- National Association for Behavioral Healthcare (NABH)
+- National Association of Addiction Treatment Providers (NAATP)
+- National Association of Criminal Defense Lawyers (NACDL)
+- National Association of Social Workers (NASW)
+- National Association of State Alcohol and Drug Abuse Directors (NASADAD)
+- United States Bartenders' Guild (USBG)
+
+##### California
+- California Association of Alcohol and Drug Program Executives (CAADPE)
+- California Behavioral Health Association (CBHA)
+- California Consortium of Addiction Programs and Professionals (CCAPP)
+- California Society of Addiction Medicine (CSAM)
+
+##### Florida
+- Florida Behavioral Health Association (FBHA)
+
+##### New York
+- Alcoholism and Substance Abuse Providers of New York State (ASAP)
+
+##### Texas
+- Texas Association of Addiction Professionals (TAAP)
+
 
 ## Regulatory Agencies
 
@@ -529,6 +591,7 @@ title: Organizations
 
 ### United States
 - [[agency-for-healthcare-research-and-quality|Agency for Healthcare Research and Quality]]
+- [[aids-education-and-training-centers-aetc|AIDS Education and Training Centers (AETCs)]]
 - National Medical Products Administration (NMPA)
 - Substance Abuse and Mental Health Services Administration (SAMHSA)
   - [[addiction-technology-transfer-center-network|Addiction Technology Transfer Center (ATTC) Network]]
@@ -564,36 +627,4 @@ title: Organizations
 - International Bottled Water Association (IBWA)
 - Juice Products Association (JPA)
 - Tea Association of the U.S.A
-
-### Professional Organizations
-
-#### United States
-- American Academy of Addiction Psychiatry (AAAP)
-- American Counseling Association (ACA)
-- Council for Accreditation of Counseling and Related Educational Programs (CACREP)
-- International Certification & Reciprocity Consortium (IC&RC)
-- National Addiction Studies Accreditation Commission (NASAC)
-- National Association for Alcoholism and Drug Abuse Counselors (NAADAC)
-- National Association for Behavioral Healthcare (NABH)
-- National Association of Addiction Treatment Providers (NAATP)
-- National Association of Criminal Defense Lawyers (NACDL)
-- National Association of Social Workers (NASW)
-- National Association of State Alcohol and Drug Abuse Directors (NASADAD)
-- United States Bartenders' Guild (USBG)
-
-
-##### California
-- California Association of Alcohol and Drug Program Executives (CAADPE)
-- California Behavioral Health Association (CBHA)
-- California Consortium of Addiction Programs and Professionals (CCAPP)
-- California Society of Addiction Medicine (CSAM)
-
-##### Florida
-- Florida Behavioral Health Association (FBHA)
-
-##### New York
-- Alcoholism and Substance Abuse Providers of New York State (ASAP)
-
-##### Texas
-- Texas Association of Addiction Professionals (TAAP)
 

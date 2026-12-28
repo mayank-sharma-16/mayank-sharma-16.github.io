@@ -2,16 +2,369 @@
 title: Subjects
 ---
 
-- Biology
+
+# [[anthropology|Anthropology]]
+  - Archaeology
+    - Prehistoric archaeology
+    - Historical archaeology
+    - Classical archaeology
+    - Bioarchaeology
+    - Zooarchaeology
+    - Paleoethnobotany
+    - Geoarchaeology
+    - Underwater archaeology
+    - Ethnoarchaeology
+  - Biological anthropology
+    - Paleoanthropology
+    - Primatology
+    - Human biology
+    - Forensic anthropology
+    - Dental anthropology
+    - Anthropological genetics
+    - Evolutionary anthropology
+  - Cultural anthropology
+    - Economic anthropology
+    - Political anthropology
+    - Legal anthropology
+    - Medical anthropology
+      - Critical medical anthropology
+      - Ethnomedicine
+      - Ethnopsychiatry
+      - Ethnopharmacology
+      - Epidemiological anthropology
+      - Biocultural anthropology
+      - Clinical anthropology
+      - Pharmaceutical anthropology
+      - Global health anthropology
+    - Psychological anthropology
+    - Ecological anthropology
+    - Environmental anthropology
+    - Urban anthropology
+    - Visual anthropology
+    - Digital anthropology
+    - Anthropology of religion
+    - Kinship studies
+    - Multispecies ethnography
+    - Applied anthropology
+  - Linguistic anthropology
+    - Historical linguistics
+    - Sociolinguistics
+    - Ethnolinguistics
+    - Semiotic anthropology
+    - Language socialization
+    - Language documentation
+
+
+# Biology
+  - [[alkohologie|Alkohologie (Alcohology)]]
   - Optogenetics
 
-- Economics
+# Economics
+- Microeconomics
+  - Consumer theory
+  - Producer theory
+  - General equilibrium theory
+  - Welfare economics
+  - Social choice theory
+  - Information economics
+  - Contract theory
+  - Mechanism design
+  - Game theory
+    - Cooperative game theory
+    - Non-cooperative game theory
+    - Evolutionary game theory
+    - Algorithmic game theory
+- Macroeconomics
+  - Monetary economics
+  - Fiscal policy analysis
+  - Business cycle theory
+  - Economic growth theory
+  - Open-economy macroeconomics
+- Econometrics
+  - Theoretical econometrics
+  - Applied econometrics
+  - Time-series econometrics
+  - Panel data econometrics
+  - Spatial econometrics
+  - Causal inference
+  - Bayesian econometrics
+- International economics
+  - International trade
+  - International finance
+- Public economics
+  - Public finance
+  - Taxation economics
+  - Public choice theory
+- Financial economics
+  - Asset pricing
+  - Corporate finance
+  - Market microstructure
+  - Financial intermediation
+- Labor economics
+  - Human capital theory
+  - Personnel economics
+  - Demographic economics
+- Industrial organization
+  - Empirical industrial organization
+  - Antitrust economics
+  - Regulatory economics
+- Development economics
+  - Agrarian economics
+  - Microfinance
+- Environmental economics
+  - Natural resource economics
+  - Ecological economics
+  - Energy economics
+  - Climate economics
+- Health economics
+  - Pharmacoeconomics
+  - Health care financing
+- Urban economics
+  - Regional economics
+  - Real estate economics
+  - Transport economics
+- Law economics
+  - Property rights economics
+  - Tort economics
+- Behavioral economics
+  - Experimental economics
+  - Neuroeconomics
   - Picoeconomics
+- Economic history
+  - Cliometrics
+  - Business history
+- History of economic thought
+  - Classical economics
+  - Marxian economics
+  - Neoclassical economics
+  - Austrian economics
+  - Institutional economics
+    - Old institutional economics
+    - New institutional economics
+  - Keynesian economics
+    - Post-Keynesian economics
+    - New Keynesian economics
+  - Monetarism
+  - Sraffian economics
+  - Feminist economics
+  - Evolutionary economics
+  - Complexity economics
 
-- Medicine
+# History
+- Chronological history
+  - Prehistory
+    - Paleolithic history
+    - Mesolithic history
+    - Neolithic history
+    - Bronze Age history
+    - Iron Age history
+  - Ancient history
+    - Ancient Near Eastern history
+    - Ancient Egyptian history
+    - Classical antiquity
+    - Ancient South Asian history
+    - Ancient East Asian history
+    - Pre-Columbian history
+  - Post-classical history
+    - Late antiquity
+    - Byzantine history
+    - Early Islamic history
+    - Medieval European history
+    - Imperial Chinese history
+    - Post-classical South Asian history
+  - Early modern history
+    - Renaissance history
+    - Reformation history
+    - Age of Discovery
+    - Gunpowder empires history
+    - Enlightenment history
+  - Modern history
+    - Late modern history
+    - Industrial Revolution history
+    - Nineteenth-century history
+    - Twentieth-century history
+    - Contemporary history
+- Regional history
+  - African history
+    - North African history
+    - West African history
+    - East African history
+    - Central African history
+    - Southern African history
+  - Asian history
+    - East Asian history
+    - South Asian history
+    - Southeast Asian history
+    - Central Asian history
+    - West Asian history
+  - European history
+    - Western European history
+    - Eastern European history
+    - Northern European history
+    - Southern European history
+  - History of the Americas
+    - North American history
+    - Central American history
+    - Caribbean history
+    - South American history
+  - Oceanian history
+    - Australian history
+    - Pacific Islands history
+  - Polar history
+    - Arctic history
+    - Antarctic history
+- Thematic history
+  - Political history
+    - Diplomatic history
+    - Constitutional history
+    - Administrative history
+    - Electoral history
+  - Military history
+    - Naval history
+    - Aerial warfare history
+    - Strategic history
+    - Intelligence history
+  - Economic history
+    - Agrarian history
+    - Commercial history
+    - Financial history
+    - Business history
+    - Industrial history
+    - Maritime history
+  - Social history
+    - Labor history
+    - Urban history
+    - Rural history
+    - Demographic history
+    - Family history
+    - Migration history
+    - Childhood history
+    - History of slavery
+  - Cultural history
+    - Intellectual history
+    - Conceptual history
+    - History of ideas
+    - Literary history
+    - Art history
+    - Music history
+    - Media history
+    - Book history
+    - Food history
+    - Sports history
+  - Legal history
+    - Comparative legal history
+    - International legal history
+    - Canon law history
+    - Islamic jurisprudence history
+  - Religious history
+    - Church history
+    - Comparative religious history
+    - Mission history
+    - Monastic history
+  - History of science
+    - History of astronomy
+    - History of physics
+    - History of chemistry
+    - History of biology
+    - History of mathematics
+    - History of medicine
+    - History of psychiatry
+    - History of psychology
+    - History of technology
+  - Environmental history
+    - Climate history
+    - Historical geography
+    - Historical ecology
+    - Agricultural history
+    - Disaster history
+  - Gender history
+    - Women's history
+    - History of masculinity
+    - History of sexuality
+    - Queer history
+  - Educational history
+    - History of universities
+    - History of literacy
+    - History of pedagogy
+- Transregional history
+  - World history
+  - Global history
+  - Transnational history
+  - Comparative history
+  - Connected history
+  - Atlantic history
+  - Indian Ocean history
+  - Mediterranean history
+  - Silk Road history
+  - Pacific world history
+  - Imperial history
+  - Colonial history
+  - Postcolonial history
+  - Borderlands history
+- Historiography
+  - Ancient historiography
+      - Near Eastern annalistic traditions
+      - Greco-Roman historiography
+      - Classical Chinese historiography
+      - South Asian itihasa traditions
+  - Medieval historiography
+      - Christian chronicle traditions
+      - Islamic tarikh traditions
+      - Byzantine historiography
+      - East Asian dynastic historiography
+  - Early modern historiography
+      - Renaissance humanist historiography
+      - Antiquarianism
+      - Diplomatics
+      - Enlightenment philosophical history
+  - Modern historiographical schools
+      - Rankean historicism
+      - Marxist historiography
+      - British Marxist historiography
+      - World-systems analysis
+      - Annales school
+      - Total history
+      - History of mentalities
+      - Microhistory
+      - Cliometrics
+      - Social history
+      - Labor history
+      - History from below
+      - Demographic history
+      - New cultural history
+      - Conceptual history
+      - Intellectual history
+      - History of the book
+      - Gender history
+      - Women's history
+      - Queer history
+      - Postcolonial historiography
+      - Subaltern studies
+      - Atlantic history
+      - Transnational history
+      - Global history
+      - Environmental history
+      - Climate history
+      - Big history
+      - Oral history
+      - Public history
+      - Digital history
+  - Philosophy of history
+      - Speculative philosophy of history
+      - Analytical philosophy of history
+      - Narrativist philosophy of history
+  - Historical auxiliary sciences
+      - Paleography
+      - Epigraphy
+      - Numismatics
+      - Sigillography
+      - Archival science
+      - Prosopography
+
+# Medicine
   - Oncology
 
-- Psychology
+# Psychology
   - [[behaviorism|Behaviorism]]
   - Behavioral Genetics
   - Cognitivism
@@ -116,13 +469,13 @@ title: Subjects
     - Psychosomatic Medicine
     - Psychotherapy
 
-- Religion, Spirituality, & Philosophy
+# Religion, Spirituality, & Philosophy
   - Buddhism
   - Existentialism
     - [[absurdism|Absurdism]]
-  - Hinduism
-    - Shaivism
-    - Shaktism
+  - [[hinduism|Hinduism]]
+    - [[shaivism|Shaivism]]
+    - [[shaktism|Shaktism]]
   - Perennialism
   - Phenomenology
   - Pluralism

@@ -20,21 +20,13 @@ Alan Leshner is a psychologist who served as director of the National Institute 
 # Affiliations
 
 - Bucknell University (1969-1979): taught and researched psychology and behavioral endocrinology
-
 - Wisconsin Regional Primate Research Center
-
 - Budapest Postgraduate Medical School
-
 - Weizmann Institute of Science 
-
 - [[national-science-foundation|National Science Foundation]] (1979-1988)
-
 - National Institute of Mental Health (1988-1994)
-
 - [[national-institute-on-drug-abuse|National Institute on Drug Abuse]] (1994-2001)
-
 - [[american-association-for-the-advancement-of-science|American Association for the Advancement of Science]] (2001-2015)
-
 - National Science Board (2004-2016)
 
 # Works

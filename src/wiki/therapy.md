@@ -10,6 +10,7 @@ title: Therapy
 - [[adaptive-treatment-strategy|Adaptive Treatment Strategy (ATS)]]
 - [[affect|Affect]]
 - [[affective-world|Affective World]]
+- [[ambivalence|ambivalence]]
 
 ## Types
 

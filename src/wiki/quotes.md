@@ -9,10 +9,12 @@ title: Quotes, Terms, and Phrases
 ### Activism
 - [[a-disease-like-any-other|"a disease like any other"]]
 
-### Recovery
+### Substance Use
 - [[active-addiction|Active Addiction]]
 - [[addict|addict]]
 - [[addiction|addiction]]
+- [[alcohol-tobacco-and-other-drugs-atod|Alcohol, Tobacco, and Other Drugs (ATOD)]]
+- [[alcoholism|alcoholism]]
 
 ## Philosophy
 
@@ -21,4 +23,5 @@ title: Quotes, Terms, and Phrases
 - [[accountability|accountability]]
 - [[agape|agape]]
 - [[agency|agency]]
+- [[akrasia|akrasia]]
 - [[telos|telos]]

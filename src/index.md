@@ -2,17 +2,20 @@
 title: MankNotes
 ---
 
+## Overview
+MankNotes is a behavioral science platform with the goal of empowering patients, clinicians, researchers, and advocates through an accessible set of tools and informational content. While focused on evidence-backed recovery from substance use disorders and mental health disorders, our scope includes holistic and integrated ideas about wellness through different global cultures. 
+
 ## Sections
 
 - [[about|About]]
 - [Games](/games)
   - [2048](/games/2048)
-  - [akari](/games/akari)
-  - [arkanoid](/games/arkanoid)
-  - [asteroids](/games/asteroids)
-  - [backgammon](/games/backgammon)
-  - [battleship](/games/battleship)
-  - [block-stacker](/games/block-stacker)
+  - [Akari](/games/akari)
+  - [Arkanoid](/games/arkanoid)
+  - [Asteroids](/games/asteroids)
+  - [Backgammon](/games/backgammon)
+  - [Battleship](/games/battleship)
+  - [Block Stacker](/games/block-stacker)
 - [Models](/models)
   - [Discounting](/models/discounting)
   - [Schelling Segregation](/models/schelling-segregation)
@@ -24,23 +27,25 @@ title: MankNotes
   - [Graph Explorer](/tools/graph)
   - [Worksheet Studio](/tools/studio)
 - [Wiki](/wiki)
+  - [[bias|Bias]]
   - [[disorder|Disorder]]
+  - [[education|Education]]
   - [[events|Events]]
+  - [[games|Games]]
   - [[literature|Literature]]
   - [[medications|Medications]]
   - [[news|News]]
   - [[organizations|Organizations]]
   - [[people|People]]
   - [[podcast|Podcasts]]
-  - [[policy|Policy]]
   - [[public-policy|Public Policy]]
-  - [[quotes|Quotes]]
+  - [[quotes|Quotes, Terms, and Phrases]]
   - [[spirituality|Religion & Spirituality]]
   - [[subjects|Subjects]]
   - [[technology|Technology]]
   - [[television-and-film|Television & Film]]
+  - [[theory|Theory]]
   - [[therapy|Therapy]]
-
 
 ## Recently Modified
 

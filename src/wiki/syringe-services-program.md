@@ -15,5 +15,201 @@ Syringe services programs (SSPs) provide sterilized needles and safe disposal op
 
 According to the Centers for Disease Control and Prevention (CDC), SSPs reduce the [[prevalence|prevalence]] of HIV and hepatitis C by 50% without increasing the rate of substance use or crimes.
 
+# History
+
+## Timeline
+- 1956 CE: New York State enacts pharmacy prescription mandates restricting retail hypodermic syringe sales to curb non-medical heroin injection.
+- 1972 CE: California amends Business and Professions Code syringe rules requiring written prescriptions or narrow agricultural and diabetic exemptions for hypodermic sales.
+- 1981 CE: Nico Adriaans and injection drug users in Rotterdam organize the *Medisch-Sociale Dienst Heroïnegebruikers* (*Junkiebond*), lobbying Dutch pharmacists to sell sterile syringes without judgment.
+- 1983 CE: A Rotterdam pharmacist refuses to keep selling sterile syringes to people who inject drugs during a hepatitis B outbreak, prompting the local *Junkiebond* to stock and trade syringes directly.
+- 1984 CE: Amsterdam's municipal health service (*GG&GD*) partners with the local *Junkiebond* to open Europe's first city-backed syringe exchange counter to halt hepatitis B transmission.
+- 1985 CE: Dutch health authorities expand Amsterdam syringe exchange sites onto mobile methadone buses circulating across central neighborhoods.
+- 1986 CE: Edinburgh general practitioner Roy Robertson publishes findings in the *British Medical Journal* documenting rapid HIV spread among people sharing scarce pharmacy-restricted syringes in Muirhouse.
+- 1986 CE: Scottish health officials open an early syringe exchange clinic in Dundee following recommendations from the McClelland Committee on HIV prevention.
+- 1986 CE: Alex Wodak, Julian Gold, and colleagues open Australia's first syringe exchange at St Vincent's Hospital in Darlinghurst, Sydney without waiting for formal statutory amendment.
+- 1986 CE: Swedish infectious-disease clinicians open the country's first syringe exchange clinic at Malmö General Hospital under a local research permit.
+- 1987 CE: British Department of Health and Social Security launches fifteen pilot needle-and-syringe exchange schemes across England and Scotland under Norman Fowler.
+- 1987 CE: New South Wales Parliament amends the *Drug Misuse and Trafficking Act* to authorize licensed pharmacists and community agencies to operate Needle and Syringe Programs.
+- 1987 CE: Jon Parker establishes the *National AIDS Brigade* in Boston and New Haven, handing out sterile syringes and bleach kits from street corners in defiance of paraphernalia statutes.
+- 1988 CE: New Zealand Department of Health launches the world's first nationwide pharmacy-based Needle Exchange Scheme funded through user-pays return credits.
+- 1988 CE: Former drug counselor Dave Purchase sets up a folding card table on Pacific Avenue in Tacoma, Washington to exchange used syringes one-for-one, founding *Point Defiance AIDS Projects*.
+- 1988 CE: U.S. Congress attaches a prohibition to the *Anti-Drug Abuse Act of 1988* and annual appropriations barring federal funds from paying for hypodermic needles or syringes to inject illegal drugs.
+- 1988 CE: New York City Health Commissioner Stephen Joseph launches a tightly restricted pilot syringe exchange requiring participants to carry photo ID cards inside a police-headquarters-adjacent office.
+- 1988 CE: New York City police and precinct commanders restrict Mayor Ed Koch's pilot syringe exchange to a single room beside police headquarters at 125 Worth Street, deterring enrollment before Mayor David Dinkins shuts the pilot in 1990.
+- 1988 CE: Boston police arrest *National AIDS Brigade* founder Jon Parker repeatedly for unlawful possession of hypodermic needles while attempting to halt street-corner distribution.
+- 1989 CE: Tacoma city councilors and police officials challenge Dave Purchase's Pacific Avenue table before Pierce County Superior Court upholds the county health board's emergency authorization.
+- 1989 CE: Tacoma–Pierce County Board of Health votes to assume public funding and legal sponsorship of Dave Purchase's Pacific Avenue syringe exchange, creating the first government-funded U.S. program.
+- 1989 CE: Volunteers in San Francisco organize *Prevention Point*, walking nighttime Mission District and Tenderloin routes with baby strollers carrying sterile syringes and sharps containers.
+- 1989 CE: Seattle–King County Department of Public Health opens a county-operated needle exchange in downtown Seattle after city leaders declare an HIV emergency.
+- 1990 CE: New Haven aldermen and neighborhood associations hold contested hearings over street siting of Yale and city exchange vans before adopting barcoded tracking rules.
+- 1990 CE: Manhattan prosecutors bring paraphernalia charges against eight *ACT UP* volunteers (*Needle Eight*) to halt unauthorized Lower East Side and Bronx street tables prior to their 1991 acquittal.
+- 1990 CE: Members of *ACT UP* New York open unauthorized street exchange tables on the Lower East Side and in the Bronx; eight volunteers known as the *Needle Eight* are arrested for paraphernalia possession.
+- 1990 CE: Yale University operations researcher Edward H. Kaplan and New Haven health director Elaine O'Keefe launch the city's legal exchange using barcoded syringes to trace circulation time.
+- 1991 CE: New York judge Laura Drager acquits the *Needle Eight* defendants under the medical-necessity defense after hearing testimony on HIV transmission in Manhattan.
+- 1991 CE: Edward H. Kaplan publishes mathematical tracking results from New Haven showing syringe circulation time dropped sharply and new HIV infections among exchange users fell by roughly one-third.
+- 1991 CE: U.S. General Accounting Office issues a federal audit concluding that syringe exchange programs reduce HIV transmission without increasing drug injection.
+- 1991 CE: Swiss health authorities integrate sterile syringe vending machines (*Spritzenautomaten*) into municipal harm-reduction stations in Zurich, Bern, and Basel.
+- 1992 CE: New York State Health Commissioner Mark Chassin grants emergency public-health waivers authorizing community syringe exchange programs in New York City, beginning with *Lower East Side Harm Reduction Center* and *Positive Health Project*.
+- 1992 CE: Los Angeles County supervisors decline to declare a local HIV emergency for *Clean Needles Now*, leaving street volunteers exposed to misdemeanor arrests.
+- 1992 CE: Connecticut General Assembly repeals prescription requirements for purchasing up to ten syringes at retail pharmacies and decriminalizes possession of up to ten syringes.
+- 1992 CE: Hawaii Legislature establishes the first statewide government-funded syringe exchange program in the United States, contracting *CHOW Project* across Oʻahu, Maui, Kauaʻi, and Hawaiʻi Island.
+- 1993 CE: San Francisco Mayor Frank Jordan declares a local public-health emergency renewed every two weeks to shield *Prevention Point* exchanges from state paraphernalia prosecution.
+- 1993 CE: University of California researchers Peter Lurie and Arthur L. Reingold submit a federal CDC-commissioned review of U.S. and foreign exchanges finding reduced HIV risk and no rise in drug use.
+- 1993 CE: San Francisco police cite *Prevention Point* volunteers during gaps between Mayor Frank Jordan's biweekly emergency renewals.
+- 1994 CE: Baltimore neighborhood associations protest parked city exchange vans near residential corners, prompting the health department to rotate van stops on fixed schedules.
+- 1994 CE: Baltimore City Health Department opens the *Baltimore Needle Exchange Program* operating from parked vans across East and West Baltimore neighborhoods.
+- 1994 CE: Chicago Recovery Alliance expands mobile syringe distribution across West and South Side blocks alongside early peer naloxone training.
+- 1995 CE: U.S. National Research Council and Institute of Medicine publish *Preventing HIV Transmission: The Role of Sterile Needles and Bleach*, recommending repeal of the federal funding ban.
+- 1995 CE: Spanish regional health ministries place sterile syringe exchanges inside prisons beginning at Basauri prison in the Basque Country.
+- 1995 CE: Springfield, Massachusetts city councilors reject municipal authorization for a state-approved syringe exchange despite elevated HIV rates among local residents.
+- 1996 CE: Worcester, Massachusetts city council votes against permitting a local syringe exchange site, forcing residents to travel to Boston or Providence for sterile supplies.
+- 1996 CE: Don Des Jarlais, Michael Marmor, Denise Paone, Stephen Titus, Qiuhu Shi, Theresa Perlis, Benny Jose, and Samuel R. Friedman publish in *The Lancet* showing low HIV incidence among syringe exchange participants across five cities.
+- 1996 CE: Swiss prison authorities expand confidential syringe-exchange dispensers inside Hindelbank women's prison following pilot evaluations showing zero needle-stick assaults on guards.
+- 1996 CE: Canadian health agencies operate community syringe exchanges in Vancouver, Toronto, and Montreal while expanding outreach van hours during a Downtown Eastside HIV surge.
+- 1996 CE: Researchers at the University of Washington document lower hepatitis B and C seroconversion among Tacoma exchange clients compared with non-users.
+- 1996 CE: U.S. Congress retains the federal syringe-funding ban inside annual Labor–HHS–Education appropriations bills despite National Institutes of Health consensus panel support.
+- 1997 CE: National Institutes of Health Consensus Development Panel on Interventions to Prevent HIV Risk Behaviors recommends lifting legal barriers to sterile syringe access.
+- 1997 CE: Jersey City, New Jersey municipal officials block nonprofit syringe distribution tables pending state statutory authorization.
+- 1998 CE: Atlantic City, New Jersey city council members oppose street-level syringe distribution outside boardwalk casinos prior to passage of New Jersey's 2006 pilot statute.
+- 1998 CE: U.S. Health and Human Services Secretary Donna Shalala states that scientific evidence shows syringe exchanges cut HIV without encouraging drug use, while President Bill Clinton declines to lift the federal funding ban.
+- 1999 CE: California Governor Gray Davis signs *Assembly Bill 136*, permitting cities and counties to authorize syringe exchange programs by declaring a local health emergency.
+- 1999 CE: Fresno, California city and county officials decline to declare a local emergency under *Assembly Bill 136*, forcing *Fresno Needle Exchange* volunteers to operate without local municipal endorsement.
+- 2000 CE: Orange County, California Board of Supervisors refuses to adopt a local syringe-exchange authorization ordinance, blocking county-funded exchange sites.
+- 2000 CE: U.S. Surgeon General David Satcher issues a formal evidence review concluding that syringe exchange programs effectively prevent HIV transmission without raising community drug use.
+- 2000 CE: New York State enacts the *Expanded Syringe Access Program* (*ESAP*), allowing pharmacies and clinics to sell or furnish up to ten syringes without a prescription to adults aged eighteen and older.
+- 2001 CE: Northampton and Holyoke, Massachusetts neighborhood opponents contest fixed-site storefront leases proposed by state-funded syringe exchanges.
+- 2002 CE: Spokane, Washington county commissioners hold public hearings seeking to restrict mobile syringe exchange stops outside downtown blocks.
+- 2002 CE: Commonwealth Department of Health and Ageing in Australia publishes *Return on Investment in Needle and Syringe Programs*, estimating tens of thousands of averted HIV and hepatitis C infections.
+- 2003 CE: Ventura County, California officials decline local authorization for mobile exchange routes, prompting state-level appeals in later years.
+- 2004 CE: Camden, New Jersey residents and councilors debate buffer zones barring state-authorized pilot exchange vans near schools and churches.
+- 2004 CE: California enacts *Senate Bill 1159*, authorizing counties and cities to opt into pharmacy sales of up to ten syringes without a prescription.
+- 2005 CE: Albuquerque, New Mexico neighborhood coalitions press city zoning staff to move syringe-exchange storefronts out of commercial corridors.
+- 2006 CE: Butte County, California officials decline to sponsor a county-run syringe exchange in Chico, leaving local distribution to volunteer groups.
+- 2006 CE: Swedish Parliament passes national legislation permitting county councils outside Malmö and Lund to apply for syringe exchange permits, ending a two-decade geographic freeze.
+- 2007 CE: District of Columbia lifts its local congressionally imposed ban on using municipal tax dollars to fund syringe exchange programs inside Washington, D.C.
+- 2007 CE: Duluth, Minnesota city councilors hear neighborhood complaints demanding sharps-sweep logs before renewing leases for harm-reduction outreach offices.
+- 2008 CE: Santa Cruz County, California supervisors face neighborhood lawsuits and petitions over discarded syringes near San Lorenzo River benches served by local exchange teams.
+- 2009 CE: U.S. President Barack Obama signs the *Consolidated Appropriations Act, 2010*, repealing the twenty-one-year ban on using federal funds for syringe exchange programs outside locations deemed inappropriate by local authorities.
+- 2009 CE: Everett, Washington city officials push to move county-linked needle-exchange van stops away from downtown retail storefronts.
+- 2010 CE: Wilmington, North Carolina city councilors reject requests to endorse local syringe exchange tables prior to North Carolina's 2016 statewide authorization statute.
+- 2011 CE: California enacts *Senate Bill 41*, allowing adult pharmacy syringe purchases without a prescription statewide and permitting the state Department of Public Health to certify exchanges directly where counties decline.
+- 2011 CE: U.S. Congress reinstates the federal funding ban on syringe exchange programs inside the *Consolidated Appropriations Act, 2012* budget deal.
+- 2011 CE: Fresno County officials challenge direct state certification of volunteer syringe distribution under California's *Senate Bill 41*.
+- 2012 CE: Bakersfield and Kern County officials decline local syringe-exchange sponsorship, keeping distribution reliant on state-level applications.
+- 2013 CE: Olympia, Washington downtown merchants petition city council to relocate fixed-site syringe exchange services out of the central business district.
+- 2014 CE: Lawrence, Massachusetts municipal leaders debate suspension of mobile exchange stops after complaints over discarded needles in public parks.
+- 2015 CE: Madison County, Indiana officials decline to declare a local hepatitis C emergency under *Senate Enrolled Act 461*, blocking county syringe-exchange authorization.
+- 2015 CE: Rural Scott County, Indiana records an HIV outbreak linked to shared oxymorphone injection syringes in Austin, prompting Governor Mike Pence to sign a temporary emergency authorization for a county syringe exchange.
+- 2015 CE: Indiana General Assembly enacts *Senate Enrolled Act 461*, letting counties declare local hepatitis C or HIV emergencies to operate state-approved syringe services programs.
+- 2015 CE: Kentucky General Assembly enacts *Senate Bill 192*, authorizing local health departments to open syringe exchange programs upon approval by county fiscal courts and city councils.
+- 2015 CE: U.S. President Barack Obama signs the *Consolidated Appropriations Act, 2016*, modifying the federal ban so jurisdictions demonstrating need may spend federal funds on syringe services program staff, vans, testing, and naloxone while keeping direct needle purchases barred.
+- 2016 CE: U.S. Centers for Disease Control and Prevention issues implementation guidance adopting the federal label *Syringe Services Programs* (*SSPs*) covering sterile supplies, wound care, HIV/hepatitis C testing, and buprenorphine linkage.
+- 2016 CE: Lowell, Massachusetts city councilors debate suspending city-linked syringe distribution before retaining the program under tighter sharps-recovery reporting.
+- 2017 CE: Charleston, West Virginia Mayor Danny Jones and police leadership demand strict one-for-one swaps and Kanawha County ID checks at the Kanawha–Charleston Health Department clinic, triggering suspension of the clinic's program.
+- 2017 CE: Swedish Parliament amends its syringe exchange statute to remove municipal veto power, letting regional health boards open clinics independently.
+- 2017 CE: West Virginia health officials in Charleston suspend the Kanawha–Charleston Health Department syringe program after local police and city leaders impose strict one-for-one and county-ID rules.
+- 2018 CE: Atlantic City, New Jersey's *Oasis Drop-In Center* faces municipal closure proceedings initiated by city council members before state health officials intervene to relocate distribution.
+- 2018 CE: Kanawha–Charleston Board of Health votes to shut down its health-department syringe exchange clinic permanently following months of municipal pressure and police audits.
+- 2018 CE: Atlantic City, New Jersey City Council votes to revoke zoning and operating approvals for the *Oasis Drop-In Center* syringe exchange run by the South Jersey AIDS Alliance.
+- 2018 CE: Orange County, California Board of Supervisors and Costa Mesa city officials sue the California Department of Public Health to block state certification of the *Orange County Needle Exchange Program*.
+- 2018 CE: Huntington and Cabell County, West Virginia officials tighten return-ratio and residency restrictions at the county health department's syringe clinic following Charleston's closure.
+- 2018 CE: Chico, California city councilors and Butte County officials oppose state certification of *Northern Valley Harm Reduction* mobile syringe distribution.
+- 09-01-2019 CE: LD 29 (Resolve, To Implement the Recommendations of the Task Force To Address the Opioid Crisis in the State by Establishing a Work Group To Develop Educational Programming for Prevention of Substance Use and Substance Use Disorders among Youth and Adolescents) was referred to the Committee on Education and Cultural Affairs in the state of Maine.
+- 24-01-2019 CE: LD 228 (An Act To Clarify the Licensing of Certified Clinical Supervisors) was referred to the Committee on Health Coverage, Insurance and Financial Services in the state of Maine.
+- 24-01-2019 CE: LD 297 (An Act To Strengthen Brain Injury Resources for Underserved Populations, Including Opioid Overdose Brain Injury Survivors) was referred to the Committee on Health and Human Services.
+- 24-01-2019 CE: LD 329 (An Act To Exempt from Criminal Liability Persons Reporting a Drug-related Medical Emergency) was referred to the Committee on Criminal Justice and Public Safety in the state of Maine.
+- 06-02-2019 CE: Maine Governor Janet Mills issued Executive Order 2 FY 19/20 (An Order To Implement Immediate Responses to Maine's Opioid Epidemic), establishing the Prevention and Recovery Cabinet and directing the purchase of 35,000 doses of naloxone, training for 250 recovery coaches, full-time coaches in up to 10 emergency departments, medication-assisted treatment integration in corrections, and re-establishment of the Prescription Monitoring Program (PMP) Advisory Council.
+- 06-02-2019 CE: The Maine Committee on Education and Cultural Affairs held a work session on LD 29 and voted Ought Not to Pass (ONTP).
+- 07-02-2019 CE: The Maine Committee on Education and Cultural Affairs reported LD 29 out as ONTP.
+- 14-02-2019 CE: The Maine Committee on Health Coverage, Insurance and Financial Services held a public hearing on LD 228 in Cross Building, Room 220.
+- 06-03-2019 CE: Public registration opened for the 2019 Maine Opioid Summit.
+- 08-05-2019 CE: LD 228 was enacted and signed by Maine Governor Mills as Public Law 2019, Chapter 83, amending Title 32, §6212 and enacting §§6214-E and 6216-A for licensed certified clinical supervisors of alcohol and drug counselors.
+- 16-05-2019 CE: LD 1407 was emergency-enacted and signed by Governor Mills as Public Law 2019, Chapter 113, recodifying Part 3 of the Maine Criminal Code (including probation modification, early termination, and supervision fee rules under Title 17-A, §§1804 and 1807).
+- 27-06-2019 CE: LD 297 was enacted and signed by Governor Mills as Public Law 2019, Chapter 488, enacting Title 22, §3088-A for brain injury resources including opioid overdose survivors.
+- 15-07-2019 CE: The Mills Administration convened the day-long Opioid Response Summit ("Turning the Tide: Maine's Path Forward in Addressing the Opioid Crisis") at the Augusta Civic Center in Augusta, Maine
+- 25-07-2019 CE: Maine Governor Mills issued a statewide radio address detailing Prevention and Recovery Cabinet priorities, including low-barrier buprenorphine access across all 33 hospital emergency departments and post-incarceration recovery support
+- 2019 CE: Orange County Superior Court halts state-certified mobile operations of the *Orange County Needle Exchange Program* in Costa Mesa, Santa Ana, Anaheim, and Orange over environmental-review claims.
+- 2019 CE: Santa Cruz County Board of Supervisors votes to suspend county-run syringe distribution at Emeline Avenue and Coral Street sites pending stricter one-for-one rules.
+- 2019 CE: Lawrence County, Ohio commissioners vote to shut down the county health department's syringe exchange clinic after neighborhood complaints over discarded needles.
+- 2019 CE: Marion County and Indianapolis neighborhood groups press city-county councilors to add buffer distances around *Safe Syringe Access and Support* mobile stops.
+- 2019 CE: Maine Legislature enacts *LD 1492*, eliminating the statutory one-for-one exchange cap so certified programs can distribute sterile supplies based on clinical need.
+- 2019 CE: California enacts *Assembly Bill 2077* extensions removing expiration dates on non-prescription adult pharmacy syringe sales statewide.
+- 2020 CE: U.S. Centers for Disease Control and Prevention issues pandemic operating guidance advising syringe services programs to shift from tight indoor counters to outdoor pickup tables, mail delivery, and multi-week supply packs.
+- 2020 CE: Santa Cruz, California community plaintiffs and *Grant Park* neighborhood advocates sue over state-certified *Harm Reduction Coalition of Santa Cruz County* mobile delivery routes.
+- 2020 CE: Chico City Council passes local ordinances restricting syringe distribution inside city parks and greenways, prompting litigation with *Northern Valley Harm Reduction*.
+- 2020 CE: Morgantown and Monongalia County, West Virginia officials debate residency rules and return caps at Milan Puskar Health Right's syringe clinic ahead of statewide legislation.
+- 2021 CE: West Virginia municipal and county lobbies back passage of *Senate Bill 334*, empowering county commissions to veto local syringe services programs by majority vote.
+- 2021 CE: Scott County, Indiana Board of Commissioners votes two-to-one to shut down the Austin syringe services program created during the 2015 rural HIV outbreak.
+- 2021 CE: Atlantic City Council renews attempts to block relocation of the *South Jersey AIDS Alliance* syringe access site before New Jersey state officials step in under state law.
+- 2021 CE: Clarksburg and Harrison County, West Virginia officials decline county-commission approval letters required under *Senate Bill 334*, blocking local syringe program licensing.
+- 2021 CE: Martinsburg and Berkeley County, West Virginia officials impose strict one-for-one and county-ID rules under *Senate Bill 334* on local harm-reduction outreach.
+- 2021 CE: Tippecanoe County, Indiana commissioners hold contested renewal hearings on the Lafayette syringe services program before voting to extend operations with reporting conditions.
+- 2021 CE: West Virginia Governor Jim Justice signs *Senate Bill 334*, requiring state licensing, strict one-for-one return targets, West Virginia ID checks, and majority county-commission approval for every syringe program.
+- 2021 CE: Indiana General Assembly extends sunset authorization for county syringe services programs through mid-2026 while keeping local county-commission renewal votes.
+- 2021 CE: Scott County, Indiana commissioners vote two-to-one to shut down the county's Austin syringe services program six years after the 2015 HIV outbreak.
+- 2021 CE: U.S. Department of Health and Human Services and *SAMHSA* award thirty million dollars in *American Rescue Plan Act* harm-reduction grants funding syringe services programs, naloxone, and wound-care kits.
+- 2022 CE: Minnesota, Colorado, and New Mexico update state paraphernalia statutes decriminalizing possession of hypodermic syringes and testing strips obtained through authorized harm-reduction programs.
+- 2022 CE: Public-health vending machines stocked with sterile syringes, naloxone, and fentanyl test strips open at county sites in Clark County, Nevada and Hamilton County, Ohio.
+- 2022 CE: Pueblo, Colorado City Council votes to draft municipal bans and strict distance buffers aimed at shutting down syringe exchange operations inside city limits.
+- 2022 CE: Parkersburg and Wood County, West Virginia commissioners withhold majority approval under *Senate Bill 334*, preventing licensed syringe exchange operations in the county.
+- 2022 CE: El Cajon and East County San Diego city councilors adopt resolutions opposing county-funded mobile syringe vans and vending machines inside city limits.
+- 2022 CE: Butte County Superior Court hears ongoing disputes between Chico city officials and *Northern Valley Harm Reduction* over park ordinances and state certification.
+- 2022 CE: Manchester, New Hampshire aldermen debate restricting mobile syringe-van stops near downtown shelters and school zones.
+- 23-03-2023 CE: LD 1311 *An Act Regarding the Legal Use or Possession of Cannabis or Marijuana Under Conditions of Bail, Pretrial Release or Probation* (HP 836; Public Law 2023, Chapter 299) is referred to the Maine Committee on Criminal Justice and Public Safety
+- 13-03-2023 CE: LD 714 (HP 483) *An Act to Expand the List of Crimes That Do Not Qualify for Immunity Under Maine's Good Samaritan Laws Concerning Drug-related Medical Assistance* is defeated in the Maine House.
+- 12-06-2023 CE: LD 1728 *An Act to Ensure Access to Federally Approved Opioid Overdose-reversing Medication* is signed into law by the Maine Governor, becoming Public Law 2023, Chapter 161 
+- 20-06-2023 CE: Ten Republicans and eight Democrats in the Maine Senate vote against harm reduction health centers offering injection supervision sites on LD 1364 (HP 878) *An Act to Prevent Opioid Overdose Deaths by Establishing Safe Consumption Sites*, insteading amending the act to *Resolve, to Study Methods of Preventing Opioid Overdose Deaths by Authorizing Harm Reduction Health Centers* to create a working group to study options
+- 25-06-2023 CE: LD 1311 became Public Law 2023, Chapter 299 in Maine without the Governor's signature, amending Title 17-A, §1807(2)(I) (probation conditions) and Title 15, §§1023(4)(G) and 1026(3)(A)(9) (preconviction bail and pretrial release).
+- 25-10-2023 CE: Public Law 2023, Chapter 299 (An Act Regarding the Legal Use or Possession of Cannabis or Marijuana Under Conditions of Bail, Pretrial Release or Probation) is enacted
+- 2023 CE: Pueblo, Colorado City Council votes to ban syringe exchange programs inside city limits, prompting legal challenges citing Colorado's statewide harm-reduction authorization statute.
+- 2023 CE: Colorado District Court blocks Pueblo's municipal syringe-exchange ban after finding state law preempts cities from prohibiting authorized programs.
+- 2023 CE: Fresno, California city councilors debate local zoning and nuisance rules targeting fixed-site and mobile syringe distribution near residential blocks.
+- 2023 CE: Bakersfield, California city officials pass ordinances restricting public-park distribution of drug paraphernalia including non-prescription syringes.
+- 2023 CE: Monroe County, Indiana commissioners review renewal terms for Bloomington's syringe services program amid state sunset debates.
+- 2023 CE: Clark County, Indiana commissioners vote on strict oversight conditions for Jeffersonville's county-authorized syringe services site.
+- 2023 CE: North Carolina, Tennessee, and Georgia health departments operate county-approved or nonprofit syringe services programs under state reporting rules tracking sharps disposal and linkage to HIV care.
+- 2023 CE: New York State expands *Syringe Exchange Program* contracts to stock xylazine test strips alongside naloxone and wound-dressing kits for ulcer care.
+- 29-02-2024 CE: LD 2054 (HP 1316; Public Law 2023, Chapter 507) *An Act to Exclude Certain Operating Under the Influence Crimes from the Immunity Provisions That Are Triggered When Law Enforcement Is Called for a Suspected Overdose* is enacted into law in Maine
+- 2024 CE: California Department of Public Health renews direct state certification for mobile and fixed-site syringe services programs in counties lacking local ordinances, requiring sharps-sweep logs and disposal kiosks.
+- 2024 CE: Philadelphia City Council passes zoning and mobile-van restrictions curtailing parked syringe-distribution vans inside Kensington residential blocks.
+- 2024 CE: Baltimore City Health Department and community syringe services partners transition mobile vans to carry wound-care nurses treating severe xylazine-associated skin ulcers on site.
+- 2024 CE: Philadelphia City Council passes zoning and mobile-service ordinances barring parked medical and syringe-distribution vans on designated Kensington residential streets.
+- 2024 CE: Pueblo, Colorado City Council appeals and revises local licensing ordinances attempting to restrict syringe distribution sites despite state preemption rulings.
+- 2024 CE: Butte County and Chico officials submit formal objections to the California Department of Public Health opposing biennial renewal of state-certified syringe distribution in Chico.
+- 2024 CE: Santa Cruz County and city officials negotiate mandatory sharps-pickup radius logs with state-certified syringe programs following neighborhood nuisance complaints.
+- 2024 CE: Nashua, New Hampshire aldermen debate restrictions on mobile harm-reduction vans operating near downtown transit stops.
+- 2024 CE: Allen County, Indiana commissioners review renewal metrics for Fort Wayne's syringe services program under county-commission approval rules.
+- 2024 CE: Charleston and Kanawha County, West Virginia officials keep county-commission denial in place for new fixed-site syringe clinic license applications under *Senate Bill 334*.
+- 2024 CE: Yakima, Washington city councilors debate zoning buffers separating syringe-services vans from schools, parks, and retail corridors.
+- 16-01-2025 CE: LD 219 (HP 142) *An Act to Limit Hypodermic Apparatus Exchange Programs to a One-for-one Exchange* fails in both the House and the Senate, with the representative who sponsored it ultimately voting to kill it after expert testimony and backlash.
+- 01-03-2025 CE: Penobscot County records 21 new HIV diagnoses among injection drug users since October 1st, 2023, all but 1 who have hepatitis C as well
+- 18-03-2025 CE: Maine CDC Public Health Advisory (2025PHADV006) is issued at 9:30 a.m., reporting that Maine CDC had been responding to the Penobscot County HIV outbreak among people who inject drugs since February 2024.
+- 12-2025 CE: The U.S. CDC deploys epidemiologists and clinicians to Maine following a request from the Maine CDC to get assistance with an HIV outbreak.
+- 2025 CE: County commissions across West Virginia conduct annual majority-vote reviews required by *Senate Bill 334*, blocking license renewals in counties refusing local sign-off.
+- 2025 CE: California cities including Chico, Bakersfield, and El Cajon file formal public-comment objections during California Department of Public Health biennial re-certification reviews.
+- 2025 CE: Philadelphia municipal enforcement teams issue parking and zoning citations to mobile outreach vans operating outside permitted Kensington commercial corridors.
+- 2025 CE: Indiana county boards in Monroe, Tippecanoe, Clark, and Allen counties hold public renewal hearings ahead of the state's statutory mid-2026 sunset date.
+- 2025 CE: New Jersey municipal councils contesting syringe-access relocations face state Department of Health preemption authority enacted to keep sterile syringe access sites open.
+- 2025 CE: Colorado municipal attorneys in Pueblo and neighboring towns review appellate boundaries separating local nuisance zoning from state-authorized syringe exchange statutes.
+- 2025 CE: Federal appropriations riders in Washington, D.C. continue prohibiting direct federal spending on sterile needles and syringes while permitting CDC and *SAMHSA* grants for testing, staff, and disposal containers.
+- 2025 CE: West Virginia Department of Health enforces annual license audits under *Senate Bill 334* requiring syringe programs to document return ratios and county-commission reauthorization votes.
+- 2025 CE: Public-health departments in Seattle, Portland, and New York City publish annual sharps-kiosk collection weights tracking outdoor syringe recovery alongside mobile exchange visits.
+- 10-09-2026 CE: The Penobscot County HIV Outbreak Case Count is updated to 46, including 41 co-infected with hepatitis C
+- 2-10-2026 CE: 157 people are started on long-term injectable PrEP in Penobscot County 
+- 30-10-2026 CE: The Maine CDC confirms the Penobscot County HIV Outbreak hit 50, with 46 reporting substance use through injections, 45 experiencing homelessness, and 46 with hepatitis C.
+- 03-12-2026 CE: The U.S. CDC *Morbidity and Mortality Weekly Report* (Vol. 75, No. 47) published federal epidemiological data on Penobscot County's outbreak and PrEP rollout
+- 04-12-2026 CE: City Manager Carollynn J. Lear adds the memo *Syringe Service Provider & Needle Waste Initial Discussion* to the Bangor City Council Government Operations Committee packet with the Maine DHHS Syringe Services Programs Rule and the 2025 annual report
+- 08-12-2026 CE: The Bangor City Council Government Operations Committee in Maine votes 3-2 to advance a proposal for a one-for-one syringe exchange law, a 20-syringe daily cap, one site per provider, and a ban on mobile services.
+- 2026 CE: Indiana General Assembly reviews statutory reauthorization of county syringe services programs ahead of the July expiry written into its 2021 extension statute.
+- 2026 CE: California Department of Public Health administers biennial re-certification filings for state-authorized syringe services programs requiring documented local law-enforcement consultation and community sharps-pickup schedules.
+- 2026 CE: Indiana county commissioners vote on whether to wind down or extend county syringe services programs around the July statutory sunset written into Indiana's 2021 extension law.
+- 2026 CE: California Department of Public Health adjudicates municipal opposition letters from city councils and police departments during biennial state re-certification filings.
+- 2026 CE: West Virginia county commissions enforce *Senate Bill 334* majority-vote sign-offs and one-for-one return audits as preconditions for annual state syringe-program licensing.
+- 2026 CE: Philadelphia city officials enforce block-by-block mobile-van curfews and street-sweeping schedules governing Kensington syringe-distribution stops.
+- 2026 CE: New Hampshire and Massachusetts municipal boards review annual sharps-kiosk collection counts during local lease renewals for storefront syringe exchanges.
+- 2026 CE: Washington and Oregon county boards enforce school- and park-buffer ordinances on mobile syringe-exchange van schedules during annual public-health contract votes.
+- 2026 CE: Tacoma–Pierce County Health Department operates the Pacific Avenue syringe services exchange site descended from Dave Purchase's 1988 folding table alongside on-site HIV/hepatitis C testing and buprenorphine referrals.
+
+
 # Links
 - [^0]: [[https://www.cdc.gov/hepatitis-syringe-services/php/about/index.html|Strengthening Syringe Services Programs (SSPs)]]

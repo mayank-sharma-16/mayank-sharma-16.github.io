@@ -5,10 +5,339 @@ title: Bias
 # List
 
 ## Types
-
-### [[cognitive-distortion|Cognitive Distortions]]
--[[black-and-white-thinking|Black-and-White Thinking]]
-  - [[abstinence-violation-effect|Abstinence Violation Effect]]
+- Cognitive biases
+  - Attention biases
+    - Attentional bias
+    - Salience bias
+    - Availability heuristic
+    - Availability cascade
+    - Frequency illusion (Baader-Meinhof phenomenon)
+    - Von Restorff effect (isolation effect)
+    - Contrast effect
+    - Anchoring bias
+    - Focusing effect
+    - Weber-Fechner law distortion
+  - Belief preservation biases
+    - Confirmation bias
+    - Congruence bias
+    - Myside bias
+    - Disconfirmation bias
+    - Belief perseverance
+    - Backfire effect
+    - Semmelweis reflex
+    - Ostrich effect
+    - Selective exposure
+    - Motivated reasoning
+    - Status quo bias
+    - System justification
+  - Probability biases
+    - Base rate fallacy
+    - Conjunction fallacy
+    - Disjunction fallacy
+    - Gambler's fallacy
+    - Hot-hand fallacy
+    - Regression fallacy
+    - Insensitivity to sample size
+    - Law of small numbers
+    - Neglect of probability
+    - Subadditivity effect
+    - Monty Hall illusion
+    - Berkson's paradox illusion
+  - Causal attribution biases
+    - Clustering illusion
+    - Illusory correlation
+    - Apophenia
+    - Pareidolia
+    - Post hoc ergo propter hoc fallacy
+    - Fundamental attribution error
+    - Correspondence bias
+    - Actor-observer asymmetry
+    - Ultimate attribution error
+    - Defensive attribution hypothesis
+    - Just-world hypothesis
+    - Illusion of control
+    - Illusion of validity
+    - Proportional bias
+  - Memory biases
+    - Hindsight bias
+    - Rosy retrospection
+    - Declinism
+    - Fading affect bias
+    - Egocentric memory bias
+    - Consistency bias
+    - Choice-supportive bias
+    - Misinformation effect
+    - Source confusion
+    - Cryptomnesia
+    - Telescoping effect
+    - Peak-end rule
+    - Duration neglect
+    - Serial position effect
+      - Primacy effect
+      - Recency effect
+    - Google effect (digital amnesia)
+    - Reminiscence bump distortion
+  - Self-evaluation biases
+    - Self-serving bias
+    - Illusory superiority (better-than-average effect)
+    - Lake Wobegon effect
+    - Dunning-Kruger effect
+    - Impostor phenomenon
+    - Optimism bias
+    - Pessimism bias
+    - Planning fallacy
+    - Overconfidence effect
+    - Restraint bias
+    - Illusion of transparency
+    - Spotlight effect
+    - False consensus effect
+    - False uniqueness effect
+    - Bias blind spot
+    - Introspection illusion
+    - Naive realism
+    - Naive cynicism
+  - Decision biases
+    - Loss aversion
+    - Endowment effect
+    - Sunk cost fallacy
+    - Escalation of commitment
+    - Framing effect
+    - Attribute framing
+    - Risky choice framing
+    - Goal framing
+    - Decoy effect (asymmetric dominance effect)
+    - Compromise effect
+    - Default effect
+    - Omission bias
+    - Commission bias
+    - Action bias
+    - Zero-risk bias
+    - Ambiguity effect
+    - Hyperbolic discounting
+    - Present bias
+    - Projection bias
+    - Empathy gap
+      - Hot-to-cold empathy gap
+      - Cold-to-hot empathy gap
+    - Impact bias
+    - Immune neglect
+    - Affect heuristic
+    - Mental accounting
+    - Money illusion
+    - Denominator neglect
+    - Proportionality bias in valuation
+    - Distinction bias
+    - Less-is-better effect
+    - Pseudocertainty effect
+    - Reactance
+  - Social perception biases
+    - Halo effect
+    - Horn effect
+    - Attractiveness stereotype
+    - Cheerleader effect
+    - In-group favoritism
+    - Out-group homogeneity effect
+    - Cross-race effect
+    - Implicit stereotype bias
+    - Explicit prejudice
+    - Affinity bias
+    - Similarity-attraction bias
+    - Authority bias
+    - Bandwagon effect
+    - Groupthink
+    - Shared information bias
+    - Courtesy bias
+    - Social desirability bias
+    - Pluralistic ignorance
+    - Third-person effect
+    - Hostile attribution bias
+    - Hostile media effect
+    - Moral credentialing
+    - Moral luck bias
+    - Identifiable victim effect
+    - Scope insensitivity
+    - Psychic numbing
+- Clinical [[cognitive-distortion|cognitive-distortions]]
+  - Beckian cognitive distortions
+    - Arbitrary inference
+    - [[black-and-white-thinking|Dichotomous thinking (all-or-nothing thinking)]]
+      - [[abstinence-violation-effect|Abstinence Violation Effect]]
+    - Magnification
+    - Minimization
+    - Overgeneralization
+    - Personalization
+    - Selective abstraction (mental filter)
+  - Burns cognitive distortions
+    - Disqualifying the positive
+    - Jumping to conclusions
+      - Mind reading
+      - Fortune telling
+    - Catastrophizing
+    - Emotional reasoning
+    - Should statements
+    - Labeling
+    - Mislabeling
+    - Blaming
+  - Ellis irrational beliefs (REBT)
+    - Demandingness
+    - Awfulizing
+    - Low frustration tolerance
+    - Global human rating
+  - OCD-specific cognitive appraisals
+    - Inflated responsibility
+    - Overimportance of thoughts
+    - Thought-action fusion
+      - Moral thought-action fusion
+      - Likelihood thought-action fusion
+    - Overestimation of threat
+    - Intolerance of uncertainty
+    - Perfectionism
+  - Cognitive bias modification domains
+    - Interpretation bias
+    - Approach-avoidance bias
+    - Threat-vigilance attention bias
+    - Attentional disengagement difficulty
+- Statistical biases
+  - Selection biases
+    - Sampling bias
+    - Convenience sampling bias
+    - Self-selection bias
+    - Volunteer bias
+    - Non-response bias
+    - Attrition bias
+    - Survivorship bias
+    - Healthy worker effect
+    - Berkson's bias
+    - Collider bias
+    - Truncation bias
+    - Censoring bias
+    - Ascertainment bias
+    - Referral bias (centripetal bias)
+    - Spectrum bias
+    - Length-time bias
+    - Lead-time bias
+    - Neyman bias (prevalence-incidence bias)
+    - Undercoverage bias
+    - WEIRD sampling bias
+  - Measurement biases
+    - Information bias
+    - Recall bias
+    - Interviewer bias
+    - Observer bias
+    - Detection bias (surveillance bias)
+    - Misclassification bias
+      - Differential misclassification
+      - Non-differential misclassification
+    - Instrument calibration bias
+    - Digit preference bias
+    - Response bias
+      - Acquiescence bias
+      - Extreme response bias
+      - Central tendency bias
+      - Demand characteristics
+      - Hawthorne effect
+    - Reporting bias
+      - Underreporting bias
+      - Social desirability reporting bias
+  - Analytical biases
+    - Confounding bias
+    - Omitted-variable bias
+    - Overadjustment bias
+    - Immortal time bias
+    - Ecological fallacy
+    - Atomistic fallacy
+    - Simpson's paradox distortion
+    - Will Rogers phenomenon
+    - Attenuation bias (regression dilution)
+    - Overfitting bias
+    - Data dredging (p-hacking)
+    - HARKing (hypothesizing after results are known)
+    - Garden of forking paths bias
+    - Estimator bias
+- Publication biases
+  - File drawer effect
+  - Positive-results bias
+  - Outcome reporting bias
+  - Time-lag bias
+  - Citation bias
+  - Location bias
+  - Language bias
+  - Multiple publication bias (duplicate publication bias)
+  - Funding bias
+  - Allegiance bias
+- Algorithmic biases
+  - Training data biases
+    - Historical bias
+    - Representation bias
+    - Label bias
+    - Proxy variable bias
+    - Aggregation bias
+  - Model design biases
+    - Inductive bias
+    - Objective function misalignment bias
+    - Evaluation benchmark bias
+    - Optimization feedback bias
+  - Deployment biases
+    - Automation bias
+    - Algorithmic aversion
+    - Runaway feedback loop bias
+    - Emergent interaction bias
+- Interpersonal biases
+  - Overt discrimination
+    - Racial discrimination
+    - Ethnic discrimination
+    - Colorism
+    - Caste discrimination
+    - Religious discrimination
+    - Sexism
+    - Misogyny
+    - Misandry
+    - Homophobia
+    - Biphobia
+    - Transphobia
+    - [[ableism|Ableism]]
+    - [[ageism|Ageism]]
+    - Classism
+    - Xenophobia
+    - Linguistic discrimination (linguicism)
+    - Weight stigma (anti-fat bias)
+    - Lookism
+  - Subtle interpersonal discrimination
+    - Microaggressions
+      - Microassaults
+      - Microinsults
+      - Microinvalidations
+    - Aversive racism
+    - Benevolent sexism
+    - Hostile sexism
+    - Ambivalent prejudice
+    - Tone policing
+    - Tokenism
+    - Social ostracism
+    - Statistical discrimination (individual profiling)
+    - Taste-based discrimination
+  - Internalized bias
+    - Internalized racism
+    - Internalized sexism
+    - Internalized homophobia
+    - Internalized transphobia
+    - Internalized ableism
+- Institutional biases
+  - Structural racism
+  - Institutional sexism
+  - Institutional ableism
+  - Institutional ageism
+  - Class stratification bias
+  - Credentialism bias
+  - Disciplinary gatekeeping bias
+  - Anglophone academic hegemony
+  - Chronocentrism
+  - Presentism
+  - Eurocentrism
+  - Orientalism
+  - Ethnocentrism
+  - Androcentrism
+  - Anthropocentrism
 
 ### Discrimination
 - [[ableism|Ableism]]

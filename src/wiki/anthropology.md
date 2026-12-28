@@ -1,0 +1,297 @@
+---
+title: Anthropology
+---
+
+# History
+
+## Timeline
+- 440 BCE: Greek historian Herodotus describes Scythians throwing hemp seeds onto red-hot stones inside sealed felt tents in *Histories*, recording shouts of delight at the rising vapor.
+- 300 BCE: Seleucid envoy Megasthenes writes *Indica* at Pataliputra, describing Mauryan social classes, ascetics, and urban governance for Mediterranean readers.
+- 91 BCE: Han court historian Sima Qian completes *Shiji* (*Records of the Grand Historian*), compiling ethnographic chapters on Xiongnu pastoralists, Dayuan oasis towns, and southwestern frontier peoples.
+- 98 CE: Roman senator Publius Cornelius Tacitus completes *Germania*, contrasting Germanic assembly decisions, kinship feuds, and hospitality rules against imperial Roman habits.
+- 414 CE: Chinese Buddhist monk Faxian finishes *Foguo Ji* (*A Record of Buddhistic Kingdoms*), documenting monastic law, almsgiving, and caste rules observed across India and Sri Lanka.
+- 646 CE: Tang pilgrim Xuanzang submits *Great Tang Records on the Western Regions* to Emperor Taizong, logging languages, scripts, and funerary practices across Central and South Asia.
+- 922 CE: Abbasid envoy Ahmad ibn Fadlan records Volga Bulghar and Rus river-trade rituals, tattooing, and ship-burial rites in his travel report to Baghdad.
+- 1030 CE: Khwarazmian scholar Abu Rayhan al-Biruni completes *Kitab fi Tahqiq ma li-l-Hind* in Ghazna, learning Sanskrit to compare Hindu philosophy, caste, and calendar reckoning without mockery.
+- 1255 CE: Franciscan friar William of Rubruck submits his Latin report to King Louis IX describing Mongol *ger* seating order, fermented mare's milk (*airag*), and Karakorum court debates.
+- 1355 CE: Moroccan traveler Ibn Battuta dictates the *Rihla* to Ibn Juzayy in Fez, documenting matrilineal succession in Walata, Swahili coastal towns, and Maldivian courts.
+- 1377 CE: North African historian Ibn Khaldun drafts the *Muqaddimah* at Qalat ibn Salama, formulating *asabiyyah* (group solidarity) to compare nomadic pastoralists and sedentary cities.
+- 1550 CE: Bartolomé de las Casas and Juan Ginés de Sepúlveda argue at Valladolid over whether Indigenous Americans possess full rational souls and self-governing polity rights.
+- 1577 CE: Franciscan friar Bernardino de Sahagún and Nahua scholars at Colegio de Santa Cruz de Tlatelolco document *teonanácatl* mushrooms, *peyotl*, *ololiuhqui*, and pulque drinking inside Book 9 and Book 11 of the *Florentine Codex*.
+- 1609 CE: Inca-Spanish writer Inca Garcilaso de la Vega publishes *Comentarios Reales de los Incas* in Lisbon, documenting *ayllu* kinship reciprocity and *khipu* knot records from maternal family memory.
+- 1724 CE: Jesuit missionary Joseph-François Lafitau publishes *Mœurs des sauvages amériquains* in Paris, comparing Haudenosaunee (*Iroquois*) clan governance and matrilineal households at Kahnawake with ancient Greek texts.
+- 1753 CE: Oxford bishop Robert Lowth publishes *De Sacra Poesi Hebraeorum*, identifying synonymous, antithetic, and synthetic parallelism across Hebrew verse later adapted to prose symmetry.
+- 1799 CE: Naturalists and physicians in Paris found the *Société des Observateurs de l'Homme*, drafting field questionnaires for voyagers interviewing unfamiliar societies.
+- 1820 CE: Irish bishop John Jebb publishes *Sacred Literature* in London, introducing *epanados* to trace inverted parallel clauses running outward and back inside biblical passages.
+- 1824 CE: English clergyman Thomas Boys publishes *Tactica Sacra* in London, diagramming extended concentric arrangements across New Testament epistles and prophetic chapters.
+- 1838 CE: Abolitionists led by Thomas Hodgkin found the *Aborigines' Protection Society* in London, splitting off the *Ethnological Society of London* in 1843 to document threatened societies.
+- 1851 CE: Rochester lawyer Lewis Henry Morgan publishes *League of the Ho-dé-no-sau-nee, or Iroquois* with Seneca collaborator Ely S. Parker (*Hasanoanda*), mapping matrilineal clan confederacy rules.
+- 1859 CE: Physician Paul Broca founds the *Société d'Anthropologie de Paris*, standardizing anatomical measurement tables alongside racialized craniometry later overturned by Boas.
+- 1871 CE: Edward Burnett Tylor publishes *Primitive Culture* in London, defining culture as that complex whole encompassing knowledge, belief, art, morals, law, and custom acquired in society.
+- 1871 CE: Lewis Henry Morgan publishes *Systems of Consanguinity and Affinity of the Human Family* at the Smithsonian Institution, classifying kinship terminologies across 139 societies worldwide.
+- 1879 CE: U.S. Congress establishes the *Bureau of Ethnology* (later *Bureau of American Ethnology*) under John Wesley Powell to archive Indigenous languages and oral histories.
+- 1887 CE: Franz Boas publishes his critique of museum arrangement by evolutionary rank in *Science*, insisting artifacts be grouped by local tribal history rather than universal stages.
+- 1891 CE: Ethnologist James Mooney sits through all-night Kiowa peyote meetings in Oklahoma Territory for the Bureau of American Ethnology, eating peyote buttons alongside participants while recording songs and altar layouts.
+- 1896 CE: Franz Boas publishes *The Limitations of the Comparative Method of Anthropology* in *Science*, dismantling unilineal evolutionism in favor of local historical particularism.
+- 1898 CE: Alfred Cort Haddon leads the *Cambridge Anthropological Expedition to Torres Straits* with W. H. R. Rivers, Charles Seligman, and Sidney Ray, introducing Rivers's genealogical interview method.
+- 1898 CE: Cambridge ethnologist W. H. R. Rivers documents betel-nut chewing and kava preparation during the Torres Straits expedition, tracking how chewing lime-and-areca quids paces village talk.
+- 1902 CE: Franz Boas becomes president of the reorganized *American Anthropological Association*, anchoring four-field training across cultural, linguistic, archaeological, and biological subfields.
+- 1908 CE: W. H. R. Rivers publishes *The Influence of Alcohol and Other Drugs on Fatigue* in London from Croonian Lectures based on controlled ergograph self-experiments testing caffeine, alcohol, and coca extracts on himself.
+- 1911 CE: Franz Boas publishes *The Mind of Primitive Man* in New York City, refuting biological determinism and demonstrating that skull shape shifts across immigrant generations.
+- 1914 CE: Norwegian ethnographer Rafael Karsten conducts fieldwork among Shuar and Achuar communities in Ecuador, drinking *natem* (ayahuasca) and *maikua* (*Brugmansia*) during household interviews.
+- 1915 CE: Bronisław Malinowski chews betel nut (*bu'a*) daily in Omarakana village in the Trobriand Islands to exchange gifts and keep pace with Massim interlocutors while logging private bromides and chloral hydrate sleep aids in his Polish diary.
+- 1922 CE: Bronisław Malinowski publishes *Argonauts of the Western Pacific* in London, detailing inter-island *kula* shell-armband and necklace exchange across Massim sailors. He also notes treating betel baskets and tobacco sticks as routine gift currency opening *kula* trade interviews.
+- 1922 CE: A. R. Radcliffe-Brown publishes *The Andaman Islanders* in Cambridge, advancing structural-functional analysis of ritual weeping, myth, and social cohesion.
+- 1924 CE: German pharmacologist Louis Lewin publishes *Phantastica* in Berlin, compiling global traveler and ethnographer accounts of peyote, kava, khat, opium, and fly agaric.
+- 1925 CE: Marcel Mauss publishes *Essai sur le don* (*The Gift*) in *L'Année Sociologique* in Paris, tying gift exchange to triple obligations to give, receive, and reciprocate.
+- 1928 CE: Margaret Mead publishes *Coming of Age in Samoa* in New York City from fieldwork on Taʻū Island, contrasting adolescent stress in the United States with Samoan household norms.
+- 1929 CE: Ella Cara Deloria (*Aŋpétu Wašté Wiŋ*) begins bilingual Dakota-language text collection with Franz Boas, preserving kinship etiquette and oral narratives on the Plains.
+- 1931 CE: Ethnologist Vincenzo Petrullo attends Delaware Big House and Kiowa-Comanche peyote ceremonies in Oklahoma, publishing *The Diabolic Root* in 1934 from first-person participation.
+- 1934 CE: Ruth Benedict publishes *Patterns of Culture* in Boston, contrasting Zuni, Dobu, and Kwakwaka'wakw cultural configurations to argue for cultural relativism.
+- 1935 CE: Zora Neale Hurston publishes *Mules and Men* in Philadelphia, documenting African American folktales, hoodoo remedies, and porch performances in Eatonville, Florida and New Orleans.
+- 1936 CE: Botanist Richard Evans Schultes and anthropologist Weston La Barre attend Kiowa peyote meetings near Anadarko, Oklahoma, ingesting peyote buttons overnight to document ritual singing and prayer sequencing.
+- 1937 CE: E. E. Evans-Pritchard publishes *Witchcraft, Oracles and Magic among the Azande* in Oxford, showing Zande poison-oracle reasoning operates as a coherent causal system.
+- 1938 CE: Weston La Barre publishes *The Peyote Cult* in New Haven, comparing Plains Native American Church meetings across fifteen tribes using participant notes and pharmacological reports.
+- 1940 CE: E. E. Evans-Pritchard publishes *The Nuer* in Oxford, modeling segmentary lineage politics and cattle-centered time reckoning in southern Sudan without centralized chiefs.
+- 1940 CE: Cuban anthropologist Fernando Ortiz publishes *Contrapunteo cubano del tabaco y el azúcar* in Havana, contrasting slow artisanal tobacco curing and smoking rituals with regimented sugar-mill labor.
+- 1940 CE: Fei Xiaotong publishes *Peasant Life in China* in London from fieldwork in Kaixiangong village, demonstrating ethnography inside literate agrarian states.
+- 1942 CE: American scholar Nils Wilhelm Lund publishes *Chiasmus in the New Testament* at Chapel Hill, listing seven formal laws for locating central turning points in inverted parallel texts.
+- 1943 CE: Sociologist Alfred R. Lindesmith completes interview fieldwork with opiate users in Chicago and publishes *Opiate Addiction* (1947), arguing withdrawal distress paired with cognitive recognition drives relapse rather than euphoria alone.
+- 1947 CE: American Anthropological Association Executive Board submits its *Statement on Human Rights* drafted by Melville J. Herskovits to the United Nations Commission on Human Rights.
+- 1949 CE: Claude Lévi-Strauss publishes *Les Structures élémentaires de la parenté* in Paris, analyzing cross-cousin marriage rules as systems of alliance exchange.
+- 1949 CE: Mary Tew (later Mary Douglas) conducts doctoral fieldwork among Lele villages along the Kasai River in the Belgian Congo under Oxford supervisor E. E. Evans-Pritchard, documenting raffia-cloth marriage payments and forest spirit cults.
+- 1951 CE: Anthropologist J. S. Slotkin eats peyote during Menominee Native American Church meetings in Wisconsin and serves as an officer of the church while defending ritual peyote use before state lawmakers.
+- 1953 CE: Amateur mycologist R. Gordon Wasson and Valentina Pavlovna Wasson travel to Huautla de Jiménez in Oaxaca, interviewing Mazatec healer María Sabina about *Psilocybe* mushrooms.
+- 1953 CE: Mary Douglas completes a second field stay among the Lele in Kasai, recording pangolin cult initiation rules that treat a scaly tree-dwelling anteater as a mediator between forest and village.
+- 1954 CE: Mary Douglas publishes *The Lele of Kasai* inside Daryll Forde's *African Worlds* in London, analyzing why Lele men revere an anomalous animal that crosses taxonomic boundaries.
+- 29-06-1955: R. Gordon Wasson and photographer Allan Richardson eat *Psilocybe* mushrooms during an overnight *velada* led by María Sabina in Huautla de Jiménez, becoming the first documented outsiders to ingest them in ceremony.
+- 1955 CE: Claude Lévi-Strauss publishes *Tristes Tropiques* in Paris alongside his essay *The Structural Study of Myth*, decoding binary oppositions across Indigenous South American myths.
+- 1955 CE: German biblical scholar Martin Noth publishes *Das dritte Buch Mose* (*Leviticus*) in Göttingen, reading *Leviticus* as a layered compilation of priestly ritual manuals and the *Holiness Code*.
+- 13-05-1957: *Life* magazine publishes R. Gordon Wasson's photo-essay *Seeking the Magic Mushroom*, triggering waves of visitors into Huautla de Jiménez that disrupt María Sabina's household and local standing.
+- 1957 CE: Mary Douglas publishes *Animals in Lele Religious Symbolism* in *Africa*, contrasting Lele reverence for the pangolin with neighboring Bushong classifications of forest game.
+- 1957 CE: Victor Turner publishes *Schism and Continuity in an African Society* in Manchester, introducing *social drama* stages of breach, crisis, redress, and reintegration among Ndembu villages.
+- 1958 CE: Anthropologist Anthony F. C. Wallace publishes *Cultural Determinants of Response to Hallucinatory Experience* in the *Archives of Neurology and Psychiatry*, arguing cultural expectation shapes mescaline visions more than dose alone.
+- 1959 CE: Louis Leakey and Mary Leakey excavate *Paranthropus boisei* at Olduvai Gorge in Tanganyika, reshaping paleoanthropological timelines of East African hominin evolution.
+- 1961 CE: UCLA anthropology graduate student Carlos Castaneda begins field trips to Arizona and Sonora, later claiming Yaqui elder *don Juan Matus* fed him peyote, *Datura*, and smoked mushroom mixtures.
+- 1963 CE: Mary Douglas publishes *The Lele of the Kasai* monograph in London for the International African Institute, documenting age-set polyandry, raffia-cloth debt cycles, and sorcery accusations.
+- 1965 CE: Anthropologist Michael Harner drinks ayahuasca with Conibo guides along the Ucayali River in Peru, later describing serpentine visions that shaped his *core shamanism* workshops.
+- 1966 CE: Anthropologist Napoleon Chagnon conducts fieldwork in Yanomamo villages along the Orinoco River, photographing men blowing *ebene* (*Virola*) hallucinogenic snuff through reed tubes during alliance feasts.
+- 1966 CE: Mary Douglas publishes *Purity and Danger: An Analysis of Concepts of Pollution and Taboo* in London, defining dirt as *matter out of place* and interpreting *Leviticus* dietary bans around animal locomotion anomalies.
+- 1966 CE: Biblical scholar Jacob Milgrom begins drafting critiques of *Purity and Danger*'s *Leviticus* chapter, arguing priestly dietary rules encode ethical reverence for life rather than taxonomic anomaly alone.
+- 1966 CE: Mary Douglas publishes *Purity and Danger* in London, analyzing dietary bans and ritual pollution rules as boundary maintenance against matter out of place.
+- 1966 CE: Mary Douglas publishes *Purity and Danger* in London, explaining *Leviticus* 11's banned animals as taxonomic misfits crossing land, water, and sky locomotion rules.
+- 1967 CE: Bronisław Malinowski's widow Valetta Swann publishes *A Diary in the Strict Sense of the Term* in London, exposing Malinowski's private struggles with arsenic tonic, quinine, and chloral hydrate alongside public poise.
+- 1967 CE: Cambridge anthropologist Edmund Leach reviews *Purity and Danger* in *The New York Review of Books*, disputing Douglas's claim that hoof and cud traits alone sort clean from unclean quadrupeds.
+- 1967 CE: Papua New Guinea ethnographer Ralph Bulmer publishes *Why Is the Cassowary Not a Bird?* in *Man*, testing Douglas's *Leviticus* anomaly model against Kalam animal taboos and stressing social kinship rules.
+- 1967 CE: Victor Turner publishes *The Forest of Symbols* in Ithaca, New York, analyzing *liminality* and *communitas* inside Ndembu initiation rites.
+- 1967 CE: Edmund Leach publishes *Brain-Twister* in *The New York Review of Books*, praising *Purity and Danger*'s structural flair while disputing Douglas's reading of biblical abominations.
+- 1968 CE: Mary Douglas publishes *Pollution* in the *International Encyclopedia of the Social Sciences*, separating technical hygiene rules from symbolic boundary policing in public rituals.
+- 1968 CE: Sociologist Basil Bernstein's London lectures on restricted and elaborated speech codes prompt Mary Douglas to pair speech boundaries with social control in her upcoming grid-group diagram.
+- 1968 CE: Fredrik Barth edits *Ethnic Groups and Boundaries* in Bergen, shifting ethnicity research from static trait inventories to social boundary maintenance.
+- 1968 CE: University of California Press publishes Carlos Castaneda's *The Teachings of Don Juan: A Yaqui Way of Knowledge*, turning first-person drug-initiation narrative into a campus bestseller.
+- 1968 CE: Richard B. Lee and Irven DeVore edit *Man the Hunter* in Chicago, overturning assumptions that foraging households faced constant starvation.
+- 1969 CE: Anthropologist Edward Preble and John H. Casey Jr. publish *Taking Care of Business* in the *International Journal of the Addictions* from East Harlem street fieldwork, reframing heroin users as active hustlers rather than passive escapists.
+- 1969 CE: Historian Keith Thomas cites *Purity and Danger* in early drafts of *Religion and the Decline of Magic* to analyze pollution accusations in Tudor and Stuart English parishes.
+- 1969 CE: Anthropologist Stanley J. Tambiah publishes *Animals Are Good to Think and Good to Prohibit* in *Ethnology*, linking village house-space zones in northeastern Thailand to dietary bans alongside Douglas's *Leviticus* chapter.
+- 1970 CE: Anthropologist Peter T. Furst edits *Flesh of the Gods* (published 1972) and films Huichol (*Wixárika*) peyote pilgrimages to Wirikuta led by Ramón Medina Silva, eating peyote alongside pilgrims.
+- 1970 CE: Anthropologist Barbara Myerhoff joins Ramón Medina Silva's Wixárika peyote pilgrimage in San Luis Potosí, ingesting peyote buttons documented in *Peyote Hunt* (1974).
+- 1970 CE: Mary Douglas prints the revised edition of *Purity and Danger* in Harmondsworth while preparing essays answering critics who flagged missing covenant and altar context in her *Leviticus* chapter.
+- 1970 CE: Mary Douglas publishes *Natural Symbols: Explorations in Cosmology* in London, introducing the two-axis *grid* (classification rules) and *group* (boundary solidarity) diagram alongside *Bog Irish* Friday-fasting analysis.
+- 1970 CE: Catholic liturgical commentators in Britain and Ireland debate Douglas's *Bog Irish* chapter in *Natural Symbols*, disputing her argument that Vatican II reforms weakened working-class ritual solidarity.
+- 1970 CE: Mary Douglas edits *Witchcraft Confessions and Accusations* in London for the Association of Social Anthropologists, comparing African sorcery trials with early modern European witch hunts.
+- 1971 CE: Anthropologists Vera Rubin and Lambros Comitas lead a multi-year Jamaican field team measuring lung function, work output, and household budgets among rural ganja smokers.
+- 1971 CE: Mary Douglas publishes *Deciphering a Meal* in *Daedalus*, mapping British weekday dinners, Sunday roasts, and biscuit snacks as a graded sequence of intimacy and social distance.
+- 1971 CE: Biblical scholar Jacob Milgrom publishes *Sin-Offering or Purification-Offering?* in *Vetus Testamentum*, translating *hatta't* as a ritual detergent scrubbing sanctuary impurity rather than punishing moral guilt.
+- 1972 CE: Mary Douglas publishes *Deciphering a Meal* in *Daedalus*, revising her 1966 *Leviticus* reading to tie table bans on pork and shellfish to Israel's concentric zones of altar, camp, and outside world.
+- 1972 CE: Anthropologist Marlene Dobkin de Rios publishes *Visionary Vine* in San Francisco from Iquitos fieldwork in Peru, analyzing urban *ayahuasquero* healing sessions for folk illnesses without centering her own trips.
+- 1972 CE: Food historian Jean Soler publishes *The Semiotics of Food in the Bible* in *Annales* in Paris, extending and modifying Douglas's *Leviticus* dietary matrix around creation order and blood bans.
+- 1972 CE: Marilyn Strathern publishes *Women in Between* in London from Mount Hagen fieldwork in Papua New Guinea, reframing gender and exchange mediation.
+- 1973 CE: UCLA awards Carlos Castaneda a Ph.D. in anthropology for *Sorcery: A Description of the World* (*Journey to Ixtlan*), prompting faculty disputes over unverified field notebooks.
+- 1973 CE: Anthropologist Gerardo Reichel-Dolmatoff publishes *Amazonian Cosmos* and *The Shaman and the Jaguar* analyses from Tukano fieldwork in Colombia, linking *yajé* (*Banisteriopsis caapi*) phosphenes to basketry and house-wall motifs.
+- 1973 CE: Clifford Geertz publishes *The Interpretation of Cultures* in New York City, adapting Gilbert Ryle's *thick description* to Balinese cockfight status wagers.
+- 1973 CE: Mary Douglas revises *Natural Symbols* in a second edition, simplifying the *grid* and *group* axes after University College London colleagues report confusion scoring borderline cases.
+- 1973 CE: Mary Douglas edits *Rules and Meanings: The Anthropology of Everyday Knowledge* in Harmondsworth, assembling ethnomethodology, phenomenology, and classification readings for undergraduate seminars.
+- 1973 CE: French historian Jean Soler publishes *Sémiotique de la nourriture dans la Bible* in *Annales* in Paris, tying *Leviticus* 11 and *Deuteronomy* 14 dietary rules to Eden's vegetarian creation order and blood bans.
+- 1974 CE: Anthropologist Luis Eduardo Luna begins fieldwork among *vegetalista* healers in Peruvian Amazon towns, documenting *dieta* plant apprenticeships and *icaros* whistled melodies.
+- 1974 CE: Anthropologist Dan Sperber critiques *Purity and Danger*'s *Leviticus* decoding in *Le Symbolisme en général* in Paris, arguing dietary taboos evoke open associations rather than fixed dictionary rules.
+- 1974 CE: Anthropologist Ralph Bulmer publishes Cassowary taxonomy comparisons from Kalam fieldwork in Papua New Guinea, testing Douglas's anomaly theory against Melanesian bird taboos.
+- 1974 CE: Sherry B. Ortner publishes *Is Female to Male as Nature Is to Culture?* and Gayle Rubin drafts *The Traffic in Women*, launching feminist kinship and sex-gender analysis.
+- 1975 CE: Vera Rubin and Lambros Comitas publish *Ganja in Jamaica* in The Hague, refuting claims that heavy chronic cannabis smoking caused amotivational collapse among sugarcane workers.
+- 1975 CE: Anthropologist Catherine J. Allen conducts fieldwork in Sonqo, Peru, chewing coca leaves (*k'intu*) in three-leaf offerings during every household greeting documented in *The Hold Life Has* (1988).
+- 1975 CE: Mary Douglas publishes *Implicit Meanings: Essays in Anthropology* in London, collecting her Lele, joke-perception, and meal-coding papers with reflective prefaces answering critics.
+- 1975 CE: Anthropologist Dan Sperber publishes *Rethinking Symbolism* in Cambridge, challenging Douglas's premise that rituals encode readable cultural propositions like a grammar.
+- 1975 CE: Mary Douglas reprints *Deciphering a Meal* inside *Implicit Meanings* in London, acknowledging that her 1966 *Leviticus* chapter isolated animal lists from sacrifice and meal rules.
+- 1976 CE: Psychologist Richard de Mille publishes *Castaneda's Journey* in Santa Barbara, flagging calendar contradictions and library borrowings across Castaneda's Yaqui drug accounts.
+- 1976 CE: Jewish scholar Jacob Milgrom publishes *Israel's Sanctuary: The Priestly "Picture of Dorian Gray"* in *Revue Biblique*, arguing unpurged sin leaves an invisible stain on the tabernacle until *Yom Kippur*.
+- 1976 CE: Mary Douglas publishes *Jokes* inside *Implicit Meanings* reprints and lectures, arguing that a joke succeeds when an informal pattern temporarily subverts a dominant social hierarchy.
+- 1977 CE: Anthropologist Wade Davis conducts ethnobotanical fieldwork in Haiti investigating *coupe poudre* pufferfish-and-*Datura* preparations later published in *The Serpent and the Rainbow* (1985).
+- 1977 CE: Anthropologist Dwight B. Heath publishes cross-cultural reviews of Camba drinking bouts in eastern Bolivia, demonstrating that heavy cane-alcohol binges produced convivial singing rather than brawling.
+- 1977 CE: Mary Douglas relocates from University College London to the Russell Sage Foundation in New York City as Director of Research on Culture, shifting grid-group analysis onto modern consumer and risk debates.
+- 1977 CE: Historian Natalie Zemon Davis draws on *Purity and Danger*'s boundary-violation model in analyses of sixteenth-century French religious riots and carnival inversion.
+- 1977 CE: Pierre Bourdieu publishes *Outline of a Theory of Practice* in Cambridge, deploying *habitus*, *field*, and *symbolic capital* from Kabyle house ethnography in Algeria.
+- 1977 CE: Biblical scholar Gordon J. Wenham publishes *The Book of Leviticus* drafts in the *New International Commentary on the Old Testament*, adapting Douglas's purity grid to explain skin scale (*tsara'at*) and discharge bans.
+- 1978 CE: Mazatec poet Álvaro Estrada publishes *Vida de María Sabina: la sabia de los hongos* in Mexico City, recording María Sabina's statement that mushroom power faded once outsiders turned *veladas* into paid spectacles.
+- 1978 CE: Anthropologist Eugene N. Anderson and Marja L. Anderson examine Chinese hot-cold food rules against Douglas's *Leviticus* matrix, questioning whether taxonomic oddity alone triggers disgust.
+- 1978 CE: Mary Douglas publishes *Cultural Bias* as an Occasional Paper of the Royal Anthropological Institute in London, codifying four stable institutional cosmologies: hierarchy, individualism, egalitarian sectarianism, and fatalism.
+- 1979 CE: Anthropologist Michael Taussig conducts fieldwork in Colombia's Putumayo valley, joining Inga and Siona *yagé* nights later analyzed in *Shamanism, Colonialism, and the Wild Man* (1987) as healing tied to colonial terror.
+- 1979 CE: Mary Douglas and econometrician Baron Isherwood publish *The World of Goods: Towards an Anthropology of Consumption* in London, arguing households buy goods as visible markers fixing social categories rather than private utility alone.
+- 1979 CE: Anthropologist William E. Carter and Paul L. Doughty complete multi-site Bolivian coca-leaf surveys measuring daily chewing doses across highland miners and farmers.
+- 1979 CE: Translator R. P. Lawson publishes the English version of Jean Soler's *The Semiotics of Food in the Bible* in *Food and Drink in History*, widening English-language debate against Douglas's 1966 chapter.
+- 1980 CE: Richard de Mille edits *The Don Juan Papers* in Santa Barbara, compiling textual audits showing Castaneda's drug dialogues echoed academic philosophy texts rather than Yaqui speech.
+- 1980 CE: Mary Douglas edits *Essays in the Sociology of Perception* in London, gathering engineers, historians of science, and anthropologists testing grid-group matrices on laboratory disputes.
+- 1980 CE: Alfonso Ortiz edits *Southwest* volumes for the Smithsonian *Handbook of North American Indians*, centering Tewa and Pueblo insider scholarship on ritual calendars.
+- 1981 CE: Legal scholar John W. Welch edits *Chiasmus in Antiquity* in Hildesheim, cataloging concentric ring structures across Ugaritic, Hebrew, Greek, and Latin compositions.
+- 1981 CE: Sociologist David Bloor applies Mary Douglas's grid-group typology inside *Polyhedra and the Abominations of Leviticus* in the *British Journal for the History of Science* to explain how mathematicians handle counterexamples.
+- 1981 CE: Anthropologist Valerio Valeri begins comparative taboo fieldwork in Seram, Indonesia, drafting critiques of Douglas's *Leviticus* anomaly rule for treating pollution as purely cognitive disorder.
+- 1982 CE: Biblical scholar Yehuda T. Radday publishes chiastic diagrams of Genesis and Pentateuchal narratives, arguing ancient Hebrew editors signaled theological peaks at textual midpoints.
+- 1982 CE: Mary Douglas and political scientist Aaron Wildavsky publish *Risk and Culture: An Essay on the Selection of Technological and Environmental Dangers* in Berkeley, arguing environmentalist sects select nuclear and chemical risks to police group boundaries.
+- 1982 CE: Philosopher Ian Hacking reviews *Risk and Culture* in *The New York Review of Books*, criticizing Douglas and Wildavsky for downplaying physical toxicity while treating risk perception as sectarian style.
+- 1982 CE: Sociologist Langdon Winner critiques *Risk and Culture* in *Technology Review*, objecting that framing anti-nuclear activists as sectarians dismisses measurable engineering hazards.
+- 1982 CE: Mary Douglas edits *In the Active Voice* in London, compiling essays on food sharing, accounting categories, and institutional memory.
+- 1982 CE: Eric R. Wolf publishes *Europe and the People Without History* in Berkeley, tracing how fur, silver, and plantation trades transformed colonized societies before ethnographers arrived.
+- 1983 CE: Johannes Fabian publishes *Time and the Other* in New York City, exposing the *denial of coevalness* created when ethnographers write about living hosts in the timeless present.
+- 1983 CE: Biblical scholar Israel Knohl begins doctoral work at the Hebrew University of Jerusalem separating the *Priestly Torah* from the *Holiness School* across *Leviticus* and *Numbers*
+- 1984 CE: Anthropologist Luis Eduardo Luna publishes *The Concept of Plants as Teachers among Four Mestizo Shamans of Iquitos, Northeastern Peru* in the *Journal of Ethnopharmacology*, documenting plant *dietas* including tobacco purges..
+- 1984 CE: Mary Douglas edits *Food in the Social Order: Studies of Food and Festivities in Three American Communities* in New York City, publishing Russell Sage fieldwork on Oglala Sioux, Italian American, and North Carolina meals.
+- 1984 CE: Anthropologist Michael P. Carroll publishes *One More Time: Leviticus Revisited* in *Archives européennes de sociologie*, contesting both Douglas's locomotion rule and Soler's vegetarian-Eden rule.
+- 1985 CE: Anthropologist Philippe Bourgois moves his family into an East Harlem tenement beside a crack-cocaine shooting gallery, conducting five years of street ethnography without using crack himself.
+- 1985 CE: Anthropologist Jeremy Narby conducts Asháninka land-titling fieldwork in Peru's Pichis Valley, drinking ayahuasca with elder Carlos Pérez Shuma and reporting luminous serpent imagery.
+- 1985 CE: Anthropologist Marvin Harris publishes *Good to Eat* in New York City, attacking Douglas's *Leviticus* symbolism from cultural materialism by tying the pork ban to arid-zone water and grain costs.
+- 1985 CE: Biblical scholar Walter Houston begins comparative Near Eastern faunal studies in Oxford testing Douglas's *Leviticus* 11 taxonomy against Iron Age Israelite bone assemblages.
+- 1985 CE: Mary Douglas publishes *Risk Acceptability According to the Social Sciences* in New York City, answering critics of *Risk and Culture* by separating technical probability estimates from fairness rules on who bears harm.
+- 1985 CE: Sidney W. Mintz publishes *Sweetness and Power* in New York City, linking Caribbean enslaved sugar labor directly to British factory tea breaks.
+- 1986 CE: James Clifford and George E. Marcus edit *Writing Culture: The Poetics and Politics of Ethnography* in Berkeley, dissecting literary authority and dialogue inside field monographs.
+- 1986 CE: Mary Douglas publishes *How Institutions Think* in Syracuse, New York, arguing that shared conventions supply memory, analogies, and justice classifications before individuals deliberate.
+- 1986 CE: Historian Caroline Walker Bynum draws on Douglas's body-boundary framework in *Holy Feast and Holy Fast* analyses while contrasting medieval Christian fasting with *Leviticus* purity rules.
+- 1987 CE: Biblical scholar Baruch A. Levine completes commentary work for the Jewish Publication Society *Leviticus* volume, grounding sacrifice and purity statutes in West Semitic temple practice rather than structuralist grids.
+- 1987 CE: Mary Douglas edits *Constructive Drinking: Perspectives on Drink from Anthropology* in Cambridge, assembling ethnographies treating alcohol as boundary-marking exchange rather than pathology alone.
+- 1987 CE: Mary Douglas edits *Constructive Drinking: Perspectives on Drink from Anthropology* in Cambridge, challenging disease-only alcohol models by documenting tavern reciprocity and boundary rituals.
+- 1987 CE: Biblical scholar Jacob Milgrom exchanges correspondence with Mary Douglas comparing *Leviticus* 11's swarming creatures (*sherets*) against priestly rules restricting animal slaughter to peace offerings.
+- 1988 CE: Literary critic Gabriel Josipovici publishes *The Book of God* in New Haven, reading Pentateuchal repetition and rhythm as oral architecture rather than clumsy editorial stitching.
+- 1988 CE: Anthropologist Anna Meigs compares Hua food taboos in Papua New Guinea against Douglas's *Leviticus* categories, highlighting bodily fluid transfer over neat species boundaries.
+- 1988 CE: Biblical scholar Rolf Rendtorff publishes structural studies of *Leviticus* 1–7 in Heidelberg, arguing the opening sacrificial sequence reflects deliberate literary design rather than random scraps.
+- 1988 CE: Mary Douglas presents seminar lectures in London and Princeton testing whether priestly lists in *Numbers* and *Leviticus* follow analogical matching rather than modern Aristotelian taxonomy.
+- 1988 CE: Marilyn Strathern publishes *The Gender of the Gift* in Berkeley, introducing Melanesian *dividual* personhood composed through relational exchange.
+- 1989 CE: Anthropologist Jay C. Fikes publishes archival critiques questioning Carlos Castaneda's and Peter Furst's Wixárika peyote narratives against Ramón Medina Silva's recorded statements.
+- 1989 CE: Biblical scholar Mary Callaway and seminar colleagues review Douglas's shift from British social anthropology into direct Hebrew-text exegesis of the Pentateuch.
+- 1989 CE: Biblical scholar Tikva Frymer-Kensky publishes purity analyses separating ritual impurity (*tum'ah*) from moral sin in *Leviticus*, reinforcing Milgrom's distinction against earlier Christian readings.
+- 1989 CE: Classicist Gregory Nagy and oral-poetics scholars refine ring-composition criteria for archaic Greek performance, supplying formal latching rules Douglas later adopts for *Numbers* and *Leviticus*.
+- 1989 CE: Biblical scholar Moshe Weinfeld publishes studies comparing priestly tabernacle architecture with Hittite and Mesopotamian temple-purity decrees.
+- 1989 CE: Anthropologist Edmund Leach's posthumous papers reaffirm skepticism toward reading priestly legal codes as seamless mythic blueprints.
+- 1989 CE: Mary Douglas completes manuscript drafts mapping alternating narrative and law blocks across the Book of *Numbers* as a twelve-part circular calendar.
+- 1989 CE: Jacob Milgrom finalizes proofs for the first volume of his *Anchor Bible* commentary on *Leviticus*, embedding a direct dialogue with Mary Douglas's revised dietary theory.
+- 1989 CE: Philosopher Judith Butler adapts *Purity and Danger*'s body-margin chapter inside drafts of *Gender Trouble* (published 1990) to analyze how bodily orifices anchor policed gender boundaries.
+- 1990 CE: Anthropologist Merrill Singer introduces *syndemic* analysis in Hartford, Connecticut from Puerto Rican street outreach, linking injection drug use, HIV, and interpersonal violence as interacting epidemics.
+- 1990 CE: Michael Thompson, Richard Ellis, and Aaron Wildavsky publish *Cultural Theory* in Boulder, Colorado, formalizing Douglas's grid-group matrix into five competing ways of life including the hermit.
+- 1990 CE: Biblical scholar Jacob Milgrom publishes *Leviticus 1–16* in the *Anchor Bible* series, prompting Mary Douglas to revise her earlier taxonomic reading of biblical unclean animals.
+- 1990 CE: U.S. Congress enacts the *Native American Graves Protection and Repatriation Act* (*NAGPRA*), mandating museum inventories and return of ancestral remains and sacred objects to tribes.
+- 1990 CE: Mary Douglas publishes *The Eucharist: Its Continuity with the Bread Sacrifice of Leviticus* in *Modern Theology*, linking priestly cereal offerings directly to Christian liturgical memory.
+- 1991 CE: Jacob Milgrom publishes *Leviticus 1–16* in the *Anchor Bible* series in New York City, arguing *Leviticus* 11 narrows meat-eating to three domestic quadrupeds out of ethical reverence for animal life.
+- 1991 CE: Lila Abu-Lughod publishes *Writing Against Culture*, proposing *ethnographies of the particular* to counter homogenizing generalizations about Arab and Muslim women.
+- 1992 CE: Anthropologist Benny Shanon begins drinking ayahuasca across Brazil, Peru, and Colombia inside Santo Daime churches and vegetalista circles, logging over 130 sessions for *The Antipodes of the Mind* (2002).
+- 1992 CE: Nancy Scheper-Hughes publishes *Death Without Weeping* in Berkeley from Alto do Cruzeiro fieldwork in northeastern Brazil, tracking structural hunger and infant loss.
+- 1992 CE: Mary Douglas publishes *Risk and Blame: Essays in Cultural Theory* in London, tracking how modern societies convert misfortune into forensic blame aimed at corporations, ministries, or outsiders.
+- 1992 CE: Walter Houston publishes *Purity and Monotheism: Clean and Unclean Animals in Biblical Law* in Sheffield, testing Douglas, Soler, and Milgrom against zooarchaeological pig-bone counts in Canaan.
+- 1993 CE: Mary Douglas publishes *In the Wilderness: The Doctrine of Defilement in the Book of Numbers* in Sheffield, overturning her 1966 exclusion thesis to argue priestly writers defended vulnerable outsiders.
+- 1993 CE: Mary Douglas publishes *The Forbidden Animals in Leviticus* in the *Journal for the Study of the Old Testament*, formally adopting Milgrom's ethical reading and defining unclean creatures as vulnerable beings spared predation.
+- 1993 CE: Mary Douglas publishes *In the Wilderness: The Doctrine of Defilement in the Book of Numbers* in Sheffield, reversing her 1966 reading to argue priestly writers protected vulnerable outsiders rather than enforcing rigid exclusion.
+- 1994 CE: Biblical scholar Lester L. Grabbe reviews *In the Wilderness* in Sheffield journals, welcoming Douglas's attention to priestly compassion while questioning whether *Numbers* forms a single deliberate ring.
+- 1995 CE: Israel Knohl publishes *The Sanctuary of Silence* in Minneapolis, arguing the *Holiness School* expanded *Leviticus* 17–26 to fuse cultic purity with care for the poor and resident alien.
+- 1995 CE: Mary Douglas publishes *Poetic Structure in Leviticus* in *Pomegranates and Golden Bells*, the Festschrift honoring Jacob Milgrom, presenting her first full tabernacle-walk diagram of *Leviticus*.
+- 1995 CE: Philippe Bourgois publishes *In Search of Respect: Selling Crack in El Barrio* in Cambridge, documenting Primo and Caesar's crack-house economy alongside debates over ethnographic exposure of illegal sales.
+- 1995 CE: Jeremy Narby publishes *The Cosmic Serpent: DNA and the Origins of Knowledge* in Geneva, proposing his ayahuasca serpent visions mirrored molecular double-helix structures.
+- 1995 CE: Michel-Rolph Trouillot publishes *Silencing the Past* in Boston, mapping how power enters historical archives at fact creation, assembly, retrieval, and retrospective significance.
+- 1996 CE: Akhil Gupta and James Ferguson edit *Anthropological Locations* in Berkeley, decoupling *the field* from distant overseas villages to study multi-sited state and corporate networks.
+- 1996 CE: Mary Douglas publishes *Thought Styles: Critical Essays on Good Taste* in London, analyzing shopping refusal and cultural hostility as active choices aligning household identity.
+- 1996 CE: Biblical scholar Jonathan Klawans begins publishing essays separating *ritual impurity* from *moral impurity* in *Leviticus*, refining both Milgrom's system and Douglas's later ethics turn.
+- 1996 CE: Anthropologist Beatriz Caiuby Labate begins fieldwork in Brazilian Santo Daime and União do Vegetal congregations in São Paulo, drinking ayahuasca during legal-regulation hearings in Brazil.
+- 1997 CE: Biblical scholar Christophe Nihan begins doctoral research in Lausanne testing Douglas's literary unity of *Leviticus* against redaction-critical layers across chapters 1–27.
+- 1998 CE: Mary Douglas publishes *Balaam's Place in the Book of Numbers* in *Man*, reading the Balaam oracle episode as the structural hinge of a circular priestly composition.
+- 1998 CE: Anthropologist E. Summerson Carr begins fieldwork inside a Midwestern women's addiction-treatment program, analyzing how counselors reward *flipping the script*
+- 1998 CE: Eduardo Viveiros de Castro publishes *Cosmological Deixis and Amerindian Perspectivism* in the *Journal of the Royal Anthropological Institute*, describing Amazonian worlds where animals see themselves as persons.
+- 1999 CE: Mary Douglas publishes *Leviticus as Literature* at Oxford University Press, modeling the book's chapter sequence as a concentric ring matching the floor plan of the desert tabernacle.
+- 1999 CE: Mary Douglas publishes *Leviticus as Literature* at Oxford University Press, mapping chapters 1–27 onto the three concentric courts of the desert tabernacle with chapter 19 at the inner turning point.
+- 2000 CE: Anthropologist Angela Garcia begins fieldwork in New Mexico's Española Valley heroin clinics, tracking multigenerational overdose loss and land dispossession in *The Pastoral Clinic* (2010).
+- 2000 CE: Jacob Milgrom publishes *Leviticus 17–22* in the *Anchor Bible* series, praising Douglas's literary sensitivity to chapter 19 while disputing several chapter pairings inside her ring diagram.
+- 2000 CE: Valerio Valeri publishes *The Forest of Taboos* in Madison, Wisconsin, critiquing both Douglas's 1966 anomaly formula and her 1993 compassion revision from Huaulu hunting taboos.
+- 2000 CE: Patrick Tierney's *Darkness in El Dorado* triggers American Anthropological Association investigations into fieldwork ethics, informed consent, and vaccine protocols among Yanomami communities.
+- 2001 CE: Biblical scholar Robert Alter and *Leviticus* commentators debate *Leviticus as Literature*, praising Douglas's ring-composition geometry while questioning whether ancient redactors intended a single architectural plan.
+- 2001 CE: Jacob Milgrom publishes *Leviticus 23–27* completing his *Anchor Bible* trilogy, rejecting Douglas's placement of chapter 27 as a late tacked-on appendix outside the ring.
+- 2001 CE: Literary scholar Robert Alter reviews *Leviticus as Literature*, commending Douglas's eye for analogical thinking while doubting ancient scribes built a strict architectural floor plan across twenty-seven chapters.
+- 2002 CE: Anthropologist Nicolas Langlitz begins laboratory ethnography inside Franz Vollenwider's Zurich psilocybin clinic and Mark Geyer's San Diego rat lab, taking psilocybin inside an approved study protocol.
+- 2002 CE: Mary Douglas writes a new preface for the Routledge Classics reissue of *Purity and Danger*, explicitly retracting her 1966 taxonomic reading of *Leviticus* 11 in favor of covenantal protection of life.
+- 2002 CE: Mary Douglas writes a new preface to the Routledge Classics edition of *Purity and Danger*, explicitly retracting her 1966 explanation of *Leviticus*'s dietary bans in favor of covenantal compassion.
+- 2003 CE: Anna Lowenhaupt Tsing completes fieldwork in Kalimantan forests, tracing global timber supply chains meeting Meratus Dayak land claims.
+- 2003 CE: Anthropologist Todd Meyers begins longitudinal fieldwork with Baltimore adolescents entering buprenorphine detox
+- 2003 CE: Biblical scholar Erich Zenger and German commentators debate *Leviticus as Literature* in Stuttgart symposia, contrasting synchronous ring diagrams against diachronic *Holiness Code* editing.
+- 2004 CE: Mary Douglas publishes *Jacob's Tears: The Priestly Work of Reconciliation* at Oxford University Press, extending ring-composition analysis across Genesis and priestly post-exilic diplomacy.
+- 2004 CE: Jacob Milgrom publishes *Leviticus: A Book of Ritual and Ethics* in Minneapolis, distilling his decades-long exchange with Douglas for seminar and lay readers.
+- 2004 CE: Anthropologist Jarrett Zigon conducts fieldwork inside Russian Orthodox church-run heroin rehabilitation centers in St. Petersburg
+- 2004 CE: Mary Douglas publishes *Jacob's Tears: The Priestly Work of Reconciliation* at Oxford University Press, extending her ring-composition reading across Genesis and priestly editing.
+- 2005 CE: *Friction* is published
+- 2005 CE: Anthropologist Kelly Ray Knight begins fieldwork in San Francisco Mission District single-room-occupancy hotels following pregnant women using crack and heroin for *addicted.pregnant.poor.* (2015).
+- 2005 CE: Anthropologist Alan F. Segal and biblical reviewers examine Douglas's late claim that priestly editors composed *Leviticus* as an anti-exclusionary tract during Persian-period return debates.
+- 2006 CE: Biblical scholar Naphtali S. Meshel begins formal grammar studies of *Leviticus*'s sacrificial rules in Jerusalem, modeling ritual permutations alongside Douglas's analogical tables.
+- 2006 CE: Law professor Dan M. Kahan and Donald Braman publish *Cultural Cognition and Public Policy* in the *Yale Law and Policy Review*, turning Douglas and Wildavsky's grid-group axes into psychometric survey scales on gun and climate disputes.
+- 2006 CE: Audra Simpson publishes early Kahnawake Mohawk *ethnographic refusal* essays, documenting how Indigenous interlocutors withhold sovereignty knowledge from state and academic archives.
+- 2007 CE: Mary Douglas publishes *Thinking in Circles: An Essay on Ring Composition* at Yale University Press shortly before her death in London, codifying chiastic parallel structure across *Numbers*, the *Iliad*, and *Tristram Shandy*
+- 2007 CE: Anthropologist Eugene Raikhel conducts fieldwork inside Russian *narcology* clinics in St. Petersburg studying disulfiram implants and *coding* suggestion therapies
+- 2007 CE: Mary Douglas publishes *Thinking in Circles: An Essay on Ring Composition* at Yale University Press shortly before her death in London, codifying seven diagnostic rules for ring texts from *Numbers* to *Tristram Shandy*.
+- 2007 CE: Christophe Nihan publishes *From Priestly Torah to Pentateuch* in Tübingen, concluding that *Leviticus* displays broad concentric framing without matching every room-by-room link in *Leviticus as Literature*.
+- 2008 CE: Biblical scholar James W. Watts publishes *Ritual and Rhetoric in Leviticus* in Cambridge, arguing public oral recitation explains *Leviticus*'s repetitions better than silent visual floor plans.
+- 2009 CE: Classicist and biblical reviewers test Douglas's seven criteria from *Thinking in Circles* against Homeric speeches and prophetic books, warning against confirmation bias in subjective parallel matching.
+- 2009 CE: Philippe Bourgois and photographer Jeff Schonberg publish *Righteous Dopefiend* in Berkeley from twelve years following unhoused heroin injectors under San Francisco freeways.
+- 2010 CE: Biblical scholar Thomas Hieke publishes *Levitikus* commentary volumes in Freiburg, integrating Milgrom's purification grammar with critical audits of Douglas's ring pairings.
+- 2010 CE: Svante Pääbo's Max Planck team in Leipzig publishes the draft Neanderthal genome in *Science* and identifies Denisovan finger-bone DNA from Siberia, reshaping paleoanthropology.
+- 2011 CE: Beatriz Caiuby Labate and Henrik Jungaberle edit *The Internationalization of Ayahuasca* in Zurich, tracking how Brazilian ayahuasca churches exported sacramental tea to Europe and North America.
+- 2011 CE: *Scripting Addiction* is published
+- 2011 CE: David Graeber publishes *Debt: The First 5,000 Years* in Brooklyn, using comparative ethnography to refute textbook myths that barter preceded credit and money.
+- 2011 CE: Biblical scholar Jeffrey Stackert evaluates *Holiness Code* composition in Chicago, separating literary symmetry produced by final editors from single-author ring design.
+- 2011 CE: *HIV Is God's Blessing* (2011) is published
+- 2012 CE: Nicolas Langlitz publishes *Neuropsychedelia: The Revival of Hallucinogen Research since the Decade of the Brain* in Berkeley, examining lab standardization alongside his own supervised psilocybin session.
+- 2012 CE: Anthropologist Michael Lambek and religion scholars convene memorial panels reassessing how Douglas's late *Leviticus* turn reshaped anthropological reading of written legal canons.
+- 2012 CE: Tom Boellstorff, Bonnie Nardi, Celia Pearce, and T. L. Taylor publish *Ethnography and Virtual Worlds* in Princeton, codifying participant observation inside online multiplayer communities.
+- 2013 CE: Eduardo Kohn publishes *How Forests Think* in Berkeley from Runa fieldwork in Ecuador's Upper Amazon, extending semiotic anthropology beyond human speech.
+- 2013 CE: Anthropologist Jason Pine publishes *The Art of Making Do in Naples* in Minneapolis, tracking underground methamphetamine labs in rural Missouri alongside informal street economies.
+- 2013 CE: *The Clinic and Elsewhere* is published
+- 2013 CE: Biographer Richard Fardon publishes *Mary Douglas: An Intellectual Biography* in London, reconstructing unpublished Lele notebooks, Russell Sage correspondence, and grid-group revisions
+- 2013 CE: Biographer Richard Fardon publishes *Mary Douglas: An Intellectual Biography* in London, documenting her Hebrew study notebooks and letters with Jacob Milgrom behind *Leviticus as Literature*.
+- 2014 CE: Anthropologist Evgenia Fotiou publishes fieldwork analyses from Iquitos ayahuasca retreat centers examining Western tourists seeking spiritual healing through Amazonian plant brews.
+- 2014 CE: Naphtali S. Meshel publishes *The "Grammar" of Sacrifice* at Oxford University Press, testing formal combinatorial rules inside *Leviticus* 1–7 alongside Douglas's analogical claims.
+- 2014 CE: Audra Simpson publishes *Mohawk Interruptus* in Durham, North Carolina, analyzing cross-border Kahnawake refusal of Canadian and U.S. citizenship categories.
+- 2015 CE: Anthropologist Emilia Sanabria publishes *Plastic Bodies* fieldwork in Bahia, Brazil and expands into European clinical studies tracking microdosing and psychedelic therapy trials.
+- 2015 CE: Anna Lowenhaupt Tsing publishes *The Mushroom at the End of the World* in Princeton, following matsutake pickers, wholesalers, and forest ecologies across Oregon, Japan, Yunnan, and Finland.
+- 2015 CE: Biblical scholar Liane M. Feldman begins narrative-world analyses of the priestly tabernacle in *Leviticus*, treating sacrifice stories as literary plot rather than architectural code.
+- 2016 CE: Biblical scholar William K. Gilders and ritual theorists re-examine blood manipulation in *Leviticus* against both Soler's life-blood thesis and Douglas's covenantal revision.
+- 2016 CE: *Governing Habits* is published
+- 2016 CE: Anthropologist Tehseen Noorani conducts fieldwork inside Johns Hopkins psilocybin-assisted smoking-cessation trials, analyzing participant reports of *entity encounters* and post-session integration circles.
+- 2017 CE: Anthropologist Shayla Love and medical anthropologists document institutional review board (*IRB*) rules barring U.S. graduate students from ingesting Schedule I substances during overseas fieldwork.
+- 2017 CE: Lee Berger's team publishes dating of *Homo naledi* fossils from South Africa's Rising Star cave system, challenging linear narratives of hominin brain expansion.
+- 2018 CE: Zooarchaeologist Lidar Sapir-Hen publishes Levantine pig-bone syntheses comparing Iron Age Philistine and Israelite sites against Douglas's, Soler's, and Harris's competing accounts of *Leviticus* 11.
+- 2018 CE: Anthropologists Helena Hansen, Julie Netherland, and David Herzberg publish white-market opioid studies tracing how buprenorphine marketing targeted affluent white suburbs while methadone remained policed.
+- 2019 CE: Anthropologist Paja Faudree publishes archival and Mazatec-language studies in Huautla de Jiménez revisiting R. Gordon Wasson's 1955 *velada* and María Sabina's intellectual authorship.
+- 2019 CE: Computational literary researchers apply automated lexical-recurrence matrices to test claimed ring compositions, flagging where human ring diagrams rely on loose thematic synonyms.
+- 2019 CE: Nick Seaver, Mary L. Gray, and Siddharth Suri publish ethnographies of music-recommendation engineers and crowd-work click farms (*Ghost Work*), bringing fieldwork inside algorithmic platforms.
+- 2020 CE: Liane M. Feldman publishes *The Storied Rituals of the Priestly Source* in Tübingen, reading *Leviticus* 1–16 as cohesive ritual narrative in direct lineage from *Leviticus as Literature*.
+- 2020 CE: Anthropologist Neşe Devenot and humanities critics publish *Psymposia* essays auditing consent lapses and therapist boundary violations inside clinical MDMA trials.
+- 2021 CE: Biblical scholar Yonatan Adler examines earliest archaeological evidence for widespread observance of *Leviticus* 11 dietary bans in Judea, shifting debate from origins to Hasmonean-era practice.
+- 2021 CE: David Graeber and David Wengrow publish *The Dawn of Everything* in London, synthesizing archaeology and ethnography to document seasonal shifts between hierarchy and egalitarianism.
+- 2021 CE: Anthropologist Alex K. Gearin publishes fieldwork from Australian and Peruvian ayahuasca circles examining sensory aesthetics, vomiting (*la purga*), and wellness commercialization.
+- 2022 CE: Anthropologist David Dupuis publishes *Les Murmures de l'ayahuasca* from Takiwasi center fieldwork in Tarapoto, Peru, analyzing how guided ritual commentary shapes hallucinatory visions.
+- 2022 CE: German and Nigerian authorities sign transfer agreements returning Benin Bronzes held in Berlin, Hamburg, Cologne, and Stuttgart ethnographic collections to Nigeria.
+- 2022 CE: Yonatan Adler publishes *The Origins of Judaism* at Yale University Press, testing textual purity rules from *Leviticus* against chalk stone vessels and stepped immersion pools
+- 2023 CE: U.S. Department of the Interior issues updated *NAGPRA* final regulations (effective January 2024) requiring museums to obtain free, prior, and informed consent from tribes before displaying funerary or sacred items.
+- 2023 CE: Helena Hansen, Jules Netherland, and David Herzberg publish *Whiteout: How Racial Capitalism Changed the Color of Opioids in America* in Berkeley, synthesizing two decades of drug-policy ethnography.
+- 2023 CE: Beatriz Caiuby Labate and *Chacruna Institute* publish Indigenous reciprocity guidelines pressing psychedelic researchers and retreat guests to fund Mazatec, Wixárika, and Shipibo communities.
+- 2024 CE: Medical anthropologists studying U.S. xylazine-adulterated fentanyl supply shifts publish street-ethnography reports documenting wound-care improvisation beside syringe services vans.
+- 2024 CE: Anthropologists embedded inside Oregon's licensed psilocybin service centers document facilitator training scripts and client integration sessions under *Measure 109*.
+- 2024 CE: Major U.S. museums including the American Museum of Natural History, Field Museum, and Peabody Museum close or cover Native American exhibition halls to comply with updated *NAGPRA* consent rules.
+- 2024 CE: Pentateuchal seminars in Oxford, Jerusalem, and Chicago pair *Purity and Danger*'s 2002 retraction preface with Milgrom's *Anchor Bible* notes and Nihan's redaction audits.
+- 2025 CE: Ethnographers working inside generative-AI data-labeling centers in Kenya, Venezuela, and the Philippines publish workplace studies tracing content moderation and reinforcement-feedback labor.
+- 2025 CE: University ethics committees in the United States, Britain, and Canada tighten disclosure rules distinguishing legal host-country ceremonial ingestion (such as kava, coca, and regulated ayahuasca) from unapproved self-experimentation.
+- 2025 CE: Ethnographers studying workplace microdosing in San Francisco and Berlin publish interview cohorts tracking sub-perceptual LSD and psilocybin schedules used alongside sprint deadlines.
+- 2026 CE: Anthropology departments pair James Mooney's 1891 Kiowa notes and W. H. R. Rivers's 1908 ergograph logs with Paja Faudree's Huautla audits to teach consent and disclosure around ethnographer drug use.
+- 2026 CE: Multi-site drug ethnographers coordinate field notebooks across licensed psilocybin centers in Oregon and Colorado, Santo Daime congregations in Brazil, and street wound-care vans in Philadelphia and Baltimore.
+- 2026 CE: National museums in Britain, France, Germany, the Netherlands, and the United States execute bilateral repatriation transfers and co-curated community storage trusts with Indigenous and African source nations.
+- 2026 CE: Graduate syllabi in Hebrew Bible and symbolic anthropology teach *Purity and Danger*, Soler's *Annales* essay, Milgrom's *Leviticus 1–16*, *In the Wilderness*, and *Leviticus as Literature* as a linked five-step debate on self-revision.
+- 2026 CE: Legal-psychology, science-studies, and biblical-literature seminars assign *Purity and Danger* alongside Jacob Milgrom's *Leviticus* rebuttal and Dan M. Kahan's cultural-cognition surveys.

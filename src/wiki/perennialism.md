@@ -1,0 +1,134 @@
+---
+title: Perennialism
+---
+
+# History
+
+## Timeline
+- 1439 CE: Byzantine Platonist George Gemistos Plethon lectures in Florence during the Council of Florence, tracing a single ancient wisdom lineage from Zoroaster through Pythagoras to Plato.
+- 1463 CE: Cosimo de' Medici instructs Marsilio Ficino in Florence to pause Plato translations and render the Greek *Corpus Hermeticum* into Latin, anchoring Renaissance *prisca theologia* claims.
+- 1474 CE: Marsilio Ficino completes *Theologia Platonica* in Florence, arguing that Zoroaster, Hermes Trismegistus, Orpheus, Pythagoras, and Plato transmitted one harmonious theology preparing Christian philosophy.
+- 1486 CE: Giovanni Pico della Mirandola publishes his *900 Theses* in Rome alongside the *Oration on the Dignity of Man*, pairing Kabbalah, Hermeticism, Aristotelianism, and Platonism as concordant truths.
+- 1487 CE: Pope Innocent VIII appoints a papal commission in Rome that condemns thirteen of Giovanni Pico della Mirandola's *900 Theses* as heretical or suspect, halting his planned disputation blending Kabbalah, Hermeticism, and Christian doctrine.
+- 1493 CE: Pope Alexander VI absolves Giovanni Pico della Mirandola of heresy charges in Rome after Pico defends his concordist theses inside his *Apologia*.
+- 1540 CE: Vatican librarian Agostino Steuco publishes *De perenni philosophia* in Lyon, coining the Latin phrase *philosophia perennis* to argue that one primordial truth persists across all human epochs.
+- 1582 CE: Mughal Emperor Akbar convenes multi-faith debates at Fatehpur Sikri's *Ibadat Khana* and proclaims *Din-i Ilahi* under *sulh-i kull* (*universal peace*), drawing on Sufi, Hindu, Jain, Zoroastrian, and Jesuit teachings.
+- 1592 CE: Venetian Inquisition arrests Giordano Bruno following Giovanni Mocenigo's denunciation over Bruno's Hermetic and anti-Trinitarian claims of an ancient Egyptian primordial wisdom.
+- 1600 CE: Roman Inquisition burns Giordano Bruno at the stake in Campo de' Fiori after he refuses to recant cosmological and Hermetic propositions departing from Catholic orthodoxy.
+- 1614 CE: Classical philologist Isaac Casaubon publishes *De rebus sacris et ecclesiasticis exercitationes XVI* in London, proving from Greek style that the *Corpus Hermeticum* belongs to the early Christian centuries rather than pre-Mosaic Egypt and undermining Renaissance chronology for *prisca theologia*.
+- 1655 CE: Mughal prince Dara Shikoh completes *Majma-ul-Bahrain* (*The Mingling of the Two Oceans*) in Delhi, pairing Sufi technical terms directly with *Upanishadic* concepts as expressions of one reality.
+- 1659 CE: Mughal Emperor Aurangzeb executes his elder brother Dara Shikoh in Delhi after court jurists charge Dara's *Majma-ul-Bahrain* equation of Sufi and *Upanishadic* terms with apostasy.
+- 1678 CE: Cambridge Platonist Ralph Cudworth publishes *The True Intellectual System of the Universe* in London, defending an ancient monotheistic metaphysics shared across pagan and biblical sources.
+- 1678 CE: English theologians attack Ralph Cudworth's *The True Intellectual System of the Universe* in London, accusing his ancient monotheistic genealogy of softening Trinitarian orthodoxy into deism.
+- 1714 CE: Gottfried Wilhelm Leibniz writes to Nicolas Rémond in Hanover praising Agostino Steuco's *perennial philosophy* and proposing to extract shared rational gold from Plato, Aristotle, and Chinese classics.
+- 1785 CE: Charles Wilkins publishes the first direct English translation of the *Bhagavad Gita* in London with a preface by Warren Hastings, feeding European and American universalist reading circles.
+- 1801 CE: French orientalist Abraham Hyacinthe Anquetil-Duperron publishes *Oupnek'hat* in Strasbourg, translating Dara Shikoh's Persian *Upanishads* into Latin for Arthur Schopenhauer and later perennialists.
+- 1841 CE: Ralph Waldo Emerson publishes *Essays: First Series* in Boston, formulating the *Over-Soul* as a single universal spirit underlying scripture and personal insight.
+- 1875 CE: Helena Petrovna Blavatsky and Henry Steel Olcott found the *Theosophical Society* in New York City, promoting a hidden *Secret Doctrine* uniting Buddhist, Hindu, and Western esoteric lore.
+- 1884 CE: Richard Hodgson travels to Adyar, India for the London *Society for Psychical Research* to investigate Helena Petrovna Blavatsky's Mahatma letters supporting Theosophy's hidden perennial doctrine.
+- 1885 CE: Richard Hodgson submits the *Hodgson Report* in London accusing Helena Petrovna Blavatsky of forging Mahatma letters via hidden sliding panels, fracturing early universalist circles.
+- 11-09-1893: Swami Vivekananda addresses the *Parliament of the World's Religions* in Chicago, framing *Advaita Vedanta* as the universal harmony encompassing distinct historical religions.
+- 1893 CE: Conservative Christian delegates and orthodox Hindu critics alike dispute Swami Vivekananda's Chicago *Parliament of the World's Religions* framing of *Advaita Vedanta* as the universal essence behind every faith.
+- 1902 CE: William James publishes *The Varieties of Religious Experience* in London and New York, identifying ineffability and noetic quality as recurring marks of mystical states across traditions.
+- 1921 CE: French metaphysician René Guénon publishes *Introduction générale à l'étude des doctrines hindoues* in Paris, launching twentieth-century *Traditionalism* around a primordial, non-human metaphysical tradition.
+- 1921 CE: René Guénon publishes *Le Théosophisme, histoire d'une pseudo-religion* in Paris, attacking Blavatsky's Theosophical Society as a modern counterfeit of genuine initiatic transmission.
+- 1923 CE: René Guénon publishes *L'Erreur spirite* in Paris, breaking sharply with French occultists and spiritualists over claims that séance messages access perennial truth.
+- 1924 CE: René Guénon publishes *Orient et Occident* in Paris, contrasting intact Eastern metaphysical transmission against modern Western secularism and historicism.
+- 1927 CE: René Guénon publishes *La Crise du monde moderne* in Paris, diagnosing modern scientific rationalism as the terminal *Kali Yuga* inversion of perennial order.
+- 1931 CE: Swiss-born writer Frithjof Schuon travels to Mostaganem, Algeria to join Ahmad al-Alawi's Shadhili Sufi order, linking Traditionalist perennialism to formal initiatic practice.
+- 1932 CE: Sri Lankan-born curator Ananda K. Coomaraswamy publishes *A New Approach to the Vedas* in London, reading Vedic and Christian scholastic symbols as dialects of one universal language.
+- 1933 CE: Italian writer Julius Evola publishes *Rivolta contro il mondo moderno* in Milan, fusing Guénon's anti-modern Traditionalism with aristocratic hierarchy and racial theory that Guénon privately rejects as inverted activism.
+- 1934 CE: Ananda K. Coomaraswamy publishes *The Transformation of Nature in Art* at Harvard University Press, arguing pre-modern sacred artisans worked from timeless metaphysical archetypes.
+- 1935 CE: Frithjof Schuon breaks with rival French Guénonians in Paris and Basel over whether his visions in Mostaganem conferred independent authority as a Sufi *shaykh*.
+- 1943 CE: Ananda K. Coomaraswamy publishes *Hinduism and Buddhism* in New York City, treating both traditions as complementary branches of a single *philosophia perennis*.
+- 1944 CE: Aldous Huxley publishes *Vedanta and the West* essays in Hollywood alongside Swami Prabhavananda and Christopher Isherwood, assembling comparative mystical quotations for his anthology.
+- 1945 CE: Aldous Huxley publishes *The Perennial Philosophy* in New York City, popularizing the phrase worldwide around the *Highest Common Factor* linking Eckhart, Rumi, Shankara, and Laozi.
+- 1945 CE: René Guénon publishes *Le Règne de la quantité et les signes des temps* in Paris, critiquing quantitative measurement as erosion of qualitative traditional essence.
+- 1945 CE: Catholic and Protestant reviewers attack Aldous Huxley's *The Perennial Philosophy* in London and New York for stripping incarnation, atonement, and covenant history down to an impersonal *Highest Common Factor*.
+- 1946 CE: British writer Alan Watts publishes *Behold the Spirit* in New York City, pairing Christian mysticism with Zen and Vedantic non-duality before breaking with institutional orthodoxy.
+- 1947 CE: Frithjof Schuon publishes *De l'unité transcendante des religions* in Paris, separating the *exoteric* outer forms of religions (which legitimately differ) from their *esoteric* summit (which converges).
+- 1948 CE: René Guénon disputes Frithjof Schuon's decision to permit Christian disciples inside his *Maryamiyya* Sufi order to retain baptism and church rites without full conversion to Islam.
+- 1950 CE: Frithjof Schuon and René Guénon sever direct correspondence in Cairo and Lausanne over initiatic validity and dual Christian-Sufi participation inside the *Maryamiyya*.
+- 1953 CE: Peter Townsend publishes the English edition of Frithjof Schuon's *The Transcendent Unity of Religions* in London with an introduction by T. S. Eliot.
+- 1954 CE: Aldous Huxley publishes *The Doors of Perception* in London, connecting mescaline-induced visionary states to the *Mind at Large* described in *The Perennial Philosophy*.
+- 1954 CE: Oxford scholar R. C. Zaehner attacks Aldous Huxley's *The Doors of Perception* in *Encounter*, denying that mescaline visions match theistic mystical union.
+- 1957 CE: R. C. Zaehner publishes *Mysticism Sacred and Profane* at Oxford, arguing Huxley collapsed nature mysticism, monistic isolation (*kaivalya*), and loving union with God into one false bucket.
+- 1957 CE: Philosopher Walter Terence Stace delivers lectures later published as *Mysticism and Philosophy* (1960), distinguishing *extrovertive* and *introvertive* universal mystical cores across cultures.
+- 1958 CE: Religious-studies scholar Huston Smith publishes *The Religions of Man* (later *The World's Religions*) in New York City, organizing world faiths around shared perennial tiers of reality.
+- 1960 CE: Walter Terence Stace publishes *Mysticism and Philosophy* in Philadelphia, rebutting R. C. Zaehner by classifying non-dual introvertive unity as the single universal core across cultures.
+- 1961 CE: British philosopher Ninian Smart critiques both R. C. Zaehner's theological ranking and Aldous Huxley's chemical equivalence claims in *Interpretation and Mystical Experience*.
+- 1961 CE: British scholar R. C. Zaehner publishes *Mysticism Sacred and Profane* at Oxford, challenging Aldous Huxley by splitting nature, monistic, and theistic mysticism into irreconcilable types.
+- 1964 CE: Iranian philosopher Seyyed Hossein Nasr publishes *Three Muslim Sages* at Harvard University Press, bringing Suhrawardi and Ibn Arabi into English-language perennialist scholarship.
+- 1966 CE: Indologists and Buddhist scholars challenge Ananda K. Coomaraswamy's and Aldous Huxley's equation of Buddhist *nirvana* with *Upanishadic* *brahman*, citing explicit *anatta* (no-self) denials in Pali texts.
+- 1968 CE: Seyyed Hossein Nasr publishes *Man and Nature: The Spiritual Crisis of Modern Man* in London, attributing ecological destruction to the loss of perennial sacred cosmology.
+- 1970 CE: Historian Frances Yates's *Giordano Bruno and the Hermetic Tradition* sparks running disputes over how far Isaac Casaubon's 1614 redating actually ended Renaissance *prisca theologia*.
+- 1972 CE: Traditionalist contributors at *Studies in Comparative Religion* in Middlesex dispute Whitall Perry and Martin Lings over whether modern psychotherapy and Jungian archetypes distort perennial metaphysics.
+- 1972 CE: Scholarly journal *Studies in Comparative Religion* in Bedfont, Middlesex serves as the central English venue for essays by Frithjof Schuon, Titus Burckhardt, Martin Lings, and Whitall Perry.
+- 1976 CE: Huston Smith publishes *Forgotten Truth: The Primordial Tradition* in New York City, diagramming nested levels of body, mind, soul, and spirit shared across pre-modern cosmologies.
+- 1976 CE: Academic historians of religion criticize Huston Smith's *Forgotten Truth* for treating a reconstructed Neoplatonic chain of being as the literal cosmology of all pre-modern societies.
+- 1978 CE: Steven T. Katz publishes *Language, Epistemology, and Mysticism* at Oxford University Press, rejecting perennialism outright on the ground that Jewish, Buddhist, and Christian mystics experience pre-conditioned concepts rather than one raw summit.
+- 1978 CE: Philosopher Steven T. Katz edits *Mysticism and Philosophical Analysis* at Oxford University Press, publishing *Language, Epistemology, and Mysticism* to attack perennialism by arguing all mystical experience is pre-shaped by cultural concepts.
+- 1979 CE: Huston Smith and perennialist reviewers accuse Steven T. Katz's strong constructivism of trapping mystics inside linguistic boxes unable to discover anything new.
+- 1981 CE: Seyyed Hossein Nasr's Edinburgh Gifford Lectures (*Knowledge and the Sacred*) draw sharp pushback from secular historians who reject *scientia sacra* as unfalsifiable theology.
+- 1981 CE: Seyyed Hossein Nasr delivers the Gifford Lectures at the University of Edinburgh, published as *Knowledge and the Sacred*, defending *scientia sacra* against secular historicism.
+- 1982 CE: Traditionalist writers split over Julius Evola's postwar legacy, with Seyyed Hossein Nasr and Titus Burckhardt distancing contemplative Sufism from Evola's fascist essays.
+- 1983 CE: Steven T. Katz edits *Mysticism and Religious Traditions* at Oxford University Press, publishing text-by-text rebuttals arguing *sunyata*, *devekut*, and *fana* diverge down to their core claims.
+- 1983 CE: Steven T. Katz edits *Mysticism and Religious Traditions* at Oxford University Press, assembling tradition-specific essays disputing claims that Buddhist *sunyata* and Christian union match identically.
+- 1984 CE: British scholar Martin Lings publishes *Muhammad: His Life Based on the Earliest Sources* in London, blending historical chronicle with Traditionalist perennialist commentary.
+- 1984 CE: Philosopher Hans H. Penner publishes *The Mystical Illusion* in *Radical Interpretation in Religion* debates, arguing that stripping away doctrinal language leaves no testable mystical core behind.
+- 1985 CE: Wayne Proudfoot publishes *Religious Experience* in Berkeley, attacking William James's and Aldous Huxley's ineffability claims as protective shields blocking explanatory scrutiny.
+- 1986 CE: Frithjof Schuon's *Maryamiyya* community in Bloomington, Indiana faces internal defections after former members allege authoritarian secrecy around Schuon's visionary paintings and dances.
+- 1986 CE: Historian Antoine Faivre begins codifying academic *Western esotericism* criteria at the École Pratique des Hautes Études in Paris, treating perennialism as an object of historical study rather than dogma.
+- 1987 CE: Huston Smith publishes *Is There a Perennial Philosophy?* in the *Journal of the American Academy of Religion*, accusing Steven T. Katz of reducing transcendence to cultural grammar and answering Katz's constructivist critique by defending shared deep structures.
+- 1990 CE: Religion scholar Robert K. C. Forman edits *The Problem of Pure Consciousness* at Oxford University Press, proposing the *Pure Consciousness Event* (*PCE*) as contentless awareness that escapes prior linguistic framing, countering Katz's strong constructivism.
+- 1991 CE: Monroe County prosecutors in Bloomington, Indiana convene a grand jury investigating allegations by former *Maryamiyya* member Mark Koslow against Frithjof Schuon before declining to issue an indictment.
+- 1992 CE: Steven T. Katz edits *Mysticism and Language* at Oxford University Press, answering Robert K. C. Forman by arguing that even silent apophatic training pre-programs what practitioners report afterward.
+- 1992 CE: Philosopher Wayne Proudfoot's *Religious Experience* debates continue reshaping U.S. religious-studies departments away from perennialist core claims toward social-attribution models.
+- 1993 CE: Former *Maryamiyya* follower Mark Koslow publishes public accounts disputing Frithjof Schuon's *primordial gatherings*, widening schisms among English-speaking Traditionalist readers.
+- 1995 CE: Indologist Wilhelm Halbfass and comparative philosophers debate whether modern *neo-Vedanta* perennialism projects European Romantic unity onto classical Sanskrit *darshana* polemics.
+- 1996 CE: Russian political theorist Aleksandr Dugin incorporates René Guénon's and Julius Evola's anti-modern Traditionalism into *Fourth Political Theory* drafts, sparking fierce disputes with apolitical perennialists.
+- 1997 CE: Philosopher Jorge N. Ferrer drafts participatory critiques published in *Revisioning Transpersonal Theory* (2002), rejecting both perennialism's single pre-given summit and strict cultural relativism.
+- 1998 CE: Neuroscientist Andrew Newberg and Eugene d'Aquili publish parietal-lobe deafferentation SPECT studies of Tibetan meditators and Franciscan nuns, reviving biological debates over universal mystical states.
+- 1998 CE: Neurotheology critics challenge Andrew Newberg and Eugene d'Aquili's parietal-lobe SPECT scans, arguing shared blood-flow drops during stillness do not prove identical metaphysical truths.
+- 1999 CE: Richard King publishes *Orientalism and Religion* in London, arguing Huxleyan perennialism packages colonial-era *Advaita Vedanta* as a timeless universal essence erasing local ritual.
+- 1999 CE: Robert K. C. Forman publishes *Mysticism, Mind, Consciousness* in Albany, New York, defending innate capacity for concept-free awareness without adopting Traditionalist anti-modernism.
+- 2000 CE: Scholar Hugh B. Urban publishes archival studies of Frithjof Schuon's *Maryamiyya* order, sparking bitter exchanges with Traditionalist defenders over secrecy and charismatic authority.
+- 2001 CE: Philosopher Charles Taylor and religion historians debate *perennialist* versus *pluralist* frameworks (contrasting Huston Smith's single core with John Hick's noumenal *Real*).
+- 2002 CE: Jorge N. Ferrer publishes *Revisioning Transpersonal Theory* in Albany, New York, attacking perennialism as subtle spiritual imperialism that ranks non-monistic traditions below a single summit.
+- 2004 CE: Historian Mark Sedgwick publishes *Against the Modern World: Traditionalism and the Secret Intellectual History of the Twentieth Century* at Oxford University Press, tracing Guénon and Schuon's political and cultural influence into radical right networks.
+- 2006 CE: Roland R. Griffiths, William A. Richards, Una McCann, and Robert Jesse publish *Psilocybin Can Occasion Mystical-Type Experiences Having Substantial and Sustained Personal Meaning and Spiritual Significance* in *Psychopharmacology*, using Stace-derived perennialist *Mystical Experience Questionnaire* items.
+- 2006 CE: Humanities scholars challenge Roland R. Griffiths's Johns Hopkins psilocybin paper for embedding Walter Stace's perennialist unity criteria directly inside its primary outcome questionnaire.
+- 2007 CE: Religion scholar Jeffrey J. Kripal publishes *Esalen: America and the Religion of No Religion* in Chicago, documenting how Huxley and perennialist anthologies shaped California's human-potential movement.
+- 2007 CE: Russell T. McCutcheon and critical religion scholars attack perennialist textbooks for treating *religion* and *mysticism* as timeless private essences detached from state power.
+- 2009 CE: Philosopher Ann Taves publishes *Religious Experience Reconsidered* at Princeton University Press, replacing perennialist *sui generis* mysticism with building-block attribution analysis and contesting Robert K. C. Forman's *Pure Consciousness Event* as an unverified claim of unmediated awareness.
+- 2011 CE: Katherine A. MacLean, Jeannie-Marie S. Leoutsakos, Matthew W. Johnson, and Roland R. Griffiths validate the revised thirty-item *Mystical Experience Questionnaire* (*MEQ30*), embedding Walter Stace's perennialist unity criteria into clinical trials.
+- 2012 CE: Wouter J. Hanegraaff publishes *Esotericism and the Academy* at Cambridge University Press, criticizing both perennialist insiders and anti-esoteric historians for distorting Renaissance *prisca theologia* and specifically arguing that high inter-item correlations reflect leading perennialist wording rather than a single universal state.
+- 2012 CE: Philosopher Wouter J. Hanegraaff publishes *Esotericism and the Academy* at Cambridge University Press, tracing how Agostino Steuco's *philosophia perennis* entered and was later expelled from university history.
+- 2013 CE: Comparative theologians led by Francis X. Clooney and Stephen Prothero argue in public symposia that claiming all religions teach the same summit disrespects each tradition's actual disagreements.
+- 2014 CE: Scholars of Islamic philosophy debate Seyyed Hossein Nasr's Traditionalist reading of Ibn Arabi and Suhrawardi, contesting claims that pre-modern Islamic thinkers rejected historical change.
+- 2014 CE: Religious-studies scholar Jason Ānanda Josephson Storm begins archival work for *The Myth of Disenchantment* (2017), showing how perennialist and esoteric networks persisted inside modern secular academia.
+- 2016 CE: Philosopher Matthew Bagger and cognitive scientists of religion publish critiques questioning whether *MEQ30* questionnaire scores prove a single metaphysical reality across psychedelic trials.
+- 2017 CE: Journalist Benjamin Teitelbaum interviews Steve Bannon and Eurasianist figures, documenting how René Guénon's anti-modern Traditionalism entered populist political movements.
+- 2017 CE: *The Myth of Disenchantment*
+- 2018 CE: Philosopher Chris Letheby publishes neurophilosophical analyses separating naturalistic ego-dissolution benefits in psychedelic trials from Huxleyan perennialist metaphysics.
+- 2019 CE: Humanities scholars in *Journal of Psychedelic Studies* debate whether clinical trial scales derived from Huxley and Stace prime Western volunteers to report perennialist unity experiences.
+- 2020 CE: *The War for Eternity*
+- 2020 CE: Mark Sedgwick edits *Key Thinkers of the Radical Right* updates and academic symposia separating scholarly comparative perennialism (Coomaraswamy, Nasr) from far-right Traditionalist adaptations.
+- 2020 CE: Mark Sedgwick and contributors debate boundaries between contemplative Traditionalists (Coomaraswamy, Lings, Nasr) and nationalist ideologues invoking *Kali Yuga* decline narratives.
+- 2021 CE: Chris Letheby publishes *Philosophy of Psychedelics* at Oxford University Press, contesting perennialist epistemic claims by defending naturalistic predictive-processing explanations of unity experiences.
+- 2021 CE: Indigenous scholars and Mazatec commentators criticize perennialist psychedelic writers for flattening localized healing rituals and land obligations into generic cosmic oneness.
+- 2022 CE: Comparative theologians including Francis X. Clooney contrast close text-by-text reading of Sanskrit and Latin commentaries against perennialist flattening of doctrinal differences.
+- 2022 CE: Philosopher Aidan Lyon and psychedelic trialists debate replacing or pairing *MEQ30* with belief-neutral awe and connectedness metrics to eliminate perennialist demand characteristics.
+- 2022 CE: Historians of early modern Europe revisit Isaac Casaubon's 1614 critique, debating why *prisca theologia* persisted inside Enlightenment Freemasonry and Romanticism after its philological defeat.
+- 2023 CE: Clinical trial designers in Zurich, Basel, London, and Baltimore add non-perennialist awe, connectedness, and psychological-insight scales alongside *MEQ30* to avoid presupposing a single mystical core.
+- 2023 CE: Clinical trial teams in Basel, Zurich, and London publish secondary analyses contesting whether mystical-unity scores outperform psychological insight in predicting durable depression relief.
+- 2023 CE: Scholars of South Asian religions clash over whether Mughal *sulh-i kull* and Dara Shikoh's *Majma-ul-Bahrain* represent genuine perennialist convergence or imperial statecraft.
+- 2024 CE: Religious-studies panels revisit the Katz–Forman dispute using neurophenomenological reports of *minimal phenomenal experience* (*MPE*), dividing over whether concept-free awareness validates perennialism.
+- 2024 CE: Thomas Metzinger publishes *The Elephant and the Blind* at MIT Press, analyzing hundreds of pure-awareness reports through naturalistic philosophy of mind while rejecting perennialist theology.
+- 2024 CE: Traditionalist publishers and academic historians dispute archival access and editorial framing around unpublished twentieth-century correspondence between Frithjof Schuon and René Guénon.
+- 2024 CE: Historians of philosophy trace continuous reception links from Agostino Steuco's 1540 *De perenni philosophia* and Dara Shikoh's 1655 *Majma-ul-Bahrain* to contemporary comparative metaphysics.
+- 2025 CE: Religious-studies panels revisit the Guénon–Schuon–Katz–Forman debate alongside predictive-processing models of meditation and contentless awareness.
+- 2025 CE: Psychedelic bioethics workshops contest informed-consent scripts that frame trial sessions around perennialist spiritual awakening rather than neutral psychological risk disclosure.
+- 2025 CE: Comparative philosophers debate whether pluralist models (John Hick) and participatory models (Jorge Ferrer) avoid perennialism's hierarchy problem or smuggle in a hidden universal yardstick.
+- 2026 CE: Graduate seminars in religious studies, South Asian philology, and psychedelic bioethics treat perennialism as a contested polemic across Casaubon's philology, Guénon–Schuon schisms, Katz–Forman epistemology, and *MEQ30* trial design.
+- 2026 CE: University curricula in religious studies, intellectual history, and psychedelic science separate Renaissance *prisca theologia*, Traditionalist anti-modernism, Huxley's common-core mysticism, and Katz's constructivism into distinct analytical traditions.

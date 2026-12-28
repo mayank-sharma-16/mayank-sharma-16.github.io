@@ -11,6 +11,9 @@ title: Literature
 
 ### Non-Fiction
 
+#### Cultural Commentary
+- [[america-the-anxious-how-our-pursuit-of-h|America the Anxious - How Our Pursuit of Happiness Is Creating a Nation of Nervous Wrecks]]
+
 #### Historical
 - [[a-history-of-agnostics-in-aa|A History of Agnostics in AA (2017)]]
 - [[aa-comes-of-age|A.A. Comes of Age (1957)]]
@@ -50,6 +53,7 @@ title: Literature
 
 ### Journals
 - [[addictology|Addictology]]
+- [[alcohol-clinical-and-experimental-research|Alcohol - Clinical, and Experimental Research (ACER)]]
 
 ### Magazines
 - [[advances-in-addiction-and-recovery|Advances in Addiction & Recovery]]
@@ -59,6 +63,7 @@ title: Literature
 - [[aa-grapevine|A.A. Grapevine]]
 
 ## Religion & Mythology
+- [[askha-sukta|Askha Sukta (The Gambler's Lament)]]
 - El’s Drinking-Banquet
 - Inanna and Enki
 - Papyrus Anastasi IV
@@ -76,6 +81,9 @@ title: Literature
 ## Studies
 - [[addiction-as-a-disorder-of-belief-2014|Addiction as a disorder of belief (2014)]]
 - [[addiction-is-a-brain-disease-and-it-matters|Addiction Is a Brain Disease, and It Matters]]
+- [[alcohol-dependence-provisional-descripti|Alcohol dependence - provisional description of a clinical syndrome]]
+- [[alcohol-psychiatry-and-society-comparati|Alcohol, Psychiatry, and Society - Comparative and Transnational Perspectives, c.1700-1990s]]
+- [[alcoholism-and-degeneracy|Alcoholism and Degeneracy (1911)]]
 
 ## Tablets
 - Šurpu ("Burning")

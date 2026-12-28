@@ -1,3 +1,4 @@
 ---
-title: An Inuective ageinst Glotony and Dronkennes (1545)
+title: An Inuective ageinst Glotony and Dronkennes 
+made: 1545
 ---

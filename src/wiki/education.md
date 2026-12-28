@@ -10,8 +10,13 @@ title: Education
 
 #### United States
 
+##### Alabama
+
 ##### Texas
 - [[acc-aas-in-addictions-counseling|Associate of Applied Science (AAS) in Addictions Counseling - Austin Community College]]
+
+### Doctorate
+- [[alliant-psyd-clinical-psychology|Doctor of Psychology in Clinical Psychology, Chemical Dependency Track - Alliant International University]]
 
 ## Timeline
 - 3000 BCE: Temple scribes in Uruk in southern Mesopotamia copy standardized *Professions List* (*Lu A*) clay tablets ranking titles from leader to baker to train novice accountants in proto-cuneiform signs.

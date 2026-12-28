@@ -58,6 +58,45 @@ interface TimelineCache {
   coordinates: Record<string, { lat: number; lng: number } | null>
 }
 
+const GENERIC_LOCATIONS = new Set([
+  "",
+  "unknown",
+  "none",
+  "n/a",
+  "location",
+  "unspecified",
+  "country",
+  "state",
+  "city",
+  "region",
+  "world",
+  "global",
+  "international",
+])
+
+function cleanText(raw: string): string {
+  return raw
+    .replace(/^\s*[-*•–—]+\s*/g, "")
+    .replace(/([a-z])([A-Z])/g, (m, a, b, idx, str) => {
+      // Only split obvious camel/glued boundaries if needed; keep acronyms intact
+      return m
+    })
+    .replace(/\s{2,}/g, " ")
+    .trim()
+}
+
+function isNoiseText(text: string): boolean {
+  const cleaned = cleanText(text)
+  if (!cleaned) return true
+  if (/^[\s\-–—_=*~•·]+$/.test(cleaned)) return true
+  const alphanumericCount = (cleaned.match(/[a-z0-9]/gi) ?? []).length
+  return alphanumericCount < 8
+}
+
+function normalizeDescriptionKey(d: TimelineSource): string {
+  return `${d.sourceSlug}::${cleanText(d.text).toLowerCase()}`
+}
+
 function parseHistoricalDate(dateStr: string): number {
   const clean = dateStr.trim().toUpperCase()
   const match = clean.match(/^(\d+)\s*(BCE|BC|CE|AD)?$/)
@@ -134,7 +173,7 @@ async function getTextGenerator(): Promise<Text2TextGenerationPipeline> {
 }
 
 async function getEmbedding(text: string, cache: TimelineCache): Promise<number[]> {
-  const normalized = text.trim().toLowerCase()
+  const normalized = cleanText(text).toLowerCase()
   if (cache.embeddings[normalized]) {
     return cache.embeddings[normalized]
   }
@@ -149,16 +188,21 @@ async function synthesizeWithML(
   descriptions: TimelineSource[],
   cache: TimelineCache,
 ): Promise<string> {
-  if (descriptions.length === 1) return descriptions[0].text
+  const cleanedDescriptions = descriptions
+    .map((d) => ({ ...d, text: cleanText(d.text) }))
+    .filter((d) => !isNoiseText(d.text))
+
+  if (cleanedDescriptions.length === 0) return ""
+  if (cleanedDescriptions.length === 1) return cleanedDescriptions[0].text
 
   const uniqueTexts = Array.from(
-    new Set(descriptions.map((d) => d.text.trim().replace(/\.$/, ""))),
+    new Set(cleanedDescriptions.map((d) => d.text.replace(/\.$/, ""))),
   )
   if (uniqueTexts.length === 1) return uniqueTexts[0] + "."
 
   const cacheKey = crypto
     .createHash("sha256")
-    .update(uniqueTexts.slice().sort().join("||"))
+    .update(`v3::${uniqueTexts.slice().sort().join("||")}`)
     .digest("hex")
 
   if (cache.syntheses[cacheKey]) {
@@ -173,7 +217,7 @@ async function synthesizeWithML(
     do_sample: false,
   })
 
-  const result = (output[0]?.generated_text ?? uniqueTexts.join("; ")).trim()
+  const result = cleanText(output[0]?.generated_text ?? uniqueTexts.join("; "))
   cache.syntheses[cacheKey] = result
   return result
 }
@@ -186,7 +230,7 @@ async function extractLocationWithML(
   const uniqueTitles = Array.from(new Set(sourceTitles)).join(", ")
   const cacheKey = crypto
     .createHash("sha256")
-    .update(`v2::${uniqueTitles}::${synthesizedText}`)
+    .update(`v3::${uniqueTitles}::${synthesizedText}`)
     .digest("hex")
 
   if (cacheKey in cache.locations) {
@@ -243,10 +287,11 @@ async function extractLocationWithML(
     do_sample: false,
   })
 
-  let cleaned = (output[0]?.generated_text ?? "")
-    .replace(/^(geographic\s+)?location\s*:+\s*/i, "")
-    .replace(/\.$/, "")
-    .trim()
+  let cleaned = cleanText(
+    (output[0]?.generated_text ?? "")
+      .replace(/^(geographic\s+)?location\s*:+\s*/i, "")
+      .replace(/\.$/, ""),
+  )
 
   if (
     detectedPlaces.length === 0 &&
@@ -255,12 +300,10 @@ async function extractLocationWithML(
     cleaned = ""
   }
 
-  const invalid = ["", "unknown", "none", "n/a", "location", "unspecified"]
-  const result = invalid.includes(cleaned.toLowerCase()) ? null : cleaned
+  const result = GENERIC_LOCATIONS.has(cleaned.toLowerCase()) ? null : cleaned
   cache.locations[cacheKey] = result
   return result
 }
-
 
 async function geocodeLocation(
   location: string | null,
@@ -268,6 +311,7 @@ async function geocodeLocation(
 ): Promise<{ lat: number; lng: number } | null> {
   if (!location) return null
   const key = location.trim().toLowerCase()
+  if (GENERIC_LOCATIONS.has(key)) return null
   if (key in cache.coordinates) {
     return cache.coordinates[key]
   }
@@ -342,8 +386,9 @@ export const TimelineEmitter: QuartzEmitterPlugin = () => {
                 const fullText = toString(liClone).trim()
                 const colonIdx = fullText.indexOf(":")
                 if (colonIdx !== -1) {
-                  const displayDate = fullText.slice(0, colonIdx).trim()
-                  const text = fullText.slice(colonIdx + 1).trim()
+                  const displayDate = cleanText(fullText.slice(0, colonIdx))
+                  const text = cleanText(fullText.slice(colonIdx + 1))
+                  if (isNoiseText(text)) continue
                   const year = parseHistoricalDate(displayDate)
                   rawEvents.push({
                     year,
@@ -384,6 +429,11 @@ export const TimelineEmitter: QuartzEmitterPlugin = () => {
 
       for (const item of rawEvents) {
         const itemEmbedding = await getEmbedding(item.text, cache)
+        const nextSource: TimelineSource = {
+          text: item.text,
+          sourceSlug: item.sourceSlug,
+          sourceTitle: item.sourceTitle,
+        }
 
         const existing = groupedTimeline.find(
           (ev) =>
@@ -392,22 +442,15 @@ export const TimelineEmitter: QuartzEmitterPlugin = () => {
         )
 
         if (existing) {
-          existing.descriptions.push({
-            text: item.text,
-            sourceSlug: item.sourceSlug,
-            sourceTitle: item.sourceTitle,
-          })
+          const seen = new Set(existing.descriptions.map(normalizeDescriptionKey))
+          if (!seen.has(normalizeDescriptionKey(nextSource))) {
+            existing.descriptions.push(nextSource)
+          }
         } else {
           groupedTimeline.push({
             year: item.year,
             displayDate: item.displayDate,
-            descriptions: [
-              {
-                text: item.text,
-                sourceSlug: item.sourceSlug,
-                sourceTitle: item.sourceTitle,
-              },
-            ],
+            descriptions: [nextSource],
             embedding: itemEmbedding,
             synthesizedText: "",
             location: null,
@@ -422,6 +465,8 @@ export const TimelineEmitter: QuartzEmitterPlugin = () => {
 
       for (const ev of groupedTimeline) {
         const synthesizedText = await synthesizeWithML(ev.descriptions, cache)
+        if (isNoiseText(synthesizedText)) continue
+
         const location = await extractLocationWithML(
           synthesizedText,
           ev.descriptions.map((d) => d.sourceTitle),

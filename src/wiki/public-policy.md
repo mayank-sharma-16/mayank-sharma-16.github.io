@@ -13,6 +13,7 @@ title: Public Policy
 ### United States
 - [[21st-century-cures-act|21st Century Cures Act]]
 - [[affordable-and-safe-drug-im|Affordable and Safe Prescription Drug Importation Act of 2025]]
+- [[alcohol-and-drug-abuse-education-amendments-of-1978|Alcohol and Drug Abuse Education Amendments of 1978]]
 
 #### California
 - [[[1887 California Scientific Temperance Instruction Law](1887-california-scientific-temperance-instruction-law.md)]]

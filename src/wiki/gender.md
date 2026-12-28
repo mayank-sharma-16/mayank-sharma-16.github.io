@@ -1,3 +1,90 @@
 ---
 title: Gender
 ---
+
+# History
+
+## Timeline
+- 2300 BCE: Sumerian temple payroll tablets from Lagash and Girsu list male *gala* lamentation priests using the *Emesal* dialect, associated with goddesses and women, of Sumerian during funerary chants. Public mourning and lament singing was originally a female domain, so men who performed the role adopted the dialect and feminine names as well. Assyriologists like Ilan Peled argue that this represents an institutionalized pathway for a third gender or non-binary space. 
+- 2300 BCE: Sumerian Proverb Collection 2 mocks the *gala* for passive sexuality, elitist talk without practical sense, and a step down from prestigious positions. At the same time, they are recorded as householders with servants and families.
+- 2100 BCE: Ur III administrative ledgers from Umma and Nippur record *gala* singers receiving barley rations alongside temple women while holding male household titles in civil contracts.
+- 1750 BCE: Babylonian King Hammurabi promulgates his stele code in Babylon, distinguishing dowry, divorce, and property shares across free women, *naditu* priestesses, and male heads of household.
+- 1473 BCE: Hatshepsut assumes full pharaonic titles in Thebes, commissioning Karnak and Deir el-Bahari reliefs depicting her wearing the royal false beard and kilt alongside feminine grammatical endings.
+- 449 BCE: Roman decemvirs publish the *Twelve Tables* in Rome, placing adult women under lifelong agnatic guardianship (*tutela mulierum*) unless exempted by later law.
+- 100 CE: Compilers of the *Manusmriti* in northern India codify lifelong household dependence of women on father, husband, and sons while enumerating *tritiya prakriti* (*third nature*) categories in ritual law.
+- 653 CE: Tang dynasty jurists promulgate the *Tang Code* (*Tanglü Shuyi*) in Chang'an, fixing separate marital property, mourning-grade, and divorce rules for wives, concubines, and husbands.
+- 1405 CE: Christine de Pizan completes *Le Livre de la Cité des Dames* in Paris, refuting clerical claims of female moral inferiority through biographical counterexamples.
+- 1620 CE: Anonymous London pamphleteer *Hic Mulier* attacks women wearing broad-brimmed hats and doublets, answered the same year by *Haec-Vir* arguing custom rather than nature assigns dress.
+- 1673 CE: François Poullain de la Barre publishes *De l'égalité des deux sexes* in Paris, declaring that *the mind has no sex* to challenge anatomical arguments against educating women.
+- 1791 CE: Olympe de Gouges prints the *Déclaration des droits de la femme et de la citoyenne* in Paris, rewriting the 1789 French declaration to include women in citizenship and property law.
+- 1792 CE: Mary Wollstonecraft publishes *A Vindication of the Rights of Woman* in London, arguing that observed differences in judgment stem from unequal schooling rather than innate sex.
+- 1804 CE: Napoleon Bonaparte promulgates the *Code Civil* in Paris, subordinating married women's legal capacity, wages, and domicile to marital authority (*puissance maritale*).
+- 1848 CE: Organizers led by Elizabeth Cady Stanton and Lucretia Mott adopt the *Declaration of Sentiments* at Seneca Falls, New York, demanding equal suffrage, property control, and legal standing.
+- 1869 CE: John Stuart Mill publishes *The Subjection of Women* in London, comparing Victorian marriage law to legal disenfranchisement and opposing statutory bars on professions.
+- 1882 CE: British Parliament enacts the *Married Women's Property Act 1882*, permitting married women in England and Wales to own and control separate property in their own names.
+- 19-09-1893: Governor Lord Glasgow signs New Zealand's *Electoral Act 1893*, making New Zealand the first self-governing country to grant women parliamentary voting rights.
+- 1906 CE: Grand Duchy of Finland grants women both the right to vote and eligibility to stand as candidates in national parliamentary elections.
+- 1919 CE: Magnus Hirschfeld opens the *Institut für Sexualwissenschaft* in Berlin, issuing medical *transvestite passes* with Berlin police cooperation and offering early gender-affirming surgeries.
+- 18-08-1920: U.S. states ratify the *Nineteenth Amendment*, barring federal and state governments from denying voting rights on account of sex.
+- 1923 CE: Alice Paul and Crystal Eastman introduce the first draft of the *Equal Rights Amendment* in the U.S. Congress proposing equal legal rights regardless of sex.
+- 1928 CE: British Parliament passes the *Representation of the People (Equal Franchise) Act 1928*, setting women's voting age equal to men's at twenty-one.
+- 1931 CE: Dora Richter and Lili Elbe undergo staged gender-affirming surgical procedures documented in Berlin and Dresden clinics.
+- 1933 CE: Nazi student groups loot Magnus Hirschfeld's *Institut für Sexualwissenschaft* in Berlin and burn its library and patient archives in Opernplatz.
+- 1935 CE: Margaret Mead publishes *Sex and Temperament in Three Primitive Societies* in New York City, contrasting Arapesh, Mundugumor, and Tchambuli expectations to decouple temperament from biological sex.
+- 1949 CE: Simone de Beauvoir publishes *Le Deuxième Sexe* in Paris, formulating the claim that *one is not born, but rather becomes, a woman*.
+- 1952 CE: Christine Jorgensen returns to New York City after hormone therapy and surgery in Copenhagen under Christian Hamburger, bringing transsexual transition into global newspaper coverage.
+- 1955 CE: Psychologist John Money introduces *gender role* at Johns Hopkins Hospital in Baltimore to distinguish social behavior and self-identification from chromosomal and gonadal sex.
+- 1963 CE: Betty Friedan publishes *The Feminine Mystique* in New York City, documenting suburban dissatisfaction among college-educated U.S. housewives.
+- 10-06-1963: U.S. President John F. Kennedy signs the *Equal Pay Act of 1963*, barring sex-based wage differentials for substantially equal work inside the same establishment.
+- 1964 CE: Psychoanalyst Robert J. Stoller introduces *gender identity* at the International Psychoanalytical Congress in Stockholm to separate subjective sense of sex from overt social role.
+- 02-07-1964: U.S. President Lyndon B. Johnson signs the *Civil Rights Act of 1964*, prohibiting employment discrimination based on sex under Title VII.
+- 1966 CE: Endocrinologist Harry Benjamin publishes *The Transsexual Phenomenon* in New York City, establishing clinical diagnostic criteria and hormone-therapy protocols.
+- 1966 CE: Johns Hopkins Hospital opens the first university-affiliated U.S. *Gender Identity Clinic* in Baltimore to evaluate requests for surgical transition.
+- 1968 CE: Robert J. Stoller publishes *Sex and Gender: On the Development of Masculinity and Femininity* in New York City, cementing the analytical split between biological sex and psychological gender.
+- 1971 CE: U.S. Supreme Court rules unanimously in *Reed v. Reed* that automatic statutory preference for men over women as estate administrators violates the Equal Protection Clause.
+- 1972 CE: Swedish Parliament enacts the *Gender Recognition Act* (*Lag om fastställande av könstillhörighet*), creating the world's first statutory procedure to amend legal sex markers.
+- 23-06-1972: U.S. President Richard Nixon signs *Title IX* of the *Education Amendments of 1972*, barring sex-based exclusion across federally funded education programs and athletics.
+- 1972 CE: Ann Oakley publishes *Sex, Gender and Society* in London, bringing the sociological distinction between sex and gender into undergraduate curricula.
+- 1974 CE: Psychologist Sandra L. Bem publishes the *Bem Sex-Role Inventory* in the *Journal of Consulting and Clinical Psychology*, scoring masculinity and femininity as independent scales rather than opposite poles.
+- 1975 CE: Gayle Rubin publishes *The Traffic in Women: Notes on the "Political Economy" of Sex* in New York City, defining the *sex/gender system* organizing kinship and labor.
+- 1975 CE: British Parliament enacts the *Sex Discrimination Act 1975*, barring direct and indirect sex discrimination in employment, education, and housing.
+- 1976 CE: U.S. Supreme Court rules in *Craig v. Boren* that statutory sex classifications must pass *intermediate scrutiny* by serving important governmental objectives.
+- 1979 CE: Harry Benjamin International Gender Dysphoria Association (later *WPATH*) publishes the inaugural *Standards of Care* governing clinical assessment for hormone therapy and surgery.
+- 18-12-1979: United Nations General Assembly adopts the *Convention on the Elimination of All Forms of Discrimination Against Women* (*CEDAW*) in New York City.
+- 1980 CE: American Psychiatric Association publishes *DSM-III* in Washington, D.C., introducing *Transsexualism* and *Gender Identity Disorder of Childhood* as formal diagnostic entries.
+- 1986 CE: Historian Joan Wallach Scott publishes *Gender: A Useful Category of Historical Analysis* in *The American Historical Review*, establishing gender as a primary lens in archival research.
+- 1989 CE: Legal scholar Kimberlé Crenshaw publishes *Demarginalizing the Intersection of Race and Sex* in the *University of Chicago Legal Forum*, coining *intersectionality* from Title VII court rulings.
+- 1990 CE: Philosopher Judith Butler publishes *Gender Trouble: Feminism and the Subversion of Identity* in New York City, analyzing gender as repeated stylized acts (*performativity*).
+- 1991 CE: Philosopher Thomas Laqueur publishes *Making Sex: Body and Gender from the Greeks to Freud* at Harvard University Press, tracing shifts from one-sex to two-sex anatomical models.
+- 1993 CE: Sociologist Raewyn Connell drafts frameworks finalized in *Masculinities* (1995), distinguishing *hegemonic masculinity* from subordinated and marginalized forms.
+- 2000 CE: Biologist Anne Fausto-Sterling publishes *Sexing the Body* in New York City, examining intersex surgical assignments and interaction between social gender and physiology.
+- 2002 CE: European Court of Human Rights rules in *Goodwin v. United Kingdom* that refusing legal gender recognition and amended birth certificates to post-operative trans women violates Articles 8 and 12.
+- 2003 CE: Australian citizen Alex MacFarlane receives an Australian passport bearing an *X* sex descriptor following Administrative Appeals Tribunal review.
+- 2004 CE: British Parliament enacts the *Gender Recognition Act 2004*, permitting legal gender change in the United Kingdom after specialist panel review without requiring surgery.
+- 2006 CE: International legal experts draft the *Yogyakarta Principles* in Indonesia, mapping international human-rights treaties onto sexual orientation and gender identity.
+- 2007 CE: Supreme Court of Nepal rules in *Sunil Babu Pant v. Government of Nepal* ordering official recognition of a *third gender* category on citizenship documents.
+- 2010 CE: Argentine Congress enacts *Law No. 26.743* (*Ley de Identidad de Género*, promulgated in 2012), establishing legal gender self-identification without judicial or psychiatric gatekeeping.
+- 2012 CE: Danish Parliament repeals mandatory sterilization requirements in gender-recognition law, followed by full self-identification legislation enacted in 2014.
+- 18-05-2013: American Psychiatric Association publishes *DSM-5* in Washington, D.C., replacing *Gender Identity Disorder* with *Gender Dysphoria* to focus clinical coding on distress rather than identity.
+- 15-04-2014: Supreme Court of India rules in *National Legal Services Authority v. Union of India* recognizing *third gender* status for transgender and *hijra* citizens under constitutional equality guarantees.
+- 2015 CE: Maltese Parliament enacts the *Gender Identity, Gender Expression and Sex Characteristics Act*, banning non-emergency normalizing surgeries on intersex minors without informed consent.
+- 2016 CE: Oregon circuit court judge Amy Holmes Hehn grants Jamie Shupe the first U.S. court order changing a person's legal sex marker to *nonbinary*.
+- 2017 CE: Canadian Parliament enacts *Bill C-16*, adding *gender identity or expression* to the *Canadian Human Rights Act* and hate-crime sentencing provisions.
+- 2017 CE: German Federal Constitutional Court rules that civil-status registries must provide a third positive sex option beyond male and female for intersex applicants, leading to the *divers* marker in 2018.
+- 2018 CE: World Health Organization releases *ICD-11* in Geneva, moving *Gender incongruence* out of mental disorders into *Conditions related to sexual health*.
+- 15-06-2020: U.S. Supreme Court rules six-to-three in *Bostock v. Clayton County* that firing an employee for being homosexual or transgender violates Title VII's ban on sex discrimination.
+- 2021 CE: Argentine President Alberto Fernández signs *Decree 476/2021*, adding an *X* marker option to national identity cards and passports across Argentina.
+- 11-04-2022: U.S. Department of State opens applications allowing U.S. citizens to select an *X* gender marker on passports without medical documentation.
+- 2022 CE: World Professional Association for Transgender Health publishes *Standards of Care Version 8* (*SOC-8*), adding a dedicated chapter on nonbinary care and revising adolescent assessment guidance.
+- 2023 CE: Spanish Parliament enacts *Law 4/2023* (*Ley Trans*), allowing administrative self-determination of registered sex from age sixteen onward.
+- 10-04-2024: NHS England publishes Hilary Cass's final *Independent Review of Gender Identity Services for Children and Young People*, prompting UK restrictions on routine puberty-blocker prescribing outside clinical trials.
+- 12-04-2024: German Bundestag passes the *Selbstbestimmungsgesetz* (*Self-Determination Act*, effective November 2024), replacing the 1980 *Transsexuellengesetz* with civil-registry declarations.
+- 2024 CE: U.S. Department of Education issues revised *Title IX* regulations addressing pregnancy accommodations and sex-based harassment before federal courts enjoin contested gender-identity provisions in multiple states.
+- 20-01-2025: U.S. President Donald Trump signs Executive Order 14168 directing federal agencies to recognize only two immutable sexes (*male* and *female*) on federal forms and halting new *X* passport issuance.
+- 16-04-2025: Supreme Court of the United Kingdom rules unanimously in *For Women Scotland Ltd v. The Scottish Ministers* that the terms *woman* and *sex* in the *Equality Act 2010* refer to biological sex.
+- 18-06-2025: U.S. Supreme Court rules six-to-three in *United States v. Skrmetti* upholding Tennessee's *Senate Bill 1* ban on puberty blockers, hormone therapy, and surgeries for minors with gender dysphoria.
+- 06-11-2025: U.S. Supreme Court grants an emergency stay in *Trump v. Orr*, permitting the State Department to enforce binary biological-sex passport rules while litigation proceeds.
+- 2025 CE: European Court of Human Rights and national courts across Europe adjudicate competing statutory frameworks balancing self-identification registries against single-sex facility rules.
+- 2026 CE: U.S. federal agencies enforce binary sex definitions on federal passports and grant forms while state civil-rights laws maintain divergent *X* marker and gender-identity protections.
+- 2026 CE: NHS England operates regional pediatric gender-service hubs established after the Cass Review alongside clinical-trial protocols evaluating puberty-suppressing medications.
+- 2026 CE: German civil registries administer declaration-based name and gender-marker changes under the *Selbstbestimmungsgesetz*, subject to a three-month waiting period and one-year repeat bar.

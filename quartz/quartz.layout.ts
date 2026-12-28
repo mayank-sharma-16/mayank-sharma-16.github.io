@@ -11,6 +11,7 @@ import BackgammonGame from "./quartz/components/BackgammonGame"
 import BattleshipGame from "./quartz/components/BattleshipGame"
 import BlockStackerGame from "./quartz/components/BlockStackerGame"
 import CliffWalkingSim from "./quartz/components/CliffWalkingSim"
+import BlackjackGame from "./quartz/components/BlackjackGame"
 
 import AcrobotSim from "./quartz/components/AcrobotSim"
 import GameOfLifeSim from "./quartz/components/GameOfLifeSim"
@@ -25,7 +26,7 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [
     (() => {
-      return () => h("span", { class: "header-text" }, "Monthly Unique Visitors: 34.42k")
+      return () => h("span", { class: "header-text" }, "Monthly Unique Visitors: 61.59k")
     })()
   ],
   afterBody: [
@@ -71,6 +72,10 @@ export const sharedPageComponents: SharedLayout = {
     Component.ConditionalRender({
       component: Component.RssFeedBox(),
       condition: (page) => page.fileData.slug === "index",
+    }),
+    Component.ConditionalRender({
+      component: BlackjackGame(),
+      condition: (page) => page.fileData.slug === "tools/blackjack",
     }),
     Component.ConditionalRender({
       component: BlockStackerGame(),

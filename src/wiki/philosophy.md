@@ -1,0 +1,567 @@
+---
+title: Philosophy
+---
+
+# List
+
+## Subjects
+- Metaphysics
+  - Ontology
+    - Mereology
+    - Metametaphysics
+    - Social ontology
+    - Formal ontology
+    - Category theory in ontology
+  - Modality
+    - Modal realism
+    - Actualism
+    - Possibilism
+    - Counterpart theory
+  - Philosophy of time
+    - Presentism
+    - Eternalism
+    - Growing block universe
+    - A-theory of time
+    - B-theory of time
+  - Philosophy of space
+    - Substantivalism
+    - Relationism
+  - Causation
+    - Regularity theory
+    - Counterfactual theory of causation
+    - Interventionist causation
+    - Process theory of causation
+    - Dispositionalism
+  - Free will
+    - Hard determinism
+    - Libertarian free will
+    - Compatibilism
+    - Hard incompatibilism
+    - Sourcehood theories
+    - Leeway theories
+  - Personal identity
+    - Psychological continuity theory
+    - Animalism
+    - Narrative identity theory
+    - Bundle theory of self
+- Epistemology
+  - Theory of justification
+    - Foundationalism
+    - Coherentism
+    - Infinitism
+    - Foundherentism
+    - Reliabilism
+    - Evidentialism
+    - Internalism
+    - Externalism
+  - Skepticism
+    - Pyrrhonian skepticism
+    - Academic skepticism
+    - Cartesian skepticism
+    - Contextualism
+  - Virtue epistemology
+    - Virtue reliabilism
+    - Virtue responsibilism
+  - Social epistemology
+    - Epistemic injustice
+    - Disagreement epistemology
+    - Group epistemology
+  - Formal epistemology
+    - Bayesian epistemology
+    - Belief revision theory
+    - Ranking theory
+    - Imprecise probability
+  - Feminist epistemology
+    - Standpoint epistemology
+    - Feminist empiricism
+  - Testimony
+    - Reductionism
+    - Non-reductionism
+  - Pramana epistemology
+    - Perception theory
+    - Inference theory
+    - Verbal testimony theory
+    - Comparison theory
+    - Postulation theory
+    - Non-apprehension theory
+- Logic
+  - Classical logic
+    - Propositional logic
+    - First-order predicate logic
+    - Second-order logic
+  - Non-classical logic
+    - Modal logic
+    - Intuitionistic logic
+    - Paraconsistent logic
+    - Dialetheism
+    - Relevance logic
+    - Fuzzy logic
+    - Many-valued logic
+    - Temporal logic
+    - Deontic logic
+    - Epistemic logic
+    - Dynamic logic
+    - Linear logic
+    - Substructural logic
+  - Mathematical logic
+    - Model theory
+    - Proof theory
+    - Recursion theory
+    - Set theory
+  - Informal logic
+    - Fallacy theory
+    - Argumentation theory
+  - Philosophy of logic
+    - Logical pluralism
+    - Logical monism
+    - Logical anti-exceptionalism
+- Ethics
+  - Normative ethics
+    - Consequentialism
+      - Act utilitarianism
+      - Rule utilitarianism
+      - Preference utilitarianism
+      - Negative utilitarianism
+      - Prioritarianism
+      - Sufficientarianism
+    - Deontology
+      - Kantian ethics
+      - Contractualism
+      - Contractarianism
+      - Threshold deontology
+      - Rights-based ethics
+    - Virtue ethics
+      - Neo-Aristotelian virtue ethics
+      - Agent-based virtue ethics
+      - Target-centered virtue ethics
+    - Care ethics
+    - Particularism
+    - Role ethics
+  - Metaethics
+    - Moral realism
+      - Moral naturalism
+      - Moral non-naturalism
+      - Cornell realism
+    - Moral anti-realism
+      - Expressivism
+      - Emotivism
+      - Prescriptivism
+      - Quasi-realism
+      - Error theory
+      - Moral fictionalism
+      - Moral relativism
+      - Moral constructivism
+    - Moral epistemology
+      - Moral intuitionism
+      - Reflective equilibrium
+    - Moral psychology
+      - Motivational internalism
+      - Motivational externalism
+      - Moral sentimentalism
+      - Moral rationalism
+  - Applied ethics
+    - Bioethics
+    - Medical ethics
+    - Environmental ethics
+    - Animal ethics
+    - Business ethics
+    - Legal ethics
+    - Military ethics
+    - Technology ethics
+    - Information ethics
+    - Neuroethics
+    - Population ethics
+    - Research ethics
+    - Data ethics
+  - Axiology
+    - Value theory
+    - Well-being theory
+    - Intrinsic value theory
+- Aesthetics
+  - Philosophy of art
+    - Institutional theory of art
+    - Aesthetic formalism
+    - Aesthetic expressionism
+  - Aesthetic judgment
+  - Philosophy of literature
+  - Philosophy of music
+  - Philosophy of film
+  - Environmental aesthetics
+  - Everyday aesthetics
+  - Somaesthetics
+  - Comparative aesthetics
+    - Rasa theory
+    - Dhvani theory
+    - Yugen aesthetics
+    - Wabi-sabi aesthetics
+- Political philosophy
+  - Social contract theory
+  - Liberalism
+    - Classical liberalism
+    - Egalitarian liberalism
+    - Political liberalism
+  - Libertarianism
+    - Right-libertarianism
+    - Left-libertarianism
+  - Communitarianism
+  - Republicanism
+    - Civic humanism
+    - Neo-roman republicanism
+  - Socialism
+    - Democratic socialism
+    - Market socialism
+  - Marxism
+    - Classical Marxism
+    - Analytical Marxism
+    - Western Marxism
+  - Anarchism
+    - Social anarchism
+    - Philosophical anarchism
+  - Conservatism
+  - Cosmopolitanism
+  - Global justice
+  - Democratic theory
+    - Deliberative democracy
+    - Epistemic democracy
+    - Agonistic pluralism
+  - Critical theory
+- Philosophy of mind
+  - Dualism
+    - Substance dualism
+    - Property dualism
+    - Epiphenomenalism
+    - Interactionist dualism
+  - Physicalism
+    - Type identity theory
+    - Token identity theory
+    - Functionalism
+    - Non-reductive physicalism
+    - Eliminative materialism
+  - Panpsychism
+    - Constitutive panpsychism
+    - Cosmopsychism
+  - Idealism
+    - Subjective idealism
+    - Objective idealism
+    - Analytic idealism
+  - Neutral monism
+    - Russellian monism
+  - Philosophy of consciousness
+    - Higher-order thought theory
+    - Global workspace theory
+    - Integrated information theory
+    - Illusionism
+  - Intentionality
+  - Mental causation
+  - Philosophy of perception
+    - Direct realism
+    - Indirect realism
+    - Disjunctivism
+    - Representationalism
+  - Philosophy of cognitive science
+  - Philosophy of artificial intelligence
+- Philosophy of language
+  - Philosophy of meaning
+    - Truth-conditional semantics
+    - Inferentialism
+    - Use theory of meaning
+  - Reference theory
+    - Descriptivism
+    - Causal theory of reference
+    - Direct reference theory
+  - Pragmatics
+  - Speech act theory
+  - Philosophy of translation
+  - Philosophy of linguistics
+  - Apoha exclusion semantics
+  - Sphota linguistic philosophy
+- Philosophy of science
+  - General philosophy of science
+    - Scientific realism
+    - Structural realism
+    - Entity realism
+    - Constructive empiricism
+    - Instrumentalism
+    - Confirmation theory
+    - Scientific explanation
+    - Scientific revolutions
+  - Philosophy of physics
+    - Philosophy of quantum mechanics
+    - Philosophy of spacetime
+    - Philosophy of statistical mechanics
+  - Philosophy of chemistry
+  - Philosophy of biology
+    - Philosophy of evolutionary biology
+    - Philosophy of taxonomy
+  - Philosophy of mathematics
+    - Platonism
+    - Nominalism
+    - Formalism
+    - Intuitionism
+    - Logicism
+    - Structuralism
+  - Philosophy of psychology
+  - Philosophy of psychiatry
+  - Philosophy of medicine
+  - Philosophy of economics
+  - Philosophy of social science
+  - Philosophy of history
+  - Philosophy of technology
+- Philosophy of law
+  - Natural law theory
+  - Legal positivism
+    - Inclusive legal positivism
+    - Exclusive legal positivism
+  - Legal realism
+    - American legal realism
+    - Scandinavian legal realism
+  - Legal interpretivism
+  - Critical legal studies
+  - Jurisprudence
+- Philosophy of religion
+  - Natural theology
+  - Problem of evil
+    - Logical problem of evil
+    - Evidential problem of evil
+    - Theodicy
+  - Religious epistemology
+    - Reformed epistemology
+    - Fideism
+    - Evidentialism in religion
+  - Comparative philosophy of religion
+  - Philosophy of mysticism
+- Philosophy of action
+  - Action theory
+  - Practical reason
+  - Weakness of will
+  - Collective intentionality
+- Philosophy of education
+  - Epistemic aims of education
+  - Democratic education
+  - Philosophy of pedagogy
+- Philosophical traditions
+  - Western philosophy
+    - Ancient Greek philosophy
+      - Milesian school
+      - Pythagoreanism
+      - Eleatic school
+      - Atomism
+      - Sophism
+      - Platonism
+      - Aristotelianism
+    - Hellenistic philosophy
+      - Stoicism
+      - Epicureanism
+      - Academic skepticism
+      - Pyrrhonism
+      - Cynicism
+    - Roman philosophy
+      - Middle Platonism
+      - Neoplatonism
+    - Medieval philosophy
+      - Patristic philosophy
+      - Scholasticism
+      - Thomism
+      - Scotism
+      - Ockhamism
+      - Nominalism
+    - Renaissance philosophy
+      - Renaissance humanism
+      - Renaissance Platonism
+      - Renaissance Aristotelianism
+    - Early modern rationalism
+      - Cartesianism
+      - Spinozism
+      - Leibnizianism
+      - Occasionalism
+    - Early modern empiricism
+      - Lockean empiricism
+      - Berkeleyan idealism
+      - Humean empiricism
+    - German idealism
+      - Transcendental idealism
+      - Fichtean idealism
+      - Schellingian idealism
+      - Hegelianism
+    - Analytic philosophy
+      - Logical atomism
+      - Logical positivism
+      - Ordinary language philosophy
+      - Naturalized epistemology
+      - Experimental philosophy
+    - Continental philosophy
+      - Phenomenology
+        - Transcendental phenomenology
+        - Existential phenomenology
+        - Hermeneutic phenomenology
+      - Hermeneutics
+      - Existentialism
+      - Structuralism
+      - Post-structuralism
+      - Deconstruction
+      - Speculative realism
+      - Object-oriented ontology
+    - Pragmatism
+      - Classical pragmatism
+      - Neopragmatism
+    - Process philosophy
+  - South Asian philosophy
+    - Nyaya
+      - Prachina Nyaya
+      - Navya-Nyaya
+    - Vaisheshika
+    - Samkhya
+      - Classical Samkhya
+      - Theistic Samkhya
+    - Yoga
+      - Patanjala Yoga
+      - Hatha Yoga philosophy
+    - Mimamsa
+      - Bhatta Mimamsa
+      - Prabhakara Mimamsa
+      - Murari Mimamsa
+    - Vedanta
+      - Advaita Vedanta
+        - Vivarana school
+        - Bhamati school
+      - Vishishtadvaita
+        - Vadakalai Vedanta
+        - Tenkalai Vedanta
+      - Dvaita Vedanta
+      - Dvaitadvaita
+      - Shuddhadvaita
+      - Achintya Bheda Abheda
+      - Bhedabheda
+    - Kashmir Shaivism
+      - Pratyabhijna
+      - Spanda
+      - Krama
+      - Kaula
+    - Shaiva Siddhanta
+    - Buddhist philosophy
+      - Early Buddhist schools
+        - Abhidharma philosophy
+          - Theravada Abhidhamma
+          - Sarvastivada Vaibhashika
+        - Sautrantika
+        - Pudgalavada
+        - Mahasamghika
+        - Lokottaravada
+      - Madhyamaka
+        - Prasangika Madhyamaka
+        - Svatantrika Madhyamaka
+          - Yogacara-Svatantrika Madhyamaka
+          - Sautrantika-Svatantrika Madhyamaka
+        - Shentong
+        - Rangtong
+        - Sanlun Madhyamaka
+      - Yogacara
+        - Cittamatra
+        - Alikakaravada
+        - Satyakaravada
+        - Faxiang Yogacara
+      - Buddhist logico-epistemological school
+        - Dignaga epistemology
+        - Dharmakirti pramana theory
+        - Apoha theory
+        - Svasamvedana reflexive awareness theory
+      - Tathagatagarbha thought
+        - Ratnagotravibhaga tradition
+        - Awakening of Faith tradition
+      - East Asian Buddhist philosophy
+        - Tiantai philosophy
+          - Threefold truth doctrine
+          - Three thousand realms in a single thought-moment
+        - Huayan philosophy
+          - Fourfold dharmadhatu
+          - Mutual containment theory
+        - Chan philosophy
+          - Sudden enlightenment doctrine
+          - Huatou semantics
+      - Japanese Buddhist philosophy
+        - Kukai Shingon esoteric philosophy
+        - Dogen Uji being-time philosophy
+        - Shinran naturalness philosophy
+        - Nishida Kyoto School philosophy
+    - Jain philosophy
+      - Anekantavada
+      - Syadvada
+      - Nayavada
+      - Digambara philosophy
+      - Svetambara philosophy
+    - Charvaka
+      - Dhurta Charvaka
+      - Sushikshita Charvaka
+    - Ajivika philosophy
+    - Sikh philosophy
+  - East Asian philosophy
+    - Confucian philosophy
+      - Classical Confucianism
+      - Han cosmology
+      - Neo-Confucianism
+        - Cheng-Zhu school
+        - Lu-Wang school
+        - Qi monism
+      - Joseon Korean Neo-Confucianism
+        - Four-Seven Debate philosophy
+        - Horak Debate philosophy
+      - New Confucianism
+    - Daoist philosophy
+      - Laozi philosophy
+      - Zhuangzi philosophy
+      - Huang-Lao philosophy
+      - Xuanxue neo-Daoism
+    - Mohism
+      - Early Mohist ethics
+      - Later Mohist logic
+    - Legalism
+      - Shen Buhai administrative theory
+      - Shang Yang statecraft theory
+      - Han Feizi political synthesis
+    - School of Names
+      - Hui Shi paradoxes
+      - Gongsun Long linguistic realism
+    - Japanese philosophy
+      - Kokugaku philological philosophy
+      - Mito school
+      - Kyoto School
+    - Korean philosophy
+      - Silhak practical learning
+  - Islamic philosophy
+    - Kalam
+      - Mutazila
+      - Ashariyya
+      - Maturidiyya
+    - Falsafa
+      - Kindian philosophy
+      - Farabian political philosophy
+      - Avicennism
+      - Averroism
+    - Illuminationism
+    - Transcendent theosophy
+    - Akbarian Sufi metaphysics
+  - Jewish philosophy
+    - Medieval Jewish philosophy
+      - Jewish Kalam
+      - Jewish Neoplatonism
+      - Maimonidean Aristotelianism
+    - Modern Jewish philosophy
+      - Spinozist rationalism
+      - Haskalah philosophy
+      - Dialogical philosophy
+  - African philosophy
+    - Ethnophilosophy
+    - Sage philosophy
+    - Nationalist-ideological philosophy
+    - Professional African philosophy
+    - Ubuntu ethics
+    - Akan philosophy
+    - Yoruba philosophy
+  - Indigenous American philosophy
+    - Nahua philosophy
+    - Andean philosophy
+    - North American Indigenous philosophy
+  - Comparative philosophy
+    - Cross-cultural philosophy
+    - World philosophy
+    - Fusion philosophy

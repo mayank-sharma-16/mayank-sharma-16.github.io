@@ -1,3 +1,87 @@
 ---
 title: Historiography
 ---
+
+# History
+
+## Timeline
+- 440 BCE: Greek writer Herodotus of Halicarnassus compiles *Histories*, naming his method *historia* (*inquiry*) and weighing conflicting eyewitness reports across Greek, Persian, and Egyptian informants.
+- 411 BCE: Athenian general Thucydides drafts his *History of the Peloponnesian War* in exile, rejecting mythic causes and cross-checking dated seasonal campaigns and speeches.
+- 146 BCE: Greek historian Polybius writes *The Histories* in Rome, arguing for *pragmatike historia* linking Mediterranean events into a single causal web across constitutions.
+- 91 BCE: Han court historian Sima Qian completes *Shiji* (*Records of the Grand Historian*) in Chang'an, inventing the *jizhuan* (*annals-and-biography*) format paired with topical treatises and chronological tables.
+- 27 BCE: Roman historian Titus Livius (*Livy*) begins *Ab Urbe Condita* in Rome, weaving earlier senatorial *annales* into a continuous civic narrative from Rome's founding.
+- 82 CE: Han historian Ban Gu compiles the *Book of Han* (*Hanshu*) in Luoyang, narrowing Sima Qian's universal scope into the first single-dynasty standard history.
+- 109 CE: Roman senator Publius Cornelius Tacitus completes the *Histories* and drafts the *Annals*, using senatorial archives to dissect imperial power behind official decrees.
+- 710 CE: Tang scholar Liu Zhiji completes *Shitong* (*Generality of Historiography*) in Chang'an, producing the earliest standalone treatise criticizing court record-keeping, bias, and style.
+- 731 CE: Northumbrian monk Bede finishes *Historia ecclesiastica gentis Anglorum* at Jarrow, adopting Dionysius Exiguus's *Anno Domini* year count across narrative history and naming his sources in the preface.
+- 915 CE: Persian-born scholar Muhammad ibn Jarir al-Tabari finishes *Tarikh al-Rusul wa-l-Muluk* in Baghdad, arranging universal history year by year while printing competing *isnad* witness chains side by side.
+- 1084 CE: Song statesman Sima Guang submits *Zizhi Tongjian* (*Comprehensive Mirror in Aid of Governance*) in Kaifeng, organizing 1,362 years of state records chronologically with a separate *Kaoyi* appendix explaining source conflicts.
+- 1148 CE: Kashmiri poet-historian Kalhana completes the *Rajatarangini* in Srinagar, checking royal chronicles against older stone inscriptions, temple charters, and coin legends.
+- 1377 CE: North African historian Ibn Khaldun drafts the *Muqaddimah* at Qalat ibn Salama, rejecting credulous chronicle numbers by testing reports against ecological limits and social solidarity (*asabiyyah*).
+- 1440 CE: Italian humanist Lorenzo Valla writes *De falso credita et ementita Constantini donatione* in Naples, proving the *Donation of Constantine* a forgery through anachronistic Latin vocabulary and legal terms.
+- 1566 CE: French jurist Jean Bodin publishes *Methodus ad facilem historiarum cognitionem* in Paris, setting rules for comparing legal customs, climate, and authorial bias across chronicles.
+- 1681 CE: Benedictine monk Jean Mabillon publishes *De re diplomatica* in Paris, founding *diplomatics* to authenticate medieval charters by parchment, ink, seal, and script.
+- 1725 CE: Neapolitan philosopher Giambattista Vico publishes *Scienza Nuova* in Naples, arguing humans can understand historical institutions because humans made them (*verum ipsum factum*).
+- 1751 CE: French philosopher Voltaire publishes *Le Siècle de Louis XIV* in Berlin, shifting narrative space from battle rosters toward trade, arts, finance, and public manners.
+- 1776 CE: English historian Edward Gibbon publishes the first volume of *The History of the Decline and Fall of the Roman Empire* in London, pairing literary irony with exhaustive primary-source footnotes.
+- 1824 CE: German historian Leopold von Ranke publishes *Geschichten der romanischen und germanischen Völker* in Leipzig with an appendix critiquing Renaissance chroniclers and stating history should show *wie es eigentlich gewesen* (*how it essentially was*).
+- 1826 CE: Georg Heinrich Pertz prints the first folio volume of the *Monumenta Germaniae Historica* in Hanover, standardizing critical editions of medieval European charters and annals.
+- 1837 CE: Scottish writer Thomas Carlyle publishes *The French Revolution: A History* in London, framing historical upheaval around decisive leaders (*great men*) and vivid crowd scenes.
+- 1848 CE: Karl Marx and Friedrich Engels print the *Manifesto of the Communist Party* in London, outlining *historical materialism* grounded in class conflict and modes of production.
+- 1857 CE: English writer Henry Thomas Buckle publishes *History of Civilization in England* in London, proposing statistical laws linking climate, food prices, and marriage rates to historical trends.
+- 1859 CE: French historian Jules Michelet completes central volumes of *Histoire de France* in Paris, placing anonymous crowds and geographic landscapes at the center of national narrative.
+- 1860 CE: Swiss historian Jacob Burckhardt publishes *Die Cultur der Renaissance in Italien* in Basel, organizing history thematically by statecraft, individualism, and festivals rather than reign order.
+- 1868 CE: German historian Johann Gustav Droysen prints *Grundriss der Historik* in Leipzig, separating *Heuristik* (source discovery), *Kritik* (verification), and *Interpretation* inside university seminars.
+- 1884 CE: American historians found the *American Historical Association* at Saratoga Springs, New York, formalizing doctoral archival training across U.S. universities.
+- 1886 CE: Lord Acton and Mandell Creighton launch *The English Historical Review* in London as the first English-language scholarly journal devoted to source-critical history.
+- 1893 CE: Frederick Jackson Turner reads *The Significance of the Frontier in American History* in Chicago, arguing moving western settlement shaped U.S. institutions more than European germs.
+- 1895 CE: Lord Acton drafts his editorial plan for *The Cambridge Modern History*, commissioning specialist chapters designed to synthesize archival monographs without partisan sermons.
+- 1898 CE: Charles-Victor Langlois and Charles Seignobos publish *Introduction aux études historiques* in Paris, codifying the positivist maxim *no documents, no history*.
+- 1899 CE: Japanese scholars at Tokyo Imperial University establish *Shigakkai* and adopt European source-critical seminar methods alongside classical *rikkokushi* annals.
+- 1899 CE: French and German colonial archives expand cataloged state series in Paris and Berlin while excluding oral testimony from colonized populations as non-historical.
+- 1899 CE: Polish, Czech, and Hungarian university chairs build national document collections linking medieval charters to nineteenth-century language revivals.
+- 1899 CE: British Public Record Office catalogs Chancery and State Paper series in London under calendar abstracts used by seminar students nationwide.
+- 1899 CE: Municipal archivists in Florence, Venice, and Genoa publish inventory guides opening Renaissance merchant ledgers and tax *catasti* to economic historians.
+- 1899 CE: Russian imperial historians in Moscow and Saint Petersburg compile parish and estate registers tracking serf dues ahead of emancipation.
+- 1899 CE: Sanskrit epigraphists in Calcutta and Mysore publish volumes of *Epigraphia Indica*, dating regional dynasties from copper-plate land charters rather than Puranic genealogies.
+- 1899 CE: University history departments across Europe and North America standardize footnote citation of archive box, folio, and call number as proof of scholarly verification.
+- 1902 CE: Chinese reformer Liang Qichao publishes *Xin Shixue* (*New Historiography*) in Yokohama, attacking dynastic court chronicles as family genealogies of emperors rather than histories of the nation.
+- 1913 CE: American historian Charles A. Beard publishes *An Economic Interpretation of the Constitution of the United States* in New York City, auditing Treasury bond ledgers held by Constitutional Convention delegates.
+- 1924 CE: French historian Marc Bloch publishes *Les Rois thaumaturges* in Strasbourg, studying centuries-long belief in royal scrofula healing to launch the history of *mentalités*.
+- 1929 CE: Marc Bloch and Lucien Febvre launch *Annales d'histoire économique et sociale* in Strasbourg, breaking with event-heavy diplomatic history to study prices, crops, climate, and daily habits.
+- 1931 CE: British historian Herbert Butterfield publishes *The Whig Interpretation of History* in London, attacking historians who judge past actors as heroes or villains marching toward the present.
+- 1935 CE: W. E. B. Du Bois publishes *Black Reconstruction in America* in New York City, overturning Dunning School racist historiography by documenting Black labor strikes and public-school legislation.
+- 1938 CE: C. L. R. James publishes *The Black Jacobins* in London, placing enslaved Haitian revolutionaries at the center of Atlantic republican history.
+- 1941 CE: Marc Bloch drafts *Apologie pour l'histoire ou Métier d'historien* (published 1949) while working in the French Resistance, comparing historians to detectives questioning reluctant witnesses.
+- 1949 CE: Fernand Braudel publishes *La Méditerranée et le monde méditerranéen à l'époque de Philippe II* in Paris, dividing historical time into slow *longue durée* geography, medium *conjonctures*, and rapid *événements*.
+- 1952 CE: British Marxist historians including Christopher Hill, Eric Hobsbawm, and Rodney Hilton launch *Past & Present* in Oxford to study peasants, artisans, and popular uprisings.
+- 1961 CE: E. H. Carr publishes *What Is History?* in Cambridge, arguing historical facts become meaningful only when selected and questioned by a historian situated in society.
+- 1963 CE: E. P. Thompson publishes *The Making of the English Working Class* in London, rescuing handloom weavers and Luddites from what he called *the enormous condescension of posterity*.
+- 1966 CE: British historian Keith Thomas publishes *History and Anthropology* in *Past & Present*, urging early modern historians to read witch-trial and parish records alongside ethnography.
+- 1971 CE: Natalie Zemon Davis publishes *The Reasons of Misrule* in *Past & Present*, reading sixteenth-century French youth-abbey carnivals as structured social critique.
+- 1973 CE: American historian Hayden White publishes *Metahistory* in Baltimore, analyzing nineteenth-century historical works through literary plot modes (romance, tragedy, comedy, satire).
+- 1974 CE: Robert William Fogel and Stanley L. Engerman publish *Time on the Cross* in Boston, sparking fierce debate over *cliometrics* (quantitative econometric modeling) applied to U.S. slavery.
+- 1975 CE: French philosopher Michel Foucault publishes *Surveiller et punir* in Paris, deploying *genealogy* to trace ruptures in prison, school, and clinic classification.
+- 1976 CE: Italian historian Carlo Ginzburg publishes *Il formaggio e i vermi* (*The Cheese and the Worms*) in Turin, pioneering *microhistory* by reconstructing sixteenth-century miller Menocchio's reading from Inquisition transcripts.
+- 1979 CE: Historian Gerda Lerner publishes *The Majority Finds Its Past* at Oxford University Press, arguing women's history requires its own periodization rather than fitting into male political timelines.
+- 1982 CE: Ranajit Guha edits the inaugural volume of *Subaltern Studies* in Delhi, reading colonial counter-insurgency archives against the grain to recover peasant political consciousness.
+- 1983 CE: Eric Hobsbawm and Terence Ranger edit *The Invention of Tradition* in Cambridge, demonstrating how seemingly ancient national rituals were fabricated in the nineteenth century.
+- 1986 CE: Joan Wallach Scott publishes *Gender: A Useful Category of Historical Analysis* in the *American Historical Review*, establishing gender as a primary lens for studying political and state power.
+- 1988 CE: Gayatri Chakravorty Spivak publishes *Can the Subaltern Speak?*, questioning whether colonial archives allow marginalized voices to register without elite mediation.
+- 1988 CE: Peter Novick publishes *That Noble Dream* in Cambridge, tracing how the U.S. historical profession pursued and fractured over the ideal of strict objectivity.
+- 1995 CE: Michel-Rolph Trouillot publishes *Silencing the Past* in Boston, pinpointing how silences enter history at fact creation, archive assembly, retrieval, and retrospective narrative.
+- 2000 CE: Dipesh Chakrabarty publishes *Provincializing Europe* in Princeton, challenging stage-based historicism that treats European industrialization as the universal clock for colonized societies.
+- 2004 CE: Kenneth Pomeranz's *The Great Divergence* debates (following 2000 publication) reshape global economic historiography by comparing Yangtze Delta and British coal and colonial acreage symmetrically.
+- 2008 CE: Saidiya Hartman publishes *Venus in Two Acts* in *Small Axe*, proposing *critical fabulation* to confront violent gaps inside transatlantic slave-ship ledgers without inventing false certainty.
+- 2009 CE: Dipesh Chakrabarty publishes *The Climate of History: Four Theses* in *Critical Inquiry*, arguing anthropogenic climate change collapses the divide between human history and geological time.
+- 2010 CE: Roy Rosenzweig Center for History and New Media expands *Omeka* and open digital archive standards, enabling searchable public collections beyond brick-and-mortar reading rooms.
+- 2014 CE: Jo Guldi and David Armitage publish *The History Manifesto* at Cambridge University Press, urging historians to return to multi-century *longue durée* questions using digitized corpora.
+- 2016 CE: Historians debate *The History Manifesto* in the *American Historical Review*, weighing big-data text mining against close contextual reading of single archive boxes.
+- 2018 CE: Kyle Harper and paleoclimate teams combine tree-ring droughts, ice-core lead spikes, and ancient pathogen DNA (*Yersinia pestis*) with Roman and Byzantine chronicles.
+- 2020 CE: Pandemic archive closures accelerate camera-phone digitization, open IIIF manuscript viewers, and remote transcription crowdsourcing across national libraries.
+- 2021 CE: Handwritten text recognition platforms such as *Transkribus* reach low character-error rates on early modern parish, notary, and Inquisition scripts, opening unindexed runs to full-text search.
+- 2022 CE: Colonial archive audits in the Netherlands, Britain, France, and Germany link digitized provenance files directly to restitution claims for looted manuscripts and objects.
+- 2023 CE: Editorial boards of major historical journals adopt citation-verification rules requiring authors to confirm page and folio scans after AI-fabricated archival references appear in submissions.
+- 2024 CE: Paleogenomic and isotopic teams co-author papers with medieval historians pairing burial strontium signatures and ancient DNA directly with charter and chronicle records.
+- 2025 CE: Archival repositories deploy open-source handwritten-text indexes across millions of scanned ship manifests, manumission deeds, and municipal tax rolls.
+- 2026 CE: Graduate historiography seminars pair Ranke's seminar source criticism, *Annales* *longue durée* series, and Trouillot's archive-silence audits with verification rules for machine-transcribed manuscripts.

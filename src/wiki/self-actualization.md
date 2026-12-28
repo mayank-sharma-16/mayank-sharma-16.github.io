@@ -1,0 +1,87 @@
+---
+title: Self-Actualization
+---
+
+# History 
+
+## Timeline
+- 350 BCE: Greek philosopher Aristotle completes the *Nicomachean Ethics* in Athens, defining *eudaimonia* as active fulfillment of human rational capacities across a complete life.
+- 1677 CE: Dutch philosopher Baruch Spinoza's posthumous *Ethics* appears in Amsterdam, defining *conatus* as each being's striving to persevere and expand its power of acting.
+- 1792 CE: Prussian linguist and diplomat Wilhelm von Humboldt drafts *The Limits of State Action*, framing *Bildung* as the harmonious unfolding of an individual's distinct powers.
+- 1843 CE: Danish philosopher Søren Kierkegaard publishes *Either/Or* in Copenhagen, contrasting aesthetic drift against ethical self-choice in becoming a unified self.
+- 1882 CE: German philosopher Friedrich Nietzsche publishes *The Gay Science*, adapting Pindar's line into the imperative to become who one is through self-fashioning.
+- 1916 CE: Swiss psychiatrist Carl Gustav Jung drafts *The Transcendent Function* in Zurich, introducing *individuation* as the lifelong integration of conscious and unconscious aspects of personality.
+- 1928 CE: German psychiatrist Carl Gustav Jung publishes *The Relations Between the Ego and the Unconscious* in Zurich, separating authentic individuation from social *persona* conformity.
+- 1933 CE: German-born neurologist Kurt Goldstein flees Frankfurt for Amsterdam after Nazi dismissal, drafting his holistic monograph from brain-injured World War I veteran studies.
+- 1934 CE: Kurt Goldstein publishes *Der Aufbau des Organismus* in The Hague, coining *Selbstverwirklichung* (*self-actualization*) as the organism's single master drive to realize its capacities under prevailing conditions.
+- 1939 CE: American Book Company prints the English translation *The Organism* in New York City, introducing Kurt Goldstein's term *self-actualization* directly into American psychology.
+- 1940 CE: Kurt Goldstein delivers the William James Lectures at Harvard University (*Human Nature in the Light of Psychopathology*), contrasting anxious catastrophic reaction with healthy self-actualizing adjustment.
+- 1941 CE: Psychoanalyst Erich Fromm publishes *Escape from Freedom* in New York City, distinguishing spontaneous realization of the self through love and work from authoritarian submission.
+- 1942 CE: Psychologist Andras Angyal publishes *Foundations for a Science of Personality* in New York City, pairing *autonomy* (self-governance) with *homonomy* (belonging inside larger wholes).
+- 1943 CE: Psychologist Abraham H. Maslow publishes *A Theory of Human Motivation* in *Psychological Review*, placing *self-actualization* atop physiological, safety, love, and esteem needs without drawing a pyramid diagram.
+- 1947 CE: Psychoanalyst Karen Horney contrasts the *real self* (inherent growth potential) against the tyrannical *idealized self* in lectures expanded into *Neurosis and Human Growth* (1950).
+- 1950 CE: Abraham H. Maslow publishes *Self-Actualizing People: A Study of Psychological Health* in *Personality*, profiling biographical and living exemplars including Abraham Lincoln, Eleanor Roosevelt, and Albert Einstein.
+- 1951 CE: Psychologist Carl R. Rogers publishes *Client-Centered Therapy* in Boston, defining the *actualizing tendency* as an organism's directional urge toward autonomy and maintenance.
+- 1954 CE: Abraham H. Maslow publishes *Motivation and Personality* in New York City, expanding his chapter on self-actualizing traits such as problem-centering, humor without hostility, and resistance to enculturation.
+- 1955 CE: Psychologist Gordon W. Allport publishes *Becoming: Basic Considerations for a Psychology of Personality* at Yale University, separating *propriate striving* from tension-reducing habits.
+- 1956 CE: Abraham H. Maslow publishes *Cognition of Being in the Peak Experiences* in the *Journal of Genetic Psychology*, documenting transient moments of wholeness and wonder among self-actualizing subjects.
+- 1957 CE: Management consultant Charles D. McDermid and organizational writers begin adapting Abraham Maslow's five-tier list into triangle graphics inside business-training articles.
+- 1958 CE: Existential psychologists Rollo May, Ernest Angel, and Henri F. Ellenberger edit *Existence* in New York City, pairing European *Dasein* analysis with American actualization theories.
+- 1959 CE: Carl R. Rogers publishes *A Theory of Therapy, Personality, and Interpersonal Relationships* inside Sigmund Koch's *Psychology: A Study of a Science*, defining the *fully functioning person*.
+- 1960 CE: MIT management professor Douglas McGregor publishes *The Human Side of Enterprise* in New York City, using Maslow's self-actualization tier to contrast *Theory Y* autonomy against *Theory X* supervision.
+- 1960 CE: Keith Davis prints a widely copied triangle diagram of Maslow's need tiers in *Human Relations at Work*, cementing the textbook pyramid Maslow never drew himself.
+- 1961 CE: Abraham H. Maslow, Anthony Sutich, and Joe Adams launch the *Journal of Humanistic Psychology* in Palo Alto, California as the flagship venue for self-actualization research.
+- 1961 CE: Carl R. Rogers publishes *On Becoming a Person* in Boston, linking unconditional positive regard to congruence between self-concept and lived experience.
+- 1962 CE: Abraham H. Maslow publishes *Toward a Psychology of Being* in Princeton, New Jersey, separating *Deficiency-needs* (*D-needs*) from *Being-values* (*B-values*) such as truth, wholeness, and playfulness.
+- 1962 CE: Michael Murphy and Dick Price open *Esalen Institute* in Big Sur, California, hosting Abraham Maslow, Carl Rogers, and Fritz Perls for residential self-actualization workshops.
+- 1963 CE: Psychologist Everett L. Shostrom publishes the *Personal Orientation Inventory* (*POI*) in San Diego, releasing the first standardized questionnaire scoring *Time Competence* and *Inner-Directedness*.
+- 1964 CE: Abraham H. Maslow publishes *Religions, Values, and Peak-Experiences* in Columbus, Ohio, arguing peak insights occur outside organized creeds as well as inside them.
+- 1965 CE: Abraham H. Maslow publishes *Eupsychian Management* in Homewood, Illinois from summer field notes at Non-Linear Systems in Del Mar, California, testing self-actualizing factory teams.
+- 1966 CE: Psychiatrist Viktor E. Frankl publishes *Self-Transcendence as a Human Phenomenon* in the *Journal of Humanistic Psychology*, arguing direct pursuit of self-actualization fails unless aimed beyond the self.
+- 1967 CE: Abraham H. Maslow delivers his San Francisco lecture *The Farther Reaches of Human Nature*, acknowledging that self-actualizing individuals still suffer guilt, boredom, and conflict.
+- 1968 CE: Abraham H. Maslow publishes the second edition of *Motivation and Personality* drafting notes and joins Anthony Sutich in founding the *Journal of Transpersonal Psychology*.
+- 1969 CE: Abraham H. Maslow publishes *Various Meanings of Transcendence* and *Theory Z* in the *Journal of Transpersonal Psychology*, placing *self-transcendence* above individual self-actualization.
+- 1970 CE: Abraham H. Maslow publishes the revised edition of *Motivation and Personality* shortly before dying of a heart attack in Menlo Park, California.
+- 1971 CE: Bertha G. Maslow edits and publishes Abraham H. Maslow's posthumous collection *The Farther Reaches of Human Nature* in New York City, printing *Theory Z* and *Jonah complex* essays on fear of one's own greatness.
+- 1971 CE: Psychologist Albert Ellis critiques self-actualization rhetoric in rational-emotive lectures, warning against perfectionistic demands to feel fulfilled constantly.
+- 1971 CE: Psychologists Alvin Jones and Rick Crandall begin item audits of Everett Shostrom's 150-item *Personal Orientation Inventory* to build a shorter research scale.
+- 1972 CE: Organizational scholar Mahmoud A. Wahba and Lawrence G. Bridwell draft their literature review of Maslow's need hierarchy at Baruch College in New York City.
+- 1976 CE: Mahmoud A. Wahba and Lawrence G. Bridwell publish *Maslow Reconsidered: A Review of Research on the Need Hierarchy Theory* in *Organizational Behavior and Human Performance*, finding weak empirical support for strict step-by-step progression.
+- 1977 CE: Psychologist Mihaly Csikszentmihalyi expands *flow* studies at the University of Chicago following *Beyond Boredom and Anxiety* (1975), linking skill-challenge absorption to Maslow's peak-experience descriptions.
+- 1978 CE: Historian Christopher Lasch publishes *The Culture of Narcissism* in New York City, criticizing popular self-actualization workshops for turning civic commitment into therapeutic self-absorption.
+- 1979 CE: Sociologist Robert N. Bellah and Berkeley colleagues launch interviews for *Habits of the Heart* (1985), documenting *expressive individualism* descended from Maslow and Rogers.
+- 1985 CE: Psychologists Edward L. Deci and Richard M. Ryan publish *Intrinsic Motivation and Self-Determination in Human Behavior* in New York City, grounding growth in *autonomy*, *competence*, and *relatedness*.
+- 1986 CE: Alvin Jones and Rick Crandall publish the fifteen-item *Short Index of Self-Actualization* (*SISA*) in *Personality and Social Psychology Bulletin*, replacing Shostrom's lengthy 150-item inventory.
+- 1987 CE: Philosopher Charles Taylor drafts lectures for *Sources of the Self* (1989) in Montreal, tracing modern *authenticity* ideals back to Humboldt, Herder, and humanistic psychology.
+- 1989 CE: Psychologist Carol D. Ryff publishes *Happiness Is Everything, or Is It?* in the *Journal of Personality and Social Psychology*, operationalizing *personal growth*, *purpose in life*, and *autonomy* scales.
+- 1991 CE: Historian Roy Porter and critics audit humanistic biography lists, noting Maslow's original 1950 exemplar sample relied heavily on prominent white Western figures.
+- 1995 CE: Psychologist Richard M. Ryan publishes *Psychological Needs and the Facilitation of Integrative Processes* in the *Journal of Personality*, contrasting organismic actualization against rigid behavioral conditioning.
+- 1996 CE: Psychologist Edward Hoffman publishes *Future Visions: The Unpublished Papers of Abraham Maslow* in Thousand Oaks, California, releasing Maslow's journals on *Eupsychia* and work ethics.
+- 1998 CE: Positive-psychology founders Martin E. P. Seligman and Mihaly Csikszentmihalyi launch APA presidential initiatives in San Francisco, distancing empirical *eudaimonic* metrics from 1960s humanistic prose.
+- 1999 CE: Psychologist Eugene Taylor publishes *Shadow Culture* in Washington, D.C., tracing Kurt Goldstein's holistic neurology and William James's lectures into Maslow's self-actualization synthesis.
+- 2000 CE: Richard M. Ryan and Edward L. Deci publish *Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being* in *American Psychologist*.
+- 2001 CE: Psychologist Kennon M. Sheldon, Andrew J. Elliot, Youngmee Kim, and Tim Kasser publish *What Is Satisfying About Satisfying Events?* in the *Journal of Personality and Social Psychology*, ranking *self-actualization* among top ten candidate needs across U.S. and South Korean samples.
+- 2003 CE: Psychologist Jennifer Crocker and Lora E. Park distinguish *compassionate goals* from *self-image goals* at the University of Michigan, echoing Maslow's contrast between *B-cognition* and defensive esteem.
+- 2006 CE: Mark E. Koltko-Rivera publishes *Rediscovering the Later Version of Maslow's Hierarchy of Needs: Self-Transcendence and Opportunities for Theory, Research, and Unification* in *Review of General Psychology*.
+- 2008 CE: Psychologist Veronika Huta and Richard M. Ryan begin longitudinal comparisons separating *hedonic* pleasure seeking from *eudaimonic* meaning and personal growth.
+- 2010 CE: Evolutionary psychologists Douglas T. Kenrick, Vladas Griskevicius, Steven L. Neuberg, and Mark Schaller publish *Renovating the Pyramid of Needs* in *Perspectives on Psychological Science*, replacing self-actualization at the apex with mate acquisition, retention, and parenting.
+- 2011 CE: Louis Tay and Ed Diener publish *Needs and Subjective Well-Being Around the World* in the *Journal of Personality and Social Psychology* across 123 countries, showing mastery and autonomy predict well-being even when basic needs remain only partly met.
+- 2012 CE: Psychologist Colin G. DeYoung links trait *Openness/Intellect* in cybernetic Big Five personality models to exploratory growth tendencies described in Maslow's self-actualization essays.
+- 2013 CE: Psychologists Alan S. Waterman, Seth J. Schwartz, Byron L. Zamboanga, Russell D. Ravert, Michelle K. Williams, V. Bede Agocha, Su Yeong Kim, and M. Brent Donnellan validate the *Questionnaire for Eudaimonic Well-Being* (*QEWB*) scoring discovery of personal potentials.
+- 2014 CE: Psychologist Todd B. Kashdan and Robert Biswas-Diener publish *The Upside of Your Dark Side* in New York City, challenging sunny caricatures of self-actualization by emphasizing distress tolerance and anger utility.
+- 2015 CE: Sociologist Eva Illouz and Edgar Cabanas critique commercial wellness coaching for converting self-actualization into individual productivity pressure.
+- 2016 CE: Psychologist Frank Martela and Michael F. Steger publish *The Three Meanings of Meaning in Life* in the *Journal of Positive Psychology*, separating *coherence*, *purpose*, and *significance* from vague fulfillment slogans.
+- 2017 CE: Management scholars Todd Bridgman, Stephen Cummings, and John Ballard complete archival tracing showing Abraham Maslow never printed a pyramid graphic in his books or papers.
+- 2018 CE: Scott Barry Kaufman publishes *Self-Actualizing People in the 21st Century: Integration With Contemporary Theory and Research on Personality and Well-Being* in the *Journal of Humanistic Psychology*, releasing the thirty-item *Characteristics of Self-Actualization Scale* (*CSAS*).
+- 2019 CE: Todd Bridgman, Stephen Cummings, and John Ballard publish *Who Built Maslow's Pyramid? A History of the Creation of Management Studies' Most Famous Symbol and Its Implications for Management Education* in *Academy of Management Learning & Education*.
+- 2020 CE: Scott Barry Kaufman publishes *Transcend: The New Science of Self-Actualization* in New York City, replacing the rigid pyramid with a *sailboat* model pairing a security hull (safety, connection, self-esteem) with growth sails (exploration, love, purpose).
+- 2021 CE: Psychologists conducting cross-cultural validations of the *Characteristics of Self-Actualization Scale* (*CSAS*) test its ten facets—including continued freshness of appreciation, acceptance, and humanitarianism—across European and Asian adult cohorts.
+- 2022 CE: Historian Nadine Weidman publishes *Kurt Goldstein and the Neurology of Self-Actualization* research essays restoring Goldstein's clinical brain-injury context ahead of Maslow's personality theory.
+- 2022 CE: Organizational psychologists audit hybrid remote-work autonomy programs using *Self-Determination Theory* and *CSAS* subscales rather than five-step pyramid checklists.
+- 2023 CE: Psychologists publish psychometric comparisons linking *CSAS* self-actualization scores positively to *Openness to Experience*, *Agreeableness*, and life satisfaction while separating them from grandiose narcissism.
+- 2023 CE: Humanities and Indigenous-psychology scholars critique atomized self-actualization models against relational frameworks placing community and ecological obligation ahead of individual peak traits (including debates over Maslow's 1938 Siksika Nation fieldwork).
+- 2024 CE: Archival historians Sidney Stone Brown and collaborators examine Abraham Maslow's 1938 field notes from Siksika Nation (*Blackfoot*) territory in Alberta, clarifying where popular internet diagrams overstated direct borrowing from Blackfoot cosmology.
+- 2024 CE: Well-being researchers incorporate *self-transcendence* and *quiet ego* items alongside *CSAS* facets to separate outward-facing contribution from self-focused status striving.
+- 2025 CE: Cross-national survey panels test *eudaimonic* growth, autonomy, and belonging simultaneously across lower- and higher-income countries, replicating Louis Tay and Ed Diener's finding that growth needs operate in parallel rather than strict sequence.
+- 2025 CE: Clinical coaching and psychotherapy curricula pair Carl Rogers's *actualizing tendency* and *Self-Determination Theory* need support with concrete values-committed action exercises.
+- 2026 CE: Introductory psychology and management textbooks updated after Bridgman, Cummings, and Ballard replace the unattributed Maslow pyramid with dynamic parallel-need models and cite Kurt Goldstein's 1934 coinage of *Selbstverwirklichung*.

@@ -141,3 +141,4 @@ slug: recovery/literature/magazines/aa-grapevine
 - 2025 CE: Ongoing operating deficits at AA Grapevine combined with steep losses at *La Viña* require repeated emergency cash drawdowns from the General Service Board Reserve Fund, sparking debate among delegates and members over the long-term financial viability of the print magazine.
 
 - 2026 CE: The General Service Board approves a $200,000 Reserve Fund drawdown to cover AA Grapevine's projected 2026 operating deficit alongside more than $450,000 in subsidies for *La Viña*, keeping Grapevine's financial sustainability and reliance on General Service Office reserves at the center of Fellowship governance debates.
+
